@@ -27,7 +27,7 @@
   /* Recording: /b1/ljud.json lists the files in /assets/b1/ljud/ that exist. The page asks for a
      recording only when it is listed, so a missing file never costs a failed request. If a listed
      file still cannot be played, the player is taken away again. */
-  /* Allowed names: the five poems (p0-p4) and the seventeen words of wisdom (v + chapter). */
+  /* Allowed names: the five poems (p0-p4) and the twenty-seven words of wisdom (v + chapter). */
   var box = document.querySelector('.ljud[data-fil]');
   if (box && window.fetch) {
     var file = box.getAttribute('data-fil');
@@ -35,7 +35,7 @@
       return r.ok ? r.json() : { filer: [] };
     }).then(function (d) {
       var files = (d && Array.isArray(d.filer)) ? d.filer : [];
-      if (files.indexOf(file) < 0 || !/^(p[0-4]|v(0|1|2|5|6|8|11|12|15|16|17|19|22|23|24|25|26))-sv\.mp3$/.test(file)) return;
+      if (files.indexOf(file) < 0 || !/^(p[0-4]|v(0|1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26))-sv\.mp3$/.test(file)) return;
       var audio = document.createElement('audio');
       audio.controls = true;
       audio.preload = 'metadata';
