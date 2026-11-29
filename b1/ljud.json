@@ -1,0 +1,10 @@
+{
+  "om": "Inspelningarna av poemen som finns i /assets/b1/ljud/. Lägg filen där och dess namn här; först då visas spelaren på sidan.",
+  "filer": [
+    "p0-sv.mp3",
+    "p1-sv.mp3",
+    "p2-sv.mp3",
+    "p3-sv.mp3",
+    "p4-sv.mp3"
+  ]
+}
