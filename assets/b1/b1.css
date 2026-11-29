@@ -78,6 +78,15 @@ h1 { font-size: clamp(30px, 7vw, 46px); margin-bottom: 18px; }
 .plate p { margin: 0; font-style: italic; font-weight: 320; font-size: clamp(18px, 4.9vw, 28px); line-height: 1.6; }
 .plate .rad { display: block; padding-left: 1.1em; text-indent: -1.1em; }
 
+/* words of wisdom (/b1/vN): the saying in the book's quote style, then the text as quiet body copy */
+h1.kapitel { font-size: clamp(22px, 5.4vw, 30px); margin-bottom: 14px; }
+.plate.visdom { padding: 26px clamp(18px, 5vw, 44px); }
+.plate.visdom blockquote { margin: 0; }
+.plate.visdom blockquote p { font-size: clamp(21px, 5.6vw, 30px); line-height: 1.45; }
+.visdomstext { max-width: 62ch; margin: 0 0 22px; }
+.visdomstext p { margin: 0 0 1em; font-size: 18px; line-height: 1.65; hyphens: manual; }
+.bara-sv { color: var(--soft); font-size: 15px; font-style: italic; margin: -6px 0 18px; }
+
 /* audio: shown only when the recording exists */
 .ljud { border-top: 1px solid var(--hair); padding-top: 16px; margin: 0 0 22px; }
 .ljud[hidden] { display: none; }
