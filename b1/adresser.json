@@ -1,0 +1,128 @@
+{
+  "om": "Kortadresserna i QR-koderna i Systemic Actions band I Standard (svenska). Fasta: de trycks. Bär varken sidnummer eller figurnummer.",
+  "sidor_avser": "Band I Standard, svenska, läget 2026-11-29",
+  "adresser": [
+    {
+      "kortadress": "/b1/p0",
+      "url": "https://systemicactions.com/b1/p0",
+      "typ": "poem",
+      "vad": "Öppningen",
+      "poemfil": "S01_Oppning",
+      "qr_i_fil": "S02_Forord",
+      "sidor": "4–5",
+      "qr_text": [
+        "Poemet uppläst",
+        "Öppningens poem, läst av författaren."
+      ],
+      "ljudfil": "/assets/b1/ljud/p0-sv.mp3"
+    },
+    {
+      "kortadress": "/b1/p1",
+      "url": "https://systemicactions.com/b1/p1",
+      "typ": "poem",
+      "vad": "Del I · Att leda i en komplex värld",
+      "poemfil": "D1_00_Del_I",
+      "qr_i_fil": "R000_00",
+      "sidor": "16–17",
+      "qr_text": [
+        "Poemet uppläst",
+        "Del I, läst av författaren."
+      ],
+      "ljudfil": "/assets/b1/ljud/p1-sv.mp3"
+    },
+    {
+      "kortadress": "/b1/p2",
+      "url": "https://systemicactions.com/b1/p2",
+      "typ": "poem",
+      "vad": "Del II · Från urverk till väv",
+      "poemfil": "D2_00_Del_II",
+      "qr_i_fil": "R013_00",
+      "sidor": "290–291",
+      "qr_text": [
+        "Poemet uppläst",
+        "Del II, läst av författaren."
+      ],
+      "ljudfil": "/assets/b1/ljud/p2-sv.mp3"
+    },
+    {
+      "kortadress": "/b1/p3",
+      "url": "https://systemicactions.com/b1/p3",
+      "typ": "poem",
+      "vad": "Del III · Biologins rötter",
+      "poemfil": "D3_00_Del_III",
+      "qr_i_fil": "R015_00",
+      "sidor": "330–331",
+      "qr_text": [
+        "Poemet uppläst",
+        "Del III, läst av författaren."
+      ],
+      "ljudfil": "/assets/b1/ljud/p3-sv.mp3"
+    },
+    {
+      "kortadress": "/b1/p4",
+      "url": "https://systemicactions.com/b1/p4",
+      "typ": "poem",
+      "vad": "Del IV · Kemins rötter",
+      "poemfil": "D4_00_Del_IV",
+      "qr_i_fil": "R021_00",
+      "sidor": "402–403",
+      "qr_text": [
+        "Poemet uppläst",
+        "Del IV, läst av författaren."
+      ],
+      "ljudfil": "/assets/b1/ljud/p4-sv.mp3"
+    },
+    {
+      "kortadress": "/b1/f1",
+      "url": "https://systemicactions.com/b1/f1",
+      "typ": "levande figur",
+      "vad": "FIG. III.1 Ett booleskt nätverk",
+      "qr_i_fil": "R015_01",
+      "sidor": "332–333",
+      "qr_text": [
+        "Levande figur ·",
+        "FIG. III.1",
+        "Skanna och tänd lamporna själv."
+      ]
+    },
+    {
+      "kortadress": "/b1/f2",
+      "url": "https://systemicactions.com/b1/f2",
+      "typ": "levande figur",
+      "vad": "FIG. III.2 Kaosets kant",
+      "qr_i_fil": "P2_01_Kaosets_kant",
+      "sidor": "334–335",
+      "qr_text": [
+        "Levande figur ·",
+        "FIG. III.2",
+        "Skanna och vrid nätet mot kanten."
+      ]
+    },
+    {
+      "kortadress": "/b1/f3",
+      "url": "https://systemicactions.com/b1/f3",
+      "typ": "levande figur",
+      "vad": "FIG. III.13 Rovdjur och byte",
+      "qr_i_fil": "R016_05",
+      "sidor": "354–355",
+      "qr_text": [
+        "Levande figur ·",
+        "FIG. III.13",
+        "Skanna och se harar och lodjur svänga."
+      ]
+    },
+    {
+      "kortadress": "/b1/f4",
+      "url": "https://systemicactions.com/b1/f4",
+      "typ": "levande figur",
+      "vad": "FIG. IV.17 Daisyworld",
+      "qr_i_fil": "R023_02",
+      "sidor": "442–443",
+      "qr_text": [
+        "Levande figur ·",
+        "FIG. IV.17",
+        "Skanna och skruva upp solen."
+      ]
+    }
+  ]
+}

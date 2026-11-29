@@ -19,3 +19,11 @@ Double opt-in through Resend (EU region, domain systemicactions.com).
 - `api/_lib/shared.js` – resource keys (F1_EN … F5_EN, F1_SV … F5_SV), segment ids, token signing.
 
 Needs one environment variable in Vercel: `RESEND_API_KEY` (sending + contacts). The confirmation tokens are signed with a key derived from it.
+
+## Band I: the pages behind the QR codes (`/b1/`)
+
+The Swedish Standard edition of Volume I prints nine QR codes. They point to fixed short addresses, which carry no page or figure numbers because those may change: `/b1/p0` … `/b1/p4` (the poems) and `/b1/f1` … `/b1/f4` (the live figures). `/b1` lists them, and `b1/adresser.json` says what each one is, the book file and the pages in today's layout. The ten pages carry `noindex` until the book is out.
+
+- Poem text and the words in the book's QR boxes are taken verbatim from the book files (the Standard is the master).
+- `assets/b1/` – `b1.css`, `lang.js` (language before first paint, same `sa-lang` key as the home page), `b1.js` (switch and audio), `figurer.js` (the four figures; nothing external).
+- Recordings: put `p0-sv.mp3` … `p4-sv.mp3` in `assets/b1/ljud/` **and** add the file name to `"filer"` in `b1/ljud.json`. The player appears only then; without it the page is complete. Files under `/assets/` are cached for a week, so give a replaced recording a new name.
