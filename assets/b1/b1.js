@@ -38,7 +38,9 @@
       var audio = document.createElement('audio');
       audio.controls = true;
       audio.preload = 'metadata';
-      audio.src = '/assets/b1/ljud/' + file;
+      /* /assets/ is cached for a week, so a replaced recording gets the version from ljud.json in its address. */
+      var v = (d && /^[0-9a-z.-]{1,12}$/.test(String(d.version || ''))) ? '?v=' + d.version : '';
+      audio.src = '/assets/b1/ljud/' + file + v;
       audio.setAttribute('aria-labelledby', 'ljud-rubrik');
       audio.addEventListener('error', function () { box.hidden = true; audio.remove(); });
       box.appendChild(audio);
