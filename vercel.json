@@ -16,6 +16,21 @@
       "source": "/aterforsaljare",
       "destination": "/resellers?lang=sv",
       "permanent": false
+    },
+    {
+      "source": "/julkalender",
+      "destination": "/jul",
+      "permanent": false
+    },
+    {
+      "source": "/advent",
+      "destination": "/jul?lang=en",
+      "permanent": false
+    },
+    {
+      "source": "/adventskalender",
+      "destination": "/jul",
+      "permanent": false
     }
   ]
 }

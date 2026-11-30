@@ -222,7 +222,8 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
   .nav .wrap { gap: 12px; }
   .brand span { display: none; }
   .nav-links { gap: 0; }
-  .nav-links a:not([href="#free"]) { display: none; }
+  .nav-links a:not([href="#free"]):not([href="/jul"]) { display: none; }
+  .nav-links a[href="/jul"] { margin-left: 14px; }
   .nav-links a { font-size: 15px; }
   .hero { min-height: 0; }
   .hero > img { position: relative; height: 260px; }
@@ -262,6 +263,7 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
       <a href="#series"><span lang="en">The series</span><span lang="sv">Serien</span></a>
       <a href="#free"><span lang="en">Free</span><span lang="sv">Gratis</span></a>
       <a href="#author"><span lang="en">Author</span><span lang="sv">Författaren</span></a>
+      <a href="/jul"><span lang="en">Advent</span><span lang="sv">Julkalender</span></a>
     </nav>
     <div class="lang" role="group" aria-label="Language / Språk">
       <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
