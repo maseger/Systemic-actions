@@ -1,6 +1,6 @@
 {
  "om": "Inspelningarna av poemen som finns i /assets/b1/ljud/. Lägg filen där och dess namn här; först då visas spelaren på sidan. Byt \"version\" när en fil byts ut: den läggs på ljudadressen så att webbläsaren hämtar den nya filen.",
- "version": "8",
+ "version": "9",
  "filer": [
   "p0-sv.mp3",
   "p1-sv.mp3",
@@ -38,6 +38,28 @@
   "v1-en.mp3",
   "v2-en.mp3",
   "v3-en.mp3",
-  "v4-en.mp3"
+  "v4-en.mp3",
+  "v5-en.mp3",
+  "v6-en.mp3",
+  "v7-en.mp3",
+  "v8-en.mp3",
+  "v9-en.mp3",
+  "v10-en.mp3",
+  "v11-en.mp3",
+  "v12-en.mp3",
+  "v13-en.mp3",
+  "v14-en.mp3",
+  "v15-en.mp3",
+  "v16-en.mp3",
+  "v17-en.mp3",
+  "v18-en.mp3",
+  "v19-en.mp3",
+  "v20-en.mp3",
+  "v21-en.mp3",
+  "v22-en.mp3",
+  "v23-en.mp3",
+  "v24-en.mp3",
+  "v25-en.mp3",
+  "v26-en.mp3"
  ]
 }
