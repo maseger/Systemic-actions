@@ -9,6 +9,19 @@
           "value": "public, max-age=604800"
         }
       ]
+    },
+    {
+      "source": "/b1/sprak.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        },
+        {
+          "key": "Vary",
+          "value": "X-Vercel-IP-Country"
+        }
+      ]
     }
   ],
   "redirects": [
@@ -31,6 +44,23 @@
       "source": "/adventskalender",
       "destination": "/jul",
       "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/b1/sprak.js",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "[A-RT-Z][A-Z]|S[A-DF-Z]"
+        }
+      ],
+      "destination": "/b1/sprak-utl.js"
+    },
+    {
+      "source": "/b1/sprak.js",
+      "destination": "/b1/sprak-se.js"
     }
   ]
 }
