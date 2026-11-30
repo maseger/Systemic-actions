@@ -12,7 +12,7 @@
 .karta svg.tradar path { fill: none; stroke: var(--copper-light); stroke-width: 1; opacity: .38; vector-effect: non-scaling-stroke; }
 .lucka { position: relative; z-index: 1; aspect-ratio: 1; border: 0; padding: 0; background: none; cursor: pointer; perspective: 600px; border-radius: var(--radius); }
 .lucka .insida, .lucka .dorr { position: absolute; inset: 0; border-radius: var(--radius); }
-.lucka .insida { background: var(--bg-plate, #1E4A36); border: 1px solid rgba(224,165,122,.45); display: grid; place-items: center; color: var(--copper-light); font: 400 clamp(16px, 2.4vw, 24px)/1 var(--serif); font-style: italic; }
+.lucka .insida { background: var(--bg-plate, #1E4A36) center/cover no-repeat; border: 1px solid rgba(224,165,122,.45); display: grid; place-items: center; color: var(--copper-light); font: 400 clamp(16px, 2.4vw, 24px)/1 var(--serif); font-style: italic; }
 .lucka .dorr { background: #F1EDE4; color: #183229; border: 1px solid #C9C2B2; display: grid; place-items: center; transform-origin: left center; transition: transform .8s cubic-bezier(.3,.7,.2,1), box-shadow .3s; backface-visibility: hidden; }
 .lucka .dorr span { font: 400 clamp(17px, 2.6vw, 28px)/1 var(--serif); }
 .lucka .dorr small { position: absolute; bottom: 7%; font: 500 10.5px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: #8A4520; }
@@ -41,3 +41,6 @@ html.ruta .top, html.ruta .footer, html.ruta .om-jul { display: none; }
 @media (max-width: 380px) { .karta { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { .lucka .dorr { transition: none; } }
 @media (prefers-color-scheme: dark) { .jul-dlg .rad a.fylld { color: #183229; } }
+.jul-dlg .boksida { margin: 6px 0 18px; }
+.jul-dlg .boksida img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--hair); }
+.jul-dlg .boksida figcaption { font: 400 13px/1.5 var(--mono); color: var(--soft); margin-top: 6px; }
