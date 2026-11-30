@@ -14,6 +14,8 @@
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/b1/b1.css">
 <link rel="stylesheet" href="/assets/jul/jul.css?v=3">
+<link rel="stylesheet" href="/assets/b1/dela.css">
+<script src="/assets/b1/dela.js" defer></script>
 <script src="/assets/b1/lang.js"></script>
 <script>if (/[?&]ruta\b/.test(location.search)) document.documentElement.classList.add('ruta');</script>
 <script src="/assets/b1/b1.js?v=4" defer></script>
@@ -139,6 +141,7 @@
       '<div class="visdomstext bok" lang="' + s.lang + '">' + s.stycken.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' + ljud +
       '<p class="kalla">' + (s.en ? 'From <i>' + esc(s.kapitel) + '</i>, in <i>Systemic Actions</i>, Volume I: <i>Seeing the Whole</i>. Translated from the Swedish edition. By Mattias Seger.'
         : t('Ur ', 'From ') + '<i lang="sv">' + esc(x.kapitel) + '</i>' + t(', i Systemic Actions, band I: <i>Att se helheten</i>. Av Mattias Seger.', ', in <i>Systemic Actions</i>, Volume I, Swedish edition (<i lang="sv">Att se helheten</i>). By Mattias Seger.')) + '</p>' +
+      '<div class="dela" id="dela"></div>' +
       '<div class="rad"><a class="fylld" href="' + esc(x.sida) + '">' + t('Visdomsordets egen sida', 'The saying\'s own page') + '</a><a href="/#free">' + t('Läs inledningen gratis', 'Read the Introduction free') + '</a><button type="button" id="stang">' + t('Stäng', 'Close') + '</button></div></div>';
     if (!dlg.open) dlg.showModal();
     dlg.scrollTop = 0;
@@ -146,6 +149,13 @@
     var ljudet = dl.querySelector('audio');
     if (ljudet && autoljud) { var p = ljudet.play(); if (p && p.catch) p.catch(function () {}); }
     document.getElementById('stang').addEventListener('click', function () { dlg.close(); });
+    var de = document.getElementById('dela');
+    if (de && window.saDela) {
+      de.setAttribute('data-url', 'https://systemicactions.com' + x.sida);
+      de.setAttribute('data-text-sv', '\u201d' + x.visdomsord + '\u201d Ur Systemic Actions, band I.');
+      if (x.en) de.setAttribute('data-text-en', '\u201c' + x.en.visdomsord + '\u201d From Systemic Actions, Volume I.');
+      window.saDela(de);
+    }
     try { history.replaceState(null, '', '#lucka-' + x.lucka); } catch (e) {}
   }
 
