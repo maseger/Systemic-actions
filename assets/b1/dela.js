@@ -18,6 +18,21 @@
     dela: S + '<circle cx="6" cy="12" r="2.3"/><circle cx="17.5" cy="6" r="2.3"/><circle cx="17.5" cy="18" r="2.3"/><path d="M8 11l7.4-4M8 13l7.4 4"/></svg>',
     lank: S + '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>'
   };
+  /* Egna symbolfiler: finns /assets/b1/ikoner/<namn>.svg (facebook, linkedin, whatsapp, messenger, sms,
+     instagram) visas den i stället för den neutrala symbolen, färgad som texten. Saknas filen händer inget. */
+  var FIL = {};
+  function egen(el) {
+    [].forEach.call(el.querySelectorAll('[data-ikon]'), function (k) {
+      var n = k.getAttribute('data-ikon'), src = '/assets/b1/ikoner/' + n + '.svg';
+      function byt() { k.innerHTML = '<span class="dela-ikon" style="-webkit-mask-image:url(' + src + ');mask-image:url(' + src + ')"></span>'; }
+      if (FIL[n] === true) return byt();
+      if (FIL[n] === false) return;
+      var i = new Image();
+      i.onload = function () { FIL[n] = true; byt(); };
+      i.onerror = function () { FIL[n] = false; };
+      i.src = src;
+    });
+  }
   function namn(n) { return ' aria-label="' + n + '" title="' + n + '"'; }
   var mobil = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
 
@@ -35,11 +50,12 @@
     ];
     el.innerHTML = '<p class="rubrik">' + t('Dela', 'Share') + '</p><div class="dela-rad">' +
       lankar.map(function (l) {
-        return l[1] ? '<a href="' + esc(l[1]) + '"' + (/^https:/.test(l[1]) ? ' target="_blank" rel="noopener noreferrer"' : '') + namn(t('Dela på ', 'Share on ') + l[0]) + '>' + IKON[l[0]] + '</a>'
-          : '<button type="button" data-kopiera="' + l[0] + '"' + namn(t('Dela på ', 'Share on ') + l[0]) + '>' + IKON[l[0]] + '</button>';
+        return l[1] ? '<a href="' + esc(l[1]) + '"' + (/^https:/.test(l[1]) ? ' target="_blank" rel="noopener noreferrer"' : '') + namn(t('Dela på ', 'Share on ') + l[0]) + ' data-ikon="' + l[0].toLowerCase() + '">' + IKON[l[0]] + '</a>'
+          : '<button type="button" data-kopiera="' + l[0] + '"' + namn(t('Dela på ', 'Share on ') + l[0]) + ' data-ikon="' + l[0].toLowerCase() + '">' + IKON[l[0]] + '</button>';
       }).join('') +
       (navigator.share ? '<button type="button" data-dela' + namn(t('Fler sätt att dela', 'More ways to share')) + '>' + IKON.dela + '</button>' : '') +
       '<button type="button" data-kopiera=""' + namn(t('Kopiera länk', 'Copy link')) + '>' + IKON.lank + '</button></div><p class="dela-svar" role="status" aria-live="polite"></p>';
+    egen(el);
     var svar = el.querySelector('.dela-svar');
     function kopiera(app) {
       var klart = function () {
