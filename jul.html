@@ -7,9 +7,9 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#183229">
 <title>Adventskalender 2026 · Systemic Actions</title>
-<meta name="description" content="27 luckor från 30 november till annandag jul: varje dag ett visdomsord ur Systemic Actions, band I, med Mattias Segers text och uppläsning.">
+<meta name="description" content="27 luckor från 1 till 27 december: varje dag ett visdomsord ur Systemic Actions, band I, med Mattias Segers text och uppläsning.">
 <meta property="og:title" content="Systemic Actions adventskalender 2026">
-<meta property="og:description" content="Ett visdomsord om systemtänkande och ledarskap om dagen, 30 november–26 december.">
+<meta property="og:description" content="Ett visdomsord om systemtänkande och ledarskap om dagen, 1–27 december.">
 <meta property="og:image" content="https://systemicactions.com/assets/img/og.jpg">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/b1/b1.css">
@@ -36,7 +36,7 @@
   <div class="wrap">
     <p class="kicker">Systemic Actions <span class="sep">·</span> <span lang="en">Advent calendar 2026</span><span lang="sv">Adventskalender 2026</span></p>
     <h1 id="jul-rubrik"><span lang="en">27 doors, one whole</span><span lang="sv">27 luckor, en helhet</span><em><span lang="en">a saying from Volume I every day</span><span lang="sv">ett visdomsord ur band I varje dag</span></em></h1>
-    <p class="ingress"><span lang="en">From 30 November to Boxing Day a new door opens each morning. Behind it is the saying from one chapter of <i>Seeing the Whole</i>, Mattias Seger's three short paragraphs on what it means for a leader on an ordinary day, and a reading. Each door comes in English too, translated from the Swedish edition and read aloud.</span><span lang="sv">Från 30 november till annandag jul öppnas en ny lucka varje morgon. Bakom den finns visdomsordet ur ett kapitel i <i>Att se helheten</i>, Mattias Segers tre korta stycken om vad det betyder för en ledare en vanlig dag, och en uppläsning. Följ trådarna från inledningen till sista kapitlet.</span></p>
+    <p class="ingress"><span lang="en">From 1 to 27 December a new door opens each morning. Behind it is the saying from one chapter of <i>Seeing the Whole</i>, Mattias Seger's three short paragraphs on what it means for a leader on an ordinary day, and a reading. Each door comes in English too, translated from the Swedish edition and read aloud.</span><span lang="sv">Från 1 till 27 december öppnas en ny lucka varje morgon. Bakom den finns visdomsordet ur ett kapitel i <i>Att se helheten</i>, Mattias Segers tre korta stycken om vad det betyder för en ledare en vanlig dag, och en uppläsning. Följ trådarna från inledningen till sista kapitlet.</span></p>
     <div class="karta" id="karta" role="group" aria-label="Adventskalender med 27 luckor / Advent calendar with 27 doors"></div>
     <div class="jul-knappar">
       <button type="button" class="jul-knapp fylld" id="hittaidag"><span lang="en">Find today's door</span><span lang="sv">Hitta dagens lucka</span></button>
@@ -111,7 +111,7 @@
         '<span class="dorr" aria-hidden="true"><span>' + x.lucka + '</span><small>' + esc(kort(x.datum)) + '</small></span></button>';
     }).join('');
     var nasta = L.filter(function (x) { return x.datum >= idag; })[0];
-    hint.textContent = idag < L[0].datum ? t('Första luckan öppnas måndag 30 november.', 'The first door opens on Monday 30 November.')
+    hint.textContent = idag < L[0].datum ? t('Första luckan öppnas tisdag 1 december.', 'The first door opens on Tuesday 1 December.')
       : nasta && nasta.datum === idag ? t('I dag är det lucka ' + nasta.lucka + '. Den lyser i koppar i adventskalendern.', 'Today is door ' + nasta.lucka + '. It glows copper in the Advent calendar.')
       : nasta ? t('Nästa lucka öppnas ', 'The next door opens on ') + datum(nasta.datum) + '.'
       : t('Alla luckor är öppna. God jul och gott nytt år!', 'All doors are open. Merry Christmas and a happy New Year!');
