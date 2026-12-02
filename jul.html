@@ -19,23 +19,6 @@
 <script src="/assets/b1/lang.js"></script>
 <script>if (/[?&]ruta\b/.test(location.search)) document.documentElement.classList.add('ruta');</script>
 <script src="/assets/b1/b1.js?v=4" defer></script>
-<link rel="stylesheet" href="/assets/motion.css?v=1">
-<style>
-/* Levande sajt: luckorna andas, lyfter och öppnas mjukt */
-:root { --lv-accent: #A65A2E; --lv-accent-2: #E0A57A; }
-.lucka { transition: transform .45s cubic-bezier(.34,1.56,.64,1), box-shadow .35s; }
-.lucka:not(.stangd):hover, .lucka:not(.stangd):focus-visible { transform: translateY(-4px) rotate(-1deg); box-shadow: 0 12px 26px rgba(24,50,41,.25); }
-.lucka.idag { animation: lv-puls 2.4s ease-in-out infinite; }
-.lucka .dorr { transition: transform .6s cubic-bezier(.2,.7,.2,1); transform-origin: left center; }
-.lucka:not(.stangd):hover .dorr { transform: perspective(600px) rotateY(-16deg); }
-.lucka.stangd:hover { animation: lv-skaka .4s; }
-dialog.jul-dlg[open] { animation: lv-dlg .45s cubic-bezier(.2,.7,.2,1); }
-dialog.jul-dlg[open]::backdrop { animation: lv-bak .45s ease; }
-@keyframes lv-dlg { from { opacity: 0; transform: translateY(16px) scale(.97); } }
-@keyframes lv-bak { from { opacity: 0; } }
-@keyframes lv-skaka { 25% { transform: translateX(-2px); } 75% { transform: translateX(2px); } }
-@media (prefers-reduced-motion: reduce) { dialog.jul-dlg[open], dialog.jul-dlg[open]::backdrop { animation: none; } .lucka, .lucka .dorr { transition: none; animation: none !important; transform: none !important; } }
-</style>
 </head>
 <body>
 <a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="sv">Hoppa till innehållet</span></a>
@@ -205,7 +188,5 @@ dialog.jul-dlg[open]::backdrop { animation: lv-bak .45s ease; }
   }).catch(function () { hint.textContent = t('Adventskalendern kunde inte laddas just nu. Försök igen om en stund.', 'The Advent calendar could not load right now. Please try again shortly.'); });
 })();
 </script>
-<script>window.LEVANDE = { inglid: ".om-jul, .vidare li", knappar: ".jul-knapp", partiklar: "sno", partikelfarg: "rgba(255,255,255,.85)", partikelantal: 40 };</script>
-<script src="/assets/motion.js?v=1" defer></script>
 </body>
 </html>
