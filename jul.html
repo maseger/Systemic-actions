@@ -15,10 +15,14 @@
 <link rel="stylesheet" href="/assets/b1/b1.css">
 <link rel="stylesheet" href="/assets/jul/jul.css?v=3">
 <link rel="stylesheet" href="/assets/b1/dela.css">
+<link rel="stylesheet" href="/assets/motion.css?v=1">
+<link rel="stylesheet" href="/assets/jul/rorelse.css?v=1">
 <script src="/assets/b1/dela.js" defer></script>
 <script src="/assets/b1/lang.js"></script>
 <script>if (/[?&]ruta\b/.test(location.search)) document.documentElement.classList.add('ruta');</script>
 <script src="/assets/b1/b1.js?v=4" defer></script>
+<script src="/assets/motion.js?v=1" defer></script>
+<script src="/assets/jul/rorelse.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="sv">Hoppa till innehållet</span></a>
@@ -184,7 +188,8 @@
 
   fetch('/data/adventskalender.json', { cache: 'no-cache', credentials: 'omit' }).then(function (r) { return r.json(); }).then(function (d) {
     L = d.luckor; ljudv = d.ljudversion || ''; rita();
-    var m = /^#lucka-(\d+)$/.exec(location.hash); if (m) oppna(+m[1]);
+    /* Med rörelse påslagen (klassen mo) läggs luckorna ut först, sedan öppnas den efterfrågade. */
+    var m = /^#lucka-(\d+)$/.exec(location.hash); if (m) setTimeout(function () { oppna(+m[1]); }, document.documentElement.classList.contains('mo') ? 1600 : 0);
   }).catch(function () { hint.textContent = t('Adventskalendern kunde inte laddas just nu. Försök igen om en stund.', 'The Advent calendar could not load right now. Please try again shortly.'); });
 })();
 </script>
