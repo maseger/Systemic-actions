@@ -235,6 +235,7 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
+<link rel="stylesheet" href="/assets/home.css?v=1">
 </head>
 <body>
 
@@ -261,6 +262,7 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
     </a>
     <nav class="nav-links" aria-label="Main">
       <a href="#series"><span lang="en">The series</span><span lang="sv">Serien</span></a>
+      <a href="#check"><span lang="en">Self-check</span><span lang="sv">Självtest</span></a>
       <a href="#free"><span lang="en">Free</span><span lang="sv">Gratis</span></a>
       <a href="#author"><span lang="en">Author</span><span lang="sv">Författaren</span></a>
       <a href="/jul"><span lang="en">Advent calendar</span><span lang="sv">Adventskalender</span></a>
@@ -292,12 +294,17 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
           <span lang="en">Volume I · Seeing the Whole · English edition 19 January 2027</span>
           <span lang="sv">Band I · Att se helheten · engelska utgåvan 19 januari 2027</span>
         </p>
+        <p class="count" id="count" aria-live="off"></p>
         <div class="cta">
           <a class="btn btn-primary" href="#intro"><span lang="en">Get the free Introduction</span><span lang="sv">Få inledningen gratis</span></a>
           <a class="btn btn-ghost" href="#series"><span lang="en">See the series</span><span lang="sv">Se serien</span></a>
         </div>
       </div>
     </div>
+  </section>
+
+  <section class="today" id="today" hidden aria-label="Dagens lucka / Today's door">
+    <div class="wrap inner"></div>
   </section>
 
   <section class="idea sec" id="idea">
@@ -333,7 +340,20 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
             <text class="lb" x="94" y="180" text-anchor="end"><tspan lang="en">system</tspan><tspan lang="sv">systemet</tspan></text>
             <text class="lb" x="326" y="180" text-anchor="start"><tspan lang="en">behaviour</tspan><tspan lang="sv">beteendet</tspan></text>
             <text class="lb-s" x="210" y="54" text-anchor="middle"><tspan lang="en">keeps producing</tspan><tspan lang="sv">fortsätter att skapa</tspan></text>
+            <path id="loop-path" d="M110 175 A100 100 0 1 1 310 175 A100 100 0 1 1 110 175" fill="none" stroke="none"/>
+            <circle class="flow" r="4"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#loop-path"/></animateMotion></circle>
+            <circle class="flow" r="2.5" opacity=".55"><animateMotion dur="7s" begin="-3.5s" repeatCount="indefinite"><mpath href="#loop-path"/></animateMotion></circle>
+            <path class="lever" d="M228 150 C 220 95, 140 95, 118 160"/>
+            <path class="lever-h" d="M111 150 L118 162 L128 153"/>
+            <text class="lb-s lever-t" x="168" y="104" text-anchor="middle"><tspan lang="en">change the structures</tspan><tspan lang="sv">ändra strukturerna</tspan></text>
+            <circle class="hit" data-k="system" cx="80" cy="175" r="34" tabindex="0" role="button" aria-label="System / Systemet"/><circle class="ring" data-k="system" cx="110" cy="175" r="12"/>
+            <circle class="hit" data-k="behaviour" cx="340" cy="175" r="38" tabindex="0" role="button" aria-label="Behaviour / Beteendet"/><circle class="ring" data-k="behaviour" cx="310" cy="175" r="12"/>
+            <circle class="hit" data-k="leaders" cx="210" cy="175" r="32" tabindex="0" role="button" aria-label="Leaders / Ledarna"/><circle class="ring" data-k="leaders" cx="210" cy="175" r="38"/>
           </svg>
+          <div class="fig-ui">
+            <p class="fig-info" id="fig-info" aria-live="polite"></p>
+            <button type="button" class="chip" id="fig-lever" aria-pressed="false"><span lang="en">Show the leverage</span><span lang="sv">Visa hävstången</span></button>
+          </div>
           <figcaption><span lang="en">The diagnosis is systemic – the efforts often stop at the individual and the group.</span><span lang="sv">Diagnosen är systemisk – insatserna stannar ofta på individ- och gruppnivå.</span></figcaption>
         </figure>
       </div>
@@ -356,8 +376,8 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
           <div class="body">
             <p class="no"><span lang="en">Volume I</span><span lang="sv">Band I</span></p>
             <p class="state">
-              <span lang="en">English edition 19 January 2027 · Swedish edition spring 2027 · pre-order from 1 December 2026</span>
-              <span lang="sv">Engelska utgåvan 19 januari 2027 · svenska utgåvan våren 2027 · förbeställ från 1 december 2026</span>
+              <span lang="en">English edition 19 January 2027 · Swedish edition spring 2027 · pre-order date to be announced</span>
+              <span lang="sv">Engelska utgåvan 19 januari 2027 · svenska utgåvan våren 2027 · datum för förbeställning meddelas</span>
             </p>
             <h3><span lang="en">Seeing the Whole</span><span lang="sv">Att se helheten</span></h3>
             <p>
@@ -411,6 +431,25 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
           </div>
         </li>
       </ol>
+    </div>
+  </section>
+
+  <section class="check sec" id="check">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker"><span lang="en">Try it · one minute</span><span lang="sv">Pröva · en minut</span></p>
+        <h2><span lang="en">Complicated or complex?</span><span lang="sv">Komplicerat eller komplext?</span></h2>
+        <p class="lead">
+          <span lang="en">Before you choose a method, ask what kind of problem you are in. Pick one challenge you face right now and answer four questions.</span>
+          <span lang="sv">Innan du väljer metod, fråga dig vilken sorts problem du står i. Välj en utmaning du står i just nu och svara på fyra frågor.</span>
+        </p>
+      </div>
+      <ol class="qs" id="check-qs"></ol>
+      <div class="meter" aria-hidden="true">
+        <div class="bar"><span class="pin" id="check-pin"></span></div>
+        <div class="ends"><span><span lang="en">Complicated</span><span lang="sv">Komplicerat</span></span><span><span lang="en">Complex</span><span lang="sv">Komplext</span></span></div>
+      </div>
+      <div class="result" id="check-res" hidden aria-live="polite"></div>
     </div>
   </section>
 
@@ -607,5 +646,6 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
 })();
 </script>
 
+<script src="/assets/home.js?v=1" defer></script>
 </body>
 </html>
