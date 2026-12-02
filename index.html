@@ -235,6 +235,18 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
+<link rel="stylesheet" href="/assets/motion.css?v=1">
+<style>
+/* Levande sajt: Ledarskapsböckers uttryck – koppar på papper och skog */
+:root { --lv-accent: var(--copper-line); --lv-accent-2: var(--copper-light); --lv-skugga: 0 14px 34px rgba(24,50,41,.16); }
+main, section, header, footer { position: relative; z-index: 1; }
+.hero > .wrap { position: relative; z-index: 2; }
+.vol .dot { transition: transform .4s cubic-bezier(.34,1.56,.64,1), background-color .3s; }
+.vol:hover .dot { transform: scale(1.5); background-color: var(--copper-line); }
+.plate img { transition: transform 1.4s cubic-bezier(.2,.7,.2,1); }
+.plate:hover img { transform: scale(1.025) rotate(-.4deg); }
+@media (prefers-reduced-motion: reduce) { .vol .dot, .plate img { transition: none; transform: none !important; } }
+</style>
 </head>
 <body>
 
@@ -356,8 +368,8 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
           <div class="body">
             <p class="no"><span lang="en">Volume I</span><span lang="sv">Band I</span></p>
             <p class="state">
-              <span lang="en">English edition 19 January 2027 · Swedish edition spring 2027 · pre-order from 1 December 2026</span>
-              <span lang="sv">Engelska utgåvan 19 januari 2027 · svenska utgåvan våren 2027 · förbeställ från 1 december 2026</span>
+              <span lang="en">English edition 19 January 2027 · Swedish edition spring 2027</span>
+              <span lang="sv">Engelska utgåvan 19 januari 2027 · svenska utgåvan våren 2027</span>
             </p>
             <h3><span lang="en">Seeing the Whole</span><span lang="sv">Att se helheten</span></h3>
             <p>
@@ -607,5 +619,7 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
 })();
 </script>
 
+<script>window.LEVANDE = { inglid: ".sec .head, .sec h2, .vol, .fig, .free-grid > *, .bio, .plate, .hero .lead, .route li, .spec > div", kort: ".vol, .free-grid > *", knappar: ".btn", lankar: ".nav-links a", bilder: ".fig", partiklar: "gnistor", partikelyta: ".hero", partikelfarg: "rgba(240,180,120,.75)", partikelantal: 26, lutning: 3 };</script>
+<script src="/assets/motion.js?v=1" defer></script>
 </body>
 </html>
