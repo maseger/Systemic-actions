@@ -95,6 +95,8 @@
     d.addEventListener('visibilitychange', function () { synlig = !d.hidden; if (synlig) requestAnimationFrame(rita); });
     function rita(t) {
       if (!synlig) return;
+      // Sidor som ritar om sin yta (kalendrar) tar bort duken; sätt tillbaka den.
+      if (yta && c.parentNode !== yta) { yta = d.querySelector(cfg.partikelyta) || yta; yta.insertBefore(c, yta.firstChild); storlek(); }
       x.clearRect(0, 0, W, H);
       for (var i = 0; i < p.length; i++) {
         var q = p[i];
@@ -119,6 +121,13 @@
     inglidning();
   };
   w.LEVANDE = cfg;
+  // Ensidessajter som byter vy i JS: bevaka en behållare och märk nya element.
+  if (cfg.bevaka && 'MutationObserver' in w) {
+    var tid = 0;
+    var bevaka = function () { var b = d.querySelector(cfg.bevaka); if (!b) return;
+      new MutationObserver(function () { clearTimeout(tid); tid = setTimeout(cfg.uppdatera, 60); }).observe(b, { childList: true, subtree: true }); };
+    if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', bevaka); else bevaka();
+  }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', start); else start();
   w.addEventListener('load', function () { cfg.uppdatera(); });
 })(window, document);
