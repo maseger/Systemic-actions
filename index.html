@@ -235,7 +235,7 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
-<link rel="stylesheet" href="/assets/home.css?v=1">
+<link rel="stylesheet" href="/assets/home.css?v=2">
 </head>
 <body>
 
@@ -330,20 +330,19 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
         </div>
         <figure class="fig">
           <svg id="loop-fig" viewBox="0 30 420 270" role="img" aria-label="" data-label-en="A feedback loop: the system keeps producing the behaviour, and the leaders sit inside the loop." data-label-sv="En återkopplingsslinga: systemet fortsätter att skapa beteendet, och ledarna befinner sig inne i slingan.">
-            <path class="ln-b" d="M110 175 A100 100 0 0 1 310 175"/>
-            <path class="ln-b" d="M310 175 A100 100 0 0 1 110 175"/>
-            <path class="ln-b" d="M200 66 L214 75 L200 84"/>
-            <circle class="ln" cx="210" cy="175" r="30" stroke-dasharray="3 4"/>
-            <circle class="nd" cx="110" cy="175" r="5"/>
-            <circle class="nd" cx="310" cy="175" r="5"/>
+            <path class="ln-b a1" pathLength="1" d="M110 175 A100 100 0 0 1 310 175"/>
+            <path class="ln-b a2" pathLength="1" d="M310 175 A100 100 0 0 1 110 175"/>
+            <path class="ln-b ah" d="M200 66 L214 75 L200 84"/>
+            <circle class="ln ic" cx="210" cy="175" r="30" stroke-dasharray="3 4"/>
+            <circle class="nd n1" cx="110" cy="175" r="5"/>
+            <circle class="nd n2" cx="310" cy="175" r="5"/>
             <text class="lb" x="210" y="180" text-anchor="middle"><tspan lang="en">leaders</tspan><tspan lang="sv">ledarna</tspan></text>
             <text class="lb" x="94" y="180" text-anchor="end"><tspan lang="en">system</tspan><tspan lang="sv">systemet</tspan></text>
             <text class="lb" x="326" y="180" text-anchor="start"><tspan lang="en">behaviour</tspan><tspan lang="sv">beteendet</tspan></text>
             <text class="lb-s" x="210" y="54" text-anchor="middle"><tspan lang="en">keeps producing</tspan><tspan lang="sv">fortsätter att skapa</tspan></text>
             <path id="loop-path" d="M110 175 A100 100 0 1 1 310 175 A100 100 0 1 1 110 175" fill="none" stroke="none"/>
-            <circle class="flow" r="4"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#loop-path"/></animateMotion></circle>
-            <circle class="flow" r="2.5" opacity=".55"><animateMotion dur="7s" begin="-3.5s" repeatCount="indefinite"><mpath href="#loop-path"/></animateMotion></circle>
-            <path class="lever" d="M228 150 C 220 95, 140 95, 118 160"/>
+            <g id="loop-flow" aria-hidden="true"></g>
+            <path class="lever" id="lever-path" d="M228 150 C 220 95, 140 95, 118 160"/>
             <path class="lever-h" d="M111 150 L118 162 L128 153"/>
             <text class="lb-s lever-t" x="168" y="104" text-anchor="middle"><tspan lang="en">change the structures</tspan><tspan lang="sv">ändra strukturerna</tspan></text>
             <circle class="hit" data-k="system" cx="80" cy="175" r="34" tabindex="0" role="button" aria-label="System / Systemet"/><circle class="ring" data-k="system" cx="110" cy="175" r="12"/>
@@ -447,7 +446,7 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
       <ol class="qs" id="check-qs"></ol>
       <div class="meter" aria-hidden="true">
         <div class="bar"><span class="pin" id="check-pin"></span></div>
-        <div class="ends"><span><span lang="en">Complicated</span><span lang="sv">Komplicerat</span></span><span><span lang="en">Complex</span><span lang="sv">Komplext</span></span></div>
+        <div class="ends"><span><span lang="en">Complicated</span><span lang="sv">Komplicerat</span></span><span class="n" id="check-n"></span><span><span lang="en">Complex</span><span lang="sv">Komplext</span></span></div>
       </div>
       <div class="result" id="check-res" hidden aria-live="polite"></div>
     </div>
@@ -646,6 +645,6 @@ h2 { font-size: clamp(32px, 4.2vw, 48px); font-weight: 400; }
 })();
 </script>
 
-<script src="/assets/home.js?v=1" defer></script>
+<script src="/assets/home.js?v=2" defer></script>
 </body>
 </html>
