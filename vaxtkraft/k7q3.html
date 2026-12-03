@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#183229">
+<title>Ditt kort · Incheckning</title>
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<style>
+@font-face{font-family:"Newsreader";src:url(/assets/fonts/newsreader-var-normal.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(/assets/fonts/newsreader-var-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(/assets/fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--paper:#F1EDE4;--forest:#183229;--onF:#ECE7DC;--copperL:#E0A57A;--copperD:#8A4520;--ink:#1B2320}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{background:var(--paper);color:var(--ink);font-family:"Newsreader",Georgia,serif;display:flex;flex-direction:column;align-items:center;padding:calc(28px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom));min-height:100svh}
+.label{font-family:"IBM Plex Mono",Consolas,monospace;font-weight:500;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+header{width:100%;max-width:440px;display:flex;justify-content:space-between;align-items:center;color:var(--copperD)}
+h1{width:100%;max-width:440px;font-weight:330;font-size:30px;line-height:1.15;margin:22px 0 18px}
+.stage{width:100%;max-width:440px;perspective:1400px;flex:1;display:flex;align-items:stretch;min-height:380px;max-height:520px}
+.card{position:relative;width:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,.7,.2,1);cursor:pointer}
+.card.open{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px;background:var(--forest);color:var(--onF);padding:30px 28px;display:flex;flex-direction:column;box-shadow:0 20px 44px rgba(24,50,41,.28)}
+.face::after{content:"";position:absolute;inset:12px;border:1px solid rgba(224,165,122,.45);border-radius:2px;pointer-events:none}
+.back{align-items:center;justify-content:center;text-align:center}
+.back svg{margin-bottom:26px}
+.back p{font-style:italic;font-size:22px;color:#d6d0c3}
+.front{transform:rotateY(180deg);justify-content:space-between}
+.front .label{color:var(--copperL)}
+.q{font-style:italic;font-weight:330;font-size:clamp(25px,7.4vw,32px);line-height:1.3}
+.front .foot{color:rgba(236,231,220,.5)}
+.how{width:100%;max-width:440px;margin-top:22px;font-size:17px;line-height:1.5;color:#3b4642}
+.how b{font-weight:600}
+button{margin-top:20px;width:100%;max-width:440px;min-height:52px;font-family:"IBM Plex Mono",Consolas,monospace;font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;background:var(--forest);color:var(--onF);border:none;border-radius:3px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--copperD);outline-offset:3px}
+small{display:block;margin-top:24px;font-family:"IBM Plex Mono",Consolas,monospace;font-size:10.5px;letter-spacing:.06em;color:#7b7a70;text-align:center;max-width:440px}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<header><span class="label">Växtkraft 2032</span><span class="label">Incheckning</span></header>
+<h1>Ditt kort för samtalet två och två</h1>
+<div class="stage">
+  <div class="card" id="card" role="button" tabindex="0" aria-label="Vänd kortet">
+    <div class="face back">
+      <svg width="96" height="110" viewBox="0 0 96 110" fill="none" stroke="#E0A57A" stroke-width="1.5" stroke-linecap="round"><path d="M48 106 C48 80 49 58 48 34 C47 22 49 12 48 4"/><path d="M48 74 C34 70 24 60 20 46"/><path d="M48 62 C62 58 72 48 76 34"/><path d="M48 40 C40 36 36 28 35 20"/><path d="M48 36 C56 32 60 24 61 16"/><circle cx="20" cy="46" r="3.5"/><circle cx="76" cy="34" r="3.5"/><circle cx="35" cy="20" r="3"/><circle cx="61" cy="16" r="3"/><circle cx="48" cy="4" r="3.5"/></svg>
+      <p>Tryck för att vända ditt kort</p>
+    </div>
+    <div class="face front">
+      <span class="label" id="cat">Kort</span>
+      <p class="q" id="q"></p>
+      <span class="label foot">Två minuter var · lyssna mer än du pratar</span>
+    </div>
+  </div>
+</div>
+<p class="how"><b>Så går det till:</b> läs ditt kort högt för din partner och svara. Byt sedan och lyssna på din partners kort. När det ropas <b>BYT</b>: ny partner och nytt kort.</p>
+<button id="next" type="button">Ny partner, nytt kort</button>
+<small>Direction, Ideas, text and design by MS, editing and generation by AI.</small>
+<script>
+{
+const C=[
+ ["Minne","Vilket var ditt allra första extrajobb, och vad lärde det dig om chefer?"],
+ ["Väder","Om din arbetsvecka just nu var ett väder över Ålands hav, vilket väder vore det?"],
+ ["Superkraft","Vilken superkraft skulle din närmaste kollega säga att du har, och vilken kryptonit?"],
+ ["Nytt","Vad gjorde du senast för första gången?"],
+ ["Ledare","Vem är den bästa ledare du har haft, och vad gjorde hen som du fortfarande minns?"],
+ ["Lyx","Om du fick en helt oplanerad ledig fredag i morgon, vad skulle du göra?"],
+ ["Okänt","Berätta något om dig som nästan ingen här i rummet vet."],
+ ["Stolt","Vad i ditt jobb det senaste året är du lite tyst stolt över?"],
+ ["Låt","Vilken låt skulle spelas när du kliver in i ett möte, om du fick välja?"],
+ ["Barndom","Vad ville du bli när du var tio år, och finns något av det kvar i det du gör idag?"],
+ ["Försäkring","Om du fick försäkra en egenskap hos dig själv, vilken skulle det vara?"],
+ ["2032","Det är december 2032 och Ömsen har lyckats. Vad är det första du märker när du kommer till jobbet?"],
+ ["Mod","När sa du senast ja till något som skrämde dig lite?"],
+ ["Energi","Vad i din arbetsdag ger dig mest energi, och vad tar mest?"]];
+const card=document.getElementById('card'),q=document.getElementById('q'),cat=document.getElementById('cat');
+let seen=[];try{seen=JSON.parse(sessionStorage.getItem('vx-seen')||'[]')}catch(e){}
+function pick(){let pool=C.map((_,i)=>i).filter(i=>!seen.includes(i));if(!pool.length){seen=[];pool=C.map((_,i)=>i)}
+  const i=pool[Math.floor(Math.random()*pool.length)];seen.push(i);try{sessionStorage.setItem('vx-seen',JSON.stringify(seen))}catch(e){}
+  cat.textContent='Ditt kort · '+C[i][0];q.textContent=C[i][1]}
+function flip(){card.classList.toggle('open')}
+card.addEventListener('click',flip);
+card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});
+document.getElementById('next').addEventListener('click',()=>{card.classList.remove('open');setTimeout(()=>{pick();card.classList.add('open')},450)});
+pick();
+}
+</script>
+</body>
+</html>
