@@ -41,6 +41,7 @@ textarea:focus,input:focus-visible,button:focus-visible{outline:2px solid var(--
 .btn.alt{background:transparent;color:var(--ink);border:1px solid #b7ae9b}
 .note{font-size:14.5px;color:#5d655f;margin-top:14px;font-style:italic}
 footer{margin-top:28px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.06em;color:#7b7a70;text-align:center}
+#gal{display:grid;gap:16px;margin-top:12px}#gal figure{margin:0}#gal img{width:100%;height:auto;display:block;border-radius:3px;box-shadow:0 10px 26px rgba(24,50,41,.18);-webkit-touch-callout:default}#gal figcaption{color:var(--copperD);margin-top:6px}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--forest);color:var(--onF);padding:12px 18px;border-radius:3px;font-size:15px;opacity:0;transition:opacity .3s;pointer-events:none}
 #toast.on{opacity:1}
 </style>
@@ -51,13 +52,13 @@ footer{margin-top:28px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;le
 <h1>Min tidskompass</h1>
 <p class="lead">Var går din vecka i dag, och var vill du att den går om 18 månader?</p>
 
-<div class="tabs" role="tablist"><button class="on" data-m="nu" role="tab">Min vecka i dag</button><button data-m="sen" role="tab">Om 18 månader</button></div>
+<div class="tabs" role="tablist"><button class="on" data-m="nu" role="tab">Före · i dag</button><button data-m="sen" role="tab">Efter · om 18 mån</button></div>
 
 <div id="sliders"></div>
 
 <div class="bars">
-  <span class="label" style="color:var(--copperD)">I dag</span><div class="bar" id="b-nu"></div>
-  <span class="label" style="color:var(--copperD)">Om 18 månader</span><div class="bar" id="b-sen"></div>
+  <span class="label" style="color:var(--copperD)">Före · i dag</span><div class="bar" id="b-nu"></div>
+  <span class="label" style="color:var(--copperD)">Efter · om 18 månader</span><div class="bar" id="b-sen"></div>
   <div class="legend" id="legend"></div>
 </div>
 
@@ -66,9 +67,16 @@ footer{margin-top:28px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;le
 <label class="q" for="q2">Vem skulle kunna ta över, och vad behöver den personen av dig?</label><textarea id="q2"></textarea>
 <label class="q" for="q3">Mitt första steg</label><textarea id="q3"></textarea>
 
-<button class="btn" id="dl" type="button">Spara min kompass som bild</button>
+<button class="btn" id="dl" type="button">Spara före- och efterbilder</button>
+<p class="note" style="margin-top:8px">Du får tre bilder: före, efter och en jämförelse.</p>
+<section id="galwrap" hidden>
+  <h2 style="margin-top:22px">Dina bilder</h2>
+  <p class="note" style="margin-top:2px">Tryck länge på en bild och välj ”Spara i Bilder” eller ”Ladda ned bild”.</p>
+  <div id="gal"></div>
+  <button class="btn alt" id="dlall" type="button">Ladda ned alla tre</button>
+</section>
 <button class="btn alt" id="cp" type="button">Kopiera som text</button>
-<p class="note">Det du skriver stannar i din mobil. Inget skickas eller sparas någon annanstans. Bilden kan du lägga i din lärjournal.</p>
+<p class="note">Det du skriver stannar i din mobil. Inget skickas eller sparas någon annanstans. Bilderna kan du lägga i din lärjournal.</p>
 <footer>Direction, Ideas, text and design by MS, editing and generation by AI.</footer>
 </main>
 <div id="toast"></div>
@@ -94,26 +102,46 @@ document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',
 ['q1','q2','q3'].forEach(k=>{const t=document.getElementById(k);t.value=st[k]||'';t.addEventListener('input',()=>{st[k]=t.value;save()})});
 const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)};
 const today=new Date().toLocaleDateString('sv-SE',{day:'numeric',month:'long',year:'numeric'});
-function text(){const a=norm(st.nu),b=norm(st.sen);return 'Min tidskompass · Växtkraft 2032 · '+today+'\n\n'+F.map((f,i)=>f.n+': i dag '+a[i]+' %, om 18 månader '+b[i]+' %').join('\n')+'\n\nVad skulle jag behöva sluta göra?\n'+(st.q1||'–')+'\n\nVem kan ta över, och vad behöver den personen av mig?\n'+(st.q2||'–')+'\n\nMitt första steg\n'+(st.q3||'–')}
+function text(){const a=norm(st.nu),b=norm(st.sen);return 'Min tidskompass · Växtkraft 2032 · '+today+'\n\n'+F.map((f,i)=>f.n+': före '+a[i]+' %, efter '+b[i]+' %').join('\n')+'\n\nVad skulle jag behöva sluta göra?\n'+(st.q1||'–')+'\n\nVem kan ta över, och vad behöver den personen av mig?\n'+(st.q2||'–')+'\n\nMitt första steg\n'+(st.q3||'–')}
 document.getElementById('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text());toast('Kopierat')}catch(e){toast('Det gick inte att kopiera här')}});
 function wrap(ctx,t,x,y,w,lh,max){const words=(t||'–').split(/\s+/);let line='',n=0;for(const wd of words){const test=line?line+' '+wd:wd;if(ctx.measureText(test).width>w&&line){ctx.fillText(line,x,y);y+=lh;line=wd;if(++n>=max-1){break}}else line=test}ctx.fillText(line,x,y);return y+lh}
+const SER='"Newsreader", Georgia, serif',MON='"IBM Plex Mono", monospace';
+function head(x,W,kick,title){x.fillStyle='#F1EDE4';x.fillRect(0,0,W,1350);x.fillStyle='#183229';x.fillRect(0,0,W,250);
+  x.fillStyle='#E0A57A';x.font='500 24px '+MON;x.fillText(kick,70,86);x.fillStyle='#ECE7DC';x.font='330 76px '+SER;x.fillText(title,70,190)}
+function foot(x,H){x.fillStyle='#7b7a70';x.font='18px '+MON;x.fillText('Växtkraft 2032 · '+today,70,H-80);x.fillText('Direction, Ideas, text and design by MS, editing and generation by AI.',70,H-50)}
+function ring(x,cx,cy,R,r,v){let a0=-Math.PI/2;v.forEach((p,i)=>{if(!p)return;const a1=a0+p/100*Math.PI*2;x.beginPath();x.arc(cx,cy,R,a0+.012,a1-.012);x.arc(cx,cy,r,a1-.012,a0+.012,true);x.closePath();x.fillStyle=F[i].c;x.fill();a0=a1})}
+function legend(x,v,y){F.forEach((f,i)=>{const yy=y+i*72;x.fillStyle=f.c;x.fillRect(70,yy-26,30,30);x.fillStyle='#1B2320';x.font='34px '+SER;x.fillText(f.n,120,yy);x.font='500 34px '+MON;x.textAlign='right';x.fillText(v[i]+' %',1010,yy);x.textAlign='left'})}
+function single(kind){const W=1080,H=1350,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+  const before=kind==='fore',v=norm(before?st.nu:st.sen);
+  head(x,W,before?'FÖRE · MIN VECKA I DAG':'EFTER · OM 18 MÅNADER','Min tidskompass');
+  ring(x,540,560,230,140,v);
+  x.fillStyle='#1B2320';x.textAlign='center';x.font='330 64px '+SER;x.fillText(before?'Före':'Efter',540,560);x.font='500 20px '+MON;x.fillStyle='#8A4520';x.fillText(before?'I DAG':'OM 18 MÅNADER',540,600);x.textAlign='left';
+  legend(x,v,900);foot(x,H);return c}
+function compare(){const W=1080,H=1350,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+  const a=norm(st.nu),b=norm(st.sen);head(x,W,'FÖRE OCH EFTER','Min tidskompass');
+  ring(x,290,470,170,104,a);ring(x,790,470,170,104,b);
+  x.textAlign='center';x.fillStyle='#1B2320';x.font='330 44px '+SER;x.fillText('Före',290,478);x.fillText('Efter',790,478);x.textAlign='left';
+  x.strokeStyle='#A65A2E';x.lineWidth=2;x.beginPath();x.moveTo(490,470);x.lineTo(588,470);x.stroke();x.beginPath();x.moveTo(576,460);x.lineTo(590,470);x.lineTo(576,480);x.stroke();
+  let y=720;F.forEach((f,i)=>{const d=b[i]-a[i];x.fillStyle=f.c;x.fillRect(70,y-24,26,26);x.fillStyle='#1B2320';x.font='30px '+SER;x.fillText(f.s,112,y);
+    x.font='500 28px '+MON;x.textAlign='right';x.fillText(a[i]+' %',640,y);x.fillStyle='#A65A2E';x.fillText('→',720,y);x.fillStyle='#1B2320';x.fillText(b[i]+' %',840,y);
+    x.fillStyle=d>0?'#2E7253':d<0?'#A63A47':'#7b7a70';x.fillText((d>0?'+':'')+d,1010,y);x.textAlign='left';y+=58});
+  y+=30;x.fillStyle='#A65A2E';x.fillRect(70,y,90,3);y+=56;
+  const first=(st.q3||'').trim();x.fillStyle='#8A4520';x.font='500 22px '+MON;x.fillText('MITT FÖRSTA STEG',70,y);y+=48;x.fillStyle='#1B2320';x.font='italic 34px '+SER;wrap(x,first||'–',70,y,940,46,3);
+  foot(x,H);return c}
+const toBlob=c=>new Promise(r=>c.toBlob(r,'image/png'));
+let FILES=[];
 document.getElementById('dl').addEventListener('click',async()=>{
   try{await document.fonts.ready}catch(e){}
-  const W=1080,H=1280,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
-  x.fillStyle='#F1EDE4';x.fillRect(0,0,W,H);
-  x.fillStyle='#183229';x.fillRect(0,0,W,230);
-  x.fillStyle='#E0A57A';x.font='500 24px "IBM Plex Mono", monospace';x.fillText('VÄXTKRAFT 2032 · '+today.toUpperCase(),70,80);
-  x.fillStyle='#ECE7DC';x.font='330 72px "Newsreader", Georgia, serif';x.fillText('Min tidskompass',70,175);
-  let y=310;const a=norm(st.nu),b=norm(st.sen);
-  [['I DAG',a],['OM 18 MÅNADER',b]].forEach(([lab,v])=>{x.fillStyle='#8A4520';x.font='500 22px "IBM Plex Mono", monospace';x.fillText(lab,70,y);y+=20;let px=70;v.forEach((p,i)=>{const w=940*p/100;x.fillStyle=F[i].c;x.fillRect(px,y,w,70);if(p>=8){x.fillStyle='#fff';x.font='500 22px "IBM Plex Mono", monospace';x.fillText(p+'%',px+12,y+44)}px+=w});y+=130});
-  let lx=70;x.font='26px "Newsreader", Georgia, serif';F.forEach(f=>{x.fillStyle=f.c;x.fillRect(lx,y-20,20,20);x.fillStyle='#1B2320';x.fillText(f.s,lx+30,y);lx+=x.measureText(f.s).width+80});
-  y+=80;x.fillStyle='#A65A2E';x.fillRect(70,y,90,3);y+=60;
-  [['Vad skulle jag behöva sluta göra?',st.q1],['Vem kan ta över, och vad behöver den personen av mig?',st.q2],['Mitt första steg',st.q3]].forEach(([q,v])=>{x.fillStyle='#8A4520';x.font='500 22px "IBM Plex Mono", monospace';x.fillText(q.toUpperCase().slice(0,60),70,y);y+=46;x.fillStyle='#1B2320';x.font='italic 32px "Newsreader", Georgia, serif';y=wrap(x,v,70,y,940,44,4)+30});
-  x.fillStyle='#7b7a70';x.font='18px "IBM Plex Mono", monospace';x.fillText('Direction, Ideas, text and design by MS, editing and generation by AI.',70,H-50);
-  c.toBlob(async blob=>{const name='tidskompass-vaxtkraft-2032.png';const file=new File([blob],name,{type:'image/png'});
-    try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'Min tidskompass'});return}}catch(e){if(e.name==='AbortError')return}
-    const u=URL.createObjectURL(blob),l=document.createElement('a');l.href=u;l.download=name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);toast('Bilden är sparad')},'image/png');
+  const parts=[['fore','Före'],['efter','Efter'],['jamforelse','Före och efter']];
+  const canv={fore:single('fore'),efter:single('efter'),jamforelse:compare()};
+  FILES=[];const g=document.getElementById('gal');g.innerHTML='';
+  for(const [n,lab] of parts){const bl=await toBlob(canv[n]);const f=new File([bl],'tidskompass-'+n+'.png',{type:'image/png'});FILES.push(f);
+    const fig=document.createElement('figure');const im=document.createElement('img');im.src=URL.createObjectURL(bl);im.alt='Tidskompass, '+lab;
+    const cap=document.createElement('figcaption');cap.className='label';cap.textContent=lab;fig.append(im,cap);g.appendChild(fig)}
+  document.getElementById('galwrap').hidden=false;document.getElementById('galwrap').scrollIntoView({behavior:'smooth',block:'start'});
+  try{if(navigator.canShare&&navigator.canShare({files:FILES})){await navigator.share({files:FILES,title:'Min tidskompass'});return}}catch(e){}
 });
+document.getElementById('dlall').addEventListener('click',()=>{FILES.forEach((f,i)=>setTimeout(()=>{const u=URL.createObjectURL(f),l=document.createElement('a');l.href=u;l.download=f.name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)},i*500))});
 draw();
 }
 </script>
