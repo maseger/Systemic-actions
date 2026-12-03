@@ -50,7 +50,7 @@ footer{margin-top:28px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;le
 <main>
 <header><span class="label">Växtkraft 2032</span><span class="label">Övning 2</span></header>
 <h1>Min tidskompass</h1>
-<p class="lead">Var går din vecka i dag, och var vill du att den går om 18 månader?</p>
+<p class="lead">Var går din vecka i dag, och var vill du att den går om 18 månader? Summan är alltid 100 %: drar du upp ett fält minskar de andra.</p>
 
 <div class="tabs" role="tablist"><button class="on" data-m="nu" role="tab">Före · i dag</button><button data-m="sen" role="tab">Efter · om 18 mån</button></div>
 
@@ -86,18 +86,23 @@ const F=[{n:'Utföra själv, operativt',s:'Utföra',h:'ärenden, leveranser, bra
  {n:'Leda mig själv',s:'Själv',h:'prioritera, reflektera, planera, återhämta',c:'#8A6C14'},
  {n:'Leda direkt',s:'Direkt',h:'samtal, återkoppling, coaching, beslut',c:'#2E7253'},
  {n:'Leda indirekt',s:'Indirekt',h:'mandat, strukturer, mötesformer, delegering',c:'#1A6F7C'}];
+function balance(arr,i,v){v=Math.max(0,Math.min(100,Math.round(v)));const rest=100-v;const idx=arr.map((_,j)=>j).filter(j=>j!==i);const os=idx.reduce((t,j)=>t+arr[j],0);
+  let raw=idx.map(j=>os>0?arr[j]*rest/os:rest/idx.length);let fl=raw.map(Math.floor);let left=rest-fl.reduce((a,b)=>a+b,0);
+  raw.map((r,k)=>[r-fl[k],k]).sort((a,b)=>b[0]-a[0]).slice(0,left).forEach(([,k])=>fl[k]++);
+  const out=arr.slice();out[i]=v;idx.forEach((j,k)=>out[j]=fl[k]);return out}
 const K='vx-kompass';
 let st={nu:[40,10,30,20],sen:[20,20,30,30],q1:'',q2:'',q3:''},mode='nu';
 try{const v=JSON.parse(localStorage.getItem(K));if(v&&v.nu)st=Object.assign(st,v)}catch(e){}
+const fix=a=>{const t=a.reduce((x,y)=>x+y,0);if(t===100)return a;return balance(a,0,t?a[0]*100/t:25)};st.nu=fix(st.nu);st.sen=fix(st.sen);
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
 const norm=a=>{const t=a.reduce((x,y)=>x+y,0)||1;let r=a.map(v=>Math.round(v/t*100));const d=100-r.reduce((x,y)=>x+y,0);r[r.indexOf(Math.max(...r))]+=d;return r};
 const sl=document.getElementById('sliders');
-sl.innerHTML=F.map((f,i)=>'<div class="sl"><div class="top"><span>'+f.n+'</span><b id="v'+i+'"></b></div><input type="range" min="0" max="100" step="5" data-i="'+i+'" aria-label="'+f.n+'"><small>'+f.h+'</small></div>').join('');
+sl.innerHTML=F.map((f,i)=>'<div class="sl"><div class="top"><span>'+f.n+'</span><b id="v'+i+'"></b></div><input type="range" min="0" max="100" step="1" data-i="'+i+'" aria-label="'+f.n+'"><small>'+f.h+'</small></div>').join('');
 document.getElementById('legend').innerHTML=F.map(f=>'<span><i style="background:'+f.c+'"></i>'+f.s+'</span>').join('');
 const ins=[...sl.querySelectorAll('input')];
 function bar(id,a){const n=norm(a);document.getElementById(id).innerHTML=n.map((v,i)=>'<div style="flex:'+(v||0.001)+';background:'+F[i].c+'">'+(v>=12?v+'%':'')+'</div>').join('')}
 function draw(){const n=norm(st[mode]);ins.forEach((inp,i)=>{inp.value=st[mode][i];document.getElementById('v'+i).textContent=n[i]+' %'});bar('b-nu',st.nu);bar('b-sen',st.sen)}
-ins.forEach(inp=>inp.addEventListener('input',()=>{st[mode][+inp.dataset.i]=+inp.value;save();draw()}));
+ins.forEach(inp=>inp.addEventListener('input',()=>{st[mode]=balance(st[mode],+inp.dataset.i,+inp.value);save();draw()}));
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.m;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));draw()}));
 ['q1','q2','q3'].forEach(k=>{const t=document.getElementById(k);t.value=st[k]||'';t.addEventListener('input',()=>{st[k]=t.value;save()})});
 const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)};
