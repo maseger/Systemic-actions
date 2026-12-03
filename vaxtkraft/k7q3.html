@@ -41,7 +41,7 @@ small{display:block;margin-top:24px;font-family:"IBM Plex Mono",Consolas,monospa
 </head>
 <body>
 <header><span class="label">Växtkraft 2032</span><span class="label">Incheckning</span></header>
-<h1>Ditt kort för samtalet två och två</h1>
+<h1>Läs upp ditt kort för din partner</h1>
 <div class="stage">
   <div class="card" id="card" role="button" tabindex="0" aria-label="Vänd kortet">
     <div class="face back">
@@ -51,30 +51,30 @@ small{display:block;margin-top:24px;font-family:"IBM Plex Mono",Consolas,monospa
     <div class="face front">
       <span class="label" id="cat">Kort</span>
       <p class="q" id="q"></p>
-      <span class="label foot">Två minuter var · lyssna mer än du pratar</span>
+      <span class="label foot">Läs upp för din partner · lyssna nyfiket</span>
     </div>
   </div>
 </div>
-<p class="how"><b>Så går det till:</b> läs ditt kort högt för din partner och svara. Byt sedan och lyssna på din partners kort. När det ropas <b>BYT</b>: ny partner och nytt kort.</p>
+<p class="how"><b>Så går det till:</b> läs upp ditt kort för din partner, som svarar. Sedan läser din partner sitt kort för dig, och du svarar. När det ropas <b>BYT</b>: ny partner och nytt kort.</p>
 <button id="next" type="button">Ny partner, nytt kort</button>
 <small>Direction, Ideas, text and design by MS, editing and generation by AI.</small>
 <script>
 {
 const C=[
- ["Minne","Vilket var ditt allra första extrajobb, och vad lärde det dig om chefer?"],
+ ["Minne","Vilket var ditt allra första extrajobb, och vad lärde det dig om ledarskap?"],
  ["Väder","Om din arbetsvecka just nu var ett väder över Ålands hav, vilket väder vore det?"],
- ["Superkraft","Vilken superkraft skulle din närmaste kollega säga att du har, och vilken kryptonit?"],
- ["Nytt","Vad gjorde du senast för första gången?"],
- ["Ledare","Vem är den bästa ledare du har haft, och vad gjorde hen som du fortfarande minns?"],
- ["Lyx","Om du fick en helt oplanerad ledig fredag i morgon, vad skulle du göra?"],
- ["Okänt","Berätta något om dig som nästan ingen här i rummet vet."],
- ["Stolt","Vad i ditt jobb det senaste året är du lite tyst stolt över?"],
+ ["Superkraft","Om du fick en superkraft som bara fungerar på jobbet, vilken skulle du välja?"],
+ ["Nytt","Vad gjorde du senast för första gången, stort eller smått?"],
+ ["Ledare","Tänk på en ledare från förr som betytt något för dig. Vad gjorde hen som du fortfarande minns?"],
+ ["Lyx","Om du plötsligt fick en ledig fredag helt utan planer, vad skulle du göra?"],
+ ["Guide","En vän kommer till Åland för första gången. Vilket ställe tar du hen till först?"],
+ ["Uppfinning","Om du fick uppfinna en pryl som gör arbetsdagen lite enklare, vad skulle den göra?"],
  ["Låt","Vilken låt skulle spelas när du kliver in i ett möte, om du fick välja?"],
  ["Barndom","Vad ville du bli när du var tio år, och finns något av det kvar i det du gör idag?"],
  ["Försäkring","Om du fick försäkra en egenskap hos dig själv, vilken skulle det vara?"],
  ["2032","Det är december 2032 och Ömsen har lyckats. Vad är det första du märker när du kommer till jobbet?"],
- ["Mod","När sa du senast ja till något som skrämde dig lite?"],
- ["Energi","Vad i din arbetsdag ger dig mest energi, och vad tar mest?"]];
+ ["Mod","När sa du senast ja till något nytt utan att riktigt veta vad du gav dig in på?"],
+ ["Energi","Vilket ögonblick i en vanlig arbetsdag ger dig mest energi?"]];
 const card=document.getElementById('card'),q=document.getElementById('q'),cat=document.getElementById('cat');
 let seen=[];try{seen=JSON.parse(sessionStorage.getItem('vx-seen')||'[]')}catch(e){}
 function pick(){let pool=C.map((_,i)=>i).filter(i=>!seen.includes(i));if(!pool.length){seen=[];pool=C.map((_,i)=>i)}
