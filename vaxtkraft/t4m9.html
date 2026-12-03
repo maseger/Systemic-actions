@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#183229">
+<title>Min tidskompass · Växtkraft 2032</title>
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<style>
+@font-face{font-family:"Newsreader";src:url(/assets/fonts/newsreader-var-normal.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(/assets/fonts/newsreader-var-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(/assets/fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--paper:#F1EDE4;--paper2:#E6E0D2;--forest:#183229;--onF:#ECE7DC;--copper:#A65A2E;--copperL:#E0A57A;--copperD:#8A4520;--ink:#1B2320}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:17px/1.5 "Newsreader",Georgia,serif;padding:calc(24px + env(safe-area-inset-top)) 18px calc(32px + env(safe-area-inset-bottom))}
+main{max-width:520px;margin:0 auto}
+.label{font-family:"IBM Plex Mono",Consolas,monospace;font-weight:500;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+header{display:flex;justify-content:space-between;color:var(--copperD)}
+h1{font-weight:330;font-size:34px;line-height:1.1;margin:20px 0 8px}
+.lead{font-style:italic;font-size:19px;color:#3b4642;margin-bottom:22px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #b7ae9b;border-radius:3px;overflow:hidden;margin-bottom:22px;position:sticky;top:8px;z-index:2;background:var(--paper)}
+.tabs button{font-family:"IBM Plex Mono",Consolas,monospace;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;min-height:48px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--forest);color:var(--onF)}
+.sl{margin-bottom:20px}
+.top{display:flex;justify-content:space-between;align-items:baseline}
+.top span{font-size:20px}.top b{font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:17px}
+small{display:block;font-style:italic;color:#5d655f;font-size:15px}
+input[type=range]{width:100%;height:36px;accent-color:var(--copper)}
+.bars{background:var(--paper2);padding:16px;border-radius:3px;margin:8px 0 26px}
+.bar{display:flex;height:34px;border-radius:2px;overflow:hidden;margin:6px 0 12px}
+.bar div{display:flex;align-items:center;justify-content:center;font-family:"IBM Plex Mono",monospace;font-size:11px;color:#fff;transition:flex .3s;white-space:nowrap;overflow:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.legend i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px;border-radius:1px}
+h2{font-weight:400;font-size:24px;margin:8px 0 6px}
+label.q{display:block;font-size:18px;margin:16px 0 6px}
+textarea{width:100%;min-height:84px;font:16px/1.45 "Newsreader",Georgia,serif;padding:12px;border:1px solid #b7ae9b;border-radius:3px;background:#fbf9f4;color:var(--ink);resize:vertical}
+textarea:focus,input:focus-visible,button:focus-visible{outline:2px solid var(--copperD);outline-offset:2px}
+.btn{display:block;width:100%;min-height:52px;margin-top:14px;font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:0;border-radius:3px;background:var(--forest);color:var(--onF);cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid #b7ae9b}
+.note{font-size:14.5px;color:#5d655f;margin-top:14px;font-style:italic}
+footer{margin-top:28px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.06em;color:#7b7a70;text-align:center}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--forest);color:var(--onF);padding:12px 18px;border-radius:3px;font-size:15px;opacity:0;transition:opacity .3s;pointer-events:none}
+#toast.on{opacity:1}
+</style>
+</head>
+<body>
+<main>
+<header><span class="label">Växtkraft 2032</span><span class="label">Övning 2</span></header>
+<h1>Min tidskompass</h1>
+<p class="lead">Var går din vecka i dag, och var vill du att den går om 18 månader?</p>
+
+<div class="tabs" role="tablist"><button class="on" data-m="nu" role="tab">Min vecka i dag</button><button data-m="sen" role="tab">Om 18 månader</button></div>
+
+<div id="sliders"></div>
+
+<div class="bars">
+  <span class="label" style="color:var(--copperD)">I dag</span><div class="bar" id="b-nu"></div>
+  <span class="label" style="color:var(--copperD)">Om 18 månader</span><div class="bar" id="b-sen"></div>
+  <div class="legend" id="legend"></div>
+</div>
+
+<h2>Samtalet i par</h2>
+<label class="q" for="q1">Vad skulle du behöva sluta göra?</label><textarea id="q1"></textarea>
+<label class="q" for="q2">Vem skulle kunna ta över, och vad behöver den personen av dig?</label><textarea id="q2"></textarea>
+<label class="q" for="q3">Mitt första steg</label><textarea id="q3"></textarea>
+
+<button class="btn" id="dl" type="button">Spara min kompass som bild</button>
+<button class="btn alt" id="cp" type="button">Kopiera som text</button>
+<p class="note">Det du skriver stannar i din mobil. Inget skickas eller sparas någon annanstans. Bilden kan du lägga i din lärjournal.</p>
+<footer>Direction, Ideas, text and design by MS, editing and generation by AI.</footer>
+</main>
+<div id="toast"></div>
+<script>
+{
+const F=[{n:'Utföra själv, operativt',s:'Utföra',h:'ärenden, leveranser, brandkårsutryckningar',c:'#A65A2E'},
+ {n:'Leda mig själv',s:'Själv',h:'prioritera, reflektera, planera, återhämta',c:'#8A6C14'},
+ {n:'Leda direkt',s:'Direkt',h:'samtal, återkoppling, coaching, beslut',c:'#2E7253'},
+ {n:'Leda indirekt',s:'Indirekt',h:'mandat, strukturer, mötesformer, delegering',c:'#1A6F7C'}];
+const K='vx-kompass';
+let st={nu:[40,10,30,20],sen:[20,20,30,30],q1:'',q2:'',q3:''},mode='nu';
+try{const v=JSON.parse(localStorage.getItem(K));if(v&&v.nu)st=Object.assign(st,v)}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const norm=a=>{const t=a.reduce((x,y)=>x+y,0)||1;let r=a.map(v=>Math.round(v/t*100));const d=100-r.reduce((x,y)=>x+y,0);r[r.indexOf(Math.max(...r))]+=d;return r};
+const sl=document.getElementById('sliders');
+sl.innerHTML=F.map((f,i)=>'<div class="sl"><div class="top"><span>'+f.n+'</span><b id="v'+i+'"></b></div><input type="range" min="0" max="100" step="5" data-i="'+i+'" aria-label="'+f.n+'"><small>'+f.h+'</small></div>').join('');
+document.getElementById('legend').innerHTML=F.map(f=>'<span><i style="background:'+f.c+'"></i>'+f.s+'</span>').join('');
+const ins=[...sl.querySelectorAll('input')];
+function bar(id,a){const n=norm(a);document.getElementById(id).innerHTML=n.map((v,i)=>'<div style="flex:'+(v||0.001)+';background:'+F[i].c+'">'+(v>=12?v+'%':'')+'</div>').join('')}
+function draw(){const n=norm(st[mode]);ins.forEach((inp,i)=>{inp.value=st[mode][i];document.getElementById('v'+i).textContent=n[i]+' %'});bar('b-nu',st.nu);bar('b-sen',st.sen)}
+ins.forEach(inp=>inp.addEventListener('input',()=>{st[mode][+inp.dataset.i]=+inp.value;save();draw()}));
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.m;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));draw()}));
+['q1','q2','q3'].forEach(k=>{const t=document.getElementById(k);t.value=st[k]||'';t.addEventListener('input',()=>{st[k]=t.value;save()})});
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)};
+const today=new Date().toLocaleDateString('sv-SE',{day:'numeric',month:'long',year:'numeric'});
+function text(){const a=norm(st.nu),b=norm(st.sen);return 'Min tidskompass · Växtkraft 2032 · '+today+'\n\n'+F.map((f,i)=>f.n+': i dag '+a[i]+' %, om 18 månader '+b[i]+' %').join('\n')+'\n\nVad skulle jag behöva sluta göra?\n'+(st.q1||'–')+'\n\nVem kan ta över, och vad behöver den personen av mig?\n'+(st.q2||'–')+'\n\nMitt första steg\n'+(st.q3||'–')}
+document.getElementById('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text());toast('Kopierat')}catch(e){toast('Det gick inte att kopiera här')}});
+function wrap(ctx,t,x,y,w,lh,max){const words=(t||'–').split(/\s+/);let line='',n=0;for(const wd of words){const test=line?line+' '+wd:wd;if(ctx.measureText(test).width>w&&line){ctx.fillText(line,x,y);y+=lh;line=wd;if(++n>=max-1){break}}else line=test}ctx.fillText(line,x,y);return y+lh}
+document.getElementById('dl').addEventListener('click',async()=>{
+  try{await document.fonts.ready}catch(e){}
+  const W=1080,H=1280,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+  x.fillStyle='#F1EDE4';x.fillRect(0,0,W,H);
+  x.fillStyle='#183229';x.fillRect(0,0,W,230);
+  x.fillStyle='#E0A57A';x.font='500 24px "IBM Plex Mono", monospace';x.fillText('VÄXTKRAFT 2032 · '+today.toUpperCase(),70,80);
+  x.fillStyle='#ECE7DC';x.font='330 72px "Newsreader", Georgia, serif';x.fillText('Min tidskompass',70,175);
+  let y=310;const a=norm(st.nu),b=norm(st.sen);
+  [['I DAG',a],['OM 18 MÅNADER',b]].forEach(([lab,v])=>{x.fillStyle='#8A4520';x.font='500 22px "IBM Plex Mono", monospace';x.fillText(lab,70,y);y+=20;let px=70;v.forEach((p,i)=>{const w=940*p/100;x.fillStyle=F[i].c;x.fillRect(px,y,w,70);if(p>=8){x.fillStyle='#fff';x.font='500 22px "IBM Plex Mono", monospace';x.fillText(p+'%',px+12,y+44)}px+=w});y+=130});
+  let lx=70;x.font='26px "Newsreader", Georgia, serif';F.forEach(f=>{x.fillStyle=f.c;x.fillRect(lx,y-20,20,20);x.fillStyle='#1B2320';x.fillText(f.s,lx+30,y);lx+=x.measureText(f.s).width+80});
+  y+=80;x.fillStyle='#A65A2E';x.fillRect(70,y,90,3);y+=60;
+  [['Vad skulle jag behöva sluta göra?',st.q1],['Vem kan ta över, och vad behöver den personen av mig?',st.q2],['Mitt första steg',st.q3]].forEach(([q,v])=>{x.fillStyle='#8A4520';x.font='500 22px "IBM Plex Mono", monospace';x.fillText(q.toUpperCase().slice(0,60),70,y);y+=46;x.fillStyle='#1B2320';x.font='italic 32px "Newsreader", Georgia, serif';y=wrap(x,v,70,y,940,44,4)+30});
+  x.fillStyle='#7b7a70';x.font='18px "IBM Plex Mono", monospace';x.fillText('Direction, Ideas, text and design by MS, editing and generation by AI.',70,H-50);
+  c.toBlob(async blob=>{const name='tidskompass-vaxtkraft-2032.png';const file=new File([blob],name,{type:'image/png'});
+    try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'Min tidskompass'});return}}catch(e){if(e.name==='AbortError')return}
+    const u=URL.createObjectURL(blob),l=document.createElement('a');l.href=u;l.download=name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);toast('Bilden är sparad')},'image/png');
+});
+draw();
+}
+</script>
+</body>
+</html>
