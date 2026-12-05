@@ -67,16 +67,25 @@ footer{margin-top:28px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;le
 <label class="q" for="q2">Vem skulle kunna ta över, och vad behöver den personen av dig?</label><textarea id="q2"></textarea>
 <label class="q" for="q3">Mitt första steg</label><textarea id="q3"></textarea>
 
-<button class="btn" id="dl" type="button">Spara före- och efterbilder</button>
-<p class="note" style="margin-top:8px">Du får tre bilder: före, efter och en jämförelse.</p>
+<h2 style="margin-top:26px">Insikter och lärande</h2>
+<p class="note" style="margin-top:0">Fyll på under december och januari. Vi följer upp på första seminariet i februari.</p>
+<label class="q" for="i1">Det jag ser i min kompass</label><textarea id="i1"></textarea>
+<label class="q" for="i2">Det jag prövade, och vad som hände</label><textarea id="i2"></textarea>
+<label class="q" for="i3">Det jag lär mig</label><textarea id="i3"></textarea>
+<label class="q" for="i4">Att ta med till seminariet i februari</label><textarea id="i4"></textarea>
+
+<h2 style="margin-top:26px">Spara och dela</h2>
+<button class="btn" id="dl" type="button">Spara som bilder</button>
+<p class="note" style="margin-top:8px">Du får fyra bilder: före, efter, en jämförelse och dina insikter.</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><button class="btn alt" id="txt" type="button">Spara som fil</button><button class="btn alt" id="share" type="button">Dela</button></div>
 <section id="galwrap" hidden>
   <h2 style="margin-top:22px">Dina bilder</h2>
   <p class="note" style="margin-top:2px">Tryck länge på en bild och välj ”Spara i Bilder” eller ”Ladda ned bild”.</p>
   <div id="gal"></div>
-  <button class="btn alt" id="dlall" type="button">Ladda ned alla tre</button>
+  <button class="btn alt" id="dlall" type="button">Ladda ned alla fyra</button>
 </section>
 <button class="btn alt" id="cp" type="button">Kopiera som text</button>
-<p class="note">Det du skriver stannar i din mobil. Inget skickas eller sparas någon annanstans. Bilderna kan du lägga i din lärjournal.</p>
+<p class="note">Det du skriver stannar i din mobil tills du själv sparar eller delar det. Bilderna och filen kan du lägga i din lärjournal eller dela med andra.</p>
 <footer>Direction, Ideas, text and design by MS, editing and generation by AI.</footer>
 </main>
 <div id="toast"></div>
@@ -91,7 +100,7 @@ function balance(arr,i,v){v=Math.max(0,Math.min(100,Math.round(v)));const rest=1
   raw.map((r,k)=>[r-fl[k],k]).sort((a,b)=>b[0]-a[0]).slice(0,left).forEach(([,k])=>fl[k]++);
   const out=arr.slice();out[i]=v;idx.forEach((j,k)=>out[j]=fl[k]);return out}
 const K='vx-kompass';
-let st={nu:[40,10,30,20],sen:[20,20,30,30],q1:'',q2:'',q3:''},mode='nu';
+let st={nu:[40,10,30,20],sen:[20,20,30,30],q1:'',q2:'',q3:'',i1:'',i2:'',i3:'',i4:''},mode='nu';
 try{const v=JSON.parse(localStorage.getItem(K));if(v&&v.nu)st=Object.assign(st,v)}catch(e){}
 const fix=a=>{const t=a.reduce((x,y)=>x+y,0);if(t===100)return a;return balance(a,0,t?a[0]*100/t:25)};st.nu=fix(st.nu);st.sen=fix(st.sen);
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
@@ -104,10 +113,10 @@ function bar(id,a){const n=norm(a);document.getElementById(id).innerHTML=n.map((
 function draw(){const n=norm(st[mode]);ins.forEach((inp,i)=>{inp.value=st[mode][i];document.getElementById('v'+i).textContent=n[i]+' %'});bar('b-nu',st.nu);bar('b-sen',st.sen)}
 ins.forEach(inp=>inp.addEventListener('input',()=>{st[mode]=balance(st[mode],+inp.dataset.i,+inp.value);save();draw()}));
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.m;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));draw()}));
-['q1','q2','q3'].forEach(k=>{const t=document.getElementById(k);t.value=st[k]||'';t.addEventListener('input',()=>{st[k]=t.value;save()})});
+['q1','q2','q3','i1','i2','i3','i4'].forEach(k=>{const t=document.getElementById(k);t.value=st[k]||'';t.addEventListener('input',()=>{st[k]=t.value;save()})});
 const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)};
 const today=new Date().toLocaleDateString('sv-SE',{day:'numeric',month:'long',year:'numeric'});
-function text(){const a=norm(st.nu),b=norm(st.sen);return 'Min tidskompass · Växtkraft 2032 · '+today+'\n\n'+F.map((f,i)=>f.n+': före '+a[i]+' %, efter '+b[i]+' %').join('\n')+'\n\nVad skulle jag behöva sluta göra?\n'+(st.q1||'–')+'\n\nVem kan ta över, och vad behöver den personen av mig?\n'+(st.q2||'–')+'\n\nMitt första steg\n'+(st.q3||'–')}
+function text(){const a=norm(st.nu),b=norm(st.sen);return 'Min tidskompass · Växtkraft 2032 · '+today+'\n\n'+F.map((f,i)=>f.n+': före '+a[i]+' %, efter '+b[i]+' %').join('\n')+'\n\nVad skulle jag behöva sluta göra?\n'+(st.q1||'–')+'\n\nVem kan ta över, och vad behöver den personen av mig?\n'+(st.q2||'–')+'\n\nMitt första steg\n'+(st.q3||'–')+'\n\nINSIKTER OCH LÄRANDE\n\nDet jag ser i min kompass\n'+(st.i1||'–')+'\n\nDet jag prövade, och vad som hände\n'+(st.i2||'–')+'\n\nDet jag lär mig\n'+(st.i3||'–')+'\n\nAtt ta med till februari\n'+(st.i4||'–')+'\n\nDirection, Ideas, text and design by MS, editing and generation by AI.\n'}
 document.getElementById('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text());toast('Kopierat')}catch(e){toast('Det gick inte att kopiera här')}});
 function wrap(ctx,t,x,y,w,lh,max){const words=(t||'–').split(/\s+/);let line='',n=0;for(const wd of words){const test=line?line+' '+wd:wd;if(ctx.measureText(test).width>w&&line){ctx.fillText(line,x,y);y+=lh;line=wd;if(++n>=max-1){break}}else line=test}ctx.fillText(line,x,y);return y+lh}
 const SER='"Newsreader", Georgia, serif',MON='"IBM Plex Mono", monospace';
@@ -133,12 +142,18 @@ function compare(){const W=1080,H=1350,c=document.createElement('canvas');c.widt
   y+=30;x.fillStyle='#A65A2E';x.fillRect(70,y,90,3);y+=56;
   const first=(st.q3||'').trim();x.fillStyle='#8A4520';x.font='500 22px '+MON;x.fillText('MITT FÖRSTA STEG',70,y);y+=48;x.fillStyle='#1B2320';x.font='italic 34px '+SER;wrap(x,first||'–',70,y,940,46,3);
   foot(x,H);return c}
-const toBlob=c=>new Promise(r=>c.toBlob(r,'image/png'));
+function insights(){const W=1080,H=1350,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+  head(x,W,'INSIKTER OCH LÄRANDE','Min tidskompass');let y=330;
+  [['DET JAG SER I MIN KOMPASS',st.i1],['DET JAG PRÖVADE OCH VAD SOM HÄNDE',st.i2],['DET JAG LÄR MIG',st.i3],['ATT TA MED TILL FEBRUARI',st.i4]].forEach(([l,v])=>{
+    x.fillStyle='#8A4520';x.font='500 22px '+MON;x.fillText(l,70,y);y+=50;x.fillStyle='#1B2320';x.font='32px '+SER;y=wrap(x,(v||'').trim()||'–',70,y,940,44,5)+20;
+    x.fillStyle='#d8d0bf';x.fillRect(70,y-34,940,1.5);y+=14});
+  foot(x,H);return c}
+const toBlob=c=>{const d=atob(c.toDataURL('image/png').split(',')[1]),u=new Uint8Array(d.length);for(let i=0;i<d.length;i++)u[i]=d.charCodeAt(i);return Promise.resolve(new Blob([u],{type:'image/png'}))};
 let FILES=[];
 document.getElementById('dl').addEventListener('click',async()=>{
   try{await document.fonts.ready}catch(e){}
-  const parts=[['fore','Före'],['efter','Efter'],['jamforelse','Före och efter']];
-  const canv={fore:single('fore'),efter:single('efter'),jamforelse:compare()};
+  const parts=[['fore','Före'],['efter','Efter'],['jamforelse','Före och efter'],['insikter','Insikter']];
+  const canv={fore:single('fore'),efter:single('efter'),jamforelse:compare(),insikter:insights()};
   FILES=[];const g=document.getElementById('gal');g.innerHTML='';
   for(const [n,lab] of parts){const bl=await toBlob(canv[n]);const f=new File([bl],'tidskompass-'+n+'.png',{type:'image/png'});FILES.push(f);
     const fig=document.createElement('figure');const im=document.createElement('img');im.src=URL.createObjectURL(bl);im.alt='Tidskompass, '+lab;
@@ -147,6 +162,14 @@ document.getElementById('dl').addEventListener('click',async()=>{
   try{if(navigator.canShare&&navigator.canShare({files:FILES})){await navigator.share({files:FILES,title:'Min tidskompass'});return}}catch(e){}
 });
 document.getElementById('dlall').addEventListener('click',()=>{FILES.forEach((f,i)=>setTimeout(()=>{const u=URL.createObjectURL(f),l=document.createElement('a');l.href=u;l.download=f.name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)},i*500))});
+function dlf(f){const u=URL.createObjectURL(f),l=document.createElement('a');l.href=u;l.download=f.name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+document.getElementById('txt').addEventListener('click',()=>{dlf(new File([text()],'tidskompass.txt',{type:'text/plain'}));toast('Filen sparas')});
+document.getElementById('share').addEventListener('click',async()=>{try{await document.fonts.ready}catch(e){}
+  const fs=[];for(const [n,c] of [['jamforelse',compare()],['insikter',insights()]]){const bl=await toBlob(c);fs.push(new File([bl],'tidskompass-'+n+'.png',{type:'image/png'}))}
+  fs.push(new File([text()],'tidskompass.txt',{type:'text/plain'}));
+  try{if(navigator.canShare&&navigator.canShare({files:fs})){await navigator.share({files:fs,title:'Min tidskompass'});return}}catch(e){if(e&&e.name==='AbortError')return}
+  try{if(navigator.share){await navigator.share({title:'Min tidskompass',text:text()});return}}catch(e){if(e&&e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(text());toast('Kopierat, klistra in där du vill dela')}catch(e){toast('Dela fungerar inte här, spara som fil i stället')}});
 draw();
 }
 </script>

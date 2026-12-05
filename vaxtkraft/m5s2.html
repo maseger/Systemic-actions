@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#183229">
+<title>Det som föll mellan stolarna · Växtkraft 2032</title>
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<style>
+@font-face{font-family:"Newsreader";src:url(/assets/fonts/newsreader-var-normal.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(/assets/fonts/newsreader-var-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(/assets/fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--paper:#F1EDE4;--paper2:#E6E0D2;--forest:#183229;--onF:#ECE7DC;--copper:#A65A2E;--copperL:#E0A57A;--copperD:#8A4520;--ink:#1B2320;--teal:#0E4752}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:17px/1.5 "Newsreader",Georgia,serif;padding:calc(24px + env(safe-area-inset-top)) 18px calc(32px + env(safe-area-inset-bottom))}
+main{max-width:520px;margin:0 auto}
+.label{font-family:"IBM Plex Mono",Consolas,monospace;font-weight:500;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+header{display:flex;justify-content:space-between;color:var(--copperD)}
+h1{font-weight:330;font-size:34px;line-height:1.1;margin:20px 0 8px}
+.lead{font-style:italic;font-size:19px;color:#3b4642;margin-bottom:22px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;border:1px solid #b7ae9b;border-radius:3px;overflow:hidden;margin-bottom:22px;position:sticky;top:8px;z-index:2;background:var(--paper)}
+.tabs button{font-family:"IBM Plex Mono",Consolas,monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;min-height:52px;border:0;background:transparent;color:var(--ink);cursor:pointer;line-height:1.3;padding:4px}
+.tabs button.on{background:var(--forest);color:var(--onF)}
+.info{background:var(--forest);color:var(--onF);padding:18px 18px 16px;border-radius:3px;margin-bottom:18px}
+.info .label{color:var(--copperL)}
+.info p{margin-top:6px;font-size:17px}
+ol.steps{list-style:none;counter-reset:s;margin:6px 0 10px}
+ol.steps li{counter-increment:s;position:relative;padding:10px 0 10px 40px;border-bottom:1px solid #d8d0bf;font-size:17px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:28px;height:28px;border:1.5px solid var(--copper);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--copperD)}
+ol.steps b{font-weight:600}
+h2{font-weight:400;font-size:24px;margin:22px 0 4px}
+label.q{display:block;font-size:18px;margin:16px 0 6px}
+label.q small{display:block;font-style:italic;color:#5d655f;font-size:15px}
+textarea,input[type=text]{width:100%;font:16px/1.45 "Newsreader",Georgia,serif;padding:12px;border:1px solid #b7ae9b;border-radius:3px;background:#fbf9f4;color:var(--ink)}
+textarea{min-height:88px;resize:vertical}
+textarea:focus,input:focus-visible,button:focus-visible{outline:2px solid var(--copperD);outline-offset:2px}
+.btn{display:block;width:100%;min-height:52px;margin-top:12px;font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:0;border-radius:3px;background:var(--forest);color:var(--onF);cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid #b7ae9b}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.note{font-size:14.5px;color:#5d655f;margin-top:14px;font-style:italic}
+footer{margin-top:28px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.06em;color:#7b7a70;text-align:center}
+#gal{display:grid;gap:16px;margin-top:12px}#gal figure{margin:0}#gal img{width:100%;height:auto;display:block;border-radius:3px;box-shadow:0 10px 26px rgba(24,50,41,.18);-webkit-touch-callout:default}#gal figcaption{color:var(--copperD);margin-top:6px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--forest);color:var(--onF);padding:12px 18px;border-radius:3px;font-size:15px;opacity:0;transition:opacity .3s;pointer-events:none;z-index:5}
+#toast.on{opacity:1}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<header><span class="label">Växtkraft 2032</span><span class="label">Mellan träffarna</span></header>
+<h1>Det som föll mellan stolarna</h1>
+<p class="lead">Vi fortsätter övningen i två steg: först två och två i december, sedan fyra och fyra i januari. Ni bokar tid med varandra själva. Vi följer upp på första seminariet i februari.</p>
+
+<div class="tabs" role="tablist"><button class="on" data-m="par" role="tab">Två och två<br>december</button><button data-m="fyra" role="tab">Fyra och fyra<br>januari</button></div>
+
+<section id="m-par">
+  <div class="info"><span class="label">Steg 1 · december · ca 45 min</span><p>Boka en tid med en kollega, gärna från ett annat område än ditt eget. På plats eller digitalt.</p></div>
+  <ol class="steps">
+    <li><b>Ta med en situation var.</b> Något i ert arbete som föll mellan stolarna eller stannade upp. Ingen person pekas ut, bara situationen.</li>
+    <li><b>Berätta, cirka tio minuter var.</b> Vad hände? Vilken fråga styrde: ”vems ansvar är det här?” eller ”vad kan jag göra för att det rör sig framåt?”</li>
+    <li><b>Spela om tillsammans.</b> Vad hade var och en kunnat göra? Vad hade krävts av chefen, av strukturen och av mandatet?</li>
+    <li><b>Välj ett litet steg var.</b> Något du prövar i vardagen före januari.</li>
+  </ol>
+  <h2>Mina insikter</h2>
+  <label class="q" for="p_med">Med vem<small>Frivilligt, stannar i din mobil</small></label><input type="text" id="p_med">
+  <label class="q" for="p_sit">Situationen<small>Utan att peka ut någon</small></label><textarea id="p_sit"></textarea>
+  <label class="q" for="p_fraga">Vilken fråga styrde, och vad gjorde den med situationen?</label><textarea id="p_fraga"></textarea>
+  <label class="q" for="p_ann">Vad hade kunnat göra skillnad?<small>Hos mig, hos chefen, i strukturen, i mandatet</small></label><textarea id="p_ann"></textarea>
+  <label class="q" for="p_steg">Mitt steg före januari</label><textarea id="p_steg"></textarea>
+  <label class="q" for="p_hande">Vad hände när jag prövade?</label><textarea id="p_hande"></textarea>
+  <label class="q" for="p_lar">Det jag lär mig</label><textarea id="p_lar"></textarea>
+</section>
+
+<section id="m-fyra" hidden>
+  <div class="info"><span class="label">Steg 2 · januari · ca 60 min</span><p>Två par slår ihop sig till en grupp om fyra. Boka tiden själva, på plats eller digitalt.</p></div>
+  <ol class="steps">
+    <li><b>Varje par berättar.</b> Era situationer, stegen ni prövade och vad som hände.</li>
+    <li><b>Leta mönster.</b> Vad gör att saker fastnar hos oss? Vad händer i gränserna mellan era områden?</li>
+    <li><b>Vad skulle hjälpa?</b> I ert eget ledarskap, i strukturen och i mandaten.</li>
+    <li><b>Formulera ett till tre mönster.</b> Ta med dem till första seminariet i februari.</li>
+  </ol>
+  <h2>Våra insikter</h2>
+  <label class="q" for="f_med">Vilka var med<small>Frivilligt, stannar i din mobil</small></label><input type="text" id="f_med">
+  <label class="q" for="f_monster">Mönster vi ser<small>Vad gör att saker fastnar hos oss?</small></label><textarea id="f_monster"></textarea>
+  <label class="q" for="f_hjalp">Vad skulle hjälpa?</label><textarea id="f_hjalp"></textarea>
+  <label class="q" for="f_lar">Det jag lär mig</label><textarea id="f_lar"></textarea>
+  <label class="q" for="f_feb">Att ta med till seminariet i februari</label><textarea id="f_feb"></textarea>
+</section>
+
+<h2 style="margin-top:28px">Spara och dela</h2>
+<button class="btn" id="img" type="button">Spara som bild</button>
+<div class="row2"><button class="btn alt" id="txt" type="button">Spara som fil</button><button class="btn alt" id="share" type="button">Dela</button></div>
+<section id="galwrap" hidden>
+  <p class="note">Tryck länge på bilden och välj ”Spara i Bilder” eller ”Ladda ned bild”.</p>
+  <div id="gal"></div>
+</section>
+<p class="note">Det du skriver stannar i din mobil tills du själv sparar eller delar det. Bilden och filen kan du lägga i din lärjournal eller skicka till dem du gjorde övningen med.</p>
+<footer>Direction, Ideas, text and design by MS, editing and generation by AI.</footer>
+</main>
+<div id="toast"></div>
+<script>
+{
+const K='vx-mellanstolarna';
+const FIELDS={par:[['p_med','Med vem'],['p_sit','Situationen'],['p_fraga','Vilken fråga styrde'],['p_ann','Vad hade kunnat göra skillnad'],['p_steg','Mitt steg före januari'],['p_hande','Vad hände när jag prövade'],['p_lar','Det jag lär mig']],
+ fyra:[['f_med','Vilka var med'],['f_monster','Mönster vi ser'],['f_hjalp','Vad skulle hjälpa'],['f_lar','Det jag lär mig'],['f_feb','Att ta med till februari']]};
+const TITLE={par:'Två och två · december',fyra:'Fyra och fyra · januari'};
+let st={},mode='par';
+try{st=JSON.parse(localStorage.getItem(K))||{}}catch(e){st={}}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+Object.values(FIELDS).flat().forEach(([id])=>{const el=document.getElementById(id);el.value=st[id]||'';el.addEventListener('input',()=>{st[id]=el.value;save()})});
+if(st._mode==='fyra')setMode('fyra');
+function setMode(m){mode=m;st._mode=m;save();document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.m===m));
+  document.getElementById('m-par').hidden=m!=='par';document.getElementById('m-fyra').hidden=m!=='fyra';document.getElementById('galwrap').hidden=true}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)};
+const today=new Date().toLocaleDateString('sv-SE',{day:'numeric',month:'long',year:'numeric'});
+function text(){let o='Det som föll mellan stolarna · Växtkraft 2032 · '+today+'\n';
+  for(const m of ['par','fyra']){o+='\n'+TITLE[m].toUpperCase()+'\n';FIELDS[m].forEach(([id,l])=>{o+='\n'+l+'\n'+((st[id]||'').trim()||'–')+'\n'})}
+  return o+'\nDirection, Ideas, text and design by MS, editing and generation by AI.\n'}
+const SER='"Newsreader", Georgia, serif',MON='"IBM Plex Mono", monospace';
+function lines(x,t,w){const out=[];(t||'–').split(/\n/).forEach(par=>{let line='';par.split(/\s+/).forEach(wd=>{const test=line?line+' '+wd:wd;if(x.measureText(test).width>w&&line){out.push(line);line=wd}else line=test});out.push(line)});return out}
+function card(m){const W=1080,PAD=70,c=document.createElement('canvas'),x=c.getContext('2d');
+  const items=FIELDS[m].map(([id,l])=>[l,(st[id]||'').trim()||'–']);
+  x.font='34px '+SER;let h=330;const blocks=items.map(([l,v])=>{const ls=lines(x,v,W-2*PAD).slice(0,12);h+=60+ls.length*46+26;return [l,ls]});h+=170;
+  c.width=W;c.height=Math.max(h,1350);const H=c.height;
+  x.fillStyle='#F1EDE4';x.fillRect(0,0,W,H);x.fillStyle=m==='par'?'#183229':'#0E4752';x.fillRect(0,0,W,270);
+  x.fillStyle='#E0A57A';x.font='500 24px '+MON;x.fillText(TITLE[m].toUpperCase(),PAD,86);
+  x.fillStyle='#ECE7DC';x.font='330 62px '+SER;x.fillText('Det som föll',PAD,170);x.fillText('mellan stolarna',PAD,238);
+  let y=350;blocks.forEach(([l,ls])=>{x.fillStyle='#8A4520';x.font='500 22px '+MON;x.fillText(l.toUpperCase(),PAD,y);y+=50;x.fillStyle='#1B2320';x.font='34px '+SER;ls.forEach(t=>{x.fillText(t,PAD,y);y+=46});y+=26;
+    x.fillStyle='#d8d0bf';x.fillRect(PAD,y-30,W-2*PAD,1.5);y+=10});
+  x.fillStyle='#7b7a70';x.font='18px '+MON;x.fillText('Växtkraft 2032 · '+today,PAD,H-80);x.fillText('Direction, Ideas, text and design by MS, editing and generation by AI.',PAD,H-50);return c}
+const toBlob=c=>{const d=atob(c.toDataURL('image/png').split(',')[1]),u=new Uint8Array(d.length);for(let i=0;i<d.length;i++)u[i]=d.charCodeAt(i);return Promise.resolve(new Blob([u],{type:'image/png'}))};
+const fname=m=>'mellan-stolarna-'+(m==='par'?'tva-och-tva':'fyra-och-fyra');
+function download(file){const u=URL.createObjectURL(file),l=document.createElement('a');l.href=u;l.download=file.name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+async function imgFile(){try{await document.fonts.ready}catch(e){}const bl=await toBlob(card(mode));return new File([bl],fname(mode)+'.png',{type:'image/png'})}
+document.getElementById('img').addEventListener('click',async()=>{const f=await imgFile();const g=document.getElementById('gal');g.innerHTML='';
+  const fig=document.createElement('figure'),im=document.createElement('img'),cap=document.createElement('figcaption');im.src=URL.createObjectURL(f);im.alt='Mina insikter, '+TITLE[mode];cap.className='label';cap.textContent=TITLE[mode];fig.append(im,cap);g.appendChild(fig);
+  document.getElementById('galwrap').hidden=false;document.getElementById('galwrap').scrollIntoView({behavior:'smooth',block:'start'});
+  try{if(navigator.canShare&&navigator.canShare({files:[f]}))return}catch(e){}download(f)});
+document.getElementById('txt').addEventListener('click',()=>{download(new File([text()],'mellan-stolarna-insikter.txt',{type:'text/plain'}));toast('Filen sparas')});
+document.getElementById('share').addEventListener('click',async()=>{const f=await imgFile();const tf=new File([text()],'mellan-stolarna-insikter.txt',{type:'text/plain'});
+  try{if(navigator.canShare&&navigator.canShare({files:[f,tf]})){await navigator.share({files:[f,tf],title:'Det som föll mellan stolarna'});return}}catch(e){if(e&&e.name==='AbortError')return}
+  try{if(navigator.share){await navigator.share({title:'Det som föll mellan stolarna',text:text()});return}}catch(e){if(e&&e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(text());toast('Kopierat, klistra in där du vill dela')}catch(e){toast('Dela fungerar inte här, spara som fil i stället')}});
+}
+</script>
+</body>
+</html>
