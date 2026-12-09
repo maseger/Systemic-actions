@@ -1,6 +1,6 @@
 {
  "om": "Inspelningarna av poemen som finns i /assets/b1/ljud/. Lägg filen där och dess namn här; först då visas spelaren på sidan. Byt \"version\" när en fil byts ut: den läggs på ljudadressen så att webbläsaren hämtar den nya filen.",
- "version": "12",
+ "version": "13",
  "filer": [
   "p0-sv.mp3",
   "p1-sv.mp3",
