@@ -176,7 +176,7 @@
   }
 
   /* ---------- Vyer ---------- */
-  function visa(vy) { ['v-lobby', 'v-text', 'v-fraga', 'v-tavla'].forEach(function (v) { $(v).hidden = v !== vy; }); }
+  function visa(vy) { ['v-lobby', 'v-text', 'v-fraga', 'v-tavla', 'v-bok'].forEach(function (v) { $(v).hidden = v !== vy; }); }
   function el(tag, text, cls) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; }
   function ritaSpelare() {
     var ul = $('spelare'); ul.textContent = '';
@@ -200,7 +200,7 @@
     if (b.kred) d.appendChild(el('span', b.kred, 'kred'));
     return d;
   }
-  function forladda() { [1, 2].forEach(function (o) { NIVAER.forEach(function (n) { RESOR[o].steg[n].bilder.forEach(function (b) { if (typeof b !== 'string') { new Image().src = b.img ? '/assets/julklapp/bild/' + b.img + '.jpg?v=1' : b.foto; } }); }); }); }
+  function forladda() { new Image().src = '/assets/julklapp/bild/jul.jpg?v=1'; [1, 2].forEach(function (o) { NIVAER.forEach(function (n) { RESOR[o].steg[n].bilder.forEach(function (b) { if (typeof b !== 'string') { new Image().src = b.img ? '/assets/julklapp/bild/' + b.img + '.jpg?v=1' : b.foto; } }); }); }); }
   function textvy(kicker, rubrik, under) { $('t-kicker').textContent = kicker; $('t-rubrik').innerHTML = rubrik; $('t-under').textContent = under || ''; visa('v-text'); }
 
   /* ---------- Ljud ---------- */
@@ -293,12 +293,19 @@
     $('v-tavla').classList.add('slut'); $('vidare').hidden = true; tavla([1, 2], true); visa('v-tavla');
     await spela('final', 10.2, 'Julklappen är en kväll på musikalen Jesus Christ Superstar. God jul!');
     skickaLage();
+    // En sak till: boken till William, Vendela, Amanda och Gabriel
+    $('vidare').textContent = 'En sak till …'; $('vidare').hidden = false;
+    await klick($('vidare'));
+    document.body.style.backgroundImage = ''; $('resa').textContent = '';
+    visa('v-bok');
+    await spela('bok', 11, 'Och en sak till. William, Vendela, Amanda och Gabriel: till er finns också boken Målade möten, av Bo Lundwall. God jul!');
   }
 
   /* ---------- Start ---------- */
   Jul.sno(46);
   var adress = location.origin + '/julklapp/spela?k=' + kod;
   try { var q = qrcode(0, 'M'); q.addData(adress); q.make(); $('qr').innerHTML = q.createSvgTag({ scalable: true, margin: 0 }); } catch (e) { $('qr').textContent = adress; }
+  try { var q2 = qrcode(0, 'M'); q2.addData('https://bolundwall.com/books/'); q2.make(); $('bokqr').innerHTML = q2.createSvgTag({ scalable: true, margin: 0 }); } catch (e) {}
   $('adress').textContent = adress.replace(/^https?:\/\//, '');
   $('kodruta').textContent = 'Spelkod ' + kod;
   $('nytt').onclick = function () { if (window.confirm('Börja om med ny spelkod? Alla resenärer får skanna om.')) { localStorage.removeItem(LS); location.reload(); } };
