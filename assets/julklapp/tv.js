@@ -238,7 +238,7 @@
   function textvy(kicker, rubrik, under) { $('t-kicker').textContent = kicker; $('t-rubrik').innerHTML = rubrik; $('t-under').textContent = under || ''; visa('v-text'); }
 
   /* ---------- Ljud ---------- */
-  var spelarLjud = new Audio();
+  var spelarLjud = new Audio(), riktigtLjud = false;
   function vanta(ms) { return new Promise(function (ok) { setTimeout(ok, ms); }); }
   function spela(namn, reservSek, text) {
     if (PROV) return vanta(2500);
@@ -249,6 +249,7 @@
         try { if (text && window.speechSynthesis) { var u = new SpeechSynthesisUtterance(text); u.lang = 'sv-SE'; u.onend = slut; speechSynthesis.speak(u); } } catch (e) {}
         reserv = setTimeout(slut, (reservSek || 8) * 1000 + 1500);
       }
+      riktigtLjud = true; spelarLjud.muted = false;
       spelarLjud.onended = slut; spelarLjud.onerror = utan;
       spelarLjud.src = LJUD + namn + '.mp3?v=2';
       var p = spelarLjud.play(); if (p && p.catch) p.catch(utan);
@@ -306,6 +307,7 @@
     $('kodruta').textContent = '';
     await satt({ fas: 'intro', omgang: 1, niva: 10, oppen: false });
     textvy('Del 1 · fråga 1', 'Vart är vi <em>på väg?</em>', 'Skriv ditt svar i mobilen. Ju tidigare rätt svar, desto fler poäng. Byte av svar kostar 1 poäng.');
+    await vanta(PROV ? 0 : 400);
     await spela('intro', 19.7, 'Välkomna till Julspåret! Första resan: vart är vi på väg?');
     for (var a = 0; a < NIVAER.length; a++) await steg(1, NIVAER[a]);
     await satt({ fas: 'facit', oppen: false, niva: 0 });
@@ -358,6 +360,15 @@
   $('adress').textContent = adress.replace(/^https?:\/\//, '');
   $('kodruta').textContent = 'Spelkod ' + kod;
   $('nytt').onclick = function () { if (window.confirm('Börja om med ny spelkod? Alla resenärer får skanna om.')) { localStorage.removeItem(LS); location.reload(); } };
-  $('starta').onclick = function () { $('starta').disabled = true; kor(); };
+  // iPhone och iPad (som speglas till Apple TV) spelar bara ljud som startats direkt av ett tryck:
+  // lås upp ljudspelaren i samma tryck, håll skärmen vaken och gå till helskärm där det går.
+  function lasUpp() {
+    try { spelarLjud.muted = true; spelarLjud.src = LJUD + 'intro.mp3?v=2'; var p = spelarLjud.play();
+      if (p && p.then) p.then(function () { if (!riktigtLjud) { spelarLjud.pause(); spelarLjud.currentTime = 0; spelarLjud.muted = false; } }).catch(function () { spelarLjud.muted = false; });
+      else { spelarLjud.pause(); spelarLjud.muted = false; } } catch (e) { spelarLjud.muted = false; }
+    try { if (navigator.wakeLock) { navigator.wakeLock.request('screen').catch(function () {}); document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').catch(function () {}); }); } } catch (e) {}
+    try { var d = document.documentElement; if (!document.fullscreenElement && d.requestFullscreen) d.requestFullscreen().catch(function () {}); } catch (e) {}
+  }
+  $('starta').onclick = function () { $('starta').disabled = true; if (!PROV) lasUpp(); kor(); };
   forladda(); ritaSpelare(); skickaLage(); hamta();
 })();
