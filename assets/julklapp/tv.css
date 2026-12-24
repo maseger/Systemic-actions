@@ -30,7 +30,8 @@ h1 em { color: var(--copper-light); }
 .bilder { position: relative; height: 50vh; border-radius: 2.5vh; overflow: hidden; background: var(--night); border: 1px solid var(--moss); }
 .bild { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s ease; }
 .bild.pa { opacity: 1; }
-.bild svg { width: 100%; height: 100%; display: block; animation: zoom 14s ease-out both; }
+.bild svg, .bild img { width: 100%; height: 100%; display: block; object-fit: cover; animation: zoom 14s ease-out both; }
+.kred { position: absolute; right: 1.2vh; bottom: .9vh; font-family: var(--mono); font-size: 1.3vh; color: #fff; background: rgba(0,0,0,.5); padding: .2vh .8vh; border-radius: 4px; }
 @keyframes zoom { from { transform: scale(1.0); } to { transform: scale(1.12); } }
 .ledtrad { font-size: 3.3vh; line-height: 1.3; min-height: 8.6vh; margin: 2vh 0 1.5vh; font-style: italic; }
 .tid { height: .8vh; background: rgba(255,255,255,.1); border-radius: 9px; overflow: hidden; }
@@ -49,4 +50,4 @@ td .dom.ja { background: var(--moss); } td .dom.nej { opacity: .6; }
 td small { color: var(--cream-soft); font-size: 2vh; }
 #v-tavla h1 { font-size: 8vh; }
 .slut h1 { font-size: 10vh; color: var(--copper-light); }
-@media (prefers-reduced-motion: reduce) { .bild svg, .poang span.ny { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .bild svg, .bild img, .poang span.ny { animation: none; } }

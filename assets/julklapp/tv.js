@@ -9,26 +9,29 @@
   var TANKETID = PROV ? 1500 : 5000;
 
   /* ---------- Innehåll ---------- */
+  /* Bilder: { img } = ChatGPT-bild i /assets/julklapp/bild/, { foto } = fritt foto från Wikimedia Commons (med byline), sträng = tecknad i kod. */
+  var W = 'https://upload.wikimedia.org/wikipedia/commons/thumb/';
+  var NATT = W + '8/88/Sergels_torg_November_2025_01.jpg/1280px-Sergels_torg_November_2025_01.jpg', NATTKRED = 'Foto: ArildV, CC BY-SA 4.0, Wikimedia Commons';
   var RESOR = {
     1: {
       rubrik: 'Resa 1 · Vart är vi på väg?',
       ratt: function (s) { return /kulturhus|stadsteater|stads teater|sergel|plattan/.test(s); },
       steg: {
-        10: { ljud: 'p10', sek: 14.5, text: 'Huset vi söker ritades för konsten, men lånades först ut till folkets valda, som blev kvar i tolv år. Utanför står åttio tusen glasbitar staplade till en pelare av ljus.', bilder: ['plenum', 'pelare'] },
-        8: { ljud: 'p8', sek: 10.6, text: 'Platsen har fått sitt namn av en skulptör som hade sin ateljé här på 1700-talet. Husets arkitekt hette Celsing. Inte Celsius.', bilder: ['byst', 'termometer'] },
+        10: { ljud: 'p10', sek: 14.5, text: 'Huset vi söker ritades för konsten, men lånades först ut till folkets valda, som blev kvar i tolv år. Utanför står åttio tusen glasbitar staplade till en pelare av ljus.', bilder: [{ img: 'plenum', reserv: 'plenum' }, 'pelare'] },
+        8: { ljud: 'p8', sek: 10.6, text: 'Platsen har fått sitt namn av en skulptör som hade sin ateljé här på 1700-talet. Husets arkitekt hette Celsing. Inte Celsius.', bilder: [{ img: 'atelje', reserv: 'byst' }, 'termometer'] },
         6: { ljud: 'p6', sek: 11.5, text: 'Här spelas schack på bottenvåningen, och längst in väntar Stora scenen. Teatern som bor här föddes 1960 och flyttade in trettio år senare.', bilder: ['schack', 'rida'] },
-        4: { ljud: 'p4', sek: 10.4, text: 'Marken utanför är svartvit och mönstrad i trianglar. Stockholmarna kallar den Plattan, och under den möts alla tunnelbanans linjer.', bilder: ['trianglar', 'linjer'] },
-        2: { ljud: 'p2', sek: 9.0, text: 'Kliv av vid T-Centralen och gå upp mot Sergels torg. Huset är stadens kulturhus, och teatern är stadens egen.', bilder: ['skylt', 'glashus'] }
+        4: { ljud: 'p4', sek: 10.4, text: 'Marken utanför är svartvit och mönstrad i trianglar. Stockholmarna kallar den Plattan, och under den möts alla tunnelbanans linjer.', bilder: [{ foto: W + '9/99/Kulturhuset_and_Kristallvertikalaccent%2C_Sergels_Torg.jpg/1280px-Kulturhuset_and_Kristallvertikalaccent%2C_Sergels_Torg.jpg', kred: 'Foto: Rohan Pinto, CC BY-SA 4.0, Wikimedia Commons', reserv: 'trianglar' }, 'linjer'] },
+        2: { ljud: 'p2', sek: 9.0, text: 'Kliv av vid T-Centralen och gå upp mot Sergels torg. Huset är stadens kulturhus, och teatern är stadens egen.', bilder: ['skylt', { foto: W + 'f/f0/Sergels_Torg.jpg/1280px-Sergels_Torg.jpg', kred: 'Foto: kallerna, CC BY-SA 3.0, Wikimedia Commons', reserv: 'glashus' }, { foto: NATT, kred: NATTKRED, reserv: 'glashus' }] }
       }
     },
     2: {
       rubrik: 'Resa 2 · Vad är julklappen?',
       ratt: function (s) { return /superstar|super star|jesus chr|jesus kr|\bjcs\b/.test(s); },
       steg: {
-        10: { ljud: 'm10', sek: 13.7, text: 'Det vi söker föddes som en brun dubbel-LP 1970, eftersom ingen ville sätta upp det på scen. Huvudrollen sjöngs av en hårdrockare som senare sjöng om rök på vattnet.', bilder: ['vinyl', 'rok'] },
-        8: { ljud: 'm8', sek: 11.8, text: 'Berättelsen rymmer sju dagar, sedda genom ögonen på den som historien har kallat förrädare. Två unga engelsmän skrev den. En Andrew och en Tim.', bilder: ['sju', 'mynt', 'at'] },
+        10: { ljud: 'm10', sek: 13.7, text: 'Det vi söker föddes som en brun dubbel-LP 1970, eftersom ingen ville sätta upp det på scen. Huvudrollen sjöngs av en hårdrockare som senare sjöng om rök på vattnet.', bilder: [{ img: 'vinyl', reserv: 'vinyl' }, 'rok'] },
+        8: { ljud: 'm8', sek: 11.8, text: 'Berättelsen rymmer sju dagar, sedda genom ögonen på den som historien har kallat förrädare. Två unga engelsmän skrev den. En Andrew och en Tim.', bilder: ['sju', { img: 'mynt', reserv: 'mynt' }, 'at'] },
         6: { ljud: 'm6', sek: 10.6, text: 'När verket kom till Sverige 1972 sjöng en blivande ABBA-stjärna den kvinnliga huvudrollen. Hon undrade vart kärleken skulle föra.', bilder: ['sjuttiotva', 'stjarnor'] },
-        4: { ljud: 'm4', sek: 10.5, text: 'I vinter spelas det på Stora scenen, med Magnus Uggla som kung Herodes. Det är rock, det är opera, och det slutar på ett kors.', bilder: ['krona', 'rockopera', 'kors'] },
+        4: { ljud: 'm4', sek: 10.5, text: 'I vinter spelas det på Stora scenen, med Magnus Uggla som kung Herodes. Det är rock, det är opera, och det slutar på ett kors.', bilder: [{ img: 'krona', reserv: 'krona' }, 'rockopera', { img: 'kors', reserv: 'kors' }] },
         2: { ljud: 'm2', sek: 10.1, text: 'Julklappen är en kväll på musikal. Titeln är tre ord: ett förnamn, ett efternamn, och superstjärna på engelska.', bilder: ['treord'] }
       }
     }
@@ -187,6 +190,17 @@
       u2.appendChild(li);
     });
   }
+  function ruta(b) {
+    var d = el('div', null, 'bild');
+    if (typeof b === 'string') { d.innerHTML = BILD[b](); return d; }
+    var i = new Image(); i.alt = ''; i.decoding = 'async';
+    i.onerror = function () { d.innerHTML = BILD[b.reserv](); };
+    i.src = b.img ? '/assets/julklapp/bild/' + b.img + '.jpg?v=1' : b.foto;
+    d.appendChild(i);
+    if (b.kred) d.appendChild(el('span', b.kred, 'kred'));
+    return d;
+  }
+  function forladda() { [1, 2].forEach(function (o) { NIVAER.forEach(function (n) { RESOR[o].steg[n].bilder.forEach(function (b) { if (typeof b !== 'string') { new Image().src = b.img ? '/assets/julklapp/bild/' + b.img + '.jpg?v=1' : b.foto; } }); }); }); }
   function textvy(kicker, rubrik, under) { $('t-kicker').textContent = kicker; $('t-rubrik').innerHTML = rubrik; $('t-under').textContent = under || ''; visa('v-text'); }
 
   /* ---------- Ljud ---------- */
@@ -217,7 +231,7 @@
     var n = $('niva'); n.textContent = niva; n.classList.remove('ny'); void n.offsetWidth; n.classList.add('ny');
     $('ledtrad').textContent = s.text;
     var box = $('bilder'); box.textContent = '';
-    var bilder = s.bilder.map(function (b) { var d = el('div', null, 'bild'); d.innerHTML = BILD[b](); box.appendChild(d); return d; });
+    var bilder = s.bilder.map(function (b) { var d = ruta(b); box.appendChild(d); return d; });
     var i = 0, byt = function () { bilder.forEach(function (d, j) { d.classList.toggle('pa', j === i); }); };
     byt();
     var per = Math.max(3.5, (s.sek + 5) / bilder.length) * 1000;
@@ -275,6 +289,7 @@
     $('f-kicker').textContent = 'Årets julklapp till Mamma, Amanda och Vendela';
     $('f-rubrik').textContent = 'Jesus Christ Superstar';
     $('f-under').textContent = 'En kväll på musikal · Stora scenen, Kulturhuset Stadsteatern, Sergels torg i Stockholm. God jul!';
+    document.body.style.backgroundImage = 'linear-gradient(rgba(15,33,27,.78), rgba(15,33,27,.9)), url(' + NATT + ')'; document.body.style.backgroundSize = 'cover'; document.body.style.backgroundPosition = 'center';
     $('v-tavla').classList.add('slut'); $('vidare').hidden = true; tavla([1, 2], true); visa('v-tavla');
     await spela('final', 10.2, 'Julklappen är en kväll på musikalen Jesus Christ Superstar. God jul!');
     skickaLage();
@@ -288,5 +303,5 @@
   $('kodruta').textContent = 'Spelkod ' + kod;
   $('nytt').onclick = function () { if (window.confirm('Börja om med ny spelkod? Alla resenärer får skanna om.')) { localStorage.removeItem(LS); location.reload(); } };
   $('starta').onclick = function () { $('starta').disabled = true; kor(); };
-  ritaSpelare(); skickaLage(); hamta();
+  forladda(); ritaSpelare(); skickaLage(); hamta();
 })();
