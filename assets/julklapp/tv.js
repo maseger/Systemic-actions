@@ -14,7 +14,7 @@
   var NATT = W + '8/88/Sergels_torg_November_2025_01.jpg/1280px-Sergels_torg_November_2025_01.jpg', NATTKRED = 'Foto: ArildV, CC BY-SA 4.0, Wikimedia Commons';
   var RESOR = {
     1: {
-      rubrik: 'Resa 1 · Vart är vi på väg?',
+      rubrik: 'Del 1 · Vart är vi på väg?',
       ratt: function (s) { return /kulturhus|stadsteater|stads teater|sergel|plattan/.test(s); },
       steg: {
         10: { ljud: 'p10', sek: 14.5, text: 'Huset vi söker ritades för konsten, men lånades först ut till folkets valda, som blev kvar i tolv år. Utanför står åttio tusen glasbitar staplade till en pelare av ljus.', bilder: [{ img: 'plenum', reserv: 'plenum' }, 'pelare'] },
@@ -25,7 +25,7 @@
       }
     },
     2: {
-      rubrik: 'Resa 2 · Vad är julklappen?',
+      rubrik: 'Del 1 · Vad är julklappen?',
       ratt: function (s) { return /superstar|super star|jesus chr|jesus kr|\bjcs\b/.test(s); },
       steg: {
         10: { ljud: 'm10', sek: 13.7, text: 'Det vi söker föddes som en brun dubbel-LP 1970, eftersom ingen ville sätta upp det på scen. Huvudrollen sjöngs av en hårdrockare som senare sjöng om rök på vattnet.', bilder: [{ img: 'vinyl', reserv: 'vinyl' }, 'rok'] },
@@ -33,6 +33,28 @@
         6: { ljud: 'm6', sek: 10.6, text: 'När verket kom till Sverige 1972 sjöng en blivande ABBA-stjärna den kvinnliga huvudrollen. Hon undrade vart kärleken skulle föra.', bilder: ['sjuttiotva', 'stjarnor'] },
         4: { ljud: 'm4', sek: 10.5, text: 'I vinter spelas det på Stora scenen, med Magnus Uggla som kung Herodes. Det är rock, det är opera, och det slutar på ett kors.', bilder: [{ img: 'krona', reserv: 'krona' }, 'rockopera', { img: 'kors', reserv: 'kors' }] },
         2: { ljud: 'm2', sek: 10.1, text: 'Julklappen är en kväll på musikal. Titeln är tre ord: ett förnamn, ett efternamn, och superstjärna på engelska.', bilder: ['treord'] }
+      }
+    },
+    3: {
+      rubrik: 'Del 2 · Vart är vi på väg?',
+      ratt: function (s) { return /hultsfred|hultfred/.test(s); },
+      steg: {
+        10: { ljud: 'h10', sek: 10, text: 'Orten vi söker växte upp kring en järnvägsknut. Men soldater hade övat på slätten här i över tvåhundra år innan tågen kom.', bilder: ['knut', 'talt'] },
+        8: { ljud: 'h8', sek: 9, text: 'Härifrån går en smalspårig järnväg hela vägen ut till kusten och Västervik. Sjön intill heter Hulingen.', bilder: ['smalspar', 'sjo'] },
+        6: { ljud: 'h6', sek: 9, text: 'I över tjugo somrar var det här platsen för en av Sveriges största rockfestivaler, alldeles vid sjökanten.', bilder: ['scenljus', 'sjo'] },
+        4: { ljud: 'h4', sek: 7, text: 'Vi är i Småland, i Kalmar län, ett par mil från Astrid Lindgrens Vimmerby.', bilder: ['smaland'] },
+        2: { ljud: 'h2', sek: 5, text: 'Ortens namn börjar på Hult, och slutar på fred.', bilder: ['hultfred'] }
+      }
+    },
+    4: {
+      rubrik: 'Del 2 · Vem söker vi?',
+      ratt: function (s) { return /lundwall|lundvall|lundwal|lundval/.test(s); },
+      steg: {
+        10: { ljud: 'b10', sek: 10, text: 'Vi söker en man vars smålom hänger på ett museum i Wisconsin, och vars lommar har blivit Ålands vackraste frimärken.', bilder: ['frimarke', 'sjo'] },
+        8: { ljud: 'b8', sek: 9, text: 'Han gick på Skånska målarskolan och på Beckmans, och hade i många år sin ateljé i Vallentuna, utanför Stockholm.', bilder: ['skolor', 'pensel'] },
+        6: { ljud: 'b6', sek: 9, text: 'Han föddes 1953 på orten vi just besökte, och har flyttat hem igen. Ateljén ligger på en gammal gård.', bilder: ['femtiotre'] },
+        4: { ljud: 'b4', sek: 10, text: 'Han räknas som en av Sveriges främsta djur- och naturmålare. Fåglar i akvarell och olja är hans signum, och i höstas kom hans nya bok.', bilder: ['pensel', 'frimarke'] },
+        2: { ljud: 'b2', sek: 8, text: 'Förnamnet är bara två bokstäver: B och O. Efternamnet börjar som en lund, och slutar som en vall.', bilder: ['bolund'] }
       }
     }
   };
@@ -125,6 +147,18 @@
       function k(x, h) { return '<path d="M' + x + ' ' + (190 - h) + ' v' + h + ' M' + (x - h * 0.28) + ' ' + (190 - h * 0.7) + ' h' + (h * 0.56) + '" stroke="' + N + '" stroke-width="8"/>'; }
       return svg('<defs><radialGradient id="g3" cy=".75"><stop offset="0" stop-color="#f6c343"/><stop offset="1" stop-color="#b5462f"/></radialGradient></defs><rect width="400" height="250" fill="url(#g3)"/><path d="M0 250 Q200 130 400 250z" fill="' + N + '"/>' + k(130, 70) + k(200, 104) + k(270, 70));
     },
+    knut: function () { return svg('<g fill="none" stroke="' + P + '" stroke-width="5"><path d="M0 125 H400"/><path d="M0 60 Q200 60 400 190"/><path d="M0 190 Q200 190 400 60"/></g>' + upprepa(20, function (i) { return '<rect x="' + (6 + i * 20) + '" y="117" width="4" height="16" fill="' + C + '"/>'; }) + '<circle cx="200" cy="125" r="16" fill="' + C + '"/>' + txt('Här möts spåren', 236, 20), F); },
+    talt: function () { return svg('<rect y="170" width="400" height="80" fill="' + M + '"/>' + upprepa(6, function (i) { return '<path d="M' + (30 + i * 60) + ' 170 l26 -46 26 46z" fill="' + P + '"/><path d="M' + (52 + i * 60) + ' 170 l4 -20 4 20z" fill="' + N + '"/>'; }) + txt('Två hundra år på slätten', 226, 20)); },
+    smalspar: function () { return svg('<path d="M170 250 L196 40 M230 250 L204 40" stroke="' + P + '" stroke-width="5" fill="none"/>' + upprepa(9, function (i) { var y = 240 - i * 24, w = 34 - i * 3.2; return '<rect x="' + (200 - w) + '" y="' + y + '" width="' + (w * 2) + '" height="5" fill="' + C + '"/>'; }) + '<path d="M0 40 q25 -10 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 V0 H0z" fill="#2c6fb5"/>' + txt('891 mm', 150, 18, C).replace('x="200"', 'x="320"'), F); },
+    sjo: function () { return svg('<circle cx="300" cy="70" r="26" fill="' + C + '" opacity=".8"/>' + upprepa(5, function (i) { return '<path d="M0 ' + (120 + i * 26) + ' q25 -12 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 V250 H0z" fill="#2c6fb5" opacity="' + (0.3 + i * 0.14) + '"/>'; }) + '<path d="M0 118 l30 -40 20 26 26 -50 30 64z M300 118 l34 -46 22 30 20 -22 24 38z" fill="' + M + '"/>'); },
+    scenljus: function () { return svg('<rect x="60" y="150" width="280" height="14" fill="' + P + '"/><rect x="80" y="60" width="240" height="8" fill="' + P + '"/><path d="M80 60 V164 M320 60 V164" stroke="' + P + '" stroke-width="6"/>' + upprepa(5, function (i) { return '<path d="M' + (110 + i * 45) + ' 68 l-34 96 h68z" fill="' + (i % 2 ? C : '#f6c343') + '" opacity=".45"/>'; }) + upprepa(18, function (i) { return '<circle cx="' + (20 + i * 21) + '" cy="' + (196 + (i % 3) * 8) + '" r="9" fill="' + N + '" stroke="' + M + '"/>'; }) + txt('Varje sommar', 244, 16, C), '#1b1030'); },
+    smaland: function () { return svg('<path d="M150 30 q70 -10 90 40 q30 50 -10 110 q-40 50 -90 20 q-40 -40 -20 -100 q5 -50 30 -70z" fill="' + M + '" stroke="' + P + '" stroke-width="2"/><circle cx="222" cy="92" r="7" fill="' + C + '"/><circle cx="206" cy="74" r="4" fill="' + P + '"/>' + txt('Småland · Kalmar län', 232, 22)); },
+    hultfred: function () { return svg(txt('HULT · · · FRED', 140, 44, C) + txt('nio bokstäver', 196, 20), F); },
+    frimarke: function () { return svg('<rect x="130" y="40" width="140" height="170" fill="' + P + '" stroke="' + P + '" stroke-width="10" stroke-dasharray="3 9" stroke-linecap="round"/><rect x="142" y="52" width="116" height="146" fill="#9fc4d0"/><path d="M165 150 q30 -30 60 -6 q14 -34 24 -40 q-2 30 -8 52 q-30 20 -76 -6z" fill="' + N + '"/><path d="M150 168 h100" stroke="#2c6fb5" stroke-width="4"/>' + txt('Åland', 190, 14, N), F); },
+    skolor: function () { return svg(txt('Malmö', 80, 30, P) + txt('↓', 112, 26, C) + txt('Stockholm', 148, 30, P) + txt('↓', 180, 26, C) + txt('Vallentuna', 216, 30, P), F); },
+    femtiotre: function () { return svg('<path d="M110 200 V120 l90 -60 90 60 v80z" fill="#8f2f23"/><path d="M96 124 l104 -70 104 70" stroke="' + P + '" stroke-width="8" fill="none"/><rect x="182" y="150" width="36" height="50" fill="' + P + '"/><rect x="130" y="140" width="30" height="30" fill="#ffd58a"/><rect x="240" y="140" width="30" height="30" fill="#ffd58a"/>' + txt('1953 · hemma igen', 236, 22)); },
+    pensel: function () { return svg('<ellipse cx="170" cy="130" rx="100" ry="72" fill="#c9a36a"/><circle cx="130" cy="150" r="16" fill="' + N + '"/>' + ['#b5462f', '#f6c343', '#2c6fb5', '#2f7f4f', '#fff'].map(function (f, i) { return '<circle cx="' + (130 + i * 30) + '" cy="' + (92 + (i % 2) * 14) + '" r="12" fill="' + f + '"/>'; }).join('') + '<path d="M250 200 L340 60" stroke="#7a4a2a" stroke-width="9" stroke-linecap="round"/><path d="M336 66 l14 -26 4 28z" fill="' + P + '"/>' + txt('Akvarell och olja', 236, 20), F); },
+    bolund: function () { return svg(txt('B · O', 96, 60, C) + txt('LUND + VALL', 170, 40, P) + txt('två ord blir ett efternamn', 214, 18, C), F); },
     treord: function () {
       return svg('<path transform="translate(200 70) scale(2)" d="M0 -24 L6 -8 24 -8 10 3 15 20 0 10 -15 20 -10 3 -24 -8 -6 -8z" fill="' + C + '"/>' + txt('J · · · ·   C · · · · ·   S · · · · · · · ·', 170, 22) + txt('tre ord', 214, 20, C), F);
     }
@@ -154,13 +188,13 @@
     var ok = dom == null ? RESOR[o].ratt(norm(sist.svar)) : dom;
     return { p: (ok ? sist.niva : 0) - (L.length - 1), sist: sist, ok: ok, byten: L.length - 1 };
   }
-  function total(k) { return poangFor(k, 1).p + poangFor(k, 2).p; }
+  function total(k) { return [1, 2, 3, 4].reduce(function (a, o) { return a + poangFor(k, o).p; }, 0); }
 
   function taEmot(rader) {
     rader.forEach(function (r) {
       sistaId = Math.max(sistaId, r.id);
       var k = r.spelare.trim().toLowerCase(); if (!k) return;
-      if (!spelare[k]) spelare[k] = { namn: r.spelare.trim(), svar: { 1: [], 2: [] }, dom: {} };
+      if (!spelare[k]) spelare[k] = { namn: r.spelare.trim(), svar: { 1: [], 2: [], 3: [], 4: [] }, dom: {} };
       if (r.typ !== 'svar') return;
       if (lage.fas !== 'fraga' || !lage.oppen || r.omgang !== lage.omgang) return;   // för sent eller fel resa
       var niva = lage.niva;
@@ -200,7 +234,7 @@
     if (b.kred) d.appendChild(el('span', b.kred, 'kred'));
     return d;
   }
-  function forladda() { new Image().src = '/assets/julklapp/bild/jul.jpg?v=1'; [1, 2].forEach(function (o) { NIVAER.forEach(function (n) { RESOR[o].steg[n].bilder.forEach(function (b) { if (typeof b !== 'string') { new Image().src = b.img ? '/assets/julklapp/bild/' + b.img + '.jpg?v=1' : b.foto; } }); }); }); }
+  function forladda() { new Image().src = '/assets/julklapp/bild/jul.jpg?v=1'; [1, 2, 3, 4].forEach(function (o) { NIVAER.forEach(function (n) { RESOR[o].steg[n].bilder.forEach(function (b) { if (typeof b !== 'string') { new Image().src = b.img ? '/assets/julklapp/bild/' + b.img + '.jpg?v=1' : b.foto; } }); }); }); }
   function textvy(kicker, rubrik, under) { $('t-kicker').textContent = kicker; $('t-rubrik').innerHTML = rubrik; $('t-under').textContent = under || ''; visa('v-text'); }
 
   /* ---------- Ljud ---------- */
@@ -216,7 +250,7 @@
         reserv = setTimeout(slut, (reservSek || 8) * 1000 + 1500);
       }
       spelarLjud.onended = slut; spelarLjud.onerror = utan;
-      spelarLjud.src = LJUD + namn + '.mp3?v=1';
+      spelarLjud.src = LJUD + namn + '.mp3?v=2';
       var p = spelarLjud.play(); if (p && p.catch) p.catch(utan);
       reserv = setTimeout(slut, ((reservSek || 8) + 12) * 1000);
     });
@@ -244,8 +278,8 @@
   }
 
   function tavla(omgangar, slut) {
-    var t = $('tavla'); t.textContent = '';
-    var hr = el('tr'); ['Resenär'].concat(omgangar.map(function (o) { return o === 1 ? 'Platsen' : 'Julklappen'; })).forEach(function (h) { hr.appendChild(el('th', h)); });
+    var t = $('tavla'); t.textContent = ''; t.className = omgangar.length > 2 ? 'fyra' : '';
+    var hr = el('tr'); ['Resenär'].concat(omgangar.map(function (o) { return { 1: 'Platsen', 2: 'Musikalen', 3: 'Orten', 4: 'Konstnären' }[o]; })).forEach(function (h) { hr.appendChild(el('th', h)); });
     hr.appendChild(el('th', 'Totalt', 'n')); t.appendChild(hr);
     Object.keys(spelare).sort(function (a, b) { return total(b) - total(a); }).forEach(function (k) {
       var tr = el('tr'); tr.appendChild(el('td', spelare[k].namn));
@@ -271,16 +305,16 @@
   async function kor() {
     $('kodruta').textContent = '';
     await satt({ fas: 'intro', omgang: 1, niva: 10, oppen: false });
-    textvy('Resa 1', 'Vart är vi <em>på väg?</em>', 'Skriv ditt svar i mobilen. Ju tidigare rätt svar, desto fler poäng. Byte av svar kostar 1 poäng.');
+    textvy('Del 1 · fråga 1', 'Vart är vi <em>på väg?</em>', 'Skriv ditt svar i mobilen. Ju tidigare rätt svar, desto fler poäng. Byte av svar kostar 1 poäng.');
     await spela('intro', 19.7, 'Välkomna till Julspåret! Första resan: vart är vi på väg?');
     for (var a = 0; a < NIVAER.length; a++) await steg(1, NIVAER[a]);
     await satt({ fas: 'facit', oppen: false, niva: 0 });
     $('f-kicker').textContent = 'Tåget är framme'; $('f-rubrik').innerHTML = 'Kulturhuset <em>Stadsteatern</em>'; $('f-under').textContent = 'Sergels torg, Stockholm';
-    $('v-tavla').classList.remove('slut'); $('vidare').hidden = false; $('f-tips').hidden = false; tavla([1]); visa('v-tavla'); $('resa').textContent = 'Resa 1 · Facit';
+    $('v-tavla').classList.remove('slut'); $('vidare').textContent = 'Nästa fråga'; $('vidare').hidden = false; $('f-tips').hidden = false; tavla([1]); visa('v-tavla'); $('resa').textContent = 'Del 1 · Facit';
     await spela('facit', 6.7, 'Rätt svar är Kulturhuset Stadsteatern, vid Sergels torg i Stockholm.');
     await klick($('vidare'));
     await satt({ fas: 'mellan', omgang: 2, niva: 10 });
-    textvy('Resa 2', 'Vad är <em>julklappen?</em>', 'Nu vet vi vart vi ska. Men vad ska vi göra där?');
+    textvy('Del 1 · fråga 2', 'Vad är <em>julklappen?</em>', 'Nu vet vi vart vi ska. Men vad ska vi göra där?');
     await spela('mellan', 7.4, 'Andra resan: vad är julklappen?');
     for (var b = 0; b < NIVAER.length; b++) await steg(2, NIVAER[b]);
     await satt({ fas: 'slut', oppen: false, niva: 0 });
@@ -293,12 +327,27 @@
     $('v-tavla').classList.add('slut'); $('vidare').hidden = true; tavla([1, 2], true); visa('v-tavla');
     await spela('final', 10.2, 'Julklappen är en kväll på musikalen Jesus Christ Superstar. God jul!');
     skickaLage();
-    // En sak till: boken till William, Vendela, Amanda och Gabriel
-    $('vidare').textContent = 'En sak till …'; $('vidare').hidden = false;
+    // Del 2: boken till William, Vendela, Amanda och Gabriel
+    $('f-tips').hidden = true; $('vidare').textContent = 'Del 2'; $('vidare').hidden = false;
     await klick($('vidare'));
-    document.body.style.backgroundImage = ''; $('resa').textContent = '';
-    visa('v-bok');
-    await spela('bok', 11, 'Och en sak till. William, Vendela, Amanda och Gabriel: till er finns också boken Målade möten, av Bo Lundwall. God jul!');
+    document.body.style.backgroundImage = ''; $('v-tavla').classList.remove('slut');
+    await satt({ fas: 'mellan', omgang: 3, niva: 10 });
+    textvy('Del 2', 'En julklapp <em>till</em>', 'Till William, Vendela, Amanda och Gabriel. Samma regler. Vart är vi på väg nu?');
+    await spela('intro2', 11, 'Del två. Det finns en julklapp till. Vart är vi på väg nu?');
+    for (var c = 0; c < NIVAER.length; c++) await steg(3, NIVAER[c]);
+    await satt({ fas: 'facit', oppen: false, niva: 0 });
+    $('f-kicker').textContent = 'Tåget är framme'; $('f-rubrik').innerHTML = 'Hults<em>fred</em>'; $('f-under').textContent = 'Småland · Men vem bor här?';
+    $('vidare').textContent = 'Sista frågan'; $('vidare').hidden = false; $('f-tips').hidden = false; tavla([3]); visa('v-tavla'); $('resa').textContent = 'Del 2 · Facit';
+    await spela('facit3', 9, 'Rätt svar är Hultsfred, i Småland. Sista frågan: vem söker vi?');
+    await klick($('vidare'));
+    for (var d = 0; d < NIVAER.length; d++) await steg(4, NIVAER[d]);
+    await satt({ fas: 'slut', oppen: false, niva: 0 });
+    $('resa').textContent = ''; visa('v-bok');
+    await spela('bok2', 12, 'Rätt svar är Bo Lundwall. Julklappen är hans bok Målade möten. God jul!');
+    await klick($('slutknapp'));
+    $('f-kicker').textContent = 'Slutställning'; $('f-rubrik').innerHTML = 'God <em>jul!</em>'; $('f-under').textContent = 'Jesus Christ Superstar på Kulturhuset Stadsteatern · Målade möten av Bo Lundwall';
+    $('vidare').hidden = true; $('f-tips').hidden = false; tavla([1, 2, 3, 4]); visa('v-tavla');
+    skickaLage();
   }
 
   /* ---------- Start ---------- */

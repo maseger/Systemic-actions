@@ -41,15 +41,15 @@
       visa('v-vanta');
       var t = 'Du är med. Titta på skärmen, snart rullar tåget.';
       if (lage && lage.fas === 'facit') t = 'Titta på skärmen: nu kommer svaret.';
-      if (lage && lage.fas === 'mellan') t = 'Gör dig redo för andra resan.';
-      if (lage && lage.fas === 'slut') t = 'God jul! Julklappen står på skärmen.';
+      if (lage && lage.fas === 'mellan') t = 'Gör dig redo för nästa fråga.';
+      if (lage && lage.fas === 'slut') t = 'Titta på skärmen: där står svaret.';
       if (lage && lage.poang && minne.namn && lage.poang[minne.namn.toLowerCase()] != null) t += ' Du har ' + lage.poang[minne.namn.toLowerCase()] + ' poäng.';
       $('vantetext').textContent = t; return;
     }
     visa('v-fraga');
     var o = lage.omgang, m = minne['o' + o];
-    $('fragerubrik').textContent = o === 1 ? 'Resa 1 · Vart är vi på väg?' : 'Resa 2 · Vad är julklappen?';
-    $('svarlabel').textContent = o === 1 ? 'Vilken plats är det?' : 'Vad är julklappen? Vilken musikal?';
+    $('fragerubrik').textContent = ['', 'Del 1 · Vart är vi på väg?', 'Del 1 · Vad är julklappen?', 'Del 2 · Vart är vi på väg?', 'Del 2 · Vem söker vi?'][o] || '';
+    $('svarlabel').textContent = ['', 'Vilken plats är det?', 'Vad är julklappen? Vilken musikal?', 'Vilken ort är det?', 'Vem är det?'][o] || '';
     $('niva').textContent = lage.niva;
     $('skicka').disabled = !lage.oppen; $('svar').disabled = !lage.oppen;
     $('skicka').textContent = m ? 'Byt svar (−1 poäng)' : 'Svara';
