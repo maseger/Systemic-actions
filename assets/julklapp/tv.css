@@ -30,7 +30,8 @@ h1 em { color: var(--copper-light); }
 .bilder { position: relative; height: 50vh; border-radius: 2.5vh; overflow: hidden; background: var(--night); border: 1px solid var(--moss); }
 .bild { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s ease; }
 .bild.pa { opacity: 1; }
-.bild svg { width: 100%; height: 100%; display: block; animation: zoom 14s ease-out both; }
+.bild svg, .bild img { width: 100%; height: 100%; display: block; object-fit: cover; animation: zoom 14s ease-out both; }
+.kred { position: absolute; right: 1.2vh; bottom: .9vh; font-family: var(--mono); font-size: 1.3vh; color: #fff; background: rgba(0,0,0,.5); padding: .2vh .8vh; border-radius: 4px; }
 @keyframes zoom { from { transform: scale(1.0); } to { transform: scale(1.12); } }
 .ledtrad { font-size: 3.3vh; line-height: 1.3; min-height: 8.6vh; margin: 2vh 0 1.5vh; font-style: italic; }
 .tid { height: .8vh; background: rgba(255,255,255,.1); border-radius: 9px; overflow: hidden; }
@@ -49,4 +50,16 @@ td .dom.ja { background: var(--moss); } td .dom.nej { opacity: .6; }
 td small { color: var(--cream-soft); font-size: 2vh; }
 #v-tavla h1 { font-size: 8vh; }
 .slut h1 { font-size: 10vh; color: var(--copper-light); }
-@media (prefers-reduced-motion: reduce) { .bild svg, .poang span.ny { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .bild svg, .bild img, .poang span.ny { animation: none; } }
+
+/* En sak till: boken */
+#v-bok { position: fixed; inset: 0; z-index: 2; background: url(/assets/julklapp/bild/jul.jpg?v=1) center / cover no-repeat; align-items: flex-end; justify-content: center; padding-bottom: 7vh; }
+.bokkort { text-align: center; background: rgba(15,33,27,.82); border: 1px solid var(--copper-light); border-radius: 3vh; padding: 3vh 5vw 2.5vh; max-width: 62vw; box-shadow: 0 2vh 8vh rgba(0,0,0,.5); }
+.bokkort h1 { font-size: 9vh; color: var(--copper-light); margin: .1em 0; }
+.bokkort .ingress { margin-bottom: 1.5vh; }
+.bok { width: 11vh; height: 8vh; margin: 1.5vh auto 0; background: var(--forest); border: 2px solid var(--copper-light); border-radius: .6vh; position: relative; box-shadow: .6vh .6vh 0 rgba(0,0,0,.35); }
+.bok span { position: absolute; left: 1.2vh; right: 1.2vh; top: 2.6vh; height: 3.6vh; border: 1px solid var(--copper-light); opacity: .7; }
+.bokqr { width: 17vh; height: 17vh; margin: 1.5vh auto 0; background: var(--paper); border-radius: 1.5vh; padding: 1.2vh; }
+.bokqr svg { width: 100%; height: 100%; display: block; }
+table.fyra { font-size: 2.1vh; min-width: 88vw; } table.fyra td small { font-size: 1.5vh; } table.fyra td .dom { width: 3.2vh; height: 3.2vh; font-size: 1.7vh; }
+.bokkort .lank { margin: 0; }
