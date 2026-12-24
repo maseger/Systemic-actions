@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#183229">
+<title>Julspåret · spela</title>
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
+<style>
+main { position: relative; z-index: 2; max-width: 30rem; margin: 0 auto; padding: 8vh 1.4rem 4rem; text-align: center; }
+h1 { font-weight: 500; font-size: 2.4rem; margin: .2em 0; }
+h1 em { color: var(--copper-light); }
+p { font-size: 1.15rem; line-height: 1.45; color: var(--cream); }
+.liten { font-size: .8rem; color: var(--cream-soft); }
+input { width: 100%; font: inherit; font-size: 1.35rem; padding: .7em .9em; border-radius: 14px; border: 2px solid var(--moss); background: var(--night); color: var(--paper); text-align: center; margin: 1rem 0; }
+.knapp { font-size: 1.25rem; width: 100%; }
+.niva { font-size: 6rem; line-height: 1; font-weight: 500; color: var(--copper-light); margin: .1em 0 0; }
+.kort { background: rgba(15,33,27,.6); border: 1px solid var(--moss); border-radius: 18px; padding: 1.2rem; margin-top: 1.2rem; }
+.kort b { color: var(--copper-light); font-weight: 500; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <p class="mono liten">Julspåret 2026</p>
+  <section id="v-namn">
+    <h1>Hej! <em>Vem är du?</em></h1>
+    <form id="f-namn"><label class="liten" for="namn">Skriv ditt namn</label>
+      <input id="namn" maxlength="24" autocomplete="given-name" required>
+      <button class="knapp">Hoppa på tåget</button></form>
+  </section>
+  <section id="v-vanta" hidden>
+    <h1 id="halsning"></h1>
+    <p id="vantetext">Du är med. Titta på skärmen, snart rullar tåget.</p>
+  </section>
+  <section id="v-fraga" hidden>
+    <p class="mono liten" id="fragerubrik"></p>
+    <p class="niva" id="niva" aria-live="polite"></p>
+    <p class="mono liten">poäng just nu</p>
+    <form id="f-svar"><label class="liten" for="svar" id="svarlabel"></label>
+      <input id="svar" maxlength="80" autocomplete="off" autocapitalize="sentences" required>
+      <button class="knapp" id="skicka">Svara</button></form>
+    <div class="kort" id="mitt" hidden></div>
+    <p class="liten">Du får byta svar, men varje byte kostar 1 poäng.</p>
+  </section>
+  <p class="liten" id="fel" role="status"></p>
+</main>
+<div class="mark">Direction, Ideas, text and design by MS, editing and generation by AI</div>
+<script src="/assets/julklapp/gemensam.js?v=1"></script>
+<script src="/assets/julklapp/mobil.js?v=1"></script>
+</body>
+</html>

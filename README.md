@@ -28,3 +28,12 @@ The Swedish Standard edition of Volume I prints nine QR codes. They point to fix
 - `assets/b1/` – `b1.css`, `lang.js` (language before first paint, same `sa-lang` key as the home page), `b1.js` (switch and audio), `figurer.js` (the four figures; nothing external).
 - Recordings: put `p0-sv.mp3` … `p4-sv.mp3` in `assets/b1/ljud/` **and** add the file name to `"filer"` in `b1/ljud.json`. The player appears only then; without it the page is complete. Files under `/assets/` are cached for a week, so give a replaced recording a new name.
 - Words of wisdom: `/b1/v0`, `/b1/v1`, `/b1/v2`, `/b1/v5` … `/b1/v26` (N = chapter), one page per chapter with the saying and Mattias Seger's three paragraphs, verbatim from the approved text files and in Swedish only (English mode shows the Swedish text with one line saying the English comes with the English edition). A reading is added by copying `vN-sv.mp3` to `assets/b1/ljud/`, adding the name to `"filer"` in `b1/ljud.json` and raising `"version"`; the team's `ljud.py` does exactly that from the folder of chosen takes.
+
+## Julspåret (`/julklapp`)
+
+A family Christmas quiz in the style of *På spåret*, Swedish only and `noindex`. `/julklapp` is the screen (TV, or a laptop mirrored to Apple TV): it shows a QR code, reads the clues aloud and keeps score. `/julklapp/spela?k=KOD` is the phone page behind the QR code: name first, then answers.
+
+- Two journeys, five levels each (10, 8, 6, 4, 2 points). Points are the level at which the last answer was given, if it is right, minus 1 for every change of answer. The host can flip a judgement on the scoreboard.
+- `assets/julklapp/tv.js` holds clues, answers and the slides (drawn as SVG in code); `mobil.js` knows no answers. `ljud/` has the narration (ElevenLabs, Mattias Seger's cloned voice); if a file is missing the browser's own Swedish voice reads instead.
+- State lives in two tables in the Supabase project *Commander-champs*: `julklapp_spel` (one row per game code) and `julklapp_svar` (joins and answers). They are open to the publishable key by design; nothing personal beyond first names is stored. Drop both tables when the game is no longer needed.
+- `/julklapp?prov` runs a fast silent rehearsal. `assets/julklapp/qr.js` is qrcode-generator 1.4.4 (MIT).
