@@ -31,3 +31,27 @@ Stilblock foto (`-f`): Realistic landscape photograph, natural light, 35 mm lens
 | dalbyviken-f | a long ploughed ice-skating track across a wide frozen bay of Lake Mälaren, reeds with frost in the foreground, a few tiny distant skaters, low sun in a clear cold sky |
 | vreta-a | a small white early twentieth-century steamboat moored at a wooden jetty in a bay of Lake Mälaren, milk churns on the jetty, red cottages and oaks on the shore, morning haze |
 | vreta-f | a quiet gravel lane in a leafy Swedish villa area with large gardens, an old dry-stone wall along the lane, a small red soldier's cottage with white corners and a flagpole, lilacs in bloom, midsummer evening light |
+
+## Omgivningsbilder (`omg-01` … `omg-16`), 2026-12-25
+
+Akvareller från trakten för ledtrådsrundan, samma stilblock som `-a`. `omg-01` till `omg-10`: Google Gemini (original `Gemini_Generated_Image_*.jpeg`). `omg-11` till `omg-16`: ChatGPT, arbetsytan Luminus (original `vretasparet-omg-chatgpt-*.png`, 1672 × 941). Originalen ligger i `Downloads/luminus-foton`.
+
+| Fil | Motiv i prompten |
+|---|---|
+| omg-01 | a winding gravel road through ripe grain fields in Uppland, a small red barn far away, summer clouds |
+| omg-02 | reeds and an old wooden rowing boat at the shore of Lake Mälaren, calm morning |
+| omg-03 | an oak pasture with grazing cows and a wooden fence |
+| omg-04 | a sunlit path through pine forest |
+| omg-05 | a country lane in June lined with cow parsley and lupins, a row of old mailboxes on a wooden stand, birches |
+| omg-06 | wide view across fields toward a distant glittering bay of Lake Mälaren at dusk, a lone farm with lit windows |
+| omg-07 | an old mossy dry-stone wall and rowan trees with red berries along a narrow lane, early autumn |
+| omg-08 | a birch grove in spring, the ground covered with white wood anemones |
+| omg-09 | autumn farmland with round hay bales on a stubble field, a flock of crows, yellow birches, low sun |
+| omg-10 | a snowy country road between snow-laden spruces, ski tracks beside the road, pale winter sun |
+| omg-11 | a small wooden jetty with a few moored rowing boats in a quiet cove of Lake Mälaren, alder trees, calm summer morning |
+| omg-12 | a small red wooden bus shelter beside a quiet country road through pine forest, late summer afternoon |
+| omg-13 | a rocky shoreline of Lake Mälaren at sunset, smooth granite slabs, a few leaning pines |
+| omg-14 | a misty early morning field, two roe deer grazing near the forest edge |
+| omg-15 | a flowering summer meadow with an old wooden hay-drying rack, swallows, a grey timber barn |
+| omg-16 | a fork in a gravel road with an old weathered wooden signpost with blank boards, fields and spruce forest |
+

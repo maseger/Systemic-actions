@@ -40,13 +40,9 @@ body.medpanel .poang span { font-size: min(26vh, 9.5vw); }
 .bilder { position: relative; height: 50vh; border-radius: 2.5vh; overflow: hidden; background: var(--night); border: 1px solid var(--moss); }
 .bilder img { width: 100%; height: 100%; display: block; object-fit: cover; }
 .bilder.utanbild { background: radial-gradient(80% 80% at 50% 30%, var(--forest-2), var(--night)); }
-/* Akvarellen klarnar och zoomar ut för varje nivå, så att bilden inte avslöjar platsen på tio poäng */
-#bilder img { transition: transform 7s ease-out, filter 5s ease-out; transform-origin: 50% 55%; }
-#bilder img.z10 { transform: scale(2.6); filter: blur(2.2vh) saturate(.8); }
-#bilder img.z8 { transform: scale(2.1); filter: blur(1.4vh) saturate(.9); }
-#bilder img.z6 { transform: scale(1.6); filter: blur(.8vh); }
-#bilder img.z4 { transform: scale(1.25); filter: blur(.3vh); }
-#bilder img.z2 { transform: scale(1.02); filter: none; }
+/* En ny akvarell från trakten på varje nivå; platsens egen bild kommer först på två poäng */
+#bilder img.in { animation: bildin 1.4s ease-out both; }
+@keyframes bildin { from { opacity: 0; transform: scale(1.05); } to { opacity: 1; transform: none; } }
 .kred { position: absolute; right: 1.2vh; bottom: .9vh; font-family: var(--mono); font-size: 1.3vh; color: #fff; background: rgba(0,0,0,.5); padding: .2vh .8vh; border-radius: 4px; }
 .ledtrad { font-size: 3.3vh; line-height: 1.3; min-height: 8.6vh; margin: 2vh 0 1.5vh; font-style: italic; }
 .tid { height: .8vh; background: rgba(255,255,255,.1); border-radius: 9px; overflow: hidden; }
@@ -109,7 +105,7 @@ table.tre .dom { width: 3.4vh; height: 3.4vh; font-size: 1.9vh; }
 .panel li.tom { font-size: 2.2vh; color: var(--cream-soft); }
 body.medpanel .mark { right: 24vw; }
 
-@media (prefers-reduced-motion: reduce) { #bilder img { transition: none; } .poang span.ny, .klocka.snart, .panel { animation: none; } }
+@media (prefers-reduced-motion: reduce) { #bilder img.in { animation: none; } .poang span.ny, .klocka.snart, .panel { animation: none; } }
 
 /* Spegling till Apple TV från iPhone eller iPad: liggande läge krävs */
 .vrid { display: none; }
