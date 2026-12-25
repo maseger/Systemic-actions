@@ -117,3 +117,10 @@ body.medpanel .mark { right: 24vw; }
   #scen, .panel { display: none; }
   .vrid { display: flex; position: fixed; inset: 0; z-index: 5; align-items: center; justify-content: center; text-align: center; padding: 8vw; font-size: 6vw; line-height: 1.35; }
 }
+
+/* Introduktionen i lobbyn: tre steg */
+.sahar { list-style: none; counter-reset: steg; padding: 0; margin: 0 0 2.5vh; max-width: 36em; }
+.sahar li { counter-increment: steg; position: relative; padding: .9vh 0 .9vh 5.5vh; font-size: 2.7vh; line-height: 1.3; color: var(--cream); }
+.sahar li::before { content: counter(steg); position: absolute; left: 0; top: .8vh; width: 3.8vh; height: 3.8vh; border-radius: 50%; border: 1px solid var(--copper-light); color: var(--copper-light); font-family: var(--mono); font-size: 1.9vh; display: flex; align-items: center; justify-content: center; }
+.sahar b { color: var(--copper-light); font-weight: 500; }
+#v-lobby h1 { font-size: 9vh; }

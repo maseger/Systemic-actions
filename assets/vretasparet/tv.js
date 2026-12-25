@@ -6,7 +6,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var DELAR = window.VRETA_DELAR, SEK = window.VRETA_SEK || {}, ANTAL = DELAR.length;
-  var LJUD = '/assets/vretasparet/ljud/', BILD = '/assets/vretasparet/bild/', V = '?v=1';
+  var LJUD = '/assets/vretasparet/ljud/', BILD = '/assets/vretasparet/bild/', V = '?v=2';
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
   var TANKETID = PROV ? 1200 : 5000, SVARSTID = PROV ? 6 : 60, NAD = PROV ? 1800 : 3500;
@@ -312,8 +312,18 @@
     });
     klar = 2 * (d - 1); spara();
   }
-  $('starta').addEventListener('click', function () { lasUpp(); rensaFran(1); kor(1); });
-  $('fortsatt').addEventListener('click', function () { lasUpp(); rensaFran(pagaende); kor(pagaende); });
+  /* Introduktionen i lobbyn: hur man visar på tv och ansluter med mobilen. Spelas på begäran, eftersom ljud kräver ett tryck. */
+  var intro = new Audio(), introKnapp = $('lyssna');
+  function introSlut() { intro.pause(); introKnapp.textContent = 'Lyssna på introduktionen'; introKnapp.setAttribute('aria-pressed', 'false'); }
+  intro.onended = introSlut; intro.onerror = introSlut;
+  introKnapp.addEventListener('click', function () {
+    if (!intro.paused) { introSlut(); return; }
+    intro.src = LJUD + 'valkommen.mp3' + V; intro.currentTime = 0;
+    var p = intro.play(); if (p && p.catch) p.catch(introSlut);
+    introKnapp.textContent = 'Stoppa introduktionen'; introKnapp.setAttribute('aria-pressed', 'true');
+  });
+  $('starta').addEventListener('click', function () { introSlut(); lasUpp(); rensaFran(1); kor(1); });
+  $('fortsatt').addEventListener('click', function () { introSlut(); lasUpp(); rensaFran(pagaende); kor(pagaende); });
   function nytt() { if (!confirmNytt()) return; nyttSpel(); try { localStorage.setItem(LS, JSON.stringify(mem)); } catch (e) {} location.href = location.pathname; }
   var bekrafta = 0;
   function confirmNytt() {   // två tryck i stället för en dialogruta (dialogrutor stoppar helskärmsläget)

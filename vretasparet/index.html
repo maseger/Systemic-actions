@@ -13,7 +13,7 @@
 <title>Vretaspåret</title>
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/vretasparet/tv.css?v=1">
+<link rel="stylesheet" href="/assets/vretasparet/tv.css?v=2">
 </head>
 <body>
 <div class="vrid">Vrid skärmen till liggande läge för att visa Vretaspåret på tv:n.</div>
@@ -28,12 +28,16 @@
     <div class="lobby-v">
       <p class="mono kicker">Tio delar · tio platser · Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo och Dalby</p>
       <h1>Vreta<em>spåret</em></h1>
-      <p class="ingress">Skanna koden med mobilen och skriv ditt namn. Varje del har två moment: först vart vi är på väg, sedan tre frågor om platsen.</p>
+      <ol class="sahar">
+        <li><b>Visa på tv:n.</b> Dela skärmen från datorn, surfplattan eller mobilen till tv:n, så att alla ser och hör.</li>
+        <li><b>Anslut med mobilen.</b> Varje spelare riktar kameran mot QR-koden, skriver sitt namn och följer med på resan.</li>
+        <li><b>Starta resan.</b> Tio delar: först vart vi är på väg, sedan tre frågor om platsen.</li>
+      </ol>
       <ul id="spelare" class="chips" aria-live="polite"></ul>
       <p class="tips mono" id="lobbytips"></p>
-      <p><button class="knapp" id="fortsatt" hidden></button> <button class="knapp" id="starta">Starta resan</button> <button class="lank" id="nytt">Nytt spel</button></p>
+      <p><button class="knapp" id="fortsatt" hidden></button> <button class="knapp" id="starta">Starta resan</button> <button class="lank" id="lyssna" aria-pressed="false">Lyssna på introduktionen</button> <button class="lank" id="nytt">Nytt spel</button></p>
       <p class="tips mono">Vart är vi på väg: 10 · 8 · 6 · 4 · 2 poäng, byte av svar −1 · Tre frågor: 60 sekunder, 1 poäng per rätt svar</p>
-      <p class="airplay">Apple TV: öppna den här sidan på Mac, iPad eller iPhone i liggande läge och välj Skärmdubblering i Kontrollcenter. Ljudet följer med till tv:n. Knappen Poäng uppe till höger (eller tangenten P) visar ställningen när som helst.</p>
+      <p class="airplay">Apple TV: välj Skärmdubblering i Kontrollcenter på Mac, iPad eller iPhone (liggande läge). Chromecast: välj Casta i webbläsarens meny. Det går också bra med en hdmi-kabel. Ljudet följer med till tv:n. Knappen Poäng uppe till höger (eller tangenten P) visar ställningen när som helst.</p>
     </div>
     <div class="lobby-h">
       <div id="qr" class="qr"></div>
@@ -91,6 +95,6 @@
 <script src="/assets/julklapp/gemensam.js?v=1"></script>
 <script src="/assets/vretasparet/innehall.js?v=1"></script>
 <script src="/assets/vretasparet/sek.js?v=1"></script>
-<script src="/assets/vretasparet/tv.js?v=1"></script>
+<script src="/assets/vretasparet/tv.js?v=2"></script>
 </body>
 </html>
