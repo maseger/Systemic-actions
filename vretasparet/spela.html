@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#183229">
+<title>Vretaspåret · spela</title>
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
+<style>
+html, body { height: auto; min-height: 100%; }
+main { position: relative; z-index: 2; max-width: 30rem; margin: 0 auto; padding: 5vh 1.3rem 5rem; text-align: center; }
+h1 { font-weight: 500; font-size: 2.2rem; margin: .2em 0; }
+h1 em { color: var(--copper-light); }
+p { font-size: 1.1rem; line-height: 1.45; color: var(--cream); }
+.liten { font-size: .8rem; color: var(--cream-soft); }
+label { display: block; text-align: left; font-size: 1rem; line-height: 1.35; margin: 1.1rem 0 .35rem; }
+label b { color: var(--copper-light); font-weight: 500; margin-right: .3em; }
+input { width: 100%; font: inherit; font-size: 1.25rem; padding: .65em .8em; border-radius: 14px; border: 2px solid var(--moss); background: var(--night); color: var(--paper); }
+input:disabled { opacity: .55; }
+#f-namn input, #f-svar input { text-align: center; margin: .8rem 0; }
+#f-namn label, #f-svar label { text-align: center; }
+.knapp { font-size: 1.2rem; width: 100%; margin-top: 1rem; }
+.niva { font-size: 5.5rem; line-height: 1; font-weight: 500; color: var(--copper-light); margin: .1em 0 0; font-variant-numeric: tabular-nums; }
+.niva.vantar { opacity: .4; }
+.kort { background: rgba(15,33,27,.6); border: 1px solid var(--moss); border-radius: 18px; padding: 1rem 1.1rem; margin-top: 1.1rem; text-align: left; font-size: 1rem; line-height: 1.5; }
+.kort b { color: var(--copper-light); font-weight: 500; }
+details { margin-top: 2rem; text-align: left; border: 1px solid var(--moss); border-radius: 18px; background: rgba(15,33,27,.6); }
+summary { cursor: pointer; padding: .9rem 1.1rem; font-family: var(--mono); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--copper-light); }
+summary:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; border-radius: 18px; }
+details ol { list-style: none; margin: 0; padding: 0 1.1rem .8rem; }
+details li { display: flex; gap: .6rem; align-items: baseline; padding: .5rem 0; border-top: 1px solid var(--moss); font-size: 1.1rem; }
+details li span { flex: 1; } details li b { color: var(--copper-light); font-weight: 500; font-variant-numeric: tabular-nums; }
+details li.jag span { color: var(--copper-light); }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <p class="mono liten">Vretaspåret</p>
+  <section id="v-namn">
+    <h1>Hej! <em>Vem är du?</em></h1>
+    <form id="f-namn"><label class="liten" for="namn">Skriv ditt namn</label>
+      <input id="namn" maxlength="24" autocomplete="given-name" required>
+      <button class="knapp">Följ med på resan</button></form>
+  </section>
+  <section id="v-vanta" hidden>
+    <h1 id="halsning"></h1>
+    <p id="vantetext"></p>
+  </section>
+  <section id="v-plats" hidden>
+    <p class="mono liten" id="platsrubrik"></p>
+    <p class="niva" id="niva" aria-live="polite"></p>
+    <p class="mono liten">poäng just nu</p>
+    <form id="f-svar"><label for="svar">Vart är vi på väg?</label>
+      <input id="svar" maxlength="80" autocomplete="off" autocapitalize="sentences" enterkeyhint="send" required>
+      <button class="knapp" id="skicka">Svara</button></form>
+    <div class="kort" id="mitt" hidden></div>
+    <p class="liten">Du får byta svar, men varje byte kostar 1 poäng.</p>
+  </section>
+  <section id="v-tre" hidden>
+    <p class="mono liten" id="trerubrik"></p>
+    <p class="niva" id="klocka" aria-live="off"></p>
+    <p class="mono liten" id="klocktext">sekunder kvar</p>
+    <form id="f-tre">
+      <label for="ta"><b>a)</b><span id="qa"></span></label><input id="ta" maxlength="80" autocomplete="off" autocapitalize="sentences" enterkeyhint="next">
+      <label for="tb"><b>b)</b><span id="qb"></span></label><input id="tb" maxlength="80" autocomplete="off" autocapitalize="sentences" enterkeyhint="next">
+      <label for="tc"><b>c)</b><span id="qc"></span></label><input id="tc" maxlength="80" autocomplete="off" autocapitalize="sentences" enterkeyhint="send">
+      <button class="knapp" id="skicka3">Skicka svaren</button></form>
+    <p class="liten" id="trestatus" role="status"></p>
+    <p class="liten">En poäng per rätt svar. Du kan ändra och skicka igen så länge klockan går.</p>
+  </section>
+  <p class="liten" id="fel" role="status"></p>
+  <details id="poangpanel" hidden><summary>Visa poäng</summary><ol id="poanglista"></ol></details>
+</main>
+<div class="mark">Direction, Ideas, text and design by MS, editing and generation by AI</div>
+<script src="/assets/julklapp/gemensam.js?v=1"></script>
+<script src="/assets/vretasparet/mobil.js?v=1"></script>
+</body>
+</html>

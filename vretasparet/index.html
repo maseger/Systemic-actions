@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#183229">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Vretaspåret">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Vretaspåret</title>
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
+<link rel="stylesheet" href="/assets/vretasparet/tv.css?v=1">
+</head>
+<body>
+<div class="vrid">Vrid skärmen till liggande läge för att visa Vretaspåret på tv:n.</div>
+<div id="scen">
+  <header class="topp">
+    <span class="mono">Vretaspåret</span>
+    <span class="mono" id="resa"></span>
+    <span class="hoger"><span class="mono" id="kodruta"></span><button class="poangknapp mono" id="poangknapp" aria-expanded="false" aria-controls="panel">Poäng</button></span>
+  </header>
+
+  <section id="v-lobby" class="vy">
+    <div class="lobby-v">
+      <p class="mono kicker">Tio delar · tio platser · Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo och Dalby</p>
+      <h1>Vreta<em>spåret</em></h1>
+      <p class="ingress">Skanna koden med mobilen och skriv ditt namn. Varje del har två moment: först vart vi är på väg, sedan tre frågor om platsen.</p>
+      <ul id="spelare" class="chips" aria-live="polite"></ul>
+      <p class="tips mono" id="lobbytips"></p>
+      <p><button class="knapp" id="fortsatt" hidden></button> <button class="knapp" id="starta">Starta resan</button> <button class="lank" id="nytt">Nytt spel</button></p>
+      <p class="tips mono">Vart är vi på väg: 10 · 8 · 6 · 4 · 2 poäng, byte av svar −1 · Tre frågor: 60 sekunder, 1 poäng per rätt svar</p>
+      <p class="airplay">Apple TV: öppna den här sidan på Mac, iPad eller iPhone i liggande läge och välj Skärmdubblering i Kontrollcenter. Ljudet följer med till tv:n. Knappen Poäng uppe till höger (eller tangenten P) visar ställningen när som helst.</p>
+    </div>
+    <div class="lobby-h">
+      <div id="qr" class="qr"></div>
+      <p class="mono" id="adress"></p>
+    </div>
+  </section>
+
+  <section id="v-text" class="vy" hidden><div class="mitten"><p class="mono kicker" id="t-kicker"></p><h1 id="t-rubrik"></h1><p class="ingress" id="t-under"></p></div></section>
+
+  <section id="v-fraga" class="vy" hidden>
+    <div class="poang"><span id="niva">10</span><small class="mono">poäng</small></div>
+    <div class="mitt">
+      <div id="bilder" class="bilder"></div>
+      <p id="ledtrad" class="ledtrad"></p>
+      <div class="tid"><i id="tidbar"></i></div>
+    </div>
+    <ul id="svarat" class="chips nere"></ul>
+  </section>
+
+  <section id="v-tre" class="vy" hidden>
+    <div class="tre-v">
+      <div id="trebild" class="bilder liten"></div>
+      <div class="klockrad"><span id="klocka" class="klocka">60</span><small class="mono">sekunder</small></div>
+    </div>
+    <div class="tre-h">
+      <p class="mono kicker">Tre frågor om</p>
+      <h1 id="tre-rubrik"></h1>
+      <ol id="trefragor" class="trefragor"></ol>
+      <div class="tid"><i id="trebar"></i></div>
+      <p class="tips mono" id="tre-status"></p>
+    </div>
+    <ul id="svarat3" class="chips nere"></ul>
+  </section>
+
+  <section id="v-tavla" class="vy" hidden>
+    <div id="tavelbild" class="bilder sida" hidden></div>
+    <div class="mitten bred">
+      <p class="mono kicker" id="f-kicker"></p>
+      <h1 id="f-rubrik"></h1>
+      <p class="facitrad" id="f-under" hidden></p>
+      <table id="tavla"></table>
+      <div class="auto" id="auto" hidden><div class="tid smal"><i id="autobar"></i></div><span class="tips mono" id="autotext"></span> <button class="lank" id="vanta" hidden>Vänta</button></div>
+      <p><button class="knapp" id="nytt2" hidden>Nytt spel</button></p>
+      <p class="tips mono" id="domtips">Tryck på ✓ eller ✗ för att ändra en bedömning. Då väntar spelet tills du trycker Fortsätt.</p>
+    </div>
+  </section>
+</div>
+<aside id="panel" class="panel" hidden aria-label="Poängställning">
+  <div class="panelhuvud"><h2>Poäng</h2><button class="lank" id="panelstang" aria-label="Stäng poängpanelen">Stäng</button></div>
+  <ol id="panellista"></ol>
+  <p class="tips mono" id="panelnot"></p>
+</aside>
+<div class="mark">Direction, Ideas, text and design by MS, editing and generation by AI · berättarröst: Mattias Seger, AI-genererad · bilderna är AI-genererade och visar inte platserna som de ser ut</div>
+<script src="/assets/julklapp/qr.js?v=1"></script>
+<script src="/assets/julklapp/gemensam.js?v=1"></script>
+<script src="/assets/vretasparet/innehall.js?v=1"></script>
+<script src="/assets/vretasparet/sek.js?v=1"></script>
+<script src="/assets/vretasparet/tv.js?v=1"></script>
+</body>
+</html>
