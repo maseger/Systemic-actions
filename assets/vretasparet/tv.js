@@ -6,7 +6,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var DELAR = window.VRETA_DELAR, SEK = window.VRETA_SEK || {}, ANTAL = DELAR.length;
-  var LJUD = '/assets/vretasparet/ljud/', BILD = '/assets/vretasparet/bild/', V = '?v=3';
+  var LJUD = '/assets/vretasparet/ljud/', BILD = '/assets/vretasparet/bild/', V = '?v=4';
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
   var TANKETID = PROV ? 1200 : 5000, SVARSTID = PROV ? 6 : 60, NAD = PROV ? 1800 : 3500;
@@ -130,7 +130,7 @@
     var h = $(hallare); h.textContent = '';
     var img = new Image(); img.alt = ''; img.className = klass || ''; img.src = BILD + namn + '.jpg' + V;
     img.onerror = function () { h.classList.add('utanbild'); img.remove(); }; h.classList.remove('utanbild');
-    h.appendChild(img); h.appendChild(el('span', 'AI-genererad bild, inte ett foto av platsen', 'kred'));
+    h.appendChild(img);
     return img;
   }
   function forladda(d) { if (d > ANTAL) return; ['-a', '-f'].forEach(function (s) { new Image().src = BILD + DELAR[d - 1].id + s + '.jpg' + V; }); }

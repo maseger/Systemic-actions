@@ -25,7 +25,7 @@
         c.fillStyle = '#E0A57A'; c.font = '500 50px Newsreader, Georgia, serif'; c.textAlign = 'right'; c.fillText(String(x[1]), W - 80, y + 12); c.textAlign = 'left'; y += 74;
       });
       c.fillStyle = '#AFBBB3'; c.font = '400 26px "Plex Mono", monospace'; c.fillText('systemicactions.com/vretasparet', 80, H - 100);
-      c.font = '400 18px "Plex Mono", monospace'; c.fillText('Direction, Ideas, text and design by MS, editing and generation by AI · AI-genererad bild', 80, H - 60);
+      c.font = '400 18px "Plex Mono", monospace'; c.fillText('Direction, Ideas, text and design by MS, editing and generation by AI', 80, H - 60);
       return new Promise(function (ok) { cv.toBlob(function (b) { ok(b); }, 'image/png'); });
     });
   }
