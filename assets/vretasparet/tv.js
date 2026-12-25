@@ -6,7 +6,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var DELAR = window.VRETA_DELAR, SEK = window.VRETA_SEK || {}, ANTAL = DELAR.length;
-  var LJUD = '/assets/vretasparet/ljud/', BILD = '/assets/vretasparet/bild/', V = '?v=2';
+  var LJUD = '/assets/vretasparet/ljud/', BILD = '/assets/vretasparet/bild/', V = '?v=3';
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
   var TANKETID = PROV ? 1200 : 5000, SVARSTID = PROV ? 6 : 60, NAD = PROV ? 1800 : 3500;
@@ -16,11 +16,12 @@
   var LS = 'vretasparet-tv', mem = {};
   try { mem = JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) {}
   function nyKod() { var a = 'ABCDEFGHJKLMNPRSTUVXYZ', s = ''; for (var i = 0; i < 4; i++) s += a[Math.floor(Math.random() * a.length)]; return s; }
-  function nyttSpel() { mem = { kod: nyKod(), spel: Date.now(), del: 0, klar: 0, spelare: {} }; }
+  function nyttSpel() { mem = { kod: nyKod(), spel: Date.now(), del: 0, klar: 0, spelare: {}, solo: false }; }
   if (!mem.kod || !mem.spelare) nyttSpel();
   var kod = mem.kod;
   var spelare = mem.spelare;   // nyckel (namn i gemener) -> { namn, plats: {del: [{svar, niva}]}, tre: {del: {0,1,2: svar}}, dom: {} }
   var klar = mem.klar || 0;    // högsta omgång vars facit har visats; bara de räknas i poängen
+  var solo = !!mem.solo;       // spelar själv: svaren skrivs på den här skärmen, inget nätverk behövs
   var sistaId = 0, forraNiva = 0, nivaStart = 0, nadTill = 0, nadOmgang = 0;
   var lage = { fas: 'lobby', del: 0, omgang: 0, niva: 0, oppen: false, spel: mem.spel };
   function spara() { try { mem.spelare = spelare; mem.klar = klar; localStorage.setItem(LS, JSON.stringify(mem)); } catch (e) {} }
@@ -54,6 +55,7 @@
   /* ---------- Databasen ---------- */
   var ko = Promise.resolve();
   function skickaLage() {
+    if (solo) return Promise.resolve();
     ko = ko.then(function () {
       lage.nu = Date.now(); lage.stallning = stallning().map(function (x) { return [x.namn, x.p]; });
       return Jul.rest('vretasparet_spel?on_conflict=kod', { method: 'POST', headers: { Prefer: 'resolution=merge-duplicates,return=minimal' }, body: JSON.stringify({ kod: kod, lage: lage, andrad: new Date().toISOString() }) }).catch(function () {});
@@ -84,13 +86,14 @@
     if (andrat) { ritaSpelare(); ritaPanel(); spara(); }
   }
   function hamta() {
+    if (solo) { setTimeout(hamta, 2000); return; }
     Jul.rest('vretasparet_svar?kod=eq.' + kod + '&id=gt.' + sistaId + '&order=id.asc&select=id,spelare,typ,omgang,niva,svar')
       .then(function (r) { if (r && r.length) taEmot(r); }).catch(function () {})
       .then(function () { setTimeout(hamta, 700); });
   }
 
   /* ---------- Rita ---------- */
-  var VYER = ['v-lobby', 'v-text', 'v-fraga', 'v-tre', 'v-tavla'];
+  var VYER = ['v-val', 'v-solo', 'v-lobby', 'v-text', 'v-fraga', 'v-tre', 'v-tavla'];
   function visa(vy) { VYER.forEach(function (v) { $(v).hidden = v !== vy; }); }
   function el(tag, text, cls) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; }
   function textvy(kicker, rubrik, under) { $('t-kicker').textContent = kicker; $('t-rubrik').innerHTML = rubrik; $('t-under').textContent = under || ''; visa('v-text'); }
@@ -235,7 +238,7 @@
       return vanta(TANKETID);
     });
   }
-  function stang(o) { nadOmgang = o; nadTill = Date.now() + NAD; satt({ oppen: false }); return vanta(NAD + 400); }
+  function stang(o) { nadOmgang = o; nadTill = Date.now() + NAD; satt({ oppen: false }); return vanta(solo ? 700 : NAD + 400); }
 
   function platsRunda(d) {
     var D = DELAR[d - 1], kedja;
@@ -243,9 +246,10 @@
     textvy('Del ' + d + ' av ' + ANTAL, 'Vart är vi <em>på väg?</em>', 'Svara på mobilen. Tidigt svar ger mest: 10, 8, 6, 4 eller 2 poäng. Byte av svar kostar 1 poäng.');
     satt({ fas: 'mellan', del: d, omgang: 0, niva: 0, oppen: false, fragor: null, slutar: 0 });
     bild('bilder', D.id + '-a', 'z10'); forladda(d + 1);
+    $('soloplats').hidden = !solo; $('solosvar').value = ''; $('solosvar').disabled = false; $('solomitt').textContent = '';
     kedja = vanta(PROV ? 400 : 2200).then(function () { visa('v-fraga'); });
     NIVAER.forEach(function (niva) { kedja = kedja.then(function () { return steg(d, niva); }); });
-    return kedja.then(function () { $('ledtrad').textContent = 'Sista chansen har gått. Nu kommer svaret.'; return stang(2 * d - 1); })
+    return kedja.then(function () { $('ledtrad').textContent = 'Sista chansen har gått. Nu kommer svaret.'; $('solosvar').disabled = true; return stang(2 * d - 1); })
       .then(function () {
         klar = 2 * d - 1; spara(); villVanta = false; satt({ fas: 'facit' }); platsTavla(d);
         return spela('d' + d + '_plats', 'Rätt svar är ' + D.plats);
@@ -255,7 +259,12 @@
     var D = DELAR[d - 1], ol = $('trefragor'); ol.textContent = '';
     $('resa').textContent = 'Del ' + d + ' av ' + ANTAL + ' · Tre frågor om ' + D.plats;
     $('tre-rubrik').textContent = D.plats;
-    D.fragor.forEach(function (f, i) { var li = el('li'); li.appendChild(el('b', BOKSTAV[i] + ')')); li.appendChild(el('span', f.q)); ol.appendChild(li); });
+    D.fragor.forEach(function (f, i) {
+      var li = el('li'), sp = el('span', f.q); li.appendChild(el('b', BOKSTAV[i] + ')')); li.appendChild(sp);
+      if (solo) { var inp = document.createElement('input'); inp.id = 'st' + i; inp.maxLength = 80; inp.autocomplete = 'off'; inp.setAttribute('aria-label', 'Svar ' + BOKSTAV[i]); sp.appendChild(inp); }
+      ol.appendChild(li);
+    });
+    var klarTidigt = false; $('soloklar').hidden = !solo; $('soloklar').onclick = function () { klarTidigt = true; };
     var klocka = $('klocka'), bar = $('trebar'); klocka.textContent = SVARSTID; klocka.className = 'klocka vantar'; bar.style.width = '100%';
     $('tre-status').textContent = 'Lyssna på frågorna. Klockan startar när de är upplästa.';
     bild('trebild', D.id + '-f'); visa('v-tre');
@@ -263,15 +272,22 @@
     ritaSpelare();
     return spela('d' + d + '_fragor', D.fragor.map(function (f) { return f.q; }).join(' ')).then(function () {
       var slut = Date.now() + SVARSTID * 1000; satt({ slutar: slut });
-      klocka.className = 'klocka'; $('tre-status').textContent = 'Svara på mobilen: a, b och c. En poäng per rätt svar.';
+      klocka.className = 'klocka'; $('tre-status').textContent = solo ? 'Skriv dina svar. En poäng per rätt svar.' : 'Svara på mobilen: a, b och c. En poäng per rätt svar.';
       return new Promise(function (ok) {
         (function tick() {
           var kvar = slut - Date.now(), s = Math.max(0, Math.ceil(kvar / 1000));
           klocka.textContent = s; bar.style.width = Math.max(0, 100 * kvar / (SVARSTID * 1000)) + '%'; klocka.classList.toggle('snart', s <= 10);
-          if (kvar <= 0) ok(); else setTimeout(tick, 200);
+          if (kvar <= 0 || klarTidigt) ok(); else setTimeout(tick, 200);
         })();
       });
-    }).then(function () { klocka.textContent = '0'; $('tre-status').textContent = 'Tiden är ute. Svaren kontrolleras …'; return stang(2 * d); })
+    }).then(function () {
+      $('soloklar').hidden = true;
+      if (solo) {   // samla in det som står i rutorna
+        var r = []; [0, 1, 2].forEach(function (i) { var inp = $('st' + i), v = inp ? inp.value.trim().slice(0, 80) : ''; if (inp) inp.disabled = true; if (v) r.push({ id: 0, spelare: soloNamn(), typ: 'svar', omgang: 2 * d, niva: i + 1, svar: v }); });
+        if (r.length) taEmot(r);
+      }
+      klocka.textContent = '0'; $('tre-status').textContent = solo ? 'Svaren kontrolleras …' : 'Tiden är ute. Svaren kontrolleras …'; return stang(2 * d);
+    })
       .then(function () {
         klar = 2 * d; spara(); villVanta = false; satt({ fas: 'facit' }); treTavla(d);
         return spela('d' + d + '_facit', D.fragor.map(function (f) { return f.facit; }).join('. '));
@@ -290,7 +306,7 @@
     })(d);
     return kedja.then(function () {
       mem.del = ANTAL + 1; spara(); $('resa').textContent = 'Slutställning';
-      satt({ fas: 'slut', oppen: false, fragor: null }); slutTavla(); $('nytt2').hidden = false;
+      satt({ fas: 'slut', oppen: false, fragor: null }); slutTavla(); $('nytt2').hidden = false; delaResultat();
       return spela('slut');
     });
   }
@@ -303,7 +319,45 @@
 
   var onskad = parseInt((/[?&]del=(\d+)/.exec(location.search) || [])[1], 10);
   var pagaende = onskad >= 1 && onskad <= ANTAL ? onskad : (mem.del >= 1 && mem.del <= ANTAL ? mem.del : 0);
-  if (pagaende) { $('fortsatt').hidden = false; $('fortsatt').textContent = 'Fortsätt från del ' + pagaende; $('starta').textContent = 'Börja om från del 1'; $('starta').className = 'lank'; }
+  if (pagaende) {
+    $('fortsatt').hidden = false; $('fortsatt').textContent = 'Fortsätt från del ' + pagaende; $('starta').textContent = 'Börja om från del 1'; $('starta').className = 'lank';
+    if (solo && soloNamn()) $('solostart').textContent = 'Fortsätt från del ' + pagaende;
+  }
+
+  /* Inledningen: spela själv eller i sällskap */
+  function soloNamn() { var k = Object.keys(spelare)[0]; return k ? spelare[k].namn : ''; }
+  function lageSallskap() { solo = false; mem.solo = false; spara(); document.body.classList.remove('staende', 'solo'); visa('v-lobby'); ritaSpelare(); skickaLage(); }
+  function lageSolo() { solo = true; mem.solo = true; spara(); document.body.classList.add('staende', 'solo'); visa('v-solo'); if (soloNamn()) $('solonamn').value = soloNamn(); }
+  $('valj-solo').addEventListener('click', function () { lageSolo(); $('solonamn').focus(); });
+  $('valj-sallskap').addEventListener('click', lageSallskap);
+  $('bytlage1').addEventListener('click', lageSallskap);
+  $('bytlage2').addEventListener('click', function () { introSlut(); lageSolo(); });
+  $('f-solo').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var n = $('solonamn').value.trim().slice(0, 24); if (!n) return;
+    var fortsatt = pagaende && soloNamn() && soloNamn().toLowerCase() === n.toLowerCase();
+    if (!fortsatt) { Object.keys(spelare).forEach(function (k) { delete spelare[k]; }); spelare[n.toLowerCase()] = { namn: n, plats: {}, tre: {}, dom: {} }; }
+    lasUpp(); rensaFran(fortsatt ? pagaende : 1); ritaPanel(); kor(fortsatt ? pagaende : 1);
+  });
+  $('soloplats').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!solo || !lage.oppen || lage.fas !== 'plats') return;
+    var v = $('solosvar').value.trim().slice(0, 80), d = lage.del, k = Object.keys(spelare)[0]; if (!v) return;
+    var a = spelare[k].plats[d] || [];
+    if (a.length && a[a.length - 1].svar.toLowerCase() === v.toLowerCase()) { $('solomitt').textContent = 'Det är samma svar som du redan har.'; return; }
+    taEmot([{ id: 0, spelare: spelare[k].namn, typ: 'svar', omgang: lage.omgang, niva: lage.niva, svar: v }]);
+    a = spelare[k].plats[d]; $('solosvar').value = '';
+    $('solomitt').textContent = 'Ditt svar: ' + v + ' · lämnat på ' + a[a.length - 1].niva + ' poäng' + (a.length > 1 ? ' · ' + (a.length - 1) + ' byte' + (a.length > 2 ? 'n' : '') : '');
+  });
+
+  /* Dela poängen när resan är slut */
+  function delaResultat() {
+    var s = stallning(); if (!s.length || !window.VretaDela) return;
+    var o = solo || s.length === 1
+      ? { rubrik: s[0].namn + ': ' + s[0].p + ' av ' + VretaDela.MAX + ' poäng', under: 'Vart är vi på väg: ' + s[0].plats + ' · Tre frågor: ' + s[0].tre, text: 'Jag fick ' + s[0].p + ' av ' + VretaDela.MAX + ' poäng i Vretaspåret, en frågeresa kring Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo och Dalby. Prova själv:' }
+      : { rubrik: s[0].namn + ' vann Vretaspåret', under: 'Slutställning efter tio delar', lista: s.map(function (x) { return [x.namn, x.p]; }), text: s[0].namn + ' vann Vretaspåret med ' + s[0].p + ' poäng. En frågeresa kring Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo och Dalby. Prova själv:' };
+    VretaDela.visa($('dela'), o);
+  }
 
   function rensaFran(d) {   // börja om en del: ta bort svar och bedömningar från den delen och framåt
     Object.keys(spelare).forEach(function (k) {
@@ -339,5 +393,6 @@
     if (e.key === 'Escape') panel(false);
   });
 
+  if (pagaende && solo) lageSolo(); else if (pagaende) { visa('v-lobby'); } else { solo = false; document.body.classList.add('staende'); visa('v-val'); }
   ritaSpelare(); ritaPanel(); skickaLage(); hamta(); forladda(pagaende || 1);
 })();
