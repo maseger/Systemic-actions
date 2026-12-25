@@ -11,9 +11,14 @@
 <meta name="apple-mobile-web-app-title" content="Vretaspåret">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <title>Vretaspåret</title>
+<meta property="og:title" content="Vretaspåret">
+<meta property="og:description" content="En frågeresa i tio delar kring Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo och Dalby. Spela själv eller tävla i ett sällskap.">
+<meta property="og:image" content="https://systemicactions.com/assets/vretasparet/bild/hammarskog-f.jpg">
+<meta property="og:url" content="https://systemicactions.com/vretasparet">
+<meta property="og:type" content="website">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/vretasparet/tv.css?v=2">
+<link rel="stylesheet" href="/assets/vretasparet/tv.css?v=3">
 </head>
 <body>
 <div class="vrid">Vrid skärmen till liggande läge för att visa Vretaspåret på tv:n.</div>
@@ -24,7 +29,32 @@
     <span class="hoger"><span class="mono" id="kodruta"></span><button class="poangknapp mono" id="poangknapp" aria-expanded="false" aria-controls="panel">Poäng</button></span>
   </header>
 
-  <section id="v-lobby" class="vy">
+  <section id="v-val" class="vy" hidden>
+    <div class="mitten bred">
+      <p class="mono kicker">Tio delar · tio platser · Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo och Dalby</p>
+      <h1>Vreta<em>spåret</em></h1>
+      <p class="ingress">En frågeresa i trakten: först gissar du vart vi är på väg, sedan kommer tre frågor om platsen. Hur vill du spela?</p>
+      <div class="val">
+        <button class="valkort" id="valj-solo"><b>Jag spelar själv</b><span>Allt sker på den här skärmen, på dator, surfplatta eller telefon. Du skriver dina svar direkt här.</span></button>
+        <button class="valkort" id="valj-sallskap"><b>Vi är ett sällskap</b><span>Visa spelet på en tv eller stor skärm från dator eller telefon. Alla tävlar mot varandra och svarar på sin egen mobil.</span></button>
+      </div>
+      <p class="tips mono">När resan är slut kan du dela dina poäng på Instagram eller Facebook</p>
+    </div>
+  </section>
+
+  <section id="v-solo" class="vy" hidden>
+    <div class="mitten bred">
+      <p class="mono kicker">Du spelar själv</p>
+      <h1>Vad <em>heter du?</em></h1>
+      <form id="f-solo" class="soloform start"><label class="tips mono" for="solonamn">Ditt namn</label>
+        <input id="solonamn" maxlength="24" autocomplete="given-name" required>
+        <button class="knapp" id="solostart">Starta resan</button></form>
+      <p class="ingress liten">Tio delar, ungefär en halvtimme. Vart är vi på väg: 10, 8, 6, 4 eller 2 poäng, byte av svar kostar 1. Tre frågor: 60 sekunder, 1 poäng per rätt svar.</p>
+      <p><button class="lank" id="bytlage1">Byt till sällskap</button></p>
+    </div>
+  </section>
+
+  <section id="v-lobby" class="vy" hidden>
     <div class="lobby-v">
       <p class="mono kicker">Tio delar · tio platser · Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo och Dalby</p>
       <h1>Vreta<em>spåret</em></h1>
@@ -35,7 +65,7 @@
       </ol>
       <ul id="spelare" class="chips" aria-live="polite"></ul>
       <p class="tips mono" id="lobbytips"></p>
-      <p><button class="knapp" id="fortsatt" hidden></button> <button class="knapp" id="starta">Starta resan</button> <button class="lank" id="lyssna" aria-pressed="false">Lyssna på introduktionen</button> <button class="lank" id="nytt">Nytt spel</button></p>
+      <p><button class="knapp" id="fortsatt" hidden></button> <button class="knapp" id="starta">Starta resan</button> <button class="lank" id="lyssna" aria-pressed="false">Lyssna på introduktionen</button> <button class="lank" id="nytt">Nytt spel</button> <button class="lank" id="bytlage2">Spela själv i stället</button></p>
       <p class="tips mono">Vart är vi på väg: 10 · 8 · 6 · 4 · 2 poäng, byte av svar −1 · Tre frågor: 60 sekunder, 1 poäng per rätt svar</p>
       <p class="airplay">Apple TV: välj Skärmdubblering i Kontrollcenter på Mac, iPad eller iPhone (liggande läge). Chromecast: välj Casta i webbläsarens meny. Det går också bra med en hdmi-kabel. Ljudet följer med till tv:n. Knappen Poäng uppe till höger (eller tangenten P) visar ställningen när som helst.</p>
     </div>
@@ -53,6 +83,9 @@
       <div id="bilder" class="bilder"></div>
       <p id="ledtrad" class="ledtrad"></p>
       <div class="tid"><i id="tidbar"></i></div>
+      <form id="soloplats" class="soloform" hidden><label class="tips mono" for="solosvar">Vart är vi på väg?</label>
+        <input id="solosvar" maxlength="80" autocomplete="off" enterkeyhint="send"><button class="knapp">Svara</button>
+        <span class="tips mono" id="solomitt" role="status"></span></form>
     </div>
     <ul id="svarat" class="chips nere"></ul>
   </section>
@@ -68,6 +101,7 @@
       <ol id="trefragor" class="trefragor"></ol>
       <div class="tid"><i id="trebar"></i></div>
       <p class="tips mono" id="tre-status"></p>
+      <p><button class="knapp" id="soloklar" hidden>Jag är klar, visa svaren</button></p>
     </div>
     <ul id="svarat3" class="chips nere"></ul>
   </section>
@@ -80,7 +114,8 @@
       <p class="facitrad" id="f-under" hidden></p>
       <table id="tavla"></table>
       <div class="auto" id="auto" hidden><div class="tid smal"><i id="autobar"></i></div><span class="tips mono" id="autotext"></span> <button class="lank" id="vanta" hidden>Vänta</button></div>
-      <p><button class="knapp" id="nytt2" hidden>Nytt spel</button></p>
+      <div id="dela" class="dela" hidden></div>
+      <p><button class="lank" id="nytt2" hidden>Nytt spel</button></p>
       <p class="tips mono" id="domtips">Tryck på ✓ eller ✗ för att ändra en bedömning. Då väntar spelet tills du trycker Fortsätt.</p>
     </div>
   </section>
@@ -95,6 +130,7 @@
 <script src="/assets/julklapp/gemensam.js?v=1"></script>
 <script src="/assets/vretasparet/innehall.js?v=1"></script>
 <script src="/assets/vretasparet/sek.js?v=1"></script>
-<script src="/assets/vretasparet/tv.js?v=2"></script>
+<script src="/assets/vretasparet/dela.js?v=1"></script>
+<script src="/assets/vretasparet/tv.js?v=3"></script>
 </body>
 </html>

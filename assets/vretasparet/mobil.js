@@ -5,7 +5,7 @@
   var LS = 'vretasparet-' + kod, minne = {};
   try { minne = JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) {}
   function spara() { try { localStorage.setItem(LS, JSON.stringify(minne)); } catch (e) {} }
-  var lage = null, forskjutning = Infinity, visadOmgang = 0, autoSkickad = 0;
+  var lage = null, delat = false, forskjutning = Infinity, visadOmgang = 0, autoSkickad = 0;
   var FALT = ['ta', 'tb', 'tc'];
 
   function visa(vy) { ['v-namn', 'v-vanta', 'v-plats', 'v-tre'].forEach(function (v) { $(v).hidden = v !== vy; }); }
@@ -110,6 +110,12 @@
     if (fas === 'facit') t = 'Titta på skärmen: nu kommer svaret.';
     if (fas === 'mellan' && lage.del) t = 'Gör dig redo för del ' + lage.del + '.';
     if (fas === 'slut') t = 'Resan är slut. Slutställningen står på skärmen.';
+    if (fas === 'slut' && !delat && window.VretaDela) {
+      var st = lage.stallning || [], i = -1; st.forEach(function (x, n) { if (x[0].toLowerCase() === minne.namn.toLowerCase()) i = n; });
+      if (i >= 0) { delat = true; VretaDela.visa($('dela'), { rubrik: minne.namn + ': ' + st[i][1] + ' av ' + VretaDela.MAX + ' poäng', under: 'Plats ' + (i + 1) + ' av ' + st.length + ' i sällskapet',
+        text: 'Jag fick ' + st[i][1] + ' av ' + VretaDela.MAX + ' poäng i Vretaspåret, en frågeresa kring Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo och Dalby. Prova själv:' }); }
+    }
+    if (fas !== 'slut') { $('dela').hidden = true; delat = false; }
     $('vantetext').textContent = t;
   }
 
