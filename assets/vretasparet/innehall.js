@@ -23,9 +23,9 @@ window.VRETA_DELAR = [
     "ratt": "1963|sextiotre|\\b63\\b"
    },
    {
-    "q": "Ordlek: vilket verktyg gömmer sig i namnet Hammarskog?",
-    "facit": "Hammare",
-    "ratt": "hammar"
+    "q": "Ordlek: byt slutet på Hammarskog och få efternamnet på en svensk generalsekreterare i FN, som växte upp på Uppsala slott. Vad hette han i förnamn?",
+    "facit": "Dag (Hammarskjöld)",
+    "ratt": "\\bdag\\b"
    }
   ]
  },
@@ -47,9 +47,9 @@ window.VRETA_DELAR = [
     "ratt": "haga"
    },
    {
-    "q": "Vad var Lurbo från början: en kvarn, ett torp eller ett värdshus?",
-    "facit": "Ett torp",
-    "ratt": "torp"
+    "q": "Från vilket år är bron som står här i dag?",
+    "facit": "1979",
+    "ratt": "1979|sjuttionio|sjuttinio|\\b79\\b"
    },
    {
     "q": "Ordlek: en lur är också ett blåsinstrument. Vilket träds bark görs en näverlur av?",
@@ -81,9 +81,9 @@ window.VRETA_DELAR = [
     "ratt": "albert|pictor"
    },
    {
-    "q": "Ordlek: vilka två ord är namnet Dalby hopsatt av?",
-    "facit": "Dal och by",
-    "ratt": "dal.*\\bby\\b|\\bby\\b.*dal"
+    "q": "Ordlek: en by är inte bara en samling gårdar. Vad betyder ordet by ute till sjöss?",
+    "facit": "En vindstöt",
+    "ratt": "vind|blas|storm"
    }
   ]
  },
@@ -100,9 +100,9 @@ window.VRETA_DELAR = [
   },
   "fragor": [
    {
-    "q": "Vad heter viken nedanför Bodarna, där militären rodde?",
-    "facit": "Bodaviken",
-    "ratt": "bodavik|boda vik"
+    "q": "Vilket år anlades vägen till Bodarna?",
+    "facit": "1917",
+    "ratt": "1917|nittonhundrasjutton|\\b17\\b"
    },
    {
     "q": "Från vilken kyrka drogs vägen till Bodarna?",
@@ -110,9 +110,9 @@ window.VRETA_DELAR = [
     "ratt": "\\bnas\\b|naskyrk"
    },
    {
-    "q": "Ordlek: vilket ord för ett litet förråd eller en liten butik gömmer sig i namnet?",
-    "facit": "Bod",
-    "ratt": "\\bbod"
+    "q": "Ordlek: vad kallas platsen dit korna förr vallades på sommarbete? Ordet slutar på bod.",
+    "facit": "Fäbod",
+    "ratt": "fabod|fa bod"
    }
   ]
  },
@@ -158,19 +158,19 @@ window.VRETA_DELAR = [
   },
   "fragor": [
    {
-    "q": "Vad kallas den stora gravhögen i byn?",
-    "facit": "Stabby hög",
-    "ratt": "hog"
+    "q": "Vilken ätt tillhörde mannen som skänkte en gård i Stabby till kyrkan?",
+    "facit": "Ängel",
+    "ratt": "angel"
    },
    {
-    "q": "I vilket århundrade nämns Stabby första gången?",
-    "facit": "1200-talet",
-    "ratt": "12\\d\\d|tolvhundra|trettonde|\\b12\\b"
+    "q": "Ungefär hur många kilometer söder om Uppsala ligger byn?",
+    "facit": "Åtta",
+    "ratt": "atta|\\b8\\b"
    },
    {
-    "q": "Ordlek: vilket ord för en ledningsgrupp, till exempel i det militära, inleder namnet?",
-    "facit": "Stab",
-    "ratt": "\\bstab\\b|staben"
+    "q": "Ordlek: kasta om bokstäverna i ordet stab och få det material av lindens innerbark som man förr gjorde rep och mattor av.",
+    "facit": "Bast",
+    "ratt": "\\bbast"
    }
   ]
  },
@@ -192,14 +192,14 @@ window.VRETA_DELAR = [
     "ratt": "skrattmas|skratt mas"
    },
    {
-    "q": "Vad kan man göra på kärrets plogade is om vintern?",
-    "facit": "Åka skridskor",
-    "ratt": "skridsko|skrinn"
+    "q": "Hur många fågeltorn står vid kärret?",
+    "facit": "Två",
+    "ratt": "tva|\\b2\\b"
    },
    {
-    "q": "Ordlek: från vilket landskap kommer en dalkarl?",
-    "facit": "Dalarna",
-    "ratt": "dalarna|dalarne|\\bdala"
+    "q": "Ordlek: dalkarlarna hjälpte Gustav Vasa. I vilken stad går Vasaloppet i mål?",
+    "facit": "Mora",
+    "ratt": "\\bmora"
    }
   ]
  },
@@ -216,9 +216,9 @@ window.VRETA_DELAR = [
   },
   "fragor": [
    {
-    "q": "Vilken kung ägde Ytternäs på 1500-talet?",
-    "facit": "Gustav Vasa",
-    "ratt": "vasa|gustav"
+    "q": "Vad heter torpet i Ytternäs som byggdes 1929?",
+    "facit": "Grönviken",
+    "ratt": "gronvik|gron vik"
    },
    {
     "q": "Den gamla gården Näs delades i Bodarna, Prästgården, Ytternäs och en fjärde del. Vilken?",
@@ -226,9 +226,9 @@ window.VRETA_DELAR = [
     "ratt": "overnas|over nas"
    },
    {
-    "q": "Ordlek: vad är motsatsen till ytter?",
-    "facit": "Inner",
-    "ratt": "inner|inre"
+    "q": "Ordlek: var på planen spelar en ytter i fotboll eller handboll?",
+    "facit": "Längs kanten",
+    "ratt": "kant|ving|sida|flank|ytterst"
    }
   ]
  },
@@ -250,9 +250,9 @@ window.VRETA_DELAR = [
     "ratt": "ekoln"
    },
    {
-    "q": "Vad heter ån som mynnar i viken?",
-    "facit": "Dalbyån",
-    "ratt": "dalbya|dalby a"
+    "q": "Vilken rovfågel kan man få se från fågeltornet?",
+    "facit": "Brun kärrhök",
+    "ratt": "karrhok|karr hok"
    },
    {
     "q": "Ordlek: byt första bokstaven i ordet vik och få en fisk.",

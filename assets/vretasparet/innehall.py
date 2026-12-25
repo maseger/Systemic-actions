@@ -16,7 +16,7 @@ DELAR = [
   fragor=[
    ('Vad hette gården innan den fick sitt nuvarande namn?', 'Hammarby', r'hammarby', None),
    ('Vilket år köpte Uppsala stad Hammarskog?', '1963', r'1963|sextiotre|\b63\b', 'nittonhundrasextiotre'),
-   ('Ordlek: vilket verktyg gömmer sig i namnet Hammarskog?', 'Hammare', r'hammar', None)]),
+   ('Ordlek: byt slutet på Hammarskog och få efternamnet på en svensk generalsekreterare i FN, som växte upp på Uppsala slott. Vad hette han i förnamn?', 'Dag (Hammarskjöld)', r'\bdag\b', 'Dag. Dag Hammarskjöld')]),
 
  dict(id='lurbo', plats='Lurbo bro', ratt=r'lurbo',
   steg=[
@@ -29,7 +29,7 @@ DELAR = [
    (2, 'Namnet börjar som en kort tupplur, och det vi söker tar oss torrskodda över ån.', None)],
   fragor=[
    ('Vilken å rinner under Lurbo bro?', 'Hågaån', r'haga', None),
-   ('Vad var Lurbo från början: en kvarn, ett torp eller ett värdshus?', 'Ett torp', r'torp', None),
+   ('Från vilket år är bron som står här i dag?', '1979', r'1979|sjuttionio|sjuttinio|\b79\b', 'nittonhundrasjuttionio'),
    ('Ordlek: en lur är också ett blåsinstrument. Vilket träds bark görs en näverlur av?', 'Björk', r'bjork', None)]),
 
  dict(id='dalbykyrka', plats='Dalby kyrka', ratt=r'dalby.*kyrk|kyrk.*dalby',
@@ -45,7 +45,7 @@ DELAR = [
   fragor=[
    ('Vilken adelsätt från Hammarskog har sitt gravkor i Dalby kyrka?', 'Posse', r'posse', None),
    ('Vilken medeltida målare och hans verkstad tillskrivs kalkmålningarna?', 'Albertus Pictor', r'albert|pictor', None),
-   ('Ordlek: vilka två ord är namnet Dalby hopsatt av?', 'Dal och by', r'dal.*\bby\b|\bby\b.*dal', None)]),
+   ('Ordlek: en by är inte bara en samling gårdar. Vad betyder ordet by ute till sjöss?', 'En vindstöt', r'vind|blas|storm', None)]),
 
  dict(id='bodarna', plats='Bodarna', ratt=r'bodarna|bodar',
   steg=[
@@ -56,9 +56,9 @@ DELAR = [
        'Det som länge var ett sommarstugeområde har i dag omkring hundrasjuttio bofasta, med utsikt över Näsviken.'),
    (2, 'Namnet är flera små förrådshus, i bestämd form.', None)],
   fragor=[
-   ('Vad heter viken nedanför Bodarna, där militären rodde?', 'Bodaviken', r'bodavik|boda vik', None),
+   ('Vilket år anlades vägen till Bodarna?', '1917', r'1917|nittonhundrasjutton|\b17\b', 'nittonhundrasjutton'),
    ('Från vilken kyrka drogs vägen till Bodarna?', 'Uppsala-Näs kyrka', r'\bnas\b|naskyrk', None),
-   ('Ordlek: vilket ord för ett litet förråd eller en liten butik gömmer sig i namnet?', 'Bod', r'\bbod', None)]),
+   ('Ordlek: vad kallas platsen dit korna förr vallades på sommarbete? Ordet slutar på bod.', 'Fäbod', r'fabod|fa bod', None)]),
 
  dict(id='vretaudd', plats='Vreta udd', ratt=r'vreta.*udd|udd.*vreta',
   steg=[
@@ -83,9 +83,9 @@ DELAR = [
    (4, 'Byn ligger omkring åtta kilometer söder om Uppsala, i Uppsala-Näs socken, och har en namne inne i staden.', None),
    (2, 'Namnet börjar som en stab och slutar på by.', None)],
   fragor=[
-   ('Vad kallas den stora gravhögen i byn?', 'Stabby hög', r'hog', None),
-   ('I vilket århundrade nämns Stabby första gången?', '1200-talet', r'12\d\d|tolvhundra|trettonde|\b12\b', 'tolvhundratalet'),
-   ('Ordlek: vilket ord för en ledningsgrupp, till exempel i det militära, inleder namnet?', 'Stab', r'\bstab\b|staben', None)]),
+   ('Vilken ätt tillhörde mannen som skänkte en gård i Stabby till kyrkan?', 'Ängel', r'angel', None),
+   ('Ungefär hur många kilometer söder om Uppsala ligger byn?', 'Åtta', r'atta|\b8\b', None),
+   ('Ordlek: kasta om bokstäverna i ordet stab och få det material av lindens innerbark som man förr gjorde rep och mattor av.', 'Bast', r'\bbast', None)]),
 
  dict(id='dalkarlskarret', plats='Dalkarlskärret', ratt=r'dalkarl|dal karl',
   steg=[
@@ -96,8 +96,8 @@ DELAR = [
    (2, 'Namnet är karlar från Dalarna och en våtmark.', None)],
   fragor=[
    ('Vilken måsfågel har en koloni i Dalkarlskärret?', 'Skrattmås', r'skrattmas|skratt mas', None),
-   ('Vad kan man göra på kärrets plogade is om vintern?', 'Åka skridskor', r'skridsko|skrinn', None),
-   ('Ordlek: från vilket landskap kommer en dalkarl?', 'Dalarna', r'dalarna|dalarne|\bdala', None)]),
+   ('Hur många fågeltorn står vid kärret?', 'Två', r'tva|\b2\b', None),
+   ('Ordlek: dalkarlarna hjälpte Gustav Vasa. I vilken stad går Vasaloppet i mål?', 'Mora', r'\bmora', None)]),
 
  dict(id='ytternas', plats='Ytternäs', ratt=r'ytternas|ytter nas',
   steg=[
@@ -109,10 +109,10 @@ DELAR = [
    (4, 'Tillsammans med grannen Vreta bildar byn en tätort med knappt 800 invånare.', 'Tillsammans med grannen Vreta bildar byn en tätort med knappt åttahundra invånare.'),
    (2, 'Namnet säger att vi är längst ut på näset.', None)],
   fragor=[
-   ('Vilken kung ägde Ytternäs på 1500-talet?', 'Gustav Vasa', r'vasa|gustav', None),
+   ('Vad heter torpet i Ytternäs som byggdes 1929?', 'Grönviken', r'gronvik|gron vik', None),
    ('Den gamla gården Näs delades i Bodarna, Prästgården, Ytternäs och en fjärde del. Vilken?', 'Övernäs', r'overnas|over nas', None),
-   ('Ordlek: vad är motsatsen till ytter?', 'Inner', r'inner|inre', None)],
-  fragetal=['Vilken kung ägde Ytternäs på femtonhundratalet?', None, None]),
+   ('Ordlek: var på planen spelar en ytter i fotboll eller handboll?', 'Längs kanten', r'kant|ving|sida|flank|ytterst', None)],
+  fragetal=['Vad heter torpet i Ytternäs som byggdes nittonhundratjugonio?', None, None]),
 
  dict(id='dalbyviken', plats='Dalbyviken', ratt=r'dalbyvik|dalby vik',
   steg=[
@@ -123,7 +123,7 @@ DELAR = [
    (2, 'Namnet är socknens namn och ett kort ord för bukt.', None)],
   fragor=[
    ('Vilken fjärd i Mälaren är Dalbyviken en del av?', 'Ekoln', r'ekoln', None),
-   ('Vad heter ån som mynnar i viken?', 'Dalbyån', r'dalbya|dalby a', None),
+   ('Vilken rovfågel kan man få se från fågeltornet?', 'Brun kärrhök', r'karrhok|karr hok', None),
    ('Ordlek: byt första bokstaven i ordet vik och få en fisk.', 'Sik', r'\bsik', None)]),
 
  dict(id='vreta', plats='Vreta', ratt=r'^(?!.*udd).*vreta',

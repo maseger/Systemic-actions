@@ -6,7 +6,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var DELAR = window.VRETA_DELAR, SEK = window.VRETA_SEK || {}, ANTAL = DELAR.length;
-  var LJUD = '/assets/vretasparet/ljud/', BILD = '/assets/vretasparet/bild/', V = '?v=3';
+  var LJUD = '/assets/vretasparet/ljud/', BILD = '/assets/vretasparet/bild/', V = '?v=5';
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
   var TANKETID = PROV ? 1200 : 5000, SVARSTID = PROV ? 6 : 60, NAD = PROV ? 1800 : 3500;
@@ -130,10 +130,20 @@
     var h = $(hallare); h.textContent = '';
     var img = new Image(); img.alt = ''; img.className = klass || ''; img.src = BILD + namn + '.jpg' + V;
     img.onerror = function () { h.classList.add('utanbild'); img.remove(); }; h.classList.remove('utanbild');
-    h.appendChild(img); h.appendChild(el('span', 'AI-genererad bild, inte ett foto av platsen', 'kred'));
+    h.appendChild(img);
     return img;
   }
-  function forladda(d) { if (d > ANTAL) return; ['-a', '-f'].forEach(function (s) { new Image().src = BILD + DELAR[d - 1].id + s + '.jpg' + V; }); }
+  /* Ledtrådsrundan visar en ny akvarell från trakten på varje nivå (16 stycken, olika urval för varje del); platsens egen bild kommer först på två poäng. */
+  var OMGIVNING = 16;
+  function nivabild(d, niva) {
+    var i = NIVAER.indexOf(niva); if (niva <= 2 || i < 0) return DELAR[d - 1].id + '-a';
+    var n = ((d - 1) * 7 + i * 3) % OMGIVNING + 1; return 'omg-' + (n < 10 ? '0' : '') + n;
+  }
+  function forladda(d) {
+    if (d > ANTAL) return;
+    ['-a', '-f'].forEach(function (s) { new Image().src = BILD + DELAR[d - 1].id + s + '.jpg' + V; });
+    NIVAER.forEach(function (niva) { if (niva > 2) new Image().src = BILD + nivabild(d, niva) + '.jpg' + V; });
+  }
 
   /* ---------- Ljud ---------- */
   var spelarLjud = new Audio(), riktigtLjud = false;
@@ -229,7 +239,7 @@
     var D = DELAR[d - 1]; forraNiva = lage.niva; nivaStart = Date.now();
     var n = $('niva'); n.textContent = niva; n.classList.remove('ny'); void n.offsetWidth; n.classList.add('ny');
     $('ledtrad').textContent = D.steg[niva];
-    var img = $('bilder').querySelector('img'); if (img) { img.className = 'z' + niva; }
+    bild('bilder', nivabild(d, niva), 'in');
     var bar = $('tidbar'); bar.classList.remove('gar'); bar.style.width = '0';
     satt({ fas: 'plats', del: d, omgang: 2 * d - 1, niva: niva, oppen: true });
     ritaSpelare();
@@ -245,7 +255,7 @@
     $('resa').textContent = 'Del ' + d + ' av ' + ANTAL + ' · Vart är vi på väg?';
     textvy('Del ' + d + ' av ' + ANTAL, 'Vart är vi <em>på väg?</em>', 'Svara på mobilen. Tidigt svar ger mest: 10, 8, 6, 4 eller 2 poäng. Byte av svar kostar 1 poäng.');
     satt({ fas: 'mellan', del: d, omgang: 0, niva: 0, oppen: false, fragor: null, slutar: 0 });
-    bild('bilder', D.id + '-a', 'z10'); forladda(d + 1);
+    bild('bilder', nivabild(d, 10), 'in'); forladda(d); forladda(d + 1);
     $('soloplats').hidden = !solo; $('solosvar').value = ''; $('solosvar').disabled = false; $('solomitt').textContent = '';
     kedja = vanta(PROV ? 400 : 2200).then(function () { visa('v-fraga'); });
     NIVAER.forEach(function (niva) { kedja = kedja.then(function () { return steg(d, niva); }); });
