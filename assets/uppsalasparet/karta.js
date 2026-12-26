@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap). Platserna i stadskärnan är isärdragna något så att siffrorna går att läsa. */
+window.UPPSALA_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[35.8, 9.35], [37.73, 48.49], [33.8, 49.25], [34.05, 55.28], [37.34, 56.82], [39.99, 53.03], [29.72, 59.73], [23.98, 58.37], [44.36, 71.86], [76.02, 90.65]]};
