@@ -107,3 +107,11 @@ The Vretaspåret game for Sigtuna kommun: Stora gatan, Mariakyrkan, S:t Olofs ky
 - Facts come from Destination Sigtuna's guides and walking map, Sigtuna museum's reports (Stora gatan, S:t Olof, the town hall), Svenska kyrkan in Sigtuna, Sigtunastiftelsen, Kungliga slotten (Rosersberg), Vitterhetsakademien (Skånelaholm) and Swedavia (Arlanda), with Wikipedia as support for Wenngarn and Steninge. Skokloster is left out because it lies in Håbo kommun.
 - The map (`bild/karta.jpg`, `karta.js`) is an overview at zoom 13 with an inset of Sigtuna town at zoom 16, because five of the places lie within a few hundred metres of each other; the first five points sit in the inset.
 - It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images are logged in `assets/sigtunasparet/bild/LOGG.md`.
+
+## Säter–Hedemoraspåret (`/saterhedemorasparet`)
+
+The same game for Säter and Hedemora in southern Dalarna, five places in each: Östra Silvberg, Bispbergs klack, Säterdalen, Åsgårdarna, Säters sjukhus at Skönvik, Hovran, Teaterladan, Garpenbergs gruvkapell, Kloster with the Gudsberga ruin, and Stjärnsund. Same code, copied to `saterhedemorasparet/` and `assets/saterhedemorasparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/saterhedemorasparet/innehall.py` is the single source and writes `innehall.js` (`window.SATERHEDEMORA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Länsstyrelsen Dalarna (reserve pages and byggnadsminne descriptions), Naturkartan, Visit Dalarna, Nationalencyklopedin, Läkartidningen, Dalarnas museum and Boliden.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips). It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images, the narration and the map are logged in `assets/saterhedemorasparet/bild/LOGG.md`.
