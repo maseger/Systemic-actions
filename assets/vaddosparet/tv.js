@@ -6,7 +6,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var DELAR = window.VADDO_DELAR, SEK = window.VADDO_SEK || {}, ANTAL = DELAR.length;
-  var LJUD = '/assets/vaddosparet/ljud/', BILD = '/assets/vaddosparet/bild/', V = '?v=6';
+  var LJUD = '/assets/vaddosparet/ljud/', BILD = '/assets/vaddosparet/bild/', V = '?v=7';
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
   var TANKETID = PROV ? 1200 : 5000, SVARSTID = PROV ? 6 : 60, NAD = PROV ? 1800 : 3500;
@@ -93,7 +93,7 @@
   }
 
   /* ---------- Rita ---------- */
-  var VYER = ['v-val', 'v-solo', 'v-lobby', 'v-text', 'v-fraga', 'v-tre', 'v-tavla'];
+  var VYER = ['v-val', 'v-solo', 'v-lobby', 'v-text', 'v-fraga', 'v-tre', 'v-karta', 'v-tavla'];
   function visa(vy) { VYER.forEach(function (v) { $(v).hidden = v !== vy; }); }
   function el(tag, text, cls) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; }
   function textvy(kicker, rubrik, under) { $('t-kicker').textContent = kicker; $('t-rubrik').innerHTML = rubrik; $('t-under').textContent = under || ''; visa('v-text'); }
@@ -304,6 +304,22 @@
       }).then(function () { return nedrakning(VISA_TRE); });
   }
 
+  /* Kartan över resan, visas före slutställningen. Punkterna kommer ur karta.js. */
+  function kartvy() {
+    var K = window.VADDO_KARTA; if (!K || !K.punkter) return Promise.resolve();
+    $('resa').textContent = 'Kartan över resan';
+    var ruta = $('kartruta'), lista = $('kartlista'); ruta.innerHTML = ''; lista.innerHTML = '';
+    ruta.style.setProperty('--f', K.forhallande);
+    var img = new Image(); img.alt = 'Karta över de tio platserna'; img.src = BILD + K.bild + '.jpg' + V; ruta.appendChild(img);
+    DELAR.forEach(function (D, i) {
+      var p = K.punkter[i]; if (!p) return;
+      var m = document.createElement('span'); m.className = 'kartpunkt'; m.textContent = i + 1; m.style.left = p[0] + '%'; m.style.top = p[1] + '%'; m.style.animationDelay = (i * 0.25) + 's'; ruta.appendChild(m);
+      var li = document.createElement('li'); li.textContent = D.plats; lista.appendChild(li);
+    });
+    visa('v-karta');
+    return vanta(PROV ? 1500 : 15000);
+  }
+
   function kor(fran) {
     $('nytt').hidden = true;
     var kedja = Promise.resolve();
@@ -314,7 +330,7 @@
     for (var d = fran; d <= ANTAL; d++) (function (d) {
       kedja = kedja.then(function () { mem.del = d; spara(); return platsRunda(d); }).then(function () { return treRunda(d); });
     })(d);
-    return kedja.then(function () {
+    return kedja.then(kartvy).then(function () {
       mem.del = ANTAL + 1; spara(); $('resa').textContent = 'Slutställning';
       satt({ fas: 'slut', oppen: false, fragor: null }); slutTavla(); $('nytt2').hidden = false; delaResultat();
       return spela('slut');

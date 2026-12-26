@@ -72,6 +72,7 @@ The Vretaspåret game for Väddö and the country around it: Väddö kanal, Älm
 - Narration: ElevenLabs, the same voice and tone as the other two. Parts 3–10 were recorded as two takes per part and cut at the silences between clips, located with the word timings.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with Vretaspåret (games are keyed by their random code) but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/vaddosparet/bild/LOGG.md`.
+- Before the final standings the screen shows the map of the ten places (`karta.js` + `bild/karta.jpg`), built like Vretaspåret's from Stamen Design's watercolour tiles (zoom 12) and OpenStreetMap coordinates. Four places lie within three kilometres of each other around Älmsta, so their markers are pushed apart by up to about one kilometre to stay readable; the other six sit on their coordinates. Barnens ö is placed at the nature reserve's point and Singö at the island's.
 
 ## Fagerstaspåret (`/fagerstasparet`)
 
