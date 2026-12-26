@@ -81,6 +81,15 @@ The same game for the Fagersta area, along Strömsholms kanal: Vad, Semla, Fager
 - Facts come from Ekomuseum Bergslagen's pages (Västanfors, Fagersta, Semla, Strömsholms kanal, Engelsbergs bruk, Oljeön, Dunshammar, Trummelsberg), Svenska kyrkan's descriptions of Västanfors and Västervåla churches, Swedish Wikipedia (Västanfors, Trummelsbergs bruk, Åmänningen) and Naturkartan (Vad).
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key. Narration, place images and the map are logged in `assets/fagerstasparet/bild/LOGG.md`.
 
+## Gävlespåret (`/gavlesparet`)
+
+The same game for Gävle, along Gavleån from Storsjön to the sea: Forsbacka bruk, Boulognerskogen, Heliga Trefaldighets kyrka, Gävlebocken, Gävle slott, Gamla Gefle, Gevalia, Sveriges Järnvägsmuseum, Furuviksparken and Limön. Same code, copied to `gavlesparet/` and `assets/gavlesparet/`; see the Vretaspåret section for how it works.
+
+- `assets/gavlesparet/innehall.py` is the single source and writes `innehall.js` (`window.GAVLE_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Länsstyrelsen Gävleborg (Gävle slott, Forsbacka herrgård, Tolvfors bruk, Limöns naturreservat and its skötselplan), Länsmuseet Gävleborg's report 2022:20 on Forsbacka herrgård, Svenska kyrkan Gävle's history of Heliga Trefaldighets kyrka and its renovation pages, Visit Gävle (the culture walk, Gävlebockens öde, the goat's FAQ, Boulognerskogen, Limön), Järnvägsmuseet's own pages, JDE's account of Gevalia's history and Parks and Resorts' press release on Furuvik, all read 2026-12-26.
+- The map before the final score has two panels: an overview on the left (Forsbacka, Furuvik, Limön) and central Gävle on the right, because seven of the places lie within a few kilometres of each other.
+- It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key. Narration, place images and the map are logged in `assets/gavlesparet/bild/LOGG.md`.
+
 ## Danderydsspåret (`/danderydssparet`)
 
 The same game for Danderyd: Stocksundet, Cedergrenska tornet, Tranholmen, Danderyds sjukhus, Danderyds kyrka, Ekebysjön, Institut Mittag-Leffler, Djursholms slott, Djursholms kapell and Enebyberg. Same code, copied to `danderydssparet/` and `assets/danderydssparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
@@ -99,6 +108,14 @@ The same game for Lidingö: Lidingöbron, Millesgården, Lidingö kyrka, the AGA
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/lidingosparet/bild/LOGG.md`. The place images show the settings, not the artworks at Millesgården or Kappsta.
 
+## Uppsalaspåret (`/uppsalasparet`)
+
+The same game for Uppsala: Gamla Uppsala, Uppsala domkyrka, Gustavianum, Carolina Rediviva, Uppsala slott, Fyrisån, Ekeby bruk, Flogsta, Kungsängen and Linnés Hammarby. Same code, copied to `uppsalasparet/` and `assets/uppsalasparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/uppsalasparet/innehall.py` is the single source and writes `innehall.js` (`window.UPPSALA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Svenska kyrkan's pages on the cathedral, Uppsala University's pages on Gustavianum, Carolina Rediviva, Silverbibeln and Linnés Hammarby, Länsstyrelsen and Naturkartan on Uppsala kungsäng, Uppsala kommun, SVT on Flogstavrålet, UTN on Forsränningen, and Wikipedia as support.
+- It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/uppsalasparet/bild/LOGG.md`.
+
 ## Sigtunaspåret (`/sigtunasparet`)
 
 The Vretaspåret game for Sigtuna kommun: Stora gatan, Mariakyrkan, S:t Olofs kyrkoruin, Sigtuna rådhus, Sigtunastiftelsen, Wenngarns slott, Steninge slott, Rosersbergs slott, Skånelaholms slott and Arlanda. Same code as Nackaspåret, copied to `sigtunasparet/` and `assets/sigtunasparet/`; see the Vretaspåret section for how it works.
@@ -107,6 +124,40 @@ The Vretaspåret game for Sigtuna kommun: Stora gatan, Mariakyrkan, S:t Olofs ky
 - Facts come from Destination Sigtuna's guides and walking map, Sigtuna museum's reports (Stora gatan, S:t Olof, the town hall), Svenska kyrkan in Sigtuna, Sigtunastiftelsen, Kungliga slotten (Rosersberg), Vitterhetsakademien (Skånelaholm) and Swedavia (Arlanda), with Wikipedia as support for Wenngarn and Steninge. Skokloster is left out because it lies in Håbo kommun.
 - The map (`bild/karta.jpg`, `karta.js`) is an overview at zoom 13 with an inset of Sigtuna town at zoom 16, because five of the places lie within a few hundred metres of each other; the first five points sit in the inset.
 - It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images are logged in `assets/sigtunasparet/bild/LOGG.md`.
+
+## Säter–Hedemoraspåret (`/saterhedemorasparet`)
+
+The same game for Säter and Hedemora in southern Dalarna, five places in each: Östra Silvberg, Bispbergs klack, Säterdalen, Åsgårdarna, Säters sjukhus at Skönvik, Hovran, Teaterladan, Garpenbergs gruvkapell, Kloster with the Gudsberga ruin, and Stjärnsund. Same code, copied to `saterhedemorasparet/` and `assets/saterhedemorasparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/saterhedemorasparet/innehall.py` is the single source and writes `innehall.js` (`window.SATERHEDEMORA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Länsstyrelsen Dalarna (reserve pages and byggnadsminne descriptions), Naturkartan, Visit Dalarna, Nationalencyklopedin, Läkartidningen, Dalarnas museum and Boliden.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips). It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images, the narration and the map are logged in `assets/saterhedemorasparet/bild/LOGG.md`.
+
+## Ådalsspåret (`/adalssparet`)
+
+The same game for Kramfors and Ådalen, travelling up the Ångermanälven: Sandöbron, Lunde, Kramfors, Icktjärnsberget, Box kraftverk, Kungsgården in Bjärtrå, Sandslån, Ytterlännäs gamla kyrka, Häxberget and Styresholm. Same code, copied to `adalssparet/` and `assets/adalssparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/adalssparet/innehall.py` is the single source and writes `innehall.js` (`window.ADALEN_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Länsstyrelsen Västernorrland (Sandöbron, Icktjärnsberget, the cross-plan house at Kungsgården), Västernorrlands museum (Styresholm), Svenska kyrkan in Kramfors (Ytterlännäs gamla kyrka), hogakusten.com (Häxberget), High Coast Whisky (Box), SVT and Sveriges Radio (Ådalen 1931) and Swedish and English Wikipedia.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips). It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key.
+- The map is at zoom level 11, since the ten places span 22 km; markers closer than one marker's width are drawn slightly apart. The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/adalssparet/bild/LOGG.md`.
+
+## Siljansspåret (`/siljanssparet`)
+
+The same game for Leksand and Rättvik, along the east side of Siljan from south to north: Insjön, Leksands kyrka, Hildasholm, Sammilsdalen, Holens gammelgård in Tällberg, Vidablick, Långbryggan, Nittsjö, Dalhalla and Styggforsen. Same code, copied from `nackasparet/` to `siljanssparet/` and `assets/siljanssparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/siljanssparet/innehall.py` is the single source and writes `innehall.js` (`window.SILJAN_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Länsstyrelsen Dalarna (the listed-building texts on Hildasholm and Hembygdsgården Holen, the reserve page on Styggforsen), Svenska kyrkan and Swedish Wikipedia on Leksands kyrka, hildasholm.org, Clas Ohlson's own history pages, dalhalla.se, Visit Dalarna and Naturkartan. Weaker sources: Vidablick's opening date and step count (a visitor guide; Visit Dalarna gives another year) and Nittsjö's early years (dealers' descriptions). Hildasholm's building year follows the house's own site (1910), not Länsstyrelsen's text (1906).
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips). It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/siljanssparet/bild/LOGG.md`. The map is portrait, and the three places in central Leksand are drawn apart with leader lines.
+
+## Vallentunaspåret (`/vallentunasparet`)
+
+The same game for Vallentuna: Arkils tingstad, Vallentuna kyrka, Kvarnbadet, Lindholmens gård, Granbyhällen, Kårsta station, Vada sjökullar, Brottby kvarn, Össeby kyrkoruin and Angarnssjöängen. Same code, copied to `vallentunasparet/` and `assets/vallentunasparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/vallentunasparet/innehall.py` is the single source and writes `innehall.js` (`window.VALLENTUNA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Stockholms läns museum's Runriket guide, Stockholms stift's church descriptions, Vallentuna församling and Össeby församling, Länsstyrelsen and Naturkartan (Angarnssjöängen, Vada sjökullar), Vallentuna kommun (Kvarnbadet), rundata.info and Wikipedia (Lindholmens gård, Brottby kvarn, Roslagsbanan).
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips). It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/vallentunasparet/bild/LOGG.md`. The place images show invented serpent-band carvings, not the real inscriptions.
 
 ## Gotlandsspåret (`/gotlandssparet`)
 
