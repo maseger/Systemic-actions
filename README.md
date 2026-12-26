@@ -132,3 +132,12 @@ The same game for Säter and Hedemora in southern Dalarna, five places in each: 
 - `assets/saterhedemorasparet/innehall.py` is the single source and writes `innehall.js` (`window.SATERHEDEMORA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Länsstyrelsen Dalarna (reserve pages and byggnadsminne descriptions), Naturkartan, Visit Dalarna, Nationalencyklopedin, Läkartidningen, Dalarnas museum and Boliden.
 - The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips). It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images, the narration and the map are logged in `assets/saterhedemorasparet/bild/LOGG.md`.
+
+## Ådalsspåret (`/adalssparet`)
+
+The same game for Kramfors and Ådalen, travelling up the Ångermanälven: Sandöbron, Lunde, Kramfors, Icktjärnsberget, Box kraftverk, Kungsgården in Bjärtrå, Sandslån, Ytterlännäs gamla kyrka, Häxberget and Styresholm. Same code, copied to `adalssparet/` and `assets/adalssparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/adalssparet/innehall.py` is the single source and writes `innehall.js` (`window.ADALEN_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Länsstyrelsen Västernorrland (Sandöbron, Icktjärnsberget, the cross-plan house at Kungsgården), Västernorrlands museum (Styresholm), Svenska kyrkan in Kramfors (Ytterlännäs gamla kyrka), hogakusten.com (Häxberget), High Coast Whisky (Box), SVT and Sveriges Radio (Ådalen 1931) and Swedish and English Wikipedia.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips). It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key.
+- The map is at zoom level 11, since the ten places span 22 km; markers closer than one marker's width are drawn slightly apart. The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/adalssparet/bild/LOGG.md`.
+
