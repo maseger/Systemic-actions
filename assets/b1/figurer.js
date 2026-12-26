@@ -9,11 +9,13 @@
   var T = {
     sv: { repeat: function (n) { return 'Mönstret upprepar sig var ' + n + ':e steg'; }, step: function (n) { return 'Steg ' + n; },
           play: 'Spela', pause: 'Paus', on: 'tänd', off: 'släckt', lamp: 'Lampa',
+          tDown: 'tid ↓', tRight: 'tid →', prey: 'byte (harar)', pred: 'rovdjur (lodjur)', daisy: 'temperatur med prästkragar', sun: 'solens styrka →',
           kk: function (K, s, n) { return 'K = ' + K + ' · ' + s + ' · ' + n + ' noder byter per steg'; },
           kkS: ['ordnat', 'kaosets kant', 'kaotiskt'],
           dw: function (L, a, b) { return 'Vid ' + L + ': ' + a + ' °C med liv, ' + b + ' °C utan'; } },
     en: { repeat: function (n) { return 'The pattern repeats every ' + n + ' steps'; }, step: function (n) { return 'Step ' + n; },
           play: 'Play', pause: 'Pause', on: 'on', off: 'off', lamp: 'Lamp',
+          tDown: 'time ↓', tRight: 'time →', prey: 'prey (hares)', pred: 'predators (lynx)', daisy: 'temperature with daisies', sun: 'strength of the sun →',
           kk: function (K, s, n) { return 'K = ' + K + ' · ' + s + ' · ' + n + ' nodes change per step'; },
           kkS: ['ordered', 'edge of chaos', 'chaotic'],
           dw: function (L, a, b) { return 'At ' + L + ': ' + a + ' °C with life, ' + b + ' °C without'; } }
@@ -64,7 +66,7 @@
       });
       var tx = x0 + sz + Math.max(48, W * 0.08), cell = Math.min(22, (H - 60) / 12);
       if (tx + cell * 5 < W) {
-        g += '<text x="' + tx + '" y="22" font-family="IBM Plex Mono, monospace" font-size="11" fill="' + soft + '" aria-hidden="true">tid ↓</text>';
+        g += '<text x="' + tx + '" y="22" font-family="IBM Plex Mono, monospace" font-size="11" fill="' + soft + '" aria-hidden="true">' + t().tDown + '</text>';
         hist.slice(-11).forEach(function (h, r) {
           h.forEach(function (v, k) { g += '<circle cx="' + (tx + k * cell * 1.4 + cell / 2) + '" cy="' + (40 + r * cell * 1.1) + '" r="' + (cell * 0.38) + '" fill="' + (v ? c : 'none') + '" stroke="' + c + '"/>'; });
         });
@@ -144,9 +146,9 @@
       var c3 = css('--c3'), c4 = css('--c4'), soft = css('--soft');
       lv.innerHTML = '<line x1="40" y1="' + (H - 30) + '" x2="' + (W - 20) + '" y2="' + (H - 30) + '" stroke="' + css('--hair') + '"/>' +
         '<path d="' + path(0) + '" fill="none" stroke="' + c3 + '" stroke-width="1.6"/><path d="' + path(1) + '" fill="none" stroke="' + c4 + '" stroke-width="1.6"/>' +
-        '<text x="44" y="22" font-family="Newsreader, Georgia, serif" font-style="italic" font-size="15" fill="' + c3 + '">byte (harar)</text>' +
-        '<text x="44" y="42" font-family="Newsreader, Georgia, serif" font-style="italic" font-size="15" fill="' + c4 + '">rovdjur (lodjur)</text>' +
-        '<text x="' + (W - 20) + '" y="' + (H - 10) + '" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="11" fill="' + soft + '">tid →</text>';
+        '<text x="44" y="22" font-family="Newsreader, Georgia, serif" font-style="italic" font-size="15" fill="' + c3 + '">' + t().prey + '</text>' +
+        '<text x="44" y="42" font-family="Newsreader, Georgia, serif" font-style="italic" font-size="15" fill="' + c4 + '">' + t().pred + '</text>' +
+        '<text x="' + (W - 20) + '" y="' + (H - 10) + '" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="11" fill="' + soft + '">' + t().tRight + '</text>';
       $('lvAval').textContent = a.toFixed(2);
       $('lvBval').textContent = b.toFixed(2);
     }
@@ -188,8 +190,8 @@
       var p2 = 'M' + pts.map(function (e) { return X(e[0]).toFixed(1) + ' ' + Y(e[1].dead).toFixed(1); }).join('L');
       dw.innerHTML = '<line x1="40" y1="' + Y(22.5) + '" x2="' + (W - 20) + '" y2="' + Y(22.5) + '" stroke="' + css('--hair') + '" stroke-dasharray="2 4"/>' +
         '<path d="' + p2 + '" fill="none" stroke="' + soft + '" stroke-dasharray="5 5" stroke-width="1.2"/><path d="' + p1 + '" fill="none" stroke="' + c4 + '" stroke-width="1.8"/>' +
-        '<text x="44" y="22" font-family="Newsreader, Georgia, serif" font-style="italic" font-size="15" fill="' + c4 + '">temperatur med prästkragar</text>' +
-        '<text x="' + (W - 20) + '" y="' + (H - 10) + '" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="11" fill="' + soft + '">solens styrka →</text>';
+        '<text x="44" y="22" font-family="Newsreader, Georgia, serif" font-style="italic" font-size="15" fill="' + c4 + '">' + t().daisy + '</text>' +
+        '<text x="' + (W - 20) + '" y="' + (H - 10) + '" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="11" fill="' + soft + '">' + t().sun + '</text>';
       var d = pts[pts.length - 1][1];
       $('dwOut').textContent = t().dw(Lmax.toFixed(2), d.T.toFixed(0), d.dead.toFixed(0));
     }

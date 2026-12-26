@@ -51,6 +51,9 @@ h1, h2 { margin: 0; font-weight: 330; line-height: 1.12; text-wrap: balance; }
 /* Language: the interface words follow the switch. Book text (class "bok") is Swedish and always shown. */
 html[data-lang="en"] [lang="sv"]:not(.bok):not(html),
 html[data-lang="sv"] [lang="en"]:not(.bok):not(html) { display: none !important; }
+/* Boktext som finns på båda språken: den svenska bär .har-en, den engelska .en-bok. */
+html[data-lang="en"] .har-en[lang="sv"],
+html[data-lang="sv"] .en-bok[lang="en"] { display: none !important; }
 
 .skip { position: absolute; left: -9999px; top: 8px; background: var(--forest); color: var(--on-forest); padding: 8px 14px; z-index: 40; border-radius: var(--radius); }
 .skip:focus { left: 16px; }
