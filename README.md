@@ -62,3 +62,11 @@ The Vretaspåret game for Nacka: Hellasgården, Nacka gård, Kristinas jaktslott
 - Facts come from Nacka kommun's culture programme and signs, Sjöhistoriska museet's reports on Svindersviken and general reference works. "Kristinas jaktslott" is the local name Mattias gave for the white house at Stora Sickla (about where Bauhaus stands now); the clues say "i folkmun" and the first question notes that some twenty houses in Sweden carry that name.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with Vretaspåret (games are keyed by their random code) but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/nackasparet/bild/LOGG.md`.
+
+## Fagerstaspåret (`/fagerstasparet`)
+
+The same game for the Fagersta area, along Strömsholms kanal: Vad, Semla, Fagersta, Västanfors, Åmänningen, Västervåla, Engelsbergs bruk, Oljeön, Dunshammar and Trummelsberg. Same code, copied to `fagerstasparet/` and `assets/fagerstasparet/`; see the Vretaspåret section for how it works.
+
+- `assets/fagerstasparet/innehall.py` is the single source and writes `innehall.js` (`window.FAGERSTA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Ekomuseum Bergslagen's pages (Västanfors, Fagersta, Semla, Strömsholms kanal, Engelsbergs bruk, Oljeön, Dunshammar, Trummelsberg), Svenska kyrkan's descriptions of Västanfors and Västervåla churches, Swedish Wikipedia (Västanfors, Trummelsbergs bruk, Åmänningen) and Naturkartan (Vad).
+- It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key. Narration, place images and the map are logged in `assets/fagerstasparet/bild/LOGG.md`.
