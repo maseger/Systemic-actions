@@ -62,3 +62,12 @@ The Vretaspåret game for Nacka: Hellasgården, Nacka gård, Kristinas jaktslott
 - Facts come from Nacka kommun's culture programme and signs, Sjöhistoriska museet's reports on Svindersviken and general reference works. "Kristinas jaktslott" is the local name Mattias gave for the white house at Stora Sickla (about where Bauhaus stands now); the clues say "i folkmun" and the first question notes that some twenty houses in Sweden carry that name.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with Vretaspåret (games are keyed by their random code) but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/nackasparet/bild/LOGG.md`.
+
+## Lidingöspåret (`/lidingosparet`)
+
+The same game for Lidingö: Lidingöbron, Millesgården, Lidingö kyrka, the AGA factory in Skärsätra, Kappsta, Långängens gård, Elfviks gård, Fågelöudde, Bosön and Grönsta gärde. Same code, copied to `lidingosparet/` and `assets/lidingosparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/lidingosparet/innehall.py` is the single source and writes `innehall.js` (`window.LIDINGO_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Lidingö stad's kulturmiljöprogram, Naturkartan, Länsstyrelsen, Millesgården, Lidingöloppet and general reference works.
+- It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/lidingosparet/bild/LOGG.md`. The place images show the settings, not the artworks at Millesgården or Kappsta.
