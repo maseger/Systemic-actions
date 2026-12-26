@@ -107,3 +107,11 @@ The Vretaspåret game for Sigtuna kommun: Stora gatan, Mariakyrkan, S:t Olofs ky
 - Facts come from Destination Sigtuna's guides and walking map, Sigtuna museum's reports (Stora gatan, S:t Olof, the town hall), Svenska kyrkan in Sigtuna, Sigtunastiftelsen, Kungliga slotten (Rosersberg), Vitterhetsakademien (Skånelaholm) and Swedavia (Arlanda), with Wikipedia as support for Wenngarn and Steninge. Skokloster is left out because it lies in Håbo kommun.
 - The map (`bild/karta.jpg`, `karta.js`) is an overview at zoom 13 with an inset of Sigtuna town at zoom 16, because five of the places lie within a few hundred metres of each other; the first five points sit in the inset.
 - It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images are logged in `assets/sigtunasparet/bild/LOGG.md`.
+
+## Tyresöspåret (`/tyresosparet`)
+
+The Vretaspåret game for Tyresö: Kumla herrgård, Tyresö centrum, Alby friluftsgård, Nyfors, Uddby kraftstation, Tyresö slott, Tyresö kyrka, Prinsvillan, Telegrafberget and Tyresta nationalpark. Same code as Sigtunaspåret, copied to `tyresosparet/` and `assets/tyresosparet/`; see the Vretaspåret section for how it works.
+
+- `assets/tyresosparet/innehall.py` is the single source and writes `innehall.js` (`window.TYRESO_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Naturkartan and Tyresö kommun's signs (Nyfors, Uddby, Alby, Kumla, Telegrafberget), Svenska kyrkan Tyresö, Nordiska museet, Länsstyrelsen and Wikipedia.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images and the map are logged in `assets/tyresosparet/bild/LOGG.md`.
