@@ -40,3 +40,12 @@ Inte AI-genererad. Stamen Designs akvarellkartblad (CC BY 4.0, data © OpenStree
 ## Rösten (`ljud/`), 2026-12-26
 
 ElevenLabs, modell `eleven_v4`, 21 tagningar klippta till 83 klipp i verkliga pauser (ffmpeg silencedetect) före nästa repliks första ord.
+
+
+## Ny framsida 2026-12-26: `stadshuset-f.jpg`
+
+Den första bilden stämde inte med den verkliga platsen (granskning mot foton på Wikimedia Commons). Ny bild gjord i ChatGPT (arbetsytan Luminus) med en prompt som räknar upp platsens faktiska utseende. Original: `norrmalmssparet-stadshuset-f-v3.png` i `Downloads/luminus-foton`. Bilden är en illustration, inte ett fotografi av platsen.
+
+Prompt:
+
+> Create an image: Photorealistic photograph, natural light, documentary style. It must show the real Stockholm City Hall (Stockholms stadshus) by Ragnar Östberg, completed 1923, as it actually looks, seen across the water of Riddarfjärden from the south-east. Do not invent details. Facts to follow: a large building of dark red hand-made brick standing directly on the waterfront; at its south-east corner a massive, slightly tapering square brick tower about 106 metres high, topped by an open lantern with a green copper cap carrying three golden crowns on a spire; along the water a long open arcade of round arches on stone columns at ground level; green copper roofs; a small waterfront garden terrace with lawns and trees in front of the south facade. Calm water in the foreground reflecting the building, clear early summer evening light on the brick. No boats in the foreground, no people, no text, no signature. Wide landscape format 16:9.
