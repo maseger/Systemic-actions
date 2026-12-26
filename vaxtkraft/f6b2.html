@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#183229">
+<title>Stärkande feedback · Växtkraft 2032</title>
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<style>
+@font-face{font-family:"Newsreader";src:url(/assets/fonts/newsreader-var-normal.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(/assets/fonts/newsreader-var-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(/assets/fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--paper:#F1EDE4;--paper2:#E6E0D2;--forest:#183229;--onF:#ECE7DC;--copper:#A65A2E;--copperL:#E0A57A;--copperD:#8A4520;--ink:#1B2320;--l1:#2E7253;--mut:#6c6a61;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.45;padding:calc(22px + env(safe-area-inset-top)) 18px calc(28px + env(safe-area-inset-bottom));min-height:100svh}
+header,main,footer{max-width:520px;margin:0 auto}
+header{display:flex;justify-content:space-between;color:var(--copperD);margin-bottom:18px}
+.label{font-family:"IBM Plex Mono",Consolas,monospace;font-weight:500;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+h1{font-weight:330;font-size:30px;line-height:1.15;margin:6px 0 12px}h2{font-weight:500;font-size:21px;margin:18px 0 6px}
+p{margin:0 0 12px}.mut{color:var(--mut);font-style:italic;font-size:16px}
+main>*{animation:up .5s var(--ease) both}@keyframes up{from{opacity:0;transform:translateY(12px)}}
+button{font:inherit;color:inherit;cursor:pointer}
+.b{display:block;width:100%;min-height:52px;font-family:"IBM Plex Mono",Consolas,monospace;font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;background:var(--forest);color:var(--onF);border:1.5px solid var(--forest);border-radius:3px;margin-top:10px;padding:10px 14px}
+.b.g{background:transparent;color:var(--ink);border-color:#b7ae9b}.b.d{border-color:#A63A47;color:#A63A47;background:transparent}.b:disabled{opacity:.45}
+.b:focus-visible,textarea:focus-visible,input:focus-visible,.pp:focus-visible{outline:2px solid var(--copperD);outline-offset:3px}
+.pp{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;background:#fff;border:1px solid #cfc7b5;border-left:4px solid var(--copper);border-radius:3px;padding:14px 14px;margin-top:8px;font-size:20px}
+.pp small{font-family:"IBM Plex Mono",Consolas,monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);text-align:right}
+.pp.ok{border-left-color:var(--l1)}.pp.ok small{color:var(--l1)}.pp:disabled{opacity:.5}
+.tabs{display:flex;border:1.5px solid var(--forest);border-radius:3px;overflow:hidden;margin-bottom:14px}.tabs button{flex:1;min-height:46px;border:0;background:transparent;font-family:"IBM Plex Mono",Consolas,monospace;font-weight:500;font-size:12px;letter-spacing:.12em;text-transform:uppercase}.tabs button.on{background:var(--forest);color:var(--onF)}
+label{display:block;font-size:16px;color:#3b4642;margin:12px 0 4px}
+textarea,input[type=text]{width:100%;font:inherit;padding:10px 12px;border:1px solid #b7ae9b;border-radius:3px;background:#fff;color:var(--ink)}textarea{min-height:78px;resize:vertical}
+fieldset{border:0;border-top:3px solid var(--copper);background:var(--paper2);padding:6px 14px 14px;margin-top:14px;border-radius:2px}legend{font-family:"IBM Plex Mono",Consolas,monospace;font-weight:500;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--copperD);padding:0 6px;background:var(--paper)}
+.card{background:#fff;border-top:3px solid var(--copper);padding:14px 16px 6px;margin-top:12px;border-radius:2px}.card .label{color:var(--copperD)}.card b{font-weight:500}.card i{color:var(--mut)}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:14px 0 4px;font-size:17px;color:var(--ink)}.chk input{width:22px;height:22px;margin-top:2px;flex:none}
+.box{background:var(--forest);color:var(--onF);padding:16px 18px;border-radius:3px;margin:14px 0}.box .label{color:var(--copperL)}
+.terms h2{font-size:18px}.terms p,.terms li{font-size:16px}.terms ul{padding-left:20px;margin-bottom:10px}
+.lnk{background:none;border:0;color:var(--copperD);text-decoration:underline;font-size:16px;padding:6px 0}
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,30px);background:var(--forest);color:var(--onF);padding:11px 16px;border-radius:4px;font-size:16px;opacity:0;transition:all .4s var(--ease);max-width:90vw;z-index:9}#toast.on{opacity:1;transform:translate(-50%,0)}
+#modal{position:fixed;inset:0;background:rgba(14,25,21,.96);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:18px;z-index:8}#modal[hidden]{display:none}#modal img{max-width:100%;max-height:72vh;border-radius:3px}#modal p{color:var(--onF);text-align:center;font-size:16px}#modal .b{max-width:300px;background:var(--onF);color:var(--ink)}
+footer{margin-top:26px;font-family:"IBM Plex Mono",Consolas,monospace;font-size:10.5px;letter-spacing:.06em;color:#7b7a70;text-align:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><span class="label">Växtkraft 2032</span><span class="label">Stärkande feedback</span></header>
+<main id="m"><p class="mut">Hämtar övningen …</p></main>
+<footer>Direction, Ideas, text and design by MS, editing and generation by AI.</footer>
+<div id="modal" hidden><img alt="Din feedback som bild"><p>Tryck länge på bilden och välj Spara, om den inte redan har sparats.</p><button class="b" id="mx" type="button">Stäng</button></div>
+<div id="toast" role="status"></div>
+<script>
+'use strict';
+/* Stärkande feedback: tre uppskattningar med exempel till var och en i gruppen.
+   Texten krypteras i avsändarens mobil med mottagarens öppna nyckel. Den hemliga nyckeln lämnar aldrig mottagarens mobil.
+   Direction, Ideas, text and design by MS, editing and generation by AI. */
+const API='https://vjtkyxisfedqjablwlov.supabase.co/rest/v1/rpc/',KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZqdGt5eGlzZmVkcWphYmx3bG92Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwOTM0MjAsImV4cCI6MjExMDY2OTQyMH0.GhJShCJw8l8JsC9g2ZLTsfWKDnMzmhYo6al2VjMcZjQ';
+const ROUND=(new URLSearchParams(location.search).get('r')||'lg-k4w8t2').replace(/[^a-z0-9-]/gi,'').slice(0,40),LS='vxfb:'+ROUND,AI='Direction, Ideas, text and design by MS, editing and generation by AI';
+const $=q=>document.querySelector(q),M=$('#m'),esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rpc=async(fn,a)=>{const r=await fetch(API+fn,{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY,Authorization:'Bearer '+KEY},body:JSON.stringify(a)});if(!r.ok)throw new Error('http '+r.status);return r.json()};
+const b64=buf=>{const u=new Uint8Array(buf);let s='';for(let i=0;i<u.length;i+=4096)s+=String.fromCharCode.apply(null,u.subarray(i,i+4096));return btoa(s)},ub64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),3200)};
+let me=null,people=[],inbox=[],view='ge',target=null,agreed=false,pick=null,poll=null,draft={};
+try{me=JSON.parse(localStorage.getItem(LS)||'null')}catch(e){}
+const saveMe=()=>{try{localStorage.setItem(LS,JSON.stringify(me))}catch(e){toast('Mobilen kunde inte spara din nyckel. Stäng inte sidan.')}};
+const RSA={name:'RSA-OAEP',modulusLength:2048,publicExponent:new Uint8Array([1,0,1]),hash:'SHA-256'};
+async function join(p){const kp=await crypto.subtle.generateKey(RSA,true,['encrypt','decrypt']),pub=await crypto.subtle.exportKey('jwk',kp.publicKey),priv=await crypto.subtle.exportKey('jwk',kp.privateKey),tok=b64(crypto.getRandomValues(new Uint8Array(32)));
+  if(!await rpc('vx_fb_join',{p_round:ROUND,p_pid:p.pid,p_pubkey:{n:pub.n,e:pub.e},p_tok:tok}))throw new Error('taken');me={pid:p.pid,name:p.name,priv,tok,sent:{}};saveMe()}
+async function seal(pub,obj){const pk=await crypto.subtle.importKey('jwk',{kty:'RSA',n:pub.n,e:pub.e,alg:'RSA-OAEP-256',ext:true},{name:'RSA-OAEP',hash:'SHA-256'},false,['encrypt']),aes=await crypto.subtle.generateKey({name:'AES-GCM',length:256},true,['encrypt']),iv=crypto.getRandomValues(new Uint8Array(12));
+  const ct=await crypto.subtle.encrypt({name:'AES-GCM',iv},aes,new TextEncoder().encode(JSON.stringify(obj))),wk=await crypto.subtle.encrypt({name:'RSA-OAEP'},pk,await crypto.subtle.exportKey('raw',aes));return JSON.stringify({v:1,k:b64(wk),i:b64(iv),c:b64(ct)})}
+async function unseal(payload){const o=JSON.parse(payload),sk=await crypto.subtle.importKey('jwk',me.priv,{name:'RSA-OAEP',hash:'SHA-256'},false,['decrypt']),raw=await crypto.subtle.decrypt({name:'RSA-OAEP'},sk,ub64(o.k)),aes=await crypto.subtle.importKey('raw',raw,{name:'AES-GCM'},false,['decrypt']);
+  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:ub64(o.i)},aes,ub64(o.c))))}
+async function loadPeople(){people=await rpc('vx_fb_list',{p_round:ROUND})}
+async function loadInbox(){const rows=await rpc('vx_fb_inbox',{p_round:ROUND,p_pid:me.pid,p_tok:me.tok}),out=[];for(const r of rows){try{const f=await unseal(r.payload);f.at=r.created_at;out.push(f)}catch(e){}}inbox=out}
+const VILLKOR='<div class="terms"><h2>Vad övningen är</h2><p>Du ger tre stärkande uppskattningar, med exempel ur vardagen, till var och en i din grupp, och får själv lika många tillbaka. Övningen är en del av Växtkraft 2032.</p><h2>Vad som sparas</h2><ul><li>Ditt namn ur gruppens lista, och en teknisk nyckel som gör att andra kan skicka till dig.</li><li>Det du skriver, namnet du anger som avsändare och tidpunkten.</li></ul><h2>Vem som kan läsa</h2><p>Det du skriver krypteras i din mobil innan det skickas. Bara mottagaren kan läsa det, i den mobil där hen valde sitt namn. Varken programledaren, Ömsen eller den som driver tjänsten kan läsa innehållet.</p><h2>Var och hur länge</h2><p>Den krypterade texten lagras hos Supabase i Stockholm, inom EU. Den lämnas inte ut efter 90 dagar och rensas då bort. Du kan när som helst radera det du har fått från servern. Det du själv sparar som bild, text eller fil ansvarar du för.</p><h2>Så använder vi det</h2><ul><li>Skriv sådant du står för, med ditt namn. Var konkret och uppskattande.</li><li>Skriv inte känsliga uppgifter om andra, till exempel om hälsa.</li><li>Feedbacken är mottagarens. Den används inte för bedömning, lönesättning eller urval, och ingen statistik förs över vad som skrivs.</li><li>Dela inte någon annans feedback vidare utan att fråga.</li></ul><h2>Om något blir fel</h2><p>Har du valt fel namn, bytt mobil eller vill att dina uppgifter tas bort i förtid, säg till programledaren Mattias Seger, som ansvarar för övningen. Han kan nollställa ditt namn i listan, men kan inte läsa din feedback.</p></div>';
+function render(){clearInterval(poll);poll=null;let h='';
+  if(view==='villkor')h='<h1>Villkor för övningen</h1>'+VILLKOR+'<button class="b" data-a="back">Tillbaka</button>';
+  else if(!me){
+    if(pick)h='<h1>Du är '+esc(pick.name)+'</h1><p>Stämmer det? Den här mobilen blir den enda plats där din feedback går att läsa.</p><button class="b" data-a="join">Ja, det är jag</button><button class="b g" data-a="unpick">Nej, tillbaka</button>';
+    else h='<h1>Vem är du?</h1><p>Välj ditt eget namn. Sedan kan dina kollegor skicka till dig, och bara du kan läsa det.</p><div class="box"><span class="label">Innan du börjar</span><p style="margin:8px 0 0">Det du skriver krypteras och kan bara läsas av mottagaren. Texten sparas i högst 90 dagar.</p></div><label class="chk"><input type="checkbox" id="agree"'+(agreed?' checked':'')+'><span>Jag har läst och godkänner <button class="lnk" data-a="villkor" type="button">villkoren</button></span></label>'+people.map(p=>'<button class="pp" data-pick="'+esc(p.pid)+'"'+(p.pubkey?' disabled':'')+'><span>'+esc(p.name)+'</span><small>'+(p.pubkey?'redan vald':'')+'</small></button>').join('')+(people.length?'':'<p class="mut">Övningen hittades inte. Skanna koden igen.</p>')}
+  else if(view==='form'){const d=draft[target.pid]||{};h='<h1>Till '+esc(target.name)+'</h1><p class="mut">Tre saker du uppskattar hos '+esc(target.name.split(' ')[0])+', var och en med ett exempel ur vardagen.</p><label for="fr">Ditt namn</label><input type="text" id="fr" maxlength="60" value="'+esc(d.from||me.name)+'">'+[0,1,2].map(i=>'<fieldset><legend>Uppskattning '+(i+1)+'</legend><label for="t'+i+'">Jag uppskattar att du …</label><textarea id="t'+i+'" maxlength="600">'+esc((d.t||[])[i]||'')+'</textarea><label for="e'+i+'">Ett exempel från vardagen</label><textarea id="e'+i+'" maxlength="900">'+esc((d.e||[])[i]||'')+'</textarea></fieldset>').join('')+'<button class="b" data-a="send">Skicka till '+esc(target.name.split(' ')[0])+'</button><button class="b g" data-a="back">Avbryt</button>'}
+  else{const others=people.filter(p=>p.pid!==me.pid),n=others.filter(p=>me.sent[p.pid]).length;
+    h='<div class="tabs"><button data-tab="ge" class="'+(view==='ge'?'on':'')+'">Ge feedback</button><button data-tab="min" class="'+(view==='min'?'on':'')+'">Min feedback'+(inbox.length?' · '+inbox.length:'')+'</button></div>';
+    if(view==='ge'){h+='<h1>Hej '+esc(me.name.split(' ')[0])+'</h1><p>Välj en kollega och skriv tre uppskattningar med exempel. <b>'+n+' av '+others.length+'</b> skickade.</p>'+others.map(p=>'<button class="pp'+(me.sent[p.pid]?' ok':'')+'" data-to="'+esc(p.pid)+'"'+(p.pubkey?'':' disabled')+'><span>'+esc(p.name)+'</span><small>'+(me.sent[p.pid]?'skickad ✓':p.pubkey?'':'har inte anslutit ännu')+'</small></button>').join('');
+      poll=setInterval(async()=>{try{await loadPeople();if(view==='ge'&&me)render()}catch(e){}},9000)}
+    else h+='<h1>Din feedback</h1>'+(inbox.length?'<p class="mut">Bara du kan läsa det här, och bara i den här mobilen. Spara gärna en egen kopia.</p>'+inbox.map(f=>'<div class="card"><span class="label">Från '+esc(f.from)+'</span>'+f.items.map(it=>'<p style="margin-top:8px"><b>'+esc(it.t)+'</b><br><i>Exempel:</i> '+esc(it.e)+'</p>').join('')+'</div>').join('')+'<button class="b" data-a="img">Spara som bild</button><button class="b g" data-a="txt">Spara som text</button><button class="b g" data-a="html">Spara som HTML-fil</button><button class="b g" data-a="reload">Uppdatera</button><button class="b d" data-a="clear">Radera min feedback från servern</button>':'<p class="mut">Ingen feedback ännu. Den dyker upp här när dina kollegor har skickat.</p><button class="b g" data-a="reload">Uppdatera</button>');
+    h+='<p style="margin-top:18px"><button class="lnk" data-a="villkor" type="button">Villkor för övningen</button></p>'}
+  M.innerHTML=h;window.scrollTo(0,0)}
+const stamp=()=>new Date().toLocaleDateString('sv-SE'),fname=x=>'starkande-feedback-'+stamp()+'.'+x;
+const asText=()=>'Stärkande feedback till '+me.name+' · Växtkraft 2032 · '+stamp()+'\n\n'+inbox.map(f=>'FRÅN '+String(f.from).toUpperCase()+'\n'+f.items.map((it,i)=>(i+1)+'. '+it.t+'\n   Exempel: '+it.e).join('\n')).join('\n\n')+'\n\n'+AI+'.\n';
+const asHTML=()=>'<!doctype html><html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Stärkande feedback till '+esc(me.name)+'</title><style>body{font-family:Georgia,serif;background:#F1EDE4;color:#1B2320;max-width:680px;margin:0 auto;padding:32px 20px;line-height:1.5}h1{font-weight:400;font-size:30px}.c{background:#fff;border-top:3px solid #A65A2E;padding:16px 18px;margin:16px 0}.l{font:500 11px Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;color:#8A4520}p{margin:6px 0 12px}small{color:#7b7a70}</style><p class="l">Växtkraft 2032 · '+stamp()+'</p><h1>Stärkande feedback till '+esc(me.name)+'</h1>'+inbox.map(f=>'<div class="c"><p class="l">Från '+esc(f.from)+'</p>'+f.items.map(it=>'<p><b>'+esc(it.t)+'</b><br><i>Exempel:</i> '+esc(it.e)+'</p>').join('')+'</div>').join('')+'<small>'+AI+'.</small></html>';
+function asCanvas(){const W=1080,P=70,S='Newsreader, Georgia, serif',Mo='"IBM Plex Mono", Consolas, monospace',c=document.createElement('canvas'),x=c.getContext('2d'),wrap=(t,font)=>{x.font=font;const out=[];String(t).split(/\n/).forEach(par=>{let l='';par.split(/\s+/).forEach(w=>{const z=l?l+' '+w:w;if(x.measureText(z).width>W-2*P&&l){out.push(l);l=w}else l=z});out.push(l)});return out};
+  const B=inbox.map(f=>({from:f.from,items:f.items.map(it=>({t:wrap(it.t,'500 34px '+S),e:wrap('Exempel: '+it.e,'italic 30px '+S)}))}));let H=330;B.forEach(b=>{H+=70;b.items.forEach(it=>{H+=it.t.length*44+it.e.length*40+34});H+=30});H+=110;c.width=W;c.height=H;
+  x.fillStyle='#F1EDE4';x.fillRect(0,0,W,H);x.fillStyle='#183229';x.fillRect(0,0,W,250);x.fillStyle='#E0A57A';x.font='500 22px '+Mo;x.fillText('STÄRKANDE FEEDBACK · VÄXTKRAFT 2032',P,90);x.fillStyle='#ECE7DC';x.font='330 60px '+S;x.fillText('Till '+me.name,P,178);
+  let y=330;B.forEach(b=>{x.fillStyle='#A65A2E';x.fillRect(P,y-34,60,3);x.fillStyle='#8A4520';x.font='500 22px '+Mo;x.fillText('FRÅN '+String(b.from).toUpperCase().slice(0,50),P,y+8);y+=70;
+    b.items.forEach(it=>{x.fillStyle='#1B2320';x.font='500 34px '+S;it.t.forEach(l=>{x.fillText(l,P,y);y+=44});x.fillStyle='#4b5450';x.font='italic 30px '+S;it.e.forEach(l=>{x.fillText(l,P,y);y+=40});y+=34});y+=30});
+  x.fillStyle='#7b7a70';x.font='18px '+Mo;x.fillText(stamp()+' · '+AI,P,H-50);return c}
+function dl(name,blob){try{const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),9000);toast('Filen sparas i din mobil')}catch(e){toast('Det gick inte att spara här')}}
+M.addEventListener('change',e=>{if(e.target.id==='agree')agreed=e.target.checked});
+M.addEventListener('input',e=>{if(view!=='form')return;const d=draft[target.pid]=draft[target.pid]||{t:[],e:[]};if(e.target.id==='fr')d.from=e.target.value;const m=/^([te])(\d)$/.exec(e.target.id);if(m)d[m[1]][+m[2]]=e.target.value});
+M.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset.a;
+  try{
+    if(b.dataset.pick){if(!agreed){toast('Kryssa först i att du godkänner villkoren');return}pick=people.find(p=>p.pid===b.dataset.pick);render();return}
+    if(b.dataset.tab){view=b.dataset.tab;if(view==='min'){render();await loadInbox()}else await loadPeople();render();return}
+    if(b.dataset.to){target=people.find(p=>p.pid===b.dataset.to);view='form';render();return}
+    if(a==='villkor'){M.dataset.back=view;view='villkor';render();return}
+    if(a==='unpick'){pick=null;render();return}
+    if(a==='back'){view=view==='villkor'?(M.dataset.back||'ge'):'ge';if(view==='form'&&!target)view='ge';render();return}
+    if(a==='join'){b.disabled=true;b.textContent='Skapar din nyckel …';try{await join(pick)}catch(x){await loadPeople();pick=null;render();toast(x.message==='taken'?'Namnet är redan valt i en annan mobil. Säg till Mattias om det är fel.':'Det gick inte att ansluta. Försök igen.');return}pick=null;view='ge';await loadPeople();render();toast('Välkommen. Nu kan andra skicka till dig.');return}
+    if(a==='send'){const fr=$('#fr').value.trim(),items=[0,1,2].map(i=>({t:$('#t'+i).value.trim(),e:$('#e'+i).value.trim()}));if(!fr){toast('Skriv ditt namn');return}if(items.some(it=>!it.t||!it.e)){toast('Fyll i alla tre uppskattningarna, var och en med ett exempel');return}
+      b.disabled=true;b.textContent='Skickar …';await loadPeople();const t=people.find(p=>p.pid===target.pid);if(!t||!t.pubkey){toast('Mottagaren har inte anslutit ännu');b.disabled=false;return}
+      const ok=await rpc('vx_fb_send',{p_round:ROUND,p_to:t.pid,p_payload:await seal(t.pubkey,{from:fr.slice(0,60),items})});if(!ok){toast('Det gick inte att skicka. Försök igen.');b.disabled=false;b.textContent='Skicka';return}
+      me.sent[t.pid]=Date.now();saveMe();delete draft[t.pid];view='ge';render();toast('Skickat till '+t.name);return}
+    if(a==='reload'){b.disabled=true;await loadInbox();render();return}
+    if(a==='txt'){dl(fname('txt'),new Blob([asText()],{type:'text/plain;charset=utf-8'}));return}
+    if(a==='html'){dl(fname('html'),new Blob([asHTML()],{type:'text/html;charset=utf-8'}));return}
+    if(a==='img'){try{await document.fonts.ready}catch(x){}asCanvas().toBlob(bl=>{$('#modal img').src=URL.createObjectURL(bl);$('#modal').hidden=false;dl(fname('png'),bl)},'image/png');return}
+    if(a==='clear'){if(b.dataset.sure){b.disabled=true;await rpc('vx_fb_clear',{p_round:ROUND,p_pid:me.pid,p_tok:me.tok});inbox=[];render();toast('Din feedback är raderad från servern')}else{b.dataset.sure=1;b.textContent='Tryck igen för att radera. Det går inte att ångra.'}return}
+  }catch(x){toast('Ingen kontakt just nu. Försök igen om en stund.')}});
+$('#mx').onclick=()=>{$('#modal').hidden=true};
+(async()=>{if(!(window.crypto&&crypto.subtle)){M.innerHTML='<h1>Den här webbläsaren kan inte kryptera</h1><p>Öppna sidan i mobilens vanliga webbläsare, till exempel Safari eller Chrome.</p>';return}
+  try{await loadPeople();if(me&&!people.some(p=>p.pid===me.pid&&p.pubkey)){me=null;try{localStorage.removeItem(LS)}catch(e){}}if(me)loadInbox().then(()=>{if(view==='ge'||view==='min')render()}).catch(()=>{});render()}
+  catch(e){M.innerHTML='<h1>Ingen kontakt</h1><p>Det gick inte att hämta övningen. Kontrollera nätet.</p><button class="b" onclick="location.reload()">Försök igen</button>'}})();
+</script>
+</body>
+</html>
