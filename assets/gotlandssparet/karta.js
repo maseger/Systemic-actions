@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap). De två första ligger i den infällda kartan över Visby innerstad. */
+window.GOTLAND_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[24.79, 33.59], [13.75, 21.94], [49.66, 29.72], [58.69, 32.1], [63.85, 20.97], [66.87, 11.21], [50.92, 46.52], [56.82, 54.35], [39.84, 63.83], [43.39, 90.89]]};

@@ -168,3 +168,12 @@ The Vretaspåret game for Ekerö kommun: Drottningholms slott, Ekebyhovs slott, 
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other tracks (games are keyed by their random code) but keeps its own `localStorage` key.
 - The map (`karta.js`, `bild/karta.jpg`) is Stamen Design's watercolour tiles at zoom 13, with markers from OpenStreetMap coordinates. Two markers are approximations: Barnbyn Skå sits on the hamlet Skå-Edeby, and Stenhamra on the village centre rather than the quarry.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/ekerosparet/bild/LOGG.md`.
+
+## Gotlandsspåret (`/gotlandssparet`)
+
+The Vretaspåret game for Gotland: Visby ringmur, Almedalen, Lummelundagrottan, Slite, Bungemuseet, Langhammars on Fårö, Roma kloster, Torsburgen, Stora Karlsö and Hoburgen. Same code as Sigtunaspåret, copied to `gotlandssparet/` and `assets/gotlandssparet/`; see the Vretaspåret section for how it works.
+
+- `assets/gotlandssparet/innehall.py` is the single source and writes `innehall.js` (`window.GOTLAND_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Länsstyrelsen i Gotlands län's pages on the reserves and heritage sites, Naturkartan, Region Gotland, Sjöfartsverket, Heidelberg Materials, Bungemuseet and Wikipedia.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- The map before the final standings shows the whole island with an inset of Visby's old town for the first two places.
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/gotlandssparet/bild/LOGG.md`.
