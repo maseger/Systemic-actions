@@ -12,7 +12,8 @@ import difflib, json, pathlib, re, subprocess, sys, urllib.request
 import numpy as np
 from faster_whisper import WhisperModel
 ROT = pathlib.Path(__file__).resolve().parent.parent.parent
-slug, talfil, statusar = sys.argv[1], sys.argv[2], sys.argv[3:]
+slug, talfil, statusar = sys.argv[1], sys.argv[2], [a for a in sys.argv[3:] if a != '--plan']
+MEDPLAN = '--plan' in sys.argv
 tal = json.load(open(talfil)); A = ROT / 'assets' / slug; (A / 'ljud').mkdir(parents=True, exist_ok=True)
 ARB = pathlib.Path(talfil).parent / 'ratt'; ARB.mkdir(exist_ok=True)
 meta = json.load(open(pathlib.Path(talfil).parent / 'meta.json'))
@@ -30,8 +31,8 @@ for f in statusar:
 DEL = lambda n: ['d%d_%s' % (n, x) for x in (10, 8, 6, 4, 2, 'plats', 'fragor', 'facit')]
 PLAN = [['intro', 'valkommen', 'slut'] + DEL(1), DEL(2) + DEL(3), DEL(4) + DEL(5), DEL(6) + DEL(7), DEL(8) + DEL(9), DEL(10)]
 plan = {}
-if '--plan' in statusar:
-    statusar.remove('--plan'); ordning = sorted(medier, key=lambda g: skapad.get(g, 0))
+if MEDPLAN:
+    ordning = sorted(medier, key=lambda g: skapad.get(g, 0))
     if len(ordning) != len(PLAN): sys.exit('Väntade %d tagningar, fick %d' % (len(PLAN), len(ordning)))
     plan = dict(zip(ordning, PLAN))
 modell = WhisperModel('base.en', device='cpu', compute_type='int8')
