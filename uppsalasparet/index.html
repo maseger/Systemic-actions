@@ -18,7 +18,7 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/uppsalasparet/tv.css?v=6">
+<link rel="stylesheet" href="/assets/uppsalasparet/tv.css?v=7">
 </head>
 <body>
 <div class="vrid">Vrid skärmen till liggande läge för att visa Uppsalaspåret på tv:n.</div>
@@ -26,7 +26,7 @@
   <header class="topp">
     <span class="mono">Uppsalaspåret</span>
     <span class="mono" id="resa"></span>
-    <span class="hoger"><span class="mono" id="kodruta"></span><button class="poangknapp mono" id="poangknapp" aria-expanded="false" aria-controls="panel">Poäng</button></span>
+    <span class="hoger"><span class="fart" id="fart" role="group" aria-label="Tempo"><span class="mono fartnamn">Tempo</span><button class="mono" data-fart="0" aria-pressed="true">Standard</button><button class="mono" data-fart="1" aria-pressed="false" title="15 sekunder längre tid i varje steg">+15 s</button><button class="mono" data-fart="2" aria-pressed="false" title="30 sekunder längre tid i varje steg">+30 s</button></span><span class="mono" id="kodruta"></span><button class="poangknapp mono" id="poangknapp" aria-expanded="false" aria-controls="panel">Poäng</button></span>
   </header>
 
   <section id="v-val" class="vy" hidden>
@@ -50,7 +50,7 @@
       <form id="f-solo" class="soloform start"><label class="tips mono" for="solonamn">Ditt namn</label>
         <input id="solonamn" maxlength="24" autocomplete="given-name" required>
         <button class="knapp" id="solostart">Starta resan</button></form>
-      <p class="ingress liten">Tio delar, ungefär en halvtimme. Vart är vi på väg: 10, 8, 6, 4 eller 2 poäng, byte av svar kostar 1. Tre frågor: 60 sekunder, 1 poäng per rätt svar.</p>
+      <p class="ingress liten">Tio delar, ungefär en halvtimme. Vart är vi på väg: 10, 8, 6, 4 eller 2 poäng, byte av svar kostar 1. Tre frågor: 60 sekunder, 1 poäng per rätt svar. Går det för fort? Välj +15 s eller +30 s vid Tempo högst upp, när som helst.</p>
       <p><button class="lank" id="bytlage1">Byt till sällskap</button></p>
     </div>
   </section>
@@ -67,7 +67,7 @@
       <ul id="spelare" class="chips" aria-live="polite"></ul>
       <p class="tips mono" id="lobbytips"></p>
       <p><button class="knapp" id="fortsatt" hidden></button> <button class="knapp" id="starta">Starta resan</button> <button class="lank" id="lyssna" aria-pressed="false">Lyssna på introduktionen</button> <button class="lank" id="nytt">Nytt spel</button> <button class="lank" id="bytlage2">Spela själv i stället</button></p>
-      <p class="tips mono">Vart är vi på väg: 10 · 8 · 6 · 4 · 2 poäng, byte av svar −1 · Tre frågor: 60 sekunder, 1 poäng per rätt svar</p>
+      <p class="tips mono">Vart är vi på väg: 10 · 8 · 6 · 4 · 2 poäng, byte av svar −1 · Tre frågor: 60 sekunder, 1 poäng per rätt svar · Går det för fort? Tempo uppe till höger ger 15 eller 30 sekunder längre tid, när som helst</p>
       <p class="airplay">Apple TV: välj Skärmdubblering i Kontrollcenter på Mac, iPad eller iPhone (liggande läge). Chromecast: välj Casta i webbläsarens meny. Det går också bra med en hdmi-kabel. Ljudet följer med till tv:n. Knappen Poäng uppe till höger (eller tangenten P) visar ställningen när som helst.</p>
     </div>
     <div class="lobby-h">
@@ -143,6 +143,6 @@
 <script src="/assets/uppsalasparet/sek.js?v=3"></script>
 <script src="/assets/uppsalasparet/karta.js?v=1"></script>
 <script src="/assets/uppsalasparet/dela.js?v=4"></script>
-<script src="/assets/uppsalasparet/tv.js?v=7"></script>
+<script src="/assets/uppsalasparet/tv.js?v=8"></script>
 </body>
 </html>
