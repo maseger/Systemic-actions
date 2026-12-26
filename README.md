@@ -80,3 +80,12 @@ The same game for the Fagersta area, along Strömsholms kanal: Vad, Semla, Fager
 - `assets/fagerstasparet/innehall.py` is the single source and writes `innehall.js` (`window.FAGERSTA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
 - Facts come from Ekomuseum Bergslagen's pages (Västanfors, Fagersta, Semla, Strömsholms kanal, Engelsbergs bruk, Oljeön, Dunshammar, Trummelsberg), Svenska kyrkan's descriptions of Västanfors and Västervåla churches, Swedish Wikipedia (Västanfors, Trummelsbergs bruk, Åmänningen) and Naturkartan (Vad).
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key. Narration, place images and the map are logged in `assets/fagerstasparet/bild/LOGG.md`.
+
+## Danderydsspåret (`/danderydssparet`)
+
+The same game for Danderyd: Stocksundet, Cedergrenska tornet, Tranholmen, Danderyds sjukhus, Danderyds kyrka, Ekebysjön, Institut Mittag-Leffler, Djursholms slott, Djursholms kapell and Enebyberg. Same code, copied to `danderydssparet/` and `assets/danderydssparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/danderydssparet/innehall.py` is the single source and writes `innehall.js` (`window.DANDERYD_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Danderyds kommun (Djursholms slott, kulturmiljöhandboken, Ekebysjöns reserve leaflet), Svenska kyrkan (Danderyds kyrka, Djursholms kapell), Institut Mittag-Leffler's own history page, Stockholmskällan (Mörby lasarett), Riksantikvarieämbetet's rune register (U 128) and Wikipedia (Stocksundet, Tranholmen, Enebyberg). The tower clue says "nära hundra år" because sources disagree on when the interior was finished.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips). It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/danderydssparet/bild/LOGG.md`.
