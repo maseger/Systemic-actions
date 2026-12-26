@@ -63,6 +63,16 @@ The Vretaspåret game for Nacka: Hellasgården, Nacka gård, Kristinas jaktslott
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with Vretaspåret (games are keyed by their random code) but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/nackasparet/bild/LOGG.md`.
 
+## Väddöspåret (`/vaddosparet`)
+
+The Vretaspåret game for Väddö and the country around it: Väddö kanal, Älmsta, Roslagens sjöfartsmuseum at Kaplansbacken, Ortala bruk, Väddö kyrka, Barnens ö, Hallstavik, Herräng, Singö and Grisslehamn. Same code, copied to `vaddosparet/` and `assets/vaddosparet/` with its own content, narration and place images; see the Vretaspåret section for how it works.
+
+- `assets/vaddosparet/innehall.py` is the single source and writes `innehall.js` (`window.VADDO_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Swedish Wikipedia (Väddö kanal, Älmsta, Grisslehamn, Barnens ö, Ortala, Väddö kyrka, Singö, Singö kyrka, Herräng, Hallstavik, Roslagens sjöfartsmuseum, read 2026-12-26), Roslagen's visitor pages, Upplands fornminnesförening's yearbook 1948 on the museum's opening and Sveriges runinskrifter on U 593.
+- Narration: ElevenLabs, the same voice and tone as the other two. Parts 3–10 were recorded as two takes per part and cut at the silences between clips, located with the word timings.
+- It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with Vretaspåret (games are keyed by their random code) but keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/vaddosparet/bild/LOGG.md`.
+
 ## Fagerstaspåret (`/fagerstasparet`)
 
 The same game for the Fagersta area, along Strömsholms kanal: Vad, Semla, Fagersta, Västanfors, Åmänningen, Västervåla, Engelsbergs bruk, Oljeön, Dunshammar and Trummelsberg. Same code, copied to `fagerstasparet/` and `assets/fagerstasparet/`; see the Vretaspåret section for how it works.
