@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap); punkter som låg på varandra är isärskjutna. */
+window.DETROIT_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[76.93, 55.95], [48.44, 40.57], [45.27, 64.41], [35.61, 26.68], [35.1, 14.53], [28.94, 14.0], [23.07, 20.87], [28.44, 65.42], [29.41, 75.69], [30.49, 86.0]]};
