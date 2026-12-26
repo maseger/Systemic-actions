@@ -52,3 +52,12 @@ The same *På spåret* format as Julspåret, for the area around Vreta, Ytternä
 - The page opens with a choice. *Jag spelar själv* runs the whole game on one screen (computer, tablet or phone, portrait allowed) with answer fields on the page and no network; *Vi är ett sällskap* is the TV lobby with phones. After the final standings, `dela.js` draws a result image (1080 × 1350) and offers the phone's share sheet, a Facebook link share and *Spara bilden*; Instagram has no web share link, so it goes through the share sheet or the saved image. Phones in a group get the same box with their own score. The opening screen also has *Dela quizen* (share sheet, Facebook link share or *Kopiera länken*).
 - The lobby explains the setup in three steps (share the screen to a TV, join by phone, start) and *Lyssna på introduktionen* reads it aloud (`ljud/valkommen.mp3`); it plays on request because browsers need a tap before audio.
 - `/vretasparet?prov` runs a fast silent rehearsal and `?del=N` starts at part N. The page reuses `assets/julklapp/julklapp.css`, `gemensam.js` and `qr.js`.
+
+## Nackaspåret (`/nackasparet`)
+
+The Vretaspåret game for Nacka: Hellasgården, Nacka gård, Kristinas jaktslott at Stora Sickla, Svindersvik, Danvikshem, Nacka strand, Nyckelviken, Baggensstäket, Erstavik and Saltsjöbaden. Same code, copied to `nackasparet/` and `assets/nackasparet/` with its own content, narration and place images; see the Vretaspåret section for how it works.
+
+- `assets/nackasparet/innehall.py` is the single source and writes `innehall.js` (`window.NACKA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Nacka kommun's culture programme and signs, Sjöhistoriska museet's reports on Svindersviken and general reference works. "Kristinas jaktslott" is the local name Mattias gave for the white house at Stora Sickla (about where Bauhaus stands now); the clues say "i folkmun" and the first question notes that some twenty houses in Sweden carry that name.
+- It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with Vretaspåret (games are keyed by their random code) but keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/nackasparet/bild/LOGG.md`.
