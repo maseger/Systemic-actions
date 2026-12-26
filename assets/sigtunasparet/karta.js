@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap). De fem första ligger i den infällda stadskartan. */
+window.SIGTUNA_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[62.96, 33.51], [67.63, 16.44], [63.98, 17.04], [64.19, 27.34], [39.88, 36.9], [20.63, 15.0], [44.6, 61.3], [56.03, 89.0], [81.83, 84.99], [82.17, 16.86]]};

@@ -1,0 +1,2 @@
+/* Kartan före slutställningen: översikt till vänster, centrala Gävle till höger. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap). */
+window.GAVLE_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[3.8, 64.56], [49.6, 41.32], [65.37, 41.7], [70.65, 35.11], [70.14, 43.41], [74.34, 43.28], [80.14, 25.28], [91.41, 73.05], [33.29, 54.17], [34.09, 39.02]]};
