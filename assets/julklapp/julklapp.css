@@ -1,0 +1,27 @@
+/* Julspåret – julklappsquiz. Färger och typsnitt: Mattias Seger · Ledarskapsböcker (lb-). */
+@font-face { font-family: "Newsreader"; font-weight: 400; font-style: normal; font-display: swap; src: url(/assets/fonts/newsreader-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Newsreader"; font-weight: 400; font-style: italic; font-display: swap; src: url(/assets/fonts/newsreader-latin-400-italic.woff2) format("woff2"); }
+@font-face { font-family: "Newsreader"; font-weight: 500; font-style: normal; font-display: swap; src: url(/assets/fonts/newsreader-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plex Mono"; font-weight: 400; font-style: normal; font-display: swap; src: url(/assets/fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2"); }
+:root {
+  --forest: #183229; --forest-2: #22433A; --moss: #2E5548; --night: #0F211B;
+  --copper: #A65A2E; --copper-light: #E0A57A; --cream: #ECE7DC; --cream-soft: #AFBBB3;
+  --paper: #F1EDE4; --ink: #1B2320;
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --mono: "Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: radial-gradient(120% 90% at 50% 0%, var(--forest-2), var(--forest) 55%, var(--night)); color: var(--cream); font-family: var(--serif); -webkit-font-smoothing: antialiased; }
+.mono { font-family: var(--mono); letter-spacing: .12em; text-transform: uppercase; }
+button { font: inherit; cursor: pointer; }
+.knapp { background: var(--copper); color: var(--paper); border: 0; border-radius: 999px; padding: .7em 1.6em; font-weight: 500; }
+.knapp:disabled { opacity: .45; cursor: default; }
+.knapp:focus-visible, input:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; }
+.mark { position: fixed; left: 0; right: 0; bottom: .5vh; text-align: center; font-family: var(--mono); font-size: max(9px, .75vw); color: var(--cream-soft); opacity: .55; pointer-events: none; z-index: 3; }
+
+/* Snö: små, långsamma, i bakgrunden */
+.sno { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 1; }
+.sno i { position: absolute; top: -3vh; border-radius: 50%; background: #fff; opacity: .5; animation: fall linear infinite; }
+@keyframes fall { to { transform: translate3d(var(--dx, 2vw), 106vh, 0); } }
+@media (prefers-reduced-motion: reduce) { .sno { display: none; } }
