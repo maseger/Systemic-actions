@@ -55,3 +55,7 @@ Akvareller från trakten för ledtrådsrundan, samma stilblock som `-a`. `omg-01
 | omg-15 | a flowering summer meadow with an old wooden hay-drying rack, swallows, a grey timber barn |
 | omg-16 | a fork in a gravel road with an old weathered wooden signpost with blank boards, fields and spruce forest |
 
+
+## Kartan (`karta.jpg`), 2026-12-26
+
+Inte AI-genererad. Stamen Designs akvarellkartblad (CC BY 4.0, data © OpenStreetMap), hämtade från Cooper Hewitts arkiv på zoomnivå 15, hopfogade och beskurna. Två blad längst ner till höger saknades i arkivet (öppet vatten); den rutan är fylld med en spegling av vattnet ovanför. Punkterna i `karta.js` är räknade ur platsernas koordinater i OpenStreetMap; Vreta är satt mitt i byn (59.7680, 17.5940).
