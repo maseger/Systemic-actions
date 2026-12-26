@@ -46,6 +46,7 @@ def tala(s):
     s = re.sub(r'\$(\d[\d,]*)', lambda m: heltal(int(m[1].replace(',', ''))) + (' dollar' if m[1] == '1' else ' dollars'), s)
     s = re.sub(r'\b(\d{3,4})s\b', lambda m: tiotal(int(m[1])), s)
     s = re.sub(r"\b'?(\d0)s\b", lambda m: TIO[int(m[1]) // 10][:-1] + 'ies', s)
+    s = re.sub(r'\b(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2})\b(?!,?\d)', lambda m: m[1] + ' ' + ordning(heltal(int(m[2]))), s)
     s = re.sub(r'\b(\d[\d,]*)(st|nd|rd|th)\b', lambda m: ordning(heltal(int(m[1].replace(',', '')))), s)
     s = re.sub(r'\b(\d{1,3}(?:,\d{3})+)\b', lambda m: heltal(int(m[1].replace(',', ''))), s)
     s = re.sub(r'\b(\d+)\.(\d+)\b', lambda m: heltal(int(m[1])) + ' point ' + ' '.join(ETT[int(c)] for c in m[2]), s)
