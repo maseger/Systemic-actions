@@ -98,3 +98,12 @@ The same game for Lidingö: Lidingöbron, Millesgården, Lidingö kyrka, the AGA
 - Facts come from Lidingö stad's kulturmiljöprogram, Naturkartan, Länsstyrelsen, Millesgården, Lidingöloppet and general reference works.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/lidingosparet/bild/LOGG.md`. The place images show the settings, not the artworks at Millesgården or Kappsta.
+
+## Vallentunaspåret (`/vallentunasparet`)
+
+The same game for Vallentuna: Arkils tingstad, Vallentuna kyrka, Kvarnbadet, Lindholmens gård, Granbyhällen, Kårsta station, Vada sjökullar, Brottby kvarn, Össeby kyrkoruin and Angarnssjöängen. Same code, copied to `vallentunasparet/` and `assets/vallentunasparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/vallentunasparet/innehall.py` is the single source and writes `innehall.js` (`window.VALLENTUNA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Stockholms läns museum's Runriket guide, Stockholms stift's church descriptions, Vallentuna församling and Össeby församling, Länsstyrelsen and Naturkartan (Angarnssjöängen, Vada sjökullar), Vallentuna kommun (Kvarnbadet), rundata.info and Wikipedia (Lindholmens gård, Brottby kvarn, Roslagsbanan).
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips). It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/vallentunasparet/bild/LOGG.md`. The place images show invented serpent-band carvings, not the real inscriptions.
