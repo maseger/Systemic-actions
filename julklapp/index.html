@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#183229">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Julspåret">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Julspåret 2026</title>
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
+<link rel="stylesheet" href="/assets/julklapp/tv.css?v=6">
+</head>
+<body>
+<div class="vrid">Vrid skärmen till liggande läge för att visa Julspåret på tv:n.</div>
+<div id="scen">
+  <header class="topp">
+    <span class="mono">Julspåret 2026</span>
+    <span class="mono" id="resa"></span>
+    <span class="mono" id="kodruta"></span>
+  </header>
+
+  <section id="v-lobby" class="vy">
+    <div class="lobby-v">
+      <p class="mono kicker">Två julklappar · två delar · två frågor per del</p>
+      <h1>Jul<em>spåret</em></h1>
+      <p class="ingress">Skanna koden med mobilen, skriv ditt namn och häng med. Varje del har två frågor: först vart vi är på väg, sedan vad som väntar där.</p>
+      <ul id="spelare" class="chips" aria-live="polite"></ul>
+      <p><button class="knapp" id="starta">Starta resan</button> <button class="lank" id="nytt">Nytt spel</button></p>
+      <p class="tips mono">Poäng 10 · 8 · 6 · 4 · 2 · byte av svar −1</p>
+      <p class="airplay">Apple TV: öppna den här sidan på Mac, iPad eller iPhone i liggande läge och välj Skärmdubblering i Kontrollcenter. Ljudet följer med till tv:n.</p>
+    </div>
+    <div class="lobby-h">
+      <div id="qr" class="qr"></div>
+      <p class="mono" id="adress"></p>
+    </div>
+  </section>
+
+  <section id="v-text" class="vy" hidden><div class="mitten"><p class="mono kicker" id="t-kicker"></p><h1 id="t-rubrik"></h1><p class="ingress" id="t-under"></p></div></section>
+
+  <section id="v-fraga" class="vy" hidden>
+    <div class="poang"><span id="niva">10</span><small class="mono">poäng</small></div>
+    <div class="mitt">
+      <div id="bilder" class="bilder"></div>
+      <p id="ledtrad" class="ledtrad"></p>
+      <div class="tid"><i id="tidbar"></i></div>
+    </div>
+    <ul id="svarat" class="chips nere"></ul>
+  </section>
+
+  <section id="v-tavla" class="vy" hidden>
+    <div class="mitten bred">
+      <p class="mono kicker" id="f-kicker"></p>
+      <h1 id="f-rubrik"></h1>
+      <p class="ingress" id="f-under"></p>
+      <table id="tavla"></table>
+      <p><button class="knapp" id="vidare" hidden>Nästa resa</button></p>
+      <p class="tips mono" id="f-tips">Klicka på ✓ / ✗ för att ändra en bedömning</p>
+    </div>
+  </section>
+  <section id="v-bok" class="vy" hidden>
+    <div class="bokkort">
+      <p class="mono kicker">Rätt svar: Bo Lundwall · Julklappen till William, Vendela, Amanda och Gabriel</p>
+      <div id="bokqr" class="bokqr"></div>
+      <h1>Målade möten</h1>
+      <p class="ingress">Bo Lundwall · Akvareller och oljemålningar</p>
+      <p class="tips mono">Skanna och bläddra bland målningarna på bolundwall.com/books · God jul!</p>
+      <p><button class="lank" id="slutknapp">Slutställning</button></p>
+    </div>
+  </section>
+</div>
+<div class="mark">Direction, Ideas, text and design by MS, editing and generation by AI · berättarröst: Mattias Seger, AI-genererad · foton: Wikimedia Commons, se byline</div>
+<script src="/assets/julklapp/qr.js?v=1"></script>
+<script src="/assets/julklapp/gemensam.js?v=1"></script>
+<script src="/assets/julklapp/tv.js?v=6"></script>
+</body>
+</html>
