@@ -20,9 +20,20 @@ pfx = re.sub(r'[^A-Z]', '', meta['stad'].upper())
 platt = lambda s: re.sub(r'\s+', ' ', s).strip()
 SIFFRA = {'10': 'ten', '8': 'eight', '6': 'six', '4': 'four', '2': 'two', '1': 'one', '3': 'three', '5': 'five', '7': 'seven', '9': 'nine'}
 enkel = lambda w: (lambda x: SIFFRA.get(x, x))(re.sub(r'[^a-z0-9]', '', w.lower()))
-medier = {}
+medier, skapad = {}, {}
 for f in statusar:
-    for m in json.load(open(f)).get('media', []): medier[m['generation_id']] = m
+    d = json.load(open(f))
+    for m in d.get('media', []): medier[m['generation_id']] = m
+    for g in d.get('generations', []): skapad[g['id']] = g.get('created_at_unix_ms', 0)
+# Sex tagningar i den ordning de spelades in: (intro, välkommen, slut, del 1), (del 2–3), (4–5), (6–7), (8–9), (10).
+# Då behöver tagningens text inte vara tecken för tecken den i tal.json (siffror kan stå som siffror); manuset passas mot avskriften.
+DEL = lambda n: ['d%d_%s' % (n, x) for x in (10, 8, 6, 4, 2, 'plats', 'fragor', 'facit')]
+PLAN = [['intro', 'valkommen', 'slut'] + DEL(1), DEL(2) + DEL(3), DEL(4) + DEL(5), DEL(6) + DEL(7), DEL(8) + DEL(9), DEL(10)]
+plan = {}
+if '--plan' in statusar:
+    statusar.remove('--plan'); ordning = sorted(medier, key=lambda g: skapad.get(g, 0))
+    if len(ordning) != len(PLAN): sys.exit('Väntade %d tagningar, fick %d' % (len(PLAN), len(ordning)))
+    plan = dict(zip(ordning, PLAN))
 modell = WhisperModel('base.en', device='cpu', compute_type='int8')
 kvar = dict(tal); sek = {}; varningar = []
 def las(fil): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', str(fil), '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, dtype=np.float32)
@@ -31,11 +42,16 @@ def tystnader(fil):
     return list(zip([float(x) for x in re.findall(r'silence_start: ([\d.]+)', ut)], [float(x) for x in re.findall(r'silence_end: ([\d.]+)', ut)]))
 for gid, m in medier.items():
     stycken = [platt(p) for p in re.sub(r'^\[[^\]]*\]\s*', '', m['prompt']).split('\n\n') if p.strip()]
-    nycklar = []
-    for p in stycken:
-        k = [k for k, v in tal.items() if platt(v) == p]
-        if not k: sys.exit('Okänd replik i tagning %s: %s' % (gid, p[:80]))
-        nycklar.append(k[0])
+    if plan:
+        nycklar = plan[gid]
+        if len(stycken) != len(nycklar): varningar.append('%s …: tagningen har %d stycken, planen %d' % (nycklar[0], len(stycken), len(nycklar)))
+        stycken = [platt(tal[k]) for k in nycklar]
+    else:
+        nycklar = []
+        for p in stycken:
+            k = [k for k, v in tal.items() if platt(v) == p]
+            if not k: sys.exit('Okänd replik i tagning %s: %s' % (gid, p[:80]))
+            nycklar.append(k[0])
     if not any(k in kvar for k in nycklar): continue
     ra = ARB / (gid + '.mp3')
     if not ra.exists(): urllib.request.urlretrieve(m.get('master_url') or m['url'], ra)
