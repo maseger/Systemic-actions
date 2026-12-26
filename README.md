@@ -63,6 +63,16 @@ The Vretaspåret game for Nacka: Hellasgården, Nacka gård, Kristinas jaktslott
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with Vretaspåret (games are keyed by their random code) but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/nackasparet/bild/LOGG.md`.
 
+## Söderspåret (`/sodersparet`)
+
+The Vretaspåret game for Gamla stan and Södermalm: Kungliga slottet, Storkyrkan, Stortorget, Mårten Trotzigs gränd, Riddarholmskyrkan, Slussen, Mosebacke, Katarina kyrka, Münchenbryggeriet and Långholmen. Same code as Nackaspåret, copied to `sodersparet/` and `assets/sodersparet/`; see the Vretaspåret section for how it works.
+
+- `assets/sodersparet/innehall.py` is the single source and writes `innehall.js` (`window.SODER_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts were checked on 2026-12-26 against English Wikipedia and web searches; the ones that rest on general reference only are listed as unconfirmed in the pull request that added the game.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- The map before the final standings is built from Stamen Design's watercolour tiles (zoom level 15).
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/sodersparet/bild/LOGG.md`.
+
 ## Väddöspåret (`/vaddosparet`)
 
 The Vretaspåret game for Väddö and the country around it: Väddö kanal, Älmsta, Roslagens sjöfartsmuseum at Kaplansbacken, Ortala bruk, Väddö kyrka, Barnens ö, Hallstavik, Herräng, Singö and Grisslehamn. Same code, copied to `vaddosparet/` and `assets/vaddosparet/` with its own content, narration and place images; see the Vretaspåret section for how it works.
