@@ -51,6 +51,7 @@ The same *På spåret* format as Julspåret, for the area around Vreta, Ytternä
 - State lives in `vretasparet_spel` and `vretasparet_svar` in the Supabase project *Commander-champs*, open to the publishable key by design; only first names are stored. Round `2·part − 1` is the place, `2·part` the three questions. The screen keeps the game in `localStorage`, so a reload offers *Fortsätt från del N*.
 - The page opens with a choice. *Jag spelar själv* runs the whole game on one screen (computer, tablet or phone, portrait allowed) with answer fields on the page and no network; *Vi är ett sällskap* is the TV lobby with phones. After the final standings, `dela.js` draws a result image (1080 × 1350) and offers the phone's share sheet, a Facebook link share and *Spara bilden*; Instagram has no web share link, so it goes through the share sheet or the saved image. Phones in a group get the same box with their own score. The opening screen also has *Dela quizen* (share sheet, Facebook link share or *Kopiera länken*).
 - The lobby explains the setup in three steps (share the screen to a TV, join by phone, start) and *Lyssna på introduktionen* reads it aloud (`ljud/valkommen.mp3`); it plays on request because browsers need a tap before audio.
+- Before the final standings the screen shows a map of the ten places for 15 seconds (`karta.js` + `bild/karta.jpg`). The map is real geography: Stamen Design's watercolour tiles (CC BY 4.0, data © OpenStreetMap, credited on the page), stitched and cropped, with each marker placed from the place's OpenStreetMap coordinates. Nackaspåret has the same view.
 - `/vretasparet?prov` runs a fast silent rehearsal and `?del=N` starts at part N. The page reuses `assets/julklapp/julklapp.css`, `gemensam.js` and `qr.js`.
 
 ## Nackaspåret (`/nackasparet`)
@@ -71,3 +72,11 @@ The Vretaspåret game for Väddö and the country around it: Väddö kanal, Älm
 - Narration: ElevenLabs, the same voice and tone as the other two. Parts 3–10 were recorded as two takes per part and cut at the silences between clips, located with the word timings.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with Vretaspåret (games are keyed by their random code) but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/vaddosparet/bild/LOGG.md`.
+
+## Fagerstaspåret (`/fagerstasparet`)
+
+The same game for the Fagersta area, along Strömsholms kanal: Vad, Semla, Fagersta, Västanfors, Åmänningen, Västervåla, Engelsbergs bruk, Oljeön, Dunshammar and Trummelsberg. Same code, copied to `fagerstasparet/` and `assets/fagerstasparet/`; see the Vretaspåret section for how it works.
+
+- `assets/fagerstasparet/innehall.py` is the single source and writes `innehall.js` (`window.FAGERSTA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Ekomuseum Bergslagen's pages (Västanfors, Fagersta, Semla, Strömsholms kanal, Engelsbergs bruk, Oljeön, Dunshammar, Trummelsberg), Svenska kyrkan's descriptions of Västanfors and Västervåla churches, Swedish Wikipedia (Västanfors, Trummelsbergs bruk, Åmänningen) and Naturkartan (Vad).
+- It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key. Narration, place images and the map are logged in `assets/fagerstasparet/bild/LOGG.md`.
