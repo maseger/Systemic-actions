@@ -98,3 +98,13 @@ The same game for Lidingö: Lidingöbron, Millesgården, Lidingö kyrka, the AGA
 - Facts come from Lidingö stad's kulturmiljöprogram, Naturkartan, Länsstyrelsen, Millesgården, Lidingöloppet and general reference works.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/lidingosparet/bild/LOGG.md`. The place images show the settings, not the artworks at Millesgården or Kappsta.
+
+## Ekeröspåret (`/ekerosparet`)
+
+The Vretaspåret game for Ekerö kommun: Drottningholms slott, Ekebyhovs slott, Helgö, Barnbyn Skå, Svartsjö slott, Stenhamra, Eldgarnsö, Munsö kyrka, Hovgården on Adelsö and Birka. Same code, copied from `nackasparet/` to `ekerosparet/` and `assets/ekerosparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/ekerosparet/innehall.py` is the single source and writes `innehall.js` (`window.EKERO_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Länsstyrelsen and Naturkartan (Eldgarnsö), Svenska kyrkan and Stockholms stift (Munsö kyrka), Statens fastighetsverk and the 1888 riksdag papers (Svartsjö), Unesco and Riksantikvarieämbetet (Birka, Hovgården, Drottningholm), Stockholm city documents (Barnbyn Skå) and Wikipedia as support (Ekebyhov, Helgö, Stenhamra).
+- It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other tracks (games are keyed by their random code) but keeps its own `localStorage` key.
+- The map (`karta.js`, `bild/karta.jpg`) is Stamen Design's watercolour tiles at zoom 13, with markers from OpenStreetMap coordinates. Two markers are approximations: Barnbyn Skå sits on the hamlet Skå-Edeby, and Stenhamra on the village centre rather than the quarry.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/ekerosparet/bild/LOGG.md`.
