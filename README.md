@@ -62,3 +62,12 @@ The Vretaspåret game for Nacka: Hellasgården, Nacka gård, Kristinas jaktslott
 - Facts come from Nacka kommun's culture programme and signs, Sjöhistoriska museet's reports on Svindersviken and general reference works. "Kristinas jaktslott" is the local name Mattias gave for the white house at Stora Sickla (about where Bauhaus stands now); the clues say "i folkmun" and the first question notes that some twenty houses in Sweden carry that name.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with Vretaspåret (games are keyed by their random code) but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/nackasparet/bild/LOGG.md`.
+
+## Danderydsspåret (`/danderydssparet`)
+
+The same game for Danderyd: Stocksundet, Cedergrenska tornet, Tranholmen, Danderyds sjukhus, Danderyds kyrka, Ekebysjön, Institut Mittag-Leffler, Djursholms slott, Djursholms kapell and Enebyberg. Same code, copied to `danderydssparet/` and `assets/danderydssparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/danderydssparet/innehall.py` is the single source and writes `innehall.js` (`window.DANDERYD_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Danderyds kommun (Djursholms slott, kulturmiljöhandboken, Ekebysjöns reserve leaflet), Svenska kyrkan (Danderyds kyrka, Djursholms kapell), Institut Mittag-Leffler's own history page, Stockholmskällan (Mörby lasarett), Riksantikvarieämbetet's rune register (U 128) and Wikipedia (Stocksundet, Tranholmen, Enebyberg). The tower clue says "nära hundra år" because sources disagree on when the interior was finished.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips). It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/danderydssparet/bild/LOGG.md`.
