@@ -81,6 +81,15 @@ The same game for the Fagersta area, along Strömsholms kanal: Vad, Semla, Fager
 - Facts come from Ekomuseum Bergslagen's pages (Västanfors, Fagersta, Semla, Strömsholms kanal, Engelsbergs bruk, Oljeön, Dunshammar, Trummelsberg), Svenska kyrkan's descriptions of Västanfors and Västervåla churches, Swedish Wikipedia (Västanfors, Trummelsbergs bruk, Åmänningen) and Naturkartan (Vad).
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key. Narration, place images and the map are logged in `assets/fagerstasparet/bild/LOGG.md`.
 
+## Gävlespåret (`/gavlesparet`)
+
+The same game for Gävle, along Gavleån from Storsjön to the sea: Forsbacka bruk, Boulognerskogen, Heliga Trefaldighets kyrka, Gävlebocken, Gävle slott, Gamla Gefle, Gevalia, Sveriges Järnvägsmuseum, Furuviksparken and Limön. Same code, copied to `gavlesparet/` and `assets/gavlesparet/`; see the Vretaspåret section for how it works.
+
+- `assets/gavlesparet/innehall.py` is the single source and writes `innehall.js` (`window.GAVLE_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Länsstyrelsen Gävleborg (Gävle slott, Forsbacka herrgård, Tolvfors bruk, Limöns naturreservat and its skötselplan), Länsmuseet Gävleborg's report 2022:20 on Forsbacka herrgård, Svenska kyrkan Gävle's history of Heliga Trefaldighets kyrka and its renovation pages, Visit Gävle (the culture walk, Gävlebockens öde, the goat's FAQ, Boulognerskogen, Limön), Järnvägsmuseet's own pages, JDE's account of Gevalia's history and Parks and Resorts' press release on Furuvik, all read 2026-12-26.
+- The map before the final score has two panels: an overview on the left (Forsbacka, Furuvik, Limön) and central Gävle on the right, because seven of the places lie within a few kilometres of each other.
+- It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key. Narration, place images and the map are logged in `assets/gavlesparet/bild/LOGG.md`.
+
 ## Danderydsspåret (`/danderydssparet`)
 
 The same game for Danderyd: Stocksundet, Cedergrenska tornet, Tranholmen, Danderyds sjukhus, Danderyds kyrka, Ekebysjön, Institut Mittag-Leffler, Djursholms slott, Djursholms kapell and Enebyberg. Same code, copied to `danderydssparet/` and `assets/danderydssparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
