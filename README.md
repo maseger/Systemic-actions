@@ -107,3 +107,12 @@ The Vretaspåret game for Sigtuna kommun: Stora gatan, Mariakyrkan, S:t Olofs ky
 - Facts come from Destination Sigtuna's guides and walking map, Sigtuna museum's reports (Stora gatan, S:t Olof, the town hall), Svenska kyrkan in Sigtuna, Sigtunastiftelsen, Kungliga slotten (Rosersberg), Vitterhetsakademien (Skånelaholm) and Swedavia (Arlanda), with Wikipedia as support for Wenngarn and Steninge. Skokloster is left out because it lies in Håbo kommun.
 - The map (`bild/karta.jpg`, `karta.js`) is an overview at zoom 13 with an inset of Sigtuna town at zoom 16, because five of the places lie within a few hundred metres of each other; the first five points sit in the inset.
 - It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images are logged in `assets/sigtunasparet/bild/LOGG.md`.
+
+## Gotlandsspåret (`/gotlandssparet`)
+
+The Vretaspåret game for Gotland: Visby ringmur, Almedalen, Lummelundagrottan, Slite, Bungemuseet, Langhammars on Fårö, Roma kloster, Torsburgen, Stora Karlsö and Hoburgen. Same code as Sigtunaspåret, copied to `gotlandssparet/` and `assets/gotlandssparet/`; see the Vretaspåret section for how it works.
+
+- `assets/gotlandssparet/innehall.py` is the single source and writes `innehall.js` (`window.GOTLAND_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Länsstyrelsen i Gotlands län's pages on the reserves and heritage sites, Naturkartan, Region Gotland, Sjöfartsverket, Heidelberg Materials, Bungemuseet and Wikipedia.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- The map before the final standings shows the whole island with an inset of Visby's old town for the first two places.
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/gotlandssparet/bild/LOGG.md`.
