@@ -204,3 +204,15 @@ body.solo .bilder { height: 40vh; } body.solo .bilder.liten { height: 30vh; }
   body.staende .kartlista li { gap: 2vw; } body.staende .kartlista li::before { width: 5.4vw; height: 5.4vw; font-size: 2.8vw; border-width: .4vw; }
   body.staende .kartpunkt { width: 6vw; height: 6vw; margin: -3vw 0 0 -3vw; font-size: 3vw; border-width: .5vw; } body.staende .kartkalla { font-size: 2.4vw; }
 }
+
+/* Tempo: reglaget i sidhuvudet, synligt hela tiden */
+.fart { display: inline-flex; align-items: center; border: 1px solid var(--moss); border-radius: 999px; overflow: hidden; background: rgba(15,33,27,.6); }
+.fart .fartnamn { padding: 0 1.2vh 0 1.6vh; color: var(--cream-soft); }
+.fart button { background: none; border: 0; border-left: 1px solid var(--moss); color: var(--cream-soft); padding: .6vh 1.4vh; font-size: 1.7vh; cursor: pointer; }
+.fart button[aria-pressed="true"] { background: var(--copper-light); color: var(--night); }
+.fart button:focus-visible { outline: 3px solid var(--copper-light); outline-offset: -3px; }
+@media (orientation: portrait) {   /* stående sida rullar: reglaget ligger fast i nederkanten så att det alltid är framme */
+  body.staende .fart { position: fixed; left: 50%; bottom: calc(2.5vw + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 5; background: var(--night); border-color: var(--copper-light); box-shadow: 0 1vw 5vw rgba(0,0,0,.55); white-space: nowrap; }
+  body.staende .fart button, body.staende .fart .fartnamn { font-size: 3.4vw; } body.staende .fart button { padding: 2.2vw 3.4vw; } body.staende .fart .fartnamn { padding: 0 2.4vw 0 3.4vw; }
+  body.staende #scen { padding-bottom: 20vw; }
+}
