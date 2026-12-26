@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap). Nummer 2, 3 och 4 är isärdragna; linjerna i bilden pekar på de riktiga platserna. */
+window.SILJAN_KARTA = {"bild": "karta", "forhallande": 0.7993, "punkter": [[56.89, 92.34], [32.2, 81.47], [31.95, 73.05], [49.42, 77.54], [42.79, 55.43], [62.18, 43.94], [59.81, 39.11], [53.75, 28.88], [59.08, 22.39], [72.18, 7.62]]};

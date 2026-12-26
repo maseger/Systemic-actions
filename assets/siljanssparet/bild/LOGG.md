@@ -1,0 +1,38 @@
+# Bildlogg, Siljansspåret
+
+Platsbilder skapade 2026-12-26 i ChatGPT (arbetsytan Luminus), 1672 × 941, beskurna till 1600 × 900 JPEG. Originalen heter `siljanssparet-<fil>.png` och ligger i `Downloads/luminus-foton` (`dalhalla-f` kommer från `siljanssparet-dalhalla-f2.png`; första försöket gav fel motiv). `-a` är akvarell, `-f` fotografisk bild. Bilderna är illustrationer, inte avbildningar av de verkliga platserna.
+
+Stilblock `-a`: Loose, luminous watercolour painting on textured paper, wet-on-wet washes, soft edges, muted palette of forest green, moss, warm copper and cream. Motif: … No people, no text, no signature. Wide landscape format 16:9.
+
+Stilblock `-f`: Photorealistic photograph, natural light, documentary style. Motif: … No people, no text. Wide landscape format 16:9.
+
+| Fil | Motiv i prompten |
+|---|---|
+| insjon-a | a small Swedish village by a calm forest lake, a little old wooden railway station, red wooden houses and a large plain warehouse building among pines |
+| insjon-f | the interior of a small early 1900s Swedish bicycle repair workshop, an old black bicycle on a stand, hand tools on a worn wooden bench, light from a small window |
+| kyrkan-a | a large white stone country church with a dark onion-shaped dome on its roof and a separate wooden bell tower, on a headland where a river leaves a big lake, tall birches |
+| kyrkan-f | a snowy avenue of old birch trees leading to a large white stone country church with a dark onion-shaped dome, a wooden bell tower beside it, winter afternoon light |
+| hildasholm-a | a white-plastered 1910s Swedish country house with small-paned windows and a tiled roof, a formal garden with clipped hedges and flower beds sloping down towards a large lake |
+| hildasholm-f | a walled flower garden in high summer with stone steps, clipped box hedges and roses, a white-plastered early 1900s country house behind, a glimpse of a lake between the trees |
+| sammilsdalen-a | a wide grassy hollow like a natural amphitheatre in a small-town park, a tall traditional Swedish midsummer pole dressed in birch leaves and flower wreaths standing at the bottom, birches around the rim |
+| sammilsdalen-f | a snow-covered bowl-shaped hollow in a small-town park at winter dusk, sledge tracks down the slopes, a wooden sledge left at the top, a bare tall wooden pole standing at the bottom, birches |
+| holen-a | a cluster of old unpainted dark timber log farmhouses with turf and wooden shingle roofs on a granite hilltop, wooden rail fences, a wide lake far below |
+| holen-f | the enclosed yard of an old Swedish log farm, weathered dark timber houses on stone footings, a small-paned window with white trim, a wooden gate, summer grass and wild flowers |
+| vidablick-a | a tall slender wooden lookout tower with a viewing platform on a forested hilltop, far below a wide lake with a small town on its shore |
+| vidablick-f | the view from the wooden railing of a high lookout tower over spruce forest, farmland and a very wide lake at sunset, a small town on the shore far below |
+| langbryggan-a | a very long wooden pier stretching straight out into a wide calm lake, low blue forested hills on the far shore, summer evening light |
+| langbryggan-f | a very long narrow wooden pier stretching far out into a wide calm lake in morning mist, a small old white passenger steamer moored at the far end |
+| nittsjo-a | an old pottery and brickworks in the Swedish countryside, low red wooden and brick factory buildings with a tall brick chimney, stacks of red clay pots and tiles outside, birches |
+| nittsjo-f | wooden shelves of plain unglazed red earthenware bowls, jugs and vases drying in an old pottery workshop, a potter's wheel with wet clay in the foreground, dusty window light |
+| dalhalla-a | a deep disused limestone quarry with terraced pale rock walls, emerald green water at the bottom and a small open-air stage standing in the water, pine forest along the rim |
+| dalhalla-f | an open-air concert arena at the bottom of a deep disused limestone quarry, rows of empty seats facing a stage that stands in turquoise water, pale terraced rock walls rising all around, pine forest on the rim, blue hour light |
+| styggforsen-a | a tall narrow waterfall dropping down a steep pale limestone cliff into a wooded ravine, spruce trees, moss and ferns |
+| styggforsen-f | wooden stairs and a small footbridge along a steep limestone cliff beside a tall waterfall in a spruce ravine, autumn leaves, wet rock |
+
+## Kartan
+
+`karta.jpg` är Stamen Designs akvarellkarta (CC BY 4.0, data © OpenStreetMap), rutor på zoomnivå 12, hopsatta och beskurna till 1199 × 1500 (stående, eftersom resan går från söder till norr). Punkterna i `../karta.js` är räknade ur koordinater från OpenStreetMap (Nominatim): Insjön (Clas Ohlson) 60.6738, 15.0904; Leksands kyrka 60.7311, 14.9825; Hildasholm 60.7340, 14.9809; Sammilsdal 60.7321, 14.9913; Holens gammelgård 60.8190, 14.9997; Vidablick 60.8641, 15.1244; Långbryggan 60.8830, 15.1092; Nittsjö keramik 60.9231, 15.0702; Dalhalla 60.9484, 15.1044; Styggforsen 61.0061, 15.1888. Kyrkan, Hildasholm och Sammilsdalen ligger inom 600 meter från varandra, så nummer 2, 3 och 4 är isärdragna på kartan; tunna linjer i bilden pekar på de riktiga platserna. Insjön är satt vid Clas Ohlson, inte vid ortens mittpunkt.
+
+## Rösten
+
+21 tagningar i ElevenLabs (röst `wQAxcy6Lt3471wIcuqzG`, modell `eleven_v4`, flöde `4QotTxig6fsNU3PiIHQB`), klippta till 83 klipp i den verkliga tystnaden före nästa repliks första ord. Kortaste pausen vid ett klipp är 0,36 sekunder.
