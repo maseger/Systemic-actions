@@ -98,3 +98,12 @@ The same game for Lidingö: Lidingöbron, Millesgården, Lidingö kyrka, the AGA
 - Facts come from Lidingö stad's kulturmiljöprogram, Naturkartan, Länsstyrelsen, Millesgården, Lidingöloppet and general reference works.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/lidingosparet/bild/LOGG.md`. The place images show the settings, not the artworks at Millesgården or Kappsta.
+
+## Uppsalaspåret (`/uppsalasparet`)
+
+The same game for Uppsala: Gamla Uppsala, Uppsala domkyrka, Gustavianum, Carolina Rediviva, Uppsala slott, Fyrisån, Ekeby bruk, Flogsta, Kungsängen and Linnés Hammarby. Same code, copied to `uppsalasparet/` and `assets/uppsalasparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/uppsalasparet/innehall.py` is the single source and writes `innehall.js` (`window.UPPSALA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Svenska kyrkan's pages on the cathedral, Uppsala University's pages on Gustavianum, Carolina Rediviva, Silverbibeln and Linnés Hammarby, Länsstyrelsen and Naturkartan on Uppsala kungsäng, Uppsala kommun, SVT on Flogstavrålet, UTN on Forsränningen, and Wikipedia as support.
+- It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/uppsalasparet/bild/LOGG.md`.
+
