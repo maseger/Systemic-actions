@@ -107,3 +107,12 @@ The Vretaspåret game for Sigtuna kommun: Stora gatan, Mariakyrkan, S:t Olofs ky
 - Facts come from Destination Sigtuna's guides and walking map, Sigtuna museum's reports (Stora gatan, S:t Olof, the town hall), Svenska kyrkan in Sigtuna, Sigtunastiftelsen, Kungliga slotten (Rosersberg), Vitterhetsakademien (Skånelaholm) and Swedavia (Arlanda), with Wikipedia as support for Wenngarn and Steninge. Skokloster is left out because it lies in Håbo kommun.
 - The map (`bild/karta.jpg`, `karta.js`) is an overview at zoom 13 with an inset of Sigtuna town at zoom 16, because five of the places lie within a few hundred metres of each other; the first five points sit in the inset.
 - It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images are logged in `assets/sigtunasparet/bild/LOGG.md`.
+
+## Värmdöspåret (`/varmdosparet`)
+
+The Vretaspåret game for Värmdö kommun: Gustavsbergs porslinsfabrik, Skeviks grotta, Artipelag, Björnö naturreservat, Strömma kanal, Värmdö kyrka, Siggesta gård, Fredriksborgs fästning, Sandhamn and Bullerön. Same code as Sigtunaspåret, copied to `varmdosparet/` and `assets/varmdosparet/`; see the Vretaspåret section for how it works.
+
+- `assets/varmdosparet/innehall.py` is the single source and writes `innehall.js` (`window.VARMDO_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Stockholms stift's church description (Värmdö kyrka), Länsstyrelsen and Naturkartan (Björnö, Skevik, Bullerö), Svenska kyrkan's text on the Skevik community, Artipelag's own site, Gustavsberg's company history and Nationalmuseum, Värmdö kommun's planning documents (Siggesta), Vaxholm's and Destination Vaxholm's fortress guides (Fredriksborg) and Sandhamn's own history page. Strömma kanal has no dated facts because no good source for its building years was found; Baggensstäket is left out because Nackaspåret has it.
+- The map (`bild/karta.jpg`, `karta.js`) is one overview at zoom 12. The point for Björnö is the beach Torpesand.
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images are logged in `assets/varmdosparet/bild/LOGG.md`.
