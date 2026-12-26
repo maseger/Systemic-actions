@@ -187,3 +187,11 @@ The Vretaspåret game for Värmdö kommun: Gustavsbergs porslinsfabrik, Skeviks 
 - Facts come from Stockholms stift's church description (Värmdö kyrka), Länsstyrelsen and Naturkartan (Björnö, Skevik, Bullerö), Svenska kyrkan's text on the Skevik community, Artipelag's own site, Gustavsberg's company history and Nationalmuseum, Värmdö kommun's planning documents (Siggesta), Vaxholm's and Destination Vaxholm's fortress guides (Fredriksborg) and Sandhamn's own history page. Strömma kanal has no dated facts because no good source for its building years was found; Baggensstäket is left out because Nackaspåret has it.
 - The map (`bild/karta.jpg`, `karta.js`) is one overview at zoom 12. The point for Björnö is the beach Torpesand.
 - It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images are logged in `assets/varmdosparet/bild/LOGG.md`.
+
+## Tyresöspåret (`/tyresosparet`)
+
+The Vretaspåret game for Tyresö: Kumla herrgård, Tyresö centrum, Alby friluftsgård, Nyfors, Uddby kraftstation, Tyresö slott, Tyresö kyrka, Prinsvillan, Telegrafberget and Tyresta nationalpark. Same code as Sigtunaspåret, copied to `tyresosparet/` and `assets/tyresosparet/`; see the Vretaspåret section for how it works.
+
+- `assets/tyresosparet/innehall.py` is the single source and writes `innehall.js` (`window.TYRESO_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Naturkartan and Tyresö kommun's signs (Nyfors, Uddby, Alby, Kumla, Telegrafberget), Svenska kyrkan Tyresö, Nordiska museet, Länsstyrelsen and Wikipedia.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images and the map are logged in `assets/tyresosparet/bild/LOGG.md`.
