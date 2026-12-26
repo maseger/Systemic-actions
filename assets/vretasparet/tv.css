@@ -144,6 +144,8 @@ body.solo .bilder { height: 40vh; } body.solo .bilder.liten { height: 30vh; }
 .delabild { grid-row: 1 / span 3; height: 30vh; border-radius: 1.5vh; border: 1px solid var(--moss); }
 .delarad { grid-column: 2; display: flex; flex-wrap: wrap; gap: 1vh; margin: 0; }
 .delaknapp { font-size: 2.2vh; }
+.delaquiz { margin: 2.5vh auto 0; max-width: 60vw; text-align: center; }
+.delaquiz .delarad { justify-content: center; margin: 1vh 0; } .delaquiz .delanot { margin: 0 auto; }
 .delanot { grid-column: 2; font-size: 1.6vh; color: var(--cream-soft); margin: 0; max-width: 34em; line-height: 1.4; }
 
 /* Stående läge är tillåtet på startsidan och när man spelar själv på telefonen */
@@ -173,6 +175,7 @@ body.solo .bilder { height: 40vh; } body.solo .bilder.liten { height: 30vh; }
   body.staende td small { font-size: 2.8vw; } body.staende .dom, body.staende table.tre .dom { width: 8vw; height: 8vw; font-size: 4vw; } body.staende table.tre { font-size: 3.4vw; }
   body.staende .tid.smal { width: 40vw; }
   body.staende .dela { grid-template-columns: 1fr; max-width: none; } body.staende .delarubrik, body.staende .delarad, body.staende .delanot { grid-column: 1; }
+  body.staende .delaquiz { max-width: none; }
   body.staende .delabild { grid-row: auto; height: auto; width: 70vw; margin: 0 auto; } body.staende .delaknapp { font-size: 4.4vw; } body.staende .delanot, body.staende .delarubrik { font-size: 3vw; }
   body.staende .panel h2 { font-size: 7vw; } body.staende .panel li { font-size: 5vw; } body.staende .panel li b { font-size: 6vw; } body.staende .panel li .plac { font-size: 3vw; }
   body.staende.medpanel #scen { padding-right: 5vw; } body.staende .mark { position: static; padding: 2vw 5vw; }

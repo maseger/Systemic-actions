@@ -1,4 +1,4 @@
-/* Vretaspåret: dela resultatet. Ritar en resultatbild (1080 × 1350, passar Instagram) och visar delningsknappar.
+/* Vretaspåret: dela resultatet eller själva quizen. Ritar en resultatbild (1080 × 1350, passar Instagram) och visar delningsknappar.
    Instagram har ingen delningslänk på webben: där går det via telefonens delningsmeny eller genom att spara bilden. */
 (function () {
   var ADRESS = 'https://systemicactions.com/vretasparet', MAX = 130;
@@ -54,5 +54,25 @@
       var img = new Image(); img.alt = 'Resultatbild: ' + o.rubrik; img.className = 'delabild'; img.src = URL.createObjectURL(b); hallare.insertBefore(img, rad);
     });
   }
-  window.VretaDela = { visa: visa, bild: bild, MAX: MAX };
+  /* Dela själva quizen (inte ett resultat): telefonens delningsmeny, Facebook eller kopierad länk. */
+  function quiz(hallare) {
+    hallare.textContent = ''; hallare.hidden = false;
+    var TEXT = 'Vretaspåret: en frågeresa i tio delar kring Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo och Dalby. Hur väl kan du trakten?';
+    var h = document.createElement('p'); h.className = 'delarubrik mono'; h.textContent = 'Dela quizen'; hallare.appendChild(h);
+    var rad = document.createElement('p'); rad.className = 'delarad'; hallare.appendChild(rad);
+    var not = document.createElement('p'); not.className = 'delanot'; hallare.appendChild(not);
+    var dela = knapp('Dela …', 'knapp delaknapp'), fb = knapp('Facebook', 'knapp delaknapp'), kop = knapp('Kopiera länken', 'knapp delaknapp');
+    dela.hidden = !navigator.share;
+    dela.onclick = function () { navigator.share({ title: 'Vretaspåret', text: TEXT, url: ADRESS }).catch(function () {}); };
+    fb.onclick = function () { window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(ADRESS), '_blank', 'noopener'); };
+    kop.onclick = function () {
+      var klart = function () { kop.textContent = 'Länken är kopierad'; setTimeout(function () { kop.textContent = 'Kopiera länken'; }, 2500); };
+      var reserv = function () { var t = document.createElement('textarea'); t.value = ADRESS; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); klart(); } catch (e) { not.textContent = ADRESS; } t.remove(); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(ADRESS).then(klart, reserv); else reserv();
+    };
+    rad.appendChild(dela); rad.appendChild(fb); rad.appendChild(kop);
+    not.textContent = navigator.share ? 'Instagram: tryck Dela och välj Instagram, eller kopiera länken och klistra in den i en händelse eller ett meddelande.'
+      : 'Instagram har ingen delning från webbläsaren på datorn: kopiera länken och klistra in den i en händelse eller ett meddelande.';
+  }
+  window.VretaDela = { visa: visa, bild: bild, quiz: quiz, MAX: MAX };
 })();
