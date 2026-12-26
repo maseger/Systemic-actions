@@ -139,6 +139,16 @@ The same game for Lidingö: Lidingöbron, Millesgården, Lidingö kyrka, the AGA
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/lidingosparet/bild/LOGG.md`. The place images show the settings, not the artworks at Millesgården or Kappsta.
 
+## Solnaspåret (`/solnasparet`)
+
+The Vretaspåret game for Solna, Sundbyberg and Haga: Karlbergs slott, Solna kyrka, Norra begravningsplatsen, Haga slott, Koppartälten, Ulriksdals slott, Strawberry Arena, Filmstaden, Lötsjön and Marabouparken. Same code as Nackaspåret, copied to `solnasparet/` and `assets/solnasparet/`; see the Vretaspåret section for how it works.
+
+- `assets/solnasparet/innehall.py` is the single source and writes `innehall.js` (`window.SOLNA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts were checked on 2026-12-26 against English Wikipedia and web searches; the ones that rest on general reference only are listed as unconfirmed in the pull request that added the game.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- The map before the final standings is built from Stamen Design's watercolour tiles (zoom level 13).
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/solnasparet/bild/LOGG.md`.
+
 ## Uppsalaspåret (`/uppsalasparet`)
 
 The same game for Uppsala: Gamla Uppsala, Uppsala domkyrka, Gustavianum, Carolina Rediviva, Uppsala slott, Fyrisån, Ekeby bruk, Flogsta, Kungsängen and Linnés Hammarby. Same code, copied to `uppsalasparet/` and `assets/uppsalasparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
