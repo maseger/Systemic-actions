@@ -30,3 +30,7 @@ Stilblock `-f`: Photorealistic photograph, natural light, documentary style. Mot
 | saltsjobaden-f | a 1930s observatory with white domes on a wooded hill above a coastal villa town |
 
 `omg-01` … `omg-16` är samma omgivningsakvareller som i Vretaspåret (se `assets/vretasparet/bild/LOGG.md`).
+
+## Kartan (`karta.jpg`), 2026-12-26
+
+Inte AI-genererad. Stamen Designs akvarellkartblad (CC BY 4.0, data © OpenStreetMap), hämtade från Cooper Hewitts arkiv på zoomnivå 13, hopfogade och beskurna. Punkterna i `karta.js` är räknade ur platsernas koordinater i OpenStreetMap; jaktslottet är satt vid Bauhaus i Sickla.
