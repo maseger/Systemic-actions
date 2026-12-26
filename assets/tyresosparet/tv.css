@@ -1,0 +1,206 @@
+/* Tyresöspåret: skärmen (tv). Bygger på /assets/julklapp/julklapp.css (färger, typsnitt, knappar). */
+html, body { overflow: hidden; }
+#scen { position: relative; z-index: 2; height: 100vh; height: 100dvh; display: flex; flex-direction: column; padding: 3vh 4vw 4vh; transition: padding-right .35s ease; }
+body.medpanel #scen { padding-right: 27vw; }
+.topp { display: flex; justify-content: space-between; align-items: center; font-size: 1.7vh; color: var(--cream-soft); min-height: 4vh; }
+.hoger { display: flex; align-items: center; gap: 1.5vw; }
+.poangknapp { background: rgba(15,33,27,.6); border: 1px solid var(--copper-light); color: var(--copper-light); border-radius: 999px; padding: .6vh 1.8vh; font-size: 1.7vh; }
+.poangknapp[aria-expanded="true"] { background: var(--copper-light); color: var(--night); }
+.poangknapp:focus-visible, .lank:focus-visible, .dom:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; }
+.vy { flex: 1; min-height: 0; display: flex; align-items: center; gap: 4vw; }
+[hidden] { display: none !important; }
+h1 { font-weight: 500; font-size: 11vh; line-height: 1; margin: .1em 0 .25em; }
+h1 em { color: var(--copper-light); }
+.kicker { color: var(--copper-light); font-size: 1.9vh; margin: 0; }
+.ingress { font-size: 3.4vh; line-height: 1.35; max-width: 34em; color: var(--cream); margin: 0 0 3vh; }
+.tips { font-size: 1.5vh; color: var(--cream-soft); }
+.knapp { font-size: 3vh; }
+.lank { background: none; border: 0; color: var(--cream-soft); text-decoration: underline; font-size: 2vh; margin-left: 1.5vw; }
+.lobby-v { flex: 1.25; } .lobby-h { flex: 1; text-align: center; }
+.qr { background: var(--paper); border-radius: 3vh; padding: 2.5vh; width: 46vh; height: 46vh; margin: 0 auto; box-shadow: 0 2vh 6vh rgba(0,0,0,.35); max-width: 100%; }
+.qr svg { width: 100%; height: 100%; display: block; }
+#adress { font-size: 1.8vh; color: var(--cream-soft); margin-top: 2vh; text-transform: none; letter-spacing: .04em; }
+.chips { list-style: none; display: flex; flex-wrap: wrap; gap: 1.2vh; padding: 0; margin: 0 0 2vh; min-height: 6vh; }
+.chips li { border: 1px solid var(--moss); background: rgba(15,33,27,.55); border-radius: 999px; padding: .5vh 2vh; font-size: 3vh; }
+.chips li.klar { border-color: var(--copper-light); color: var(--copper-light); }
+.chips li small { font-family: var(--mono); font-size: 1.6vh; margin-left: .8vh; }
+.mitten { margin: 0 auto; text-align: center; min-width: 0; } .mitten .ingress { margin-left: auto; margin-right: auto; } .bred { flex: 1; }
+.airplay { font-size: 1.5vh; color: var(--cream-soft); margin-top: 1.5vh; max-width: 60em; }
+
+/* Vart är vi på väg? */
+#v-fraga { display: grid; grid-template-columns: 22vw 1fr; grid-template-rows: 1fr auto; gap: 2vh 3vw; align-items: center; }
+body.medpanel #v-fraga { grid-template-columns: 16vw 1fr; }
+.poang { text-align: center; }
+.poang span { display: block; font-size: min(34vh, 13vw); line-height: .9; font-weight: 500; color: var(--copper-light); }
+body.medpanel .poang span { font-size: min(26vh, 9.5vw); }
+.poang span.ny { animation: pang .7s ease-out; }
+@keyframes pang { from { transform: scale(1.35); opacity: 0; } }
+.poang small { font-size: 2.2vh; color: var(--cream-soft); }
+.mitt { min-width: 0; }
+.bilder { position: relative; height: 50vh; border-radius: 2.5vh; overflow: hidden; background: var(--night); border: 1px solid var(--moss); }
+.bilder img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.bilder.utanbild { background: radial-gradient(80% 80% at 50% 30%, var(--forest-2), var(--night)); }
+/* En ny akvarell från trakten på varje nivå; platsens egen bild kommer först på två poäng */
+#bilder img.in { animation: bildin 1.4s ease-out both; }
+@keyframes bildin { from { opacity: 0; transform: scale(1.05); } to { opacity: 1; transform: none; } }
+.kred { position: absolute; right: 1.2vh; bottom: .9vh; font-family: var(--mono); font-size: 1.3vh; color: #fff; background: rgba(0,0,0,.5); padding: .2vh .8vh; border-radius: 4px; }
+.ledtrad { font-size: 3.3vh; line-height: 1.3; min-height: 8.6vh; margin: 2vh 0 1.5vh; font-style: italic; }
+.tid { height: .8vh; background: rgba(255,255,255,.1); border-radius: 9px; overflow: hidden; }
+.tid i { display: block; height: 100%; width: 0; background: var(--copper-light); }
+.tid i.gar { animation: tid 5s linear forwards; }
+@keyframes tid { from { width: 100%; } to { width: 0; } }
+.nere { grid-column: 1 / -1; justify-content: center; margin: 0; min-height: 5vh; }
+
+/* Tre frågor */
+#v-tre { display: grid; grid-template-columns: 34vw 1fr; grid-template-rows: 1fr auto; gap: 2vh 3.5vw; align-items: center; }
+body.medpanel #v-tre { grid-template-columns: 24vw 1fr; }
+.bilder.liten { height: 34vh; }
+.klockrad { text-align: center; margin-top: 2vh; }
+.klocka { display: block; font-size: min(22vh, 14vw); line-height: 1; font-weight: 500; color: var(--copper-light); font-variant-numeric: tabular-nums; }
+.klocka.vantar { opacity: .35; }
+.klocka.snart { color: #F0C987; animation: puls 1s ease-in-out infinite; }
+@keyframes puls { 50% { transform: scale(1.06); } }
+.klockrad small { font-size: 2vh; color: var(--cream-soft); }
+.tre-h { min-width: 0; }
+.tre-h h1 { font-size: 7.5vh; margin-bottom: .2em; }
+.trefragor { list-style: none; padding: 0; margin: 0 0 2.5vh; }
+.trefragor li { display: flex; gap: 1.6vh; font-size: 3.5vh; line-height: 1.25; padding: 1.5vh 0; border-top: 1px solid var(--moss); }
+.trefragor li b { color: var(--copper-light); font-weight: 500; min-width: 1.6em; }
+#trebar { width: 100%; transition: width .2s linear; }
+#tre-status { margin-top: 1.5vh; font-size: 1.7vh; }
+
+/* Facit och ställning */
+#v-tavla { align-items: center; }
+.bilder.sida { flex: 0 0 30vw; height: 44vh; }
+body.medpanel .bilder.sida { display: none; }
+#v-tavla h1 { font-size: 8vh; color: var(--copper-light); }
+#v-tavla h1:empty { display: none; }
+.facitrad { display: flex; flex-wrap: wrap; justify-content: center; gap: 1vh 3vw; font-size: 3.6vh; margin: 1.5vh 0 2vh; }
+.facit i { font-style: normal; color: var(--copper-light); font-family: var(--mono); font-size: 2.4vh; }
+table { border-collapse: collapse; margin: 1vh auto 2vh; font-size: 2.8vh; width: 100%; max-width: 92vw; }
+th { font-family: var(--mono); font-weight: 400; font-size: 1.5vh; letter-spacing: .12em; text-transform: uppercase; color: var(--cream-soft); text-align: left; padding: 1vh 1.6vh; }
+td { padding: 1vh 1.6vh; border-top: 1px solid var(--moss); text-align: left; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.tot { color: var(--copper-light); font-weight: 500; font-size: 3.6vh; }
+td small { color: var(--cream-soft); font-size: 1.8vh; }
+td.tomt, .tomt { color: var(--cream-soft); }
+.dom { background: none; border: 1px solid var(--moss); border-radius: 999px; color: inherit; width: 4vh; height: 4vh; font-size: 2.2vh; padding: 0; line-height: 1; flex: none; }
+.dom.ja { background: var(--moss); border-color: var(--copper-light); color: var(--copper-light); } .dom.nej { opacity: .6; }
+table.tre { font-size: 2.3vh; }
+table.tre .cell { display: flex; align-items: center; gap: 1vh; }
+table.tre .dom { width: 3.4vh; height: 3.4vh; font-size: 1.9vh; }
+.auto { display: flex; align-items: center; justify-content: center; gap: 1.5vw; margin: 1vh 0; }
+.tid.smal { width: 22vw; height: .6vh; } #autobar { width: 100%; }
+
+/* Poängpanelen: går att fälla ut när som helst */
+.panel { position: fixed; top: 0; right: 0; bottom: 0; width: 24vw; z-index: 4; background: rgba(15,33,27,.96); border-left: 1px solid var(--copper-light); padding: 3vh 2vw; overflow: auto; box-shadow: -2vh 0 6vh rgba(0,0,0,.4); animation: in .3s ease-out; }
+@keyframes in { from { transform: translateX(100%); } }
+.panelhuvud { display: flex; justify-content: space-between; align-items: baseline; }
+.panel h2 { font-weight: 500; font-size: 4.5vh; margin: 0 0 1.5vh; color: var(--copper-light); }
+.panel ol { list-style: none; padding: 0; margin: 0 0 2vh; }
+.panel li { display: flex; align-items: baseline; gap: 1vh; font-size: 3vh; padding: 1.1vh 0; border-top: 1px solid var(--moss); }
+.panel li .plac { font-family: var(--mono); font-size: 1.8vh; color: var(--cream-soft); min-width: 2.2em; }
+.panel li .namn { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.panel li b { color: var(--copper-light); font-weight: 500; font-size: 3.6vh; font-variant-numeric: tabular-nums; }
+.panel li.tom { font-size: 2.2vh; color: var(--cream-soft); }
+body.medpanel .mark { right: 24vw; }
+
+@media (prefers-reduced-motion: reduce) { #bilder img.in { animation: none; } .poang span.ny, .klocka.snart, .panel { animation: none; } }
+
+/* Spegling till Apple TV från iPhone eller iPad: liggande läge krävs */
+.vrid { display: none; }
+@media (orientation: portrait) {
+  #scen, .panel { display: none; }
+  .vrid { display: flex; position: fixed; inset: 0; z-index: 5; align-items: center; justify-content: center; text-align: center; padding: 8vw; font-size: 6vw; line-height: 1.35; }
+}
+
+/* Introduktionen i lobbyn: tre steg */
+.sahar { list-style: none; counter-reset: steg; padding: 0; margin: 0 0 2.5vh; max-width: 36em; }
+.sahar li { counter-increment: steg; position: relative; padding: .9vh 0 .9vh 5.5vh; font-size: 2.7vh; line-height: 1.3; color: var(--cream); }
+.sahar li::before { content: counter(steg); position: absolute; left: 0; top: .8vh; width: 3.8vh; height: 3.8vh; border-radius: 50%; border: 1px solid var(--copper-light); color: var(--copper-light); font-family: var(--mono); font-size: 1.9vh; display: flex; align-items: center; justify-content: center; }
+.sahar b { color: var(--copper-light); font-weight: 500; }
+#v-lobby h1 { font-size: 9vh; }
+
+/* Inledningen: välj hur du spelar */
+.val { display: flex; gap: 3vw; justify-content: center; margin: 1vh auto 3vh; max-width: 80vw; }
+.valkort { flex: 1; text-align: left; background: rgba(15,33,27,.6); border: 1px solid var(--moss); border-radius: 2.5vh; padding: 3vh 2.4vw; color: var(--cream); font: inherit; cursor: pointer; transition: border-color .2s, transform .2s; }
+.valkort:hover, .valkort:focus-visible { border-color: var(--copper-light); transform: translateY(-.4vh); outline: none; }
+.valkort b { display: block; font-weight: 500; font-size: 4.4vh; color: var(--copper-light); margin-bottom: 1vh; }
+.valkort span { font-size: 2.5vh; line-height: 1.35; }
+.ingress.liten { font-size: 2.3vh; color: var(--cream-soft); margin-top: 3vh; }
+/* Spela själv: svarsrutor på skärmen */
+.soloform { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2vh 1.5vw; margin-top: 1.8vh; }
+.soloform.start { justify-content: center; flex-direction: column; margin: 1vh auto 0; max-width: 30em; }
+.soloform input, .trefragor input { font: inherit; font-size: 2.8vh; padding: .5em .8em; border-radius: 14px; border: 2px solid var(--moss); background: var(--night); color: var(--paper); min-width: 0; }
+.soloform input { flex: 1; } .soloform.start input { width: 100%; text-align: center; flex: none; }
+.soloform .knapp { font-size: 2.6vh; } .soloform label, .soloform #solomitt { flex-basis: 100%; }
+.trefragor li span { flex: 1; min-width: 0; } .trefragor input { display: block; width: 100%; margin-top: 1vh; }
+.soloform input:focus-visible, .trefragor input:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 2px; }
+body.solo .nere, body.solo #kodruta, body.solo #domtips { display: none; }
+body.solo .bilder { height: 40vh; } body.solo .bilder.liten { height: 30vh; }
+/* Dela resultatet */
+.dela { display: grid; grid-template-columns: auto 1fr; gap: 1vh 2vw; align-items: center; justify-content: center; max-width: 64vw; margin: 1vh auto; text-align: left; }
+.delarubrik { grid-column: 2; margin: 0; color: var(--copper-light); font-size: 1.6vh; }
+.delabild { grid-row: 1 / span 3; height: 30vh; border-radius: 1.5vh; border: 1px solid var(--moss); }
+.delarad { grid-column: 2; display: flex; flex-wrap: wrap; gap: 1vh; margin: 0; }
+.delaknapp { font-size: 2.2vh; }
+.delaquiz { margin: 2.5vh auto 0; max-width: 60vw; text-align: center; }
+.delaquiz .delarad { justify-content: center; margin: 1vh 0; } .delaquiz .delanot { margin: 0 auto; }
+.delanot { grid-column: 2; font-size: 1.6vh; color: var(--cream-soft); margin: 0; max-width: 34em; line-height: 1.4; }
+
+/* Stående läge är tillåtet på startsidan och när man spelar själv på telefonen */
+@media (orientation: portrait) {
+  body.staende #scen { display: flex; padding: 2vh 5vw 5vh; height: auto; min-height: 100dvh; }
+  body.staende .panel { display: block; width: 82vw; }
+  body.staende .vrid { display: none; }
+  html:has(body.staende), body.staende { overflow: auto; height: auto; }
+  body.staende .vy { flex-direction: column; align-items: stretch; gap: 2vh; }
+  body.staende .topp { font-size: 2.6vw; } body.staende .poangknapp { font-size: 3vw; padding: 1vw 3vw; }
+  body.staende h1, body.staende .tre-h h1, body.staende #v-tavla h1 { font-size: 11vw; }
+  body.staende .kicker, body.staende .tips { font-size: 2.9vw; } body.staende .ingress { font-size: 4.6vw; } body.staende .ingress.liten { font-size: 3.8vw; }
+  body.staende .knapp { font-size: 5vw; } body.staende .lank { font-size: 3.8vw; margin-left: 0; }
+  body.staende .val { flex-direction: column; max-width: none; gap: 2vh; }
+  body.staende .valkort { padding: 4vw 5vw; } body.staende .valkort b { font-size: 6.5vw; } body.staende .valkort span { font-size: 4.2vw; }
+  body.staende .soloform input, body.staende .trefragor input { font-size: 4.6vw; } body.staende .soloform .knapp { font-size: 4.6vw; }
+  body.staende #v-fraga, body.staende #v-tre { display: flex; }
+  body.staende .poang { display: flex; align-items: baseline; gap: 3vw; text-align: left; } body.staende .poang span { font-size: 18vw; } body.staende .poang small { font-size: 3.4vw; }
+  body.staende .bilder, body.staende .bilder.liten { height: 52vw; } body.staende .kred { font-size: 2.2vw; }
+  body.staende .ledtrad { font-size: 4.8vw; min-height: 0; }
+  body.staende .tre-v { display: flex; align-items: center; gap: 4vw; } body.staende .tre-v .bilder { flex: 1; height: 30vw; }
+  body.staende .klockrad { margin: 0; } body.staende .klocka { font-size: 16vw; } body.staende .klockrad small { font-size: 2.8vw; }
+  body.staende .trefragor li { font-size: 4.5vw; gap: 2vw; }
+  body.staende .bilder.sida { display: none; }
+  body.staende .facitrad { font-size: 4.6vw; flex-direction: column; gap: 1vw; } body.staende .facit i { font-size: 3.4vw; }
+  body.staende table { font-size: 3.8vw; } body.staende th { font-size: 2.4vw; padding: 1.5vw; } body.staende td { padding: 2vw 1.5vw; } body.staende td.tot { font-size: 5vw; }
+  body.staende td small { font-size: 2.8vw; } body.staende .dom, body.staende table.tre .dom { width: 8vw; height: 8vw; font-size: 4vw; } body.staende table.tre { font-size: 3.4vw; }
+  body.staende .tid.smal { width: 40vw; }
+  body.staende .dela { grid-template-columns: 1fr; max-width: none; } body.staende .delarubrik, body.staende .delarad, body.staende .delanot { grid-column: 1; }
+  body.staende .delaquiz { max-width: none; }
+  body.staende .delabild { grid-row: auto; height: auto; width: 70vw; margin: 0 auto; } body.staende .delaknapp { font-size: 4.4vw; } body.staende .delanot, body.staende .delarubrik { font-size: 3vw; }
+  body.staende .panel h2 { font-size: 7vw; } body.staende .panel li { font-size: 5vw; } body.staende .panel li b { font-size: 6vw; } body.staende .panel li .plac { font-size: 3vw; }
+  body.staende.medpanel #scen { padding-right: 5vw; } body.staende .mark { position: static; padding: 2vw 5vw; }
+}
+@media (orientation: portrait) {
+  body.staende .topp > span:first-child { display: none; } body.staende .topp { gap: 3vw; }
+  body.staende .mitten { overflow-x: auto; } body.staende table.tre { font-size: 3.1vw; } body.staende table.tre td, body.staende table.tre th { padding: 1.5vw 1vw; }
+  body.staende table.tre .dom { width: 6.5vw; height: 6.5vw; font-size: 3.4vw; } body.staende table.tre .cell { gap: 1.2vw; }
+}
+
+/* Kartan över resan */
+.kartvy { justify-content: center; gap: 4vw; }
+.kartruta { position: relative; width: min(60vw, calc(76vh * var(--f, 1.6))); aspect-ratio: var(--f, 1.6); flex: none; border-radius: 1.6vh; overflow: hidden; box-shadow: 0 1.2vh 4vh rgba(0,0,0,.45); background: #a8d5e2; }
+.kartruta img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.kartpunkt { position: absolute; width: 4.2vh; height: 4.2vh; margin: -2.1vh 0 0 -2.1vh; border-radius: 50%; background: #12261d; color: #f3eee2; border: .35vh solid #f3eee2; display: flex; align-items: center; justify-content: center; font-family: "Plex Mono", monospace; font-size: 2vh; box-shadow: 0 .4vh 1.2vh rgba(0,0,0,.5); animation: kartin .5s ease-out both; }
+@keyframes kartin { from { opacity: 0; transform: scale(.3); } to { opacity: 1; transform: none; } }
+.kartsida { min-width: 0; max-width: 34vw; } .kartsida h1 { margin: .4vh 0 1.6vh; }
+.kartlista { margin: 0; padding: 0; list-style: none; counter-reset: k; font-size: 2.7vh; line-height: 1.5; }
+.kartlista li { counter-increment: k; display: flex; gap: 1.2vh; align-items: baseline; }
+.kartlista li::before { content: counter(k); flex: none; width: 3.2vh; height: 3.2vh; border-radius: 50%; border: .25vh solid var(--copper-light); color: var(--copper-light); display: inline-flex; align-items: center; justify-content: center; font-family: "Plex Mono", monospace; font-size: 1.6vh; transform: translateY(-.2vh); }
+.kartkalla { font-size: 1.3vh; opacity: .6; margin: 2vh 0 0; }
+@media (orientation: portrait) {
+  body.staende .kartvy { justify-content: flex-start; overflow-y: auto; }
+  body.staende .kartruta { width: 100%; }
+  body.staende .kartsida { max-width: none; } body.staende .kartlista { font-size: 4vw; line-height: 1.55; }
+  body.staende .kartlista li { gap: 2vw; } body.staende .kartlista li::before { width: 5.4vw; height: 5.4vw; font-size: 2.8vw; border-width: .4vw; }
+  body.staende .kartpunkt { width: 6vw; height: 6vw; margin: -3vw 0 0 -3vw; font-size: 3vw; border-width: .5vw; } body.staende .kartkalla { font-size: 2.4vw; }
+}
