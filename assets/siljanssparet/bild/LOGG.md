@@ -36,3 +36,12 @@ Stilblock `-f`: Photorealistic photograph, natural light, documentary style. Mot
 ## Rösten
 
 21 tagningar i ElevenLabs (röst `wQAxcy6Lt3471wIcuqzG`, modell `eleven_v4`, flöde `4QotTxig6fsNU3PiIHQB`), klippta till 83 klipp i den verkliga tystnaden före nästa repliks första ord. Kortaste pausen vid ett klipp är 0,36 sekunder.
+
+
+## Ny framsida 2026-12-26: `langbryggan-f.jpg`
+
+Den första bilden stämde inte med den verkliga platsen (granskning mot foton på Wikimedia Commons). Ny bild gjord i ChatGPT (arbetsytan Luminus) med en prompt som räknar upp platsens faktiska utseende. Original: `siljanssparet-langbryggan-f-v2.png` i `Downloads/luminus-foton`. Bilden är en illustration, inte ett fotografi av platsen.
+
+Prompt:
+
+> Create an image: Photorealistic photograph, natural light, documentary style. It must show the real Långbryggan in Rättvik on Lake Siljan in Dalarna, Sweden, as it actually looks: the 628 metre long wooden pier from 1895. Do not make it a short jetty and do not add mooring bollards along the sides. Facts to follow: a dead straight wooden pier about three metres wide, built on rows of timber piles over very shallow water, with a deck of planks laid crosswise; sturdy wooden railings along BOTH sides for the entire length, made of square posts with horizontal rails, weathered grey-brown; plain lamp posts at regular intervals along one side; the pier runs so far that it shrinks to a thin line towards a small platform at the far end. Around it the wide, calm lake, and on the far shore long low blue forested hills. Camera standing on the pier near the land end, looking straight out along it. Early summer morning, light mist, soft sun. No boat at the pier, no people, no text, no signature. Wide landscape format 16:9.

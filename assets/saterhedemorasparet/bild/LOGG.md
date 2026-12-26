@@ -38,3 +38,12 @@ ElevenLabs, röst `wQAxcy6Lt3471wIcuqzG`, modell `eleven_v4`, 21 tagningar i ett
 ## Kartan (`karta.jpg`), 2026-12-26
 
 Inte AI-genererad. Stamen Designs akvarellkartblad (CC BY 4.0, data © OpenStreetMap), hämtade från Cooper Hewitts arkiv på zoomnivå 12, hopfogade och beskurna. Punkterna i `karta.js` är räknade ur platsernas koordinater i OpenStreetMap (Nominatim). Säterdalen är satt vid reservatets mittpunkt, Åsgårdarna vid Museigatan, Säters sjukhus vid Mentalvårdsmuseet, Hovran vid ön Stackharen och Östra Silvberg vid Öster Silvbergs gruva.
+
+
+## Ny framsida 2026-12-26: `saterdalen-f.jpg`
+
+Den första bilden stämde inte med den verkliga platsen (granskning mot foton på Wikimedia Commons). Ny bild gjord i ChatGPT (arbetsytan Luminus) med en prompt som räknar upp platsens faktiska utseende. Original: `saterhedemorasparet-saterdalen-f-v2.png` i `Downloads/luminus-foton`. Bilden är en illustration, inte ett fotografi av platsen.
+
+Prompt:
+
+> Create an image: Photorealistic photograph, natural light, documentary style. It must show the real Säterdalen nature reserve at Säter in Dalarna, Sweden, as it actually looks: a deep ravine that the small river Ljusterån has cut into fine sand and silt. Do not show a rocky mountain stream, boulders, a waterfall, a water wheel or a large stone building. Facts to follow: steep earth slopes, up to fifty metres high, densely covered with lush deciduous forest of grey alder, bird cherry and birch; the ravine floor is flat and narrow, with a slow, shallow, slightly brown river winding in soft bends between low sandy and silty banks; tall ostrich ferns, waist to chest high, in dense stands along the water; a narrow trodden footpath and a simple wooden plank footbridge with a handrail; at one side, almost hidden in the greenery, a low, moss-covered fragment of an old stone foundation wall from a mill, no more than knee to waist high. Midsummer, green filtered light. No people, no signs, no text, no signature. Wide landscape format 16:9.

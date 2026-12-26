@@ -34,3 +34,12 @@ Stilblock `-f`: Photorealistic photograph, natural light, documentary style. Mot
 ## Kartan (`karta.jpg`), 2026-12-26
 
 Inte AI-genererad. Stamen Designs akvarellkartblad (CC BY 4.0, data © OpenStreetMap), hämtade från Cooper Hewitts arkiv på zoomnivå 14, hopfogade, beskurna och nedskalade till 1600 × 900. Punkterna i `karta.js` är räknade ur platsernas koordinater i OpenStreetMap; Stocksundet är satt för hand i sundet vid broarna.
+
+
+## Ny framsida 2026-12-26: `slottet-f.jpg`
+
+Den första bilden stämde inte med den verkliga platsen (granskning mot foton på Wikimedia Commons). Ny bild gjord i ChatGPT (arbetsytan Luminus) med en prompt som räknar upp platsens faktiska utseende. Original: `danderydssparet-slottet-f-v2.png` i `Downloads/luminus-foton`. Bilden är en illustration, inte ett fotografi av platsen.
+
+Prompt:
+
+> Create an image: Photorealistic photograph, natural light, documentary style. It must show the real Djursholm Castle (Djursholms slott) in Danderyd north of Stockholm, Sweden, as it actually looks. Do not make it a generic white manor house. Facts to follow: a compact three-storey building in pale beige-yellow plaster, with a steep black roof with small dormers and tall chimneys; tall ornamental curved and stepped renaissance-style gables at both short ends and a matching gable rising over the middle of the long front; a central arched entrance door reached by a broad stone staircase with iron railings; evenly spaced tall windows with small panes. The house stands on a low rise among old linden and oak trees. Winter: thin snow on the ground, bare trees, low sun from the side. Camera at eye level in the park, the whole front facade visible between the trunks. No people, no cars, no text, no signature. Wide landscape format 16:9.
