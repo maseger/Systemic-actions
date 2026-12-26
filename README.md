@@ -101,6 +101,16 @@ The same game for Gävle, along Gavleån from Storsjön to the sea: Forsbacka br
 - The map before the final score has two panels: an overview on the left (Forsbacka, Furuvik, Limön) and central Gävle on the right, because seven of the places lie within a few kilometres of each other.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key. Narration, place images and the map are logged in `assets/gavlesparet/bild/LOGG.md`.
 
+## Östermalmsspåret (`/ostermalmssparet`)
+
+The Vretaspåret game for Östermalm, Gärdet and Djurgården: Dramaten, Östermalms saluhall, Hedvig Eleonora kyrka, Humlegården, Stockholms stadion, Kaknästornet, Rosendals slott, Skansen, Gröna Lund and Vasamuseet. Same code as Nackaspåret, copied to `ostermalmssparet/` and `assets/ostermalmssparet/`; see the Vretaspåret section for how it works.
+
+- `assets/ostermalmssparet/innehall.py` is the single source and writes `innehall.js` (`window.OSTERMALM_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts were checked on 2026-12-26 against English Wikipedia and web searches; the ones that rest on general reference only are listed as unconfirmed in the pull request that added the game.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- The map before the final standings is built from Stamen Design's watercolour tiles (zoom level 15).
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/ostermalmssparet/bild/LOGG.md`.
+
 ## Danderydsspåret (`/danderydssparet`)
 
 The same game for Danderyd: Stocksundet, Cedergrenska tornet, Tranholmen, Danderyds sjukhus, Danderyds kyrka, Ekebysjön, Institut Mittag-Leffler, Djursholms slott, Djursholms kapell and Enebyberg. Same code, copied to `danderydssparet/` and `assets/danderydssparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
