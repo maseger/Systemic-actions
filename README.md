@@ -107,3 +107,11 @@ The same game for Uppsala: Gamla Uppsala, Uppsala domkyrka, Gustavianum, Carolin
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/uppsalasparet/bild/LOGG.md`.
 
+## Sigtunaspåret (`/sigtunasparet`)
+
+The Vretaspåret game for Sigtuna kommun: Stora gatan, Mariakyrkan, S:t Olofs kyrkoruin, Sigtuna rådhus, Sigtunastiftelsen, Wenngarns slott, Steninge slott, Rosersbergs slott, Skånelaholms slott and Arlanda. Same code as Nackaspåret, copied to `sigtunasparet/` and `assets/sigtunasparet/`; see the Vretaspåret section for how it works.
+
+- `assets/sigtunasparet/innehall.py` is the single source and writes `innehall.js` (`window.SIGTUNA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. `platstal` gives a place name as it is read aloud (S:t → Sankt).
+- Facts come from Destination Sigtuna's guides and walking map, Sigtuna museum's reports (Stora gatan, S:t Olof, the town hall), Svenska kyrkan in Sigtuna, Sigtunastiftelsen, Kungliga slotten (Rosersberg), Vitterhetsakademien (Skånelaholm) and Swedavia (Arlanda), with Wikipedia as support for Wenngarn and Steninge. Skokloster is left out because it lies in Håbo kommun.
+- The map (`bild/karta.jpg`, `karta.js`) is an overview at zoom 13 with an inset of Sigtuna town at zoom 16, because five of the places lie within a few hundred metres of each other; the first five points sit in the inset.
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images are logged in `assets/sigtunasparet/bild/LOGG.md`.
