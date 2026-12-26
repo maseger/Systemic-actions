@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#183229">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Tyresöspåret">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Tyresöspåret</title>
+<meta property="og:title" content="Tyresöspåret">
+<meta property="og:description" content="En frågeresa i tio delar genom Tyresö, från Kumla herrgård och slottet till Telegrafberget. Spela själv eller tävla i ett sällskap.">
+<meta property="og:image" content="https://systemicactions.com/assets/tyresosparet/bild/slottet-f.jpg">
+<meta property="og:url" content="https://systemicactions.com/tyresosparet">
+<meta property="og:type" content="website">
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
+<link rel="stylesheet" href="/assets/tyresosparet/tv.css?v=6">
+</head>
+<body>
+<div class="vrid">Vrid skärmen till liggande läge för att visa Tyresöspåret på tv:n.</div>
+<div id="scen">
+  <header class="topp">
+    <span class="mono">Tyresöspåret</span>
+    <span class="mono" id="resa"></span>
+    <span class="hoger"><span class="mono" id="kodruta"></span><button class="poangknapp mono" id="poangknapp" aria-expanded="false" aria-controls="panel">Poäng</button></span>
+  </header>
+
+  <section id="v-val" class="vy" hidden>
+    <div class="mitten bred">
+      <p class="mono kicker">Tio delar · tio platser · Tyresö, från Kumla herrgård till Telegrafberget</p>
+      <h1>Tyresö<em>spåret</em></h1>
+      <p class="ingress">En frågeresa i trakten: först gissar du vart vi är på väg, sedan kommer tre frågor om platsen. Hur vill du spela?</p>
+      <div class="val">
+        <button class="valkort" id="valj-solo"><b>Jag spelar själv</b><span>Allt sker på den här skärmen, på dator, surfplatta eller telefon. Du skriver dina svar direkt här.</span></button>
+        <button class="valkort" id="valj-sallskap"><b>Vi är ett sällskap</b><span>Visa spelet på en tv eller stor skärm från dator eller telefon. Alla tävlar mot varandra och svarar på sin egen mobil.</span></button>
+      </div>
+      <div id="delaquiz" class="delaquiz" hidden></div>
+      <p class="tips mono">När resan är slut kan du dela dina poäng på Instagram eller Facebook</p>
+    </div>
+  </section>
+
+  <section id="v-solo" class="vy" hidden>
+    <div class="mitten bred">
+      <p class="mono kicker">Du spelar själv</p>
+      <h1>Vad <em>heter du?</em></h1>
+      <form id="f-solo" class="soloform start"><label class="tips mono" for="solonamn">Ditt namn</label>
+        <input id="solonamn" maxlength="24" autocomplete="given-name" required>
+        <button class="knapp" id="solostart">Starta resan</button></form>
+      <p class="ingress liten">Tio delar, ungefär en halvtimme. Vart är vi på väg: 10, 8, 6, 4 eller 2 poäng, byte av svar kostar 1. Tre frågor: 60 sekunder, 1 poäng per rätt svar.</p>
+      <p><button class="lank" id="bytlage1">Byt till sällskap</button></p>
+    </div>
+  </section>
+
+  <section id="v-lobby" class="vy" hidden>
+    <div class="lobby-v">
+      <p class="mono kicker">Tio delar · tio platser · Tyresö, från Kumla herrgård till Telegrafberget</p>
+      <h1>Tyresö<em>spåret</em></h1>
+      <ol class="sahar">
+        <li><b>Visa på tv:n.</b> Dela skärmen från datorn, surfplattan eller mobilen till tv:n, så att alla ser och hör.</li>
+        <li><b>Anslut med mobilen.</b> Varje spelare riktar kameran mot QR-koden, skriver sitt namn och följer med på resan.</li>
+        <li><b>Starta resan.</b> Tio delar: först vart vi är på väg, sedan tre frågor om platsen.</li>
+      </ol>
+      <ul id="spelare" class="chips" aria-live="polite"></ul>
+      <p class="tips mono" id="lobbytips"></p>
+      <p><button class="knapp" id="fortsatt" hidden></button> <button class="knapp" id="starta">Starta resan</button> <button class="lank" id="lyssna" aria-pressed="false">Lyssna på introduktionen</button> <button class="lank" id="nytt">Nytt spel</button> <button class="lank" id="bytlage2">Spela själv i stället</button></p>
+      <p class="tips mono">Vart är vi på väg: 10 · 8 · 6 · 4 · 2 poäng, byte av svar −1 · Tre frågor: 60 sekunder, 1 poäng per rätt svar</p>
+      <p class="airplay">Apple TV: välj Skärmdubblering i Kontrollcenter på Mac, iPad eller iPhone (liggande läge). Chromecast: välj Casta i webbläsarens meny. Det går också bra med en hdmi-kabel. Ljudet följer med till tv:n. Knappen Poäng uppe till höger (eller tangenten P) visar ställningen när som helst.</p>
+    </div>
+    <div class="lobby-h">
+      <div id="qr" class="qr"></div>
+      <p class="mono" id="adress"></p>
+    </div>
+  </section>
+
+  <section id="v-text" class="vy" hidden><div class="mitten"><p class="mono kicker" id="t-kicker"></p><h1 id="t-rubrik"></h1><p class="ingress" id="t-under"></p></div></section>
+
+  <section id="v-fraga" class="vy" hidden>
+    <div class="poang"><span id="niva">10</span><small class="mono">poäng</small></div>
+    <div class="mitt">
+      <div id="bilder" class="bilder"></div>
+      <p id="ledtrad" class="ledtrad"></p>
+      <div class="tid"><i id="tidbar"></i></div>
+      <form id="soloplats" class="soloform" hidden><label class="tips mono" for="solosvar">Vart är vi på väg?</label>
+        <input id="solosvar" maxlength="80" autocomplete="off" enterkeyhint="send"><button class="knapp">Svara</button>
+        <span class="tips mono" id="solomitt" role="status"></span></form>
+    </div>
+    <ul id="svarat" class="chips nere"></ul>
+  </section>
+
+  <section id="v-tre" class="vy" hidden>
+    <div class="tre-v">
+      <div id="trebild" class="bilder liten"></div>
+      <div class="klockrad"><span id="klocka" class="klocka">60</span><small class="mono">sekunder</small></div>
+    </div>
+    <div class="tre-h">
+      <p class="mono kicker">Tre frågor om</p>
+      <h1 id="tre-rubrik"></h1>
+      <ol id="trefragor" class="trefragor"></ol>
+      <div class="tid"><i id="trebar"></i></div>
+      <p class="tips mono" id="tre-status"></p>
+      <p><button class="knapp" id="soloklar" hidden>Jag är klar, visa svaren</button></p>
+    </div>
+    <ul id="svarat3" class="chips nere"></ul>
+  </section>
+
+  <section id="v-karta" class="vy kartvy" hidden>
+    <div class="kartruta" id="kartruta"></div>
+    <div class="kartsida">
+      <p class="mono kicker">Tio delar · tio platser</p>
+      <h1>Här har vi <em>varit</em></h1>
+      <ol id="kartlista" class="kartlista"></ol>
+      <p class="mono kartkalla">Karta: Stamen Design, CC BY 4.0 · data © OpenStreetMap</p>
+    </div>
+  </section>
+
+  <section id="v-tavla" class="vy" hidden>
+    <div id="tavelbild" class="bilder sida" hidden></div>
+    <div class="mitten bred">
+      <p class="mono kicker" id="f-kicker"></p>
+      <h1 id="f-rubrik"></h1>
+      <p class="facitrad" id="f-under" hidden></p>
+      <table id="tavla"></table>
+      <div class="auto" id="auto" hidden><div class="tid smal"><i id="autobar"></i></div><span class="tips mono" id="autotext"></span> <button class="lank" id="vanta" hidden>Vänta</button></div>
+      <div id="dela" class="dela" hidden></div>
+      <p><button class="lank" id="nytt2" hidden>Nytt spel</button></p>
+      <p class="tips mono" id="domtips">Tryck på ✓ eller ✗ för att ändra en bedömning. Då väntar spelet tills du trycker Fortsätt.</p>
+    </div>
+  </section>
+</div>
+<aside id="panel" class="panel" hidden aria-label="Poängställning">
+  <div class="panelhuvud"><h2>Poäng</h2><button class="lank" id="panelstang" aria-label="Stäng poängpanelen">Stäng</button></div>
+  <ol id="panellista"></ol>
+  <p class="tips mono" id="panelnot"></p>
+</aside>
+<div class="mark">Direction, Ideas, text and design by MS, editing and generation by AI · berättarröst: Mattias Seger, AI-genererad · bilderna är AI-genererade och visar inte platserna som de ser ut</div>
+<script src="/assets/julklapp/qr.js?v=1"></script>
+<script src="/assets/julklapp/gemensam.js?v=1"></script>
+<script src="/assets/tyresosparet/innehall.js?v=3"></script>
+<script src="/assets/tyresosparet/sek.js?v=3"></script>
+<script src="/assets/tyresosparet/karta.js?v=1"></script>
+<script src="/assets/tyresosparet/dela.js?v=4"></script>
+<script src="/assets/tyresosparet/tv.js?v=7"></script>
+</body>
+</html>
