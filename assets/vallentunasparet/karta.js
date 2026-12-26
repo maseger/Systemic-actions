@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap). Punkt 2 och 3 samt 8 och 9 är isärdragna en knapp procent för att inte täcka varandra. */
+window.VALLENTUNA_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[33.17, 89.06], [37.24, 80.55], [33.76, 79.63], [44.4, 51.54], [40.35, 45.2], [66.83, 10.94], [57.41, 53.38], [60.67, 64.13], [63.73, 66.51], [49.56, 71.21]]};
