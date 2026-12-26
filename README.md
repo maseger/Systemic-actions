@@ -168,3 +168,11 @@ The Vretaspåret game for Ekerö kommun: Drottningholms slott, Ekebyhovs slott, 
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other tracks (games are keyed by their random code) but keeps its own `localStorage` key.
 - The map (`karta.js`, `bild/karta.jpg`) is Stamen Design's watercolour tiles at zoom 13, with markers from OpenStreetMap coordinates. Two markers are approximations: Barnbyn Skå sits on the hamlet Skå-Edeby, and Stenhamra on the village centre rather than the quarry.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/ekerosparet/bild/LOGG.md`.
+
+## The English trails (`/<city>-trail`)
+
+The Vretaspåret game in English for American cities, at `/chicago-trail` and so on; see the Vretaspåret section for how the game works. Each city has its page in `<city>-trail/` and its content, narration, place images and map in `assets/<city>-trail/`.
+
+- `assets/<city>-trail/innehall.py` is the single source for a city: `META` (name, tagline) and ten places with five clues, three questions, answer patterns, image motifs and sources. Running it writes `innehall.js`, stamps the code out of the English template in `scripts/trail/mall/` (so `tv.js`, `mobil.js`, `dela.js`, `tv.css` and the two pages are generated, not edited by hand) and writes `bild/LOGG.md`. Numbers and years are written as digits on screen and turned into words for the narration by `scripts/trail/bygg.py`, which also checks that every answer matches its own pattern and no other place's.
+- `scripts/trail/tagningar.py` splits the narration script into takes, `ljud.py` cuts the recorded takes into one clip per line (it transcribes each take with faster-whisper, fits the transcript to the script and cuts in the real silence before the next line) and writes `sek.js`, `bilder.py` turns the image originals into 1600 × 900 JPEGs, `karta.py` builds the map before the final standings, and `prov.py` plays a whole game locally with Playwright.
+- The sixteen surroundings watercolours shown during the clues are American scenes shared by all English trails, in `assets/trail/omg/`. The trails share the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the Swedish games and keep their own `localStorage` keys.

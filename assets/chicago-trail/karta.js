@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap); punkter som låg på varandra är isärskjutna. */
+window.CHICAGO_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[46.85, 28.04], [50.37, 27.69], [44.51, 34.32], [47.24, 39.81], [46.5, 51.15], [51.42, 86.0], [54.37, 59.22], [51.38, 34.11], [45.63, 14.0], [47.92, 33.78]]};
