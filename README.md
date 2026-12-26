@@ -98,3 +98,12 @@ The same game for Lidingö: Lidingöbron, Millesgården, Lidingö kyrka, the AGA
 - Facts come from Lidingö stad's kulturmiljöprogram, Naturkartan, Länsstyrelsen, Millesgården, Lidingöloppet and general reference works.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/lidingosparet/bild/LOGG.md`. The place images show the settings, not the artworks at Millesgården or Kappsta.
+
+## Siljansspåret (`/siljanssparet`)
+
+The same game for Leksand and Rättvik, along the east side of Siljan from south to north: Insjön, Leksands kyrka, Hildasholm, Sammilsdalen, Holens gammelgård in Tällberg, Vidablick, Långbryggan, Nittsjö, Dalhalla and Styggforsen. Same code, copied from `nackasparet/` to `siljanssparet/` and `assets/siljanssparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
+
+- `assets/siljanssparet/innehall.py` is the single source and writes `innehall.js` (`window.SILJAN_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Länsstyrelsen Dalarna (the listed-building texts on Hildasholm and Hembygdsgården Holen, the reserve page on Styggforsen), Svenska kyrkan and Swedish Wikipedia on Leksands kyrka, hildasholm.org, Clas Ohlson's own history pages, dalhalla.se, Visit Dalarna and Naturkartan. Weaker sources: Vidablick's opening date and step count (a visitor guide; Visit Dalarna gives another year) and Nittsjö's early years (dealers' descriptions). Hildasholm's building year follows the house's own site (1910), not Länsstyrelsen's text (1906).
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips). It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
+- The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/siljanssparet/bild/LOGG.md`. The map is portrait, and the three places in central Leksand are drawn apart with leader lines.
