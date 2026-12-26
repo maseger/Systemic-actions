@@ -18,14 +18,14 @@ window.VRETA_DELAR = [
     "ratt": "hammarby"
    },
    {
-    "q": "Vilket år köpte Uppsala stad Hammarskog?",
-    "facit": "1963",
-    "ratt": "1963|sextiotre|\\b63\\b"
+    "q": "Huvudbyggnaden restes 1655. Vilken svensk drottning hade lämnat tronen året innan?",
+    "facit": "Kristina",
+    "ratt": "kristina|christina"
    },
    {
-    "q": "Ordlek: byt slutet på Hammarskog och få efternamnet på en svensk generalsekreterare i FN, som växte upp på Uppsala slott. Vad hette han i förnamn?",
-    "facit": "Dag (Hammarskjöld)",
-    "ratt": "\\bdag\\b"
+    "q": "Ordlek med långt hopp: vilken rappare i pösiga byxor, med en hammare i artistnamnet, slog igenom 1990?",
+    "facit": "MC Hammer",
+    "ratt": "hammer"
    }
   ]
  },
@@ -42,19 +42,19 @@ window.VRETA_DELAR = [
   },
   "fragor": [
    {
-    "q": "Vilken å rinner under Lurbo bro?",
-    "facit": "Hågaån",
-    "ratt": "haga"
+    "q": "Hågaån har gett namn åt en bronsåldersgrav med rika guldfynd, några kilometer uppströms. Vad kallas högen?",
+    "facit": "Hågahögen, eller Kung Björns hög",
+    "ratt": "hagahog|haga hog|bjorn"
    },
    {
-    "q": "Från vilket år är bron som står här i dag?",
-    "facit": "1979",
-    "ratt": "1979|sjuttionio|sjuttinio|\\b79\\b"
+    "q": "Ån rinner genom ett naturreservat med dubbelnamn. Det börjar med Hågadalen. Hur slutar det?",
+    "facit": "Nåsten",
+    "ratt": "nasten"
    },
    {
-    "q": "Ordlek: en lur är också ett blåsinstrument. Vilket träds bark görs en näverlur av?",
-    "facit": "Björk",
-    "ratt": "bjork"
+    "q": "Ordlek med långt hopp: två bronslurar pryder ett danskt smörpaket. Vad heter smöret?",
+    "facit": "Lurpak",
+    "ratt": "lurpa|lur pa"
    }
   ]
  },
@@ -76,14 +76,14 @@ window.VRETA_DELAR = [
     "ratt": "posse"
    },
    {
-    "q": "Vilken medeltida målare och hans verkstad tillskrivs kalkmålningarna?",
-    "facit": "Albertus Pictor",
-    "ratt": "albert|pictor"
+    "q": "Kyrkans målare gjorde också en bild i Täby kyrka som inspirerade Ingmar Bergman. Vem spelar riddaren schack med?",
+    "facit": "Döden",
+    "ratt": "\\bdod"
    },
    {
-    "q": "Ordlek: en by är inte bara en samling gårdar. Vad betyder ordet by ute till sjöss?",
-    "facit": "En vindstöt",
-    "ratt": "vind|blas|storm"
+    "q": "Ordlek med långt hopp: byt en bokstav i Dalby och få ett företagsnamn från biografernas förtexter. Vad är företaget känt för?",
+    "facit": "Ljud (Dolby)",
+    "ratt": "ljud|brus|surround|stereo|atmos|hogtal"
    }
   ]
  },
@@ -100,9 +100,9 @@ window.VRETA_DELAR = [
   },
   "fragor": [
    {
-    "q": "Vilket år anlades vägen till Bodarna?",
-    "facit": "1917",
-    "ratt": "1917|nittonhundrasjutton|\\b17\\b"
+    "q": "På tal om delade gårdar: vad kallas den stora jordreformen på 1800-talet som sprängde de svenska byarna?",
+    "facit": "Laga skifte",
+    "ratt": "skifte"
    },
    {
     "q": "Från vilken kyrka drogs vägen till Bodarna?",
@@ -110,9 +110,9 @@ window.VRETA_DELAR = [
     "ratt": "\\bnas\\b|naskyrk"
    },
    {
-    "q": "Ordlek: vad kallas platsen dit korna förr vallades på sommarbete? Ordet slutar på bod.",
-    "facit": "Fäbod",
-    "ratt": "fabod|fa bod"
+    "q": "Ordlek med långt hopp: sätt Kosta framför Boda. Vad tillverkas där, i Småland?",
+    "facit": "Glas",
+    "ratt": "glas|kristall"
    }
   ]
  },
@@ -134,14 +134,14 @@ window.VRETA_DELAR = [
     "ratt": "svedberg"
    },
    {
-    "q": "Vilken vårväxt med smak av vitlök är udden känd för?",
-    "facit": "Ramslök",
-    "ratt": "ramsl"
+    "q": "Nobelpristagaren är mest känd för en apparat som snurrar mycket fort. Vad kallas den?",
+    "facit": "Ultracentrifugen",
+    "ratt": "centrifug"
    },
    {
-    "q": "Ordlek: vad betyder det gamla ordet vret?",
-    "facit": "En liten inhägnad åker",
-    "ratt": "aker|akrar|gard|ang\\b|angar|inhagn|falt|hage|odling"
+    "q": "Ordlek med långt hopp: vilken udde nära Afrikas sydspets låter som en hälsning till en optimist?",
+    "facit": "Godahoppsudden",
+    "ratt": "goda ?hopp|good hope"
    }
   ]
  },
@@ -158,19 +158,19 @@ window.VRETA_DELAR = [
   },
   "fragor": [
    {
-    "q": "Vilken ätt tillhörde mannen som skänkte en gård i Stabby till kyrkan?",
-    "facit": "Ängel",
-    "ratt": "angel"
+    "q": "Sveriges mest kända storhögar är tre kungshögar norr om Uppsala. Var ligger de?",
+    "facit": "Gamla Uppsala",
+    "ratt": "gamla uppsala|g a uppsala|gamla upsala"
    },
    {
-    "q": "Ungefär hur många kilometer söder om Uppsala ligger byn?",
-    "facit": "Åtta",
-    "ratt": "atta|\\b8\\b"
+    "q": "Vad kallas bordet vid vägkanten där bönderna ställde mjölkkrukorna för hämtning?",
+    "facit": "Mjölkpall, eller mjölkbord",
+    "ratt": "mjolkpall|mjolkbord|mjolkbrygg|mjolk pall|mjolk bord"
    },
    {
-    "q": "Ordlek: kasta om bokstäverna i ordet stab och få det material av lindens innerbark som man förr gjorde rep och mattor av.",
-    "facit": "Bast",
-    "ratt": "\\bbast"
+    "q": "Ordlek med långt hopp: stab är engelska för att hugga med kniv. I vilken Hitchcockfilm är duschen farligast?",
+    "facit": "Psycho",
+    "ratt": "psycho|psyko"
    }
   ]
  },
@@ -187,19 +187,19 @@ window.VRETA_DELAR = [
   },
   "fragor": [
    {
-    "q": "Vilken måsfågel har en koloni i Dalkarlskärret?",
-    "facit": "Skrattmås",
-    "ratt": "skrattmas|skratt mas"
+    "q": "Vilken färg har skrattmåsens huvud i sommardräkt? Det är inte svart.",
+    "facit": "Chokladbrunt",
+    "ratt": "brun"
    },
    {
-    "q": "Hur många fågeltorn står vid kärret?",
-    "facit": "Två",
-    "ratt": "tva|\\b2\\b"
+    "q": "Vad kallas den vita fläcken i sothönans panna?",
+    "facit": "Bläs",
+    "ratt": "\\bblas\\b|blasen|pannskold"
    },
    {
-    "q": "Ordlek: dalkarlarna hjälpte Gustav Vasa. I vilken stad går Vasaloppet i mål?",
-    "facit": "Mora",
-    "ratt": "\\bmora"
+    "q": "Ordlek med långt hopp: plocka Karl ur namnet. Vilken Karl-Bertil delar på julafton ut de rikas julklappar till de fattiga?",
+    "facit": "Karl-Bertil Jonsson",
+    "ratt": "jons+on"
    }
   ]
  },
@@ -216,9 +216,9 @@ window.VRETA_DELAR = [
   },
   "fragor": [
    {
-    "q": "Vad heter torpet i Ytternäs som byggdes 1929?",
-    "facit": "Grönviken",
-    "ratt": "gronvik|gron vik"
+    "q": "Gustav Vasa tog över kyrkans jord. Vid riksdagen i vilken stad år 1527 fick han rätt till det?",
+    "facit": "Västerås",
+    "ratt": "vasteras"
    },
    {
     "q": "Den gamla gården Näs delades i Bodarna, Prästgården, Ytternäs och en fjärde del. Vilken?",
@@ -226,9 +226,9 @@ window.VRETA_DELAR = [
     "ratt": "overnas|over nas"
    },
    {
-    "q": "Ordlek: var på planen spelar en ytter i fotboll eller handboll?",
-    "facit": "Längs kanten",
-    "ratt": "kant|ving|sida|flank|ytterst"
+    "q": "Ordlek med långt hopp: stryk ytter. Vilken författare växte upp på gården Näs utanför Vimmerby?",
+    "facit": "Astrid Lindgren",
+    "ratt": "lindgren|astrid"
    }
   ]
  },
@@ -245,19 +245,19 @@ window.VRETA_DELAR = [
   },
   "fragor": [
    {
-    "q": "Vilken fjärd i Mälaren är Dalbyviken en del av?",
-    "facit": "Ekoln",
-    "ratt": "ekoln"
+    "q": "Knipan är en and med ovanliga bovanor. Var lägger den sina ägg?",
+    "facit": "I trädhål eller holkar",
+    "ratt": "\\bhal|holk|trad"
    },
    {
-    "q": "Vilken rovfågel kan man få se från fågeltornet?",
-    "facit": "Brun kärrhök",
-    "ratt": "karrhok|karr hok"
+    "q": "Vissa vintrar går ett långfärdslopp på skridskor över isen här utanför, från Uppsala. I vilken stad är målet?",
+    "facit": "Stockholm (Vikingarännet)",
+    "ratt": "stockholm"
    },
    {
-    "q": "Ordlek: byt första bokstaven i ordet vik och få en fisk.",
-    "facit": "Sik",
-    "ratt": "\\bsik"
+    "q": "Ordlek med långt hopp: en vik heter bay på engelska. Vilken tv-serie om badvakter i röda baddräkter gjorde David Hasselhoff världskänd?",
+    "facit": "Baywatch",
+    "ratt": "bay ?watch"
    }
   ]
  },
@@ -279,14 +279,14 @@ window.VRETA_DELAR = [
     "ratt": "\\bwred|\\bvred"
    },
    {
-    "q": "Vilket år antog villaägareföreningen sina stadgar?",
-    "facit": "1945",
-    "ratt": "1945|fyrtiofem|\\b45\\b"
+    "q": "Häradshövdingen hette Mulle. Vilken organisation har skogsfiguren Skogsmulle?",
+    "facit": "Friluftsfrämjandet",
+    "ratt": "friluftsframj|framjandet"
    },
    {
-    "q": "Ordlek: kasta om bokstäverna i Vreta och få en prydlig stapel, till exempel av ved.",
-    "facit": "Trave",
-    "ratt": "trave"
+    "q": "Ordlek med långt hopp: byt första bokstaven i Vreta och få förnamnet på en filmstjärna som helst ville vara i fred. Vad hette hon i efternamn?",
+    "facit": "Garbo",
+    "ratt": "garbo"
    }
   ]
  }

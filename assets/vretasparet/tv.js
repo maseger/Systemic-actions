@@ -6,7 +6,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var DELAR = window.VRETA_DELAR, SEK = window.VRETA_SEK || {}, ANTAL = DELAR.length;
-  var LJUD = '/assets/vretasparet/ljud/', BILD = '/assets/vretasparet/bild/', V = '?v=5';
+  var LJUD = '/assets/vretasparet/ljud/', BILD = '/assets/vretasparet/bild/', V = '?v=6';
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
   var TANKETID = PROV ? 1200 : 5000, SVARSTID = PROV ? 6 : 60, NAD = PROV ? 1800 : 3500;
@@ -403,6 +403,7 @@
     if (e.key === 'Escape') panel(false);
   });
 
+  if (window.VretaDela && VretaDela.quiz) VretaDela.quiz($('delaquiz'));
   if (pagaende && solo) lageSolo(); else if (pagaende) { visa('v-lobby'); } else { solo = false; document.body.classList.add('staende'); visa('v-val'); }
   ritaSpelare(); ritaPanel(); skickaLage(); hamta(); forladda(pagaende || 1);
 })();

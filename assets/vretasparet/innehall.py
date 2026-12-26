@@ -15,8 +15,9 @@ DELAR = [
    (2, 'Namnet börjar med ett verktyg som man slår i spik med, och slutar bland träden. Vi söker herrgården.', None)],
   fragor=[
    ('Vad hette gården innan den fick sitt nuvarande namn?', 'Hammarby', r'hammarby', None),
-   ('Vilket år köpte Uppsala stad Hammarskog?', '1963', r'1963|sextiotre|\b63\b', 'nittonhundrasextiotre'),
-   ('Ordlek: byt slutet på Hammarskog och få efternamnet på en svensk generalsekreterare i FN, som växte upp på Uppsala slott. Vad hette han i förnamn?', 'Dag (Hammarskjöld)', r'\bdag\b', 'Dag. Dag Hammarskjöld')]),
+   ('Huvudbyggnaden restes 1655. Vilken svensk drottning hade lämnat tronen året innan?', 'Kristina', r'kristina|christina', None),
+   ('Ordlek med långt hopp: vilken rappare i pösiga byxor, med en hammare i artistnamnet, slog igenom 1990?', 'MC Hammer', r'hammer', None)],
+  fragetal=[None, 'Huvudbyggnaden restes sextonhundrafemtiofem. Vilken svensk drottning hade lämnat tronen året innan?', 'Ordlek med långt hopp: vilken rappare i pösiga byxor, med en hammare i artistnamnet, slog igenom nittonhundranittio?']),
 
  dict(id='lurbo', plats='Lurbo bro', ratt=r'lurbo',
   steg=[
@@ -28,9 +29,9 @@ DELAR = [
    (4, 'Hit leder en tre kilometer lång strandpromenad från Skarholmen, längs Vårdsätraviken och ån. Busshållplatsen heter som platsen.', None),
    (2, 'Namnet börjar som en kort tupplur, och det vi söker tar oss torrskodda över ån.', None)],
   fragor=[
-   ('Vilken å rinner under Lurbo bro?', 'Hågaån', r'haga', None),
-   ('Från vilket år är bron som står här i dag?', '1979', r'1979|sjuttionio|sjuttinio|\b79\b', 'nittonhundrasjuttionio'),
-   ('Ordlek: en lur är också ett blåsinstrument. Vilket träds bark görs en näverlur av?', 'Björk', r'bjork', None)]),
+   ('Hågaån har gett namn åt en bronsåldersgrav med rika guldfynd, några kilometer uppströms. Vad kallas högen?', 'Hågahögen, eller Kung Björns hög', r'hagahog|haga hog|bjorn', None),
+   ('Ån rinner genom ett naturreservat med dubbelnamn. Det börjar med Hågadalen. Hur slutar det?', 'Nåsten', r'nasten', None),
+   ('Ordlek med långt hopp: två bronslurar pryder ett danskt smörpaket. Vad heter smöret?', 'Lurpak', r'lurpa|lur pa', None)]),
 
  dict(id='dalbykyrka', plats='Dalby kyrka', ratt=r'dalby.*kyrk|kyrk.*dalby',
   steg=[
@@ -44,8 +45,8 @@ DELAR = [
    (2, 'Namnet är en dal och en by. Och huset är ett Guds hus.', None)],
   fragor=[
    ('Vilken adelsätt från Hammarskog har sitt gravkor i Dalby kyrka?', 'Posse', r'posse', None),
-   ('Vilken medeltida målare och hans verkstad tillskrivs kalkmålningarna?', 'Albertus Pictor', r'albert|pictor', None),
-   ('Ordlek: en by är inte bara en samling gårdar. Vad betyder ordet by ute till sjöss?', 'En vindstöt', r'vind|blas|storm', None)]),
+   ('Kyrkans målare gjorde också en bild i Täby kyrka som inspirerade Ingmar Bergman. Vem spelar riddaren schack med?', 'Döden', r'\bdod', None),
+   ('Ordlek med långt hopp: byt en bokstav i Dalby och få ett företagsnamn från biografernas förtexter. Vad är företaget känt för?', 'Ljud (Dolby)', r'ljud|brus|surround|stereo|atmos|hogtal', 'Ljud. Företaget är Dolby')]),
 
  dict(id='bodarna', plats='Bodarna', ratt=r'bodarna|bodar',
   steg=[
@@ -56,9 +57,10 @@ DELAR = [
        'Det som länge var ett sommarstugeområde har i dag omkring hundrasjuttio bofasta, med utsikt över Näsviken.'),
    (2, 'Namnet är flera små förrådshus, i bestämd form.', None)],
   fragor=[
-   ('Vilket år anlades vägen till Bodarna?', '1917', r'1917|nittonhundrasjutton|\b17\b', 'nittonhundrasjutton'),
+   ('På tal om delade gårdar: vad kallas den stora jordreformen på 1800-talet som sprängde de svenska byarna?', 'Laga skifte', r'skifte', None),
    ('Från vilken kyrka drogs vägen till Bodarna?', 'Uppsala-Näs kyrka', r'\bnas\b|naskyrk', None),
-   ('Ordlek: vad kallas platsen dit korna förr vallades på sommarbete? Ordet slutar på bod.', 'Fäbod', r'fabod|fa bod', None)]),
+   ('Ordlek med långt hopp: sätt Kosta framför Boda. Vad tillverkas där, i Småland?', 'Glas', r'glas|kristall', None)],
+  fragetal=['På tal om delade gårdar: vad kallas den stora jordreformen på artonhundratalet som sprängde de svenska byarna?', None, None]),
 
  dict(id='vretaudd', plats='Vreta udd', ratt=r'vreta.*udd|udd.*vreta',
   steg=[
@@ -71,8 +73,8 @@ DELAR = [
    (2, 'Naturreservatet har samma namn som villaområdet intill, med ett tillägg: här sticker landet ut i vattnet.', None)],
   fragor=[
    ('Vilken Nobelpristagare köpte tomt på Vreta udd?', 'The Svedberg', r'svedberg', None),
-   ('Vilken vårväxt med smak av vitlök är udden känd för?', 'Ramslök', r'ramsl', None),
-   ('Ordlek: vad betyder det gamla ordet vret?', 'En liten inhägnad åker', r'aker|akrar|gard|ang\b|angar|inhagn|falt|hage|odling', None)]),
+   ('Nobelpristagaren är mest känd för en apparat som snurrar mycket fort. Vad kallas den?', 'Ultracentrifugen', r'centrifug', None),
+   ('Ordlek med långt hopp: vilken udde nära Afrikas sydspets låter som en hälsning till en optimist?', 'Godahoppsudden', r'goda ?hopp|good hope', None)]),
 
  dict(id='stabby', plats='Stabby', ratt=r'stabby',
   steg=[
@@ -83,9 +85,9 @@ DELAR = [
    (4, 'Byn ligger omkring åtta kilometer söder om Uppsala, i Uppsala-Näs socken, och har en namne inne i staden.', None),
    (2, 'Namnet börjar som en stab och slutar på by.', None)],
   fragor=[
-   ('Vilken ätt tillhörde mannen som skänkte en gård i Stabby till kyrkan?', 'Ängel', r'angel', None),
-   ('Ungefär hur många kilometer söder om Uppsala ligger byn?', 'Åtta', r'atta|\b8\b', None),
-   ('Ordlek: kasta om bokstäverna i ordet stab och få det material av lindens innerbark som man förr gjorde rep och mattor av.', 'Bast', r'\bbast', None)]),
+   ('Sveriges mest kända storhögar är tre kungshögar norr om Uppsala. Var ligger de?', 'Gamla Uppsala', r'gamla uppsala|g a uppsala|gamla upsala', None),
+   ('Vad kallas bordet vid vägkanten där bönderna ställde mjölkkrukorna för hämtning?', 'Mjölkpall, eller mjölkbord', r'mjolkpall|mjolkbord|mjolkbrygg|mjolk pall|mjolk bord', None),
+   ('Ordlek med långt hopp: stab är engelska för att hugga med kniv. I vilken Hitchcockfilm är duschen farligast?', 'Psycho', r'psycho|psyko', None)]),
 
  dict(id='dalkarlskarret', plats='Dalkarlskärret', ratt=r'dalkarl|dal karl',
   steg=[
@@ -95,9 +97,9 @@ DELAR = [
    (4, 'Från busshållplatsen Vreta västra är det en kilometers promenad hit, och till Hammarskogs herrgård är det en och en halv.', None),
    (2, 'Namnet är karlar från Dalarna och en våtmark.', None)],
   fragor=[
-   ('Vilken måsfågel har en koloni i Dalkarlskärret?', 'Skrattmås', r'skrattmas|skratt mas', None),
-   ('Hur många fågeltorn står vid kärret?', 'Två', r'tva|\b2\b', None),
-   ('Ordlek: dalkarlarna hjälpte Gustav Vasa. I vilken stad går Vasaloppet i mål?', 'Mora', r'\bmora', None)]),
+   ('Vilken färg har skrattmåsens huvud i sommardräkt? Det är inte svart.', 'Chokladbrunt', r'brun', None),
+   ('Vad kallas den vita fläcken i sothönans panna?', 'Bläs', r'\bblas\b|blasen|pannskold', None),
+   ('Ordlek med långt hopp: plocka Karl ur namnet. Vilken Karl-Bertil delar på julafton ut de rikas julklappar till de fattiga?', 'Karl-Bertil Jonsson', r'jons+on', None)]),
 
  dict(id='ytternas', plats='Ytternäs', ratt=r'ytternas|ytter nas',
   steg=[
@@ -109,10 +111,10 @@ DELAR = [
    (4, 'Tillsammans med grannen Vreta bildar byn en tätort med knappt 800 invånare.', 'Tillsammans med grannen Vreta bildar byn en tätort med knappt åttahundra invånare.'),
    (2, 'Namnet säger att vi är längst ut på näset.', None)],
   fragor=[
-   ('Vad heter torpet i Ytternäs som byggdes 1929?', 'Grönviken', r'gronvik|gron vik', None),
+   ('Gustav Vasa tog över kyrkans jord. Vid riksdagen i vilken stad år 1527 fick han rätt till det?', 'Västerås', r'vasteras', None),
    ('Den gamla gården Näs delades i Bodarna, Prästgården, Ytternäs och en fjärde del. Vilken?', 'Övernäs', r'overnas|over nas', None),
-   ('Ordlek: var på planen spelar en ytter i fotboll eller handboll?', 'Längs kanten', r'kant|ving|sida|flank|ytterst', None)],
-  fragetal=['Vad heter torpet i Ytternäs som byggdes nittonhundratjugonio?', None, None]),
+   ('Ordlek med långt hopp: stryk ytter. Vilken författare växte upp på gården Näs utanför Vimmerby?', 'Astrid Lindgren', r'lindgren|astrid', None)],
+  fragetal=['Gustav Vasa tog över kyrkans jord. Vid riksdagen i vilken stad år femtonhundratjugosju fick han rätt till det?', None, None]),
 
  dict(id='dalbyviken', plats='Dalbyviken', ratt=r'dalbyvik|dalby vik',
   steg=[
@@ -122,9 +124,9 @@ DELAR = [
    (4, 'Vattnet är en del av Ekoln. På stranden ligger Hammarskogs herrgård, och ett bad.', None),
    (2, 'Namnet är socknens namn och ett kort ord för bukt.', None)],
   fragor=[
-   ('Vilken fjärd i Mälaren är Dalbyviken en del av?', 'Ekoln', r'ekoln', None),
-   ('Vilken rovfågel kan man få se från fågeltornet?', 'Brun kärrhök', r'karrhok|karr hok', None),
-   ('Ordlek: byt första bokstaven i ordet vik och få en fisk.', 'Sik', r'\bsik', None)]),
+   ('Knipan är en and med ovanliga bovanor. Var lägger den sina ägg?', 'I trädhål eller holkar', r'\bhal|holk|trad', None),
+   ('Vissa vintrar går ett långfärdslopp på skridskor över isen här utanför, från Uppsala. I vilken stad är målet?', 'Stockholm (Vikingarännet)', r'stockholm', 'Stockholm. Loppet heter Vikingarännet'),
+   ('Ordlek med långt hopp: en vik heter bay på engelska. Vilken tv-serie om badvakter i röda baddräkter gjorde David Hasselhoff världskänd?', 'Baywatch', r'bay ?watch', None)]),
 
  dict(id='vreta', plats='Vreta', ratt=r'^(?!.*udd).*vreta',
   steg=[
@@ -137,8 +139,8 @@ DELAR = [
    (2, 'Namnet betyder små inhägnade åkrar, och vi har redan besökt udden med samma namn. Här slutar resan.', None)],
   fragor=[
    ('Vad hette den siste soldaten på Vreta torp? Namnet låter som ett ord för ilska.', 'Wred', r'\bwred|\bvred', None),
-   ('Vilket år antog villaägareföreningen sina stadgar?', '1945', r'1945|fyrtiofem|\b45\b', 'nittonhundrafyrtiofem'),
-   ('Ordlek: kasta om bokstäverna i Vreta och få en prydlig stapel, till exempel av ved.', 'Trave', r'trave', None)]),
+   ('Häradshövdingen hette Mulle. Vilken organisation har skogsfiguren Skogsmulle?', 'Friluftsfrämjandet', r'friluftsframj|framjandet', None),
+   ('Ordlek med långt hopp: byt första bokstaven i Vreta och få förnamnet på en filmstjärna som helst ville vara i fred. Vad hette hon i efternamn?', 'Garbo', r'garbo', None)]),
 ]
 
 ORD = ['ett', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio']
