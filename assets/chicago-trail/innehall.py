@@ -37,7 +37,7 @@ DELAR = [
    ('In which year did the Great Chicago Fire break out?', '1871', r'1871', None),
    ('According to legend, the fire began when a cow kicked over a lantern. Whose cow was it?', "Mrs. O'Leary's", r'o ?leary', "Missis O'Leary's"),
    ('Wordplay with a long jump: swap the tower for a gate and you get a political scandal. Which president resigned because of it?', 'Richard Nixon', r'nixon', None)],
-  bild=('a small castle-like tower of pale yellow limestone with turrets and battlements, standing among much taller modern buildings on a wide avenue, autumn trees',
+  bild=("the Chicago Water Tower on Michigan Avenue, painted from photographs: one tall slender octagonal tower of rough yellow Joliet limestone rising from a small castle-like base with corner turrets and battlements, narrowing in stages to a small copper cupola, far taller skyscrapers close behind, trees at its foot",
         'a pale limestone gothic revival tower with small corner turrets at dusk, lit windows of tall buildings behind it, a wide city avenue'),
   kallor=W + 'Chicago Water Tower', punkt=''),
 
@@ -82,7 +82,7 @@ DELAR = [
    ("Which 1906 novel by Upton Sinclair exposed the conditions in Chicago's meatpacking plants?", 'The Jungle', r'jungle', None),
    ('Which poet, the son of Swedish immigrants, called Chicago Hog Butcher for the World?', 'Carl Sandburg', r'sandburg', None),
    ('Wordplay with a long jump: from stock to Stockholm. On how many islands is the Swedish capital said to be built?', '14', r'14|fourteen', None)],
-  bild=('a weathered limestone triple-arched gateway with a steep roof and small turrets standing alone on an empty industrial street, low brick warehouses',
+  bild=("the Union Stock Yard Gate, painted from photographs: a free-standing gate of weathered limestone with one large central arch under a steep truncated slate roof with a dormer, a much smaller pedestrian arch under a conical-roofed turret on each side, trees and low brick buildings behind",
         'a rough limestone gate with a large central arch and two small side arches, steep green copper roof, grey sky, an empty road passing through'),
   kallor=W + 'Union Stock Yard Gate; Union Stock Yards', punkt=''),
 
@@ -128,7 +128,7 @@ DELAR = [
    ('Which French painter made A Sunday on La Grande Jatte, built up from tiny dots of color?', 'Georges Seurat', r'seurat', None),
    ('In which 1986 film do three teenagers skip school and wander through the museum?', "Ferris Bueller's Day Off", r'ferris|bueller', None),
    ('Wordplay with a long jump: Art is also a first name. With whom did Art Garfunkel sing The Sound of Silence?', 'Paul Simon', r'simon', None)],
-  bild=('a grand 1890s Beaux-Arts museum facade of pale stone with arched windows and broad steps on a city avenue, green banners without lettering, spring trees',
+  bild=("the Art Institute of Chicago's Michigan Avenue entrance, painted from photographs: a long low flat-roofed Beaux-Arts building of grey limestone with no dome, a central pavilion with a triangular pediment over three arched openings and three doorways, wings with blind arches, broad steps flanked by two green bronze lions",
         'broad stone steps leading up to the arched entrance of a classical 1890s museum building on a city avenue, soft morning light'),
   kallor=W + 'Art Institute of Chicago', punkt=''),
 
@@ -143,7 +143,7 @@ DELAR = [
    ('In 2016 the Cubs won the World Series. How many years had they waited since the last time?', '108', r'108|hundred (and )?eight', None),
    ('Which animal is blamed for the curse said to have kept the Cubs out of the World Series after 1945?', 'A goat (the Curse of the Billy Goat)', r'goat', 'A goat. It is called the Curse of the Billy Goat'),
    ('Wordplay with a long jump: Wrigley sounds like wriggly. Which wriggling garden animal is said to have five hearts?', 'The earthworm', r'worm', None)],
-  bild=('an old baseball park seen from the outfield, a brick wall covered in green ivy, a dark green hand-operated scoreboard without lettering, empty stands',
+  bild=("inside Wrigley Field, painted from photographs: the brick outfield wall covered in ivy, the bleachers above it, the large dark green hand-operated centre-field scoreboard crowned by a round clock and a mast with flags, brick apartment buildings with rooftop seating beyond, the park empty",
         'ivy-covered brick outfield wall of an old ballpark in close view, green grass, empty wooden seats beyond, late afternoon sun'),
   kallor=W + 'Wrigley Field', punkt=''),
 
