@@ -57,7 +57,7 @@
   function klocka() {
     if (!lage || lage.fas !== 'tre') return;
     var k = $('klocka');
-    if (!lage.slutar) { k.textContent = '60'; k.className = 'niva vantar'; $('klocktext').textContent = 'the clock starts when the questions have been read'; return; }
+    if (!lage.slutar) { k.textContent = lage.svarstid || 60; k.className = 'niva vantar'; $('klocktext').textContent = 'the clock starts when the questions have been read'; return; }
     var kvar = Math.max(0, Math.ceil((lage.slutar - tvNu()) / 1000));
     k.textContent = kvar; k.className = 'niva'; $('klocktext').textContent = kvar ? 'seconds left' : 'time is up';
     if (kvar <= 0 && autoSkickad !== lage.omgang) { autoSkickad = lage.omgang; skickaTre(true); FALT.forEach(function (id) { $(id).disabled = true; }); $('skicka3').disabled = true; }

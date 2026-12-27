@@ -18,7 +18,7 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/detroit-trail/tv.css?v=1">
+<link rel="stylesheet" href="/assets/detroit-trail/tv.css?v=2">
 </head>
 <body>
 <div class="vrid">Turn the screen to landscape to show The Detroit Trail on the TV.</div>
@@ -26,7 +26,7 @@
   <header class="topp">
     <span class="mono">The Detroit Trail</span>
     <span class="mono" id="resa"></span>
-    <span class="hoger"><span class="mono" id="kodruta"></span><button class="poangknapp mono" id="poangknapp" aria-expanded="false" aria-controls="panel">Points</button></span>
+    <span class="hoger"><span class="fart" id="fart" role="group" aria-label="Pace: answer time for the questions"><span class="mono fartnamn">Pace</span><button class="mono" data-fart="0" aria-pressed="true" title="Standard: 60 seconds for the questions, 5 seconds between point levels">60 s</button><button class="mono" data-fart="1" aria-pressed="false" title="Slower: 75 seconds for the questions, 10 seconds between point levels">75 s</button><button class="mono" data-fart="2" aria-pressed="false" title="Slowest: 90 seconds for the questions, 15 seconds between point levels">90 s</button></span><span class="mono" id="kodruta"></span><button class="poangknapp mono" id="poangknapp" aria-expanded="false" aria-controls="panel">Points</button></span>
   </header>
 
   <section id="v-val" class="vy" hidden>
@@ -50,7 +50,7 @@
       <form id="f-solo" class="soloform start"><label class="tips mono" for="solonamn">Your name</label>
         <input id="solonamn" maxlength="24" autocomplete="given-name" required>
         <button class="knapp" id="solostart">Start the journey</button></form>
-      <p class="ingress liten">Ten parts, about half an hour. Where are we going: 10, 8, 6, 4 or 2 points, changing your answer costs 1. Three questions: 60 seconds, 1 point per correct answer.</p>
+      <p class="ingress liten">Ten parts, about half an hour. Where are we going: 10, 8, 6, 4 or 2 points, changing your answer costs 1. Three questions: 60 seconds, 1 point per correct answer. Too fast? Choose 75 s or 90 s at Pace, at any time: the pause between point levels gets longer too.</p>
       <p><button class="lank" id="bytlage1">Switch to group play</button></p>
     </div>
   </section>
@@ -67,7 +67,7 @@
       <ul id="spelare" class="chips" aria-live="polite"></ul>
       <p class="tips mono" id="lobbytips"></p>
       <p><button class="knapp" id="fortsatt" hidden></button> <button class="knapp" id="starta">Start the journey</button> <button class="lank" id="lyssna" aria-pressed="false">Listen to the introduction</button> <button class="lank" id="nytt">New game</button> <button class="lank" id="bytlage2">Play on my own instead</button></p>
-      <p class="tips mono">Where are we going: 10 · 8 · 6 · 4 · 2 points, changing your answer −1 · Three questions: 60 seconds, 1 point per correct answer</p>
+      <p class="tips mono">Where are we going: 10 · 8 · 6 · 4 · 2 points, changing your answer −1 · Three questions: 60 seconds, 1 point per correct answer · Too fast? Choose 75 s or 90 s at Pace, top right, at any time</p>
       <p class="airplay">Apple TV: choose Screen Mirroring in Control Center on a Mac, iPad or iPhone (landscape). Chromecast: choose Cast in the browser menu. An HDMI cable works too. The sound follows to the TV. The Points button at the top right (or the P key) shows the standings at any time.</p>
     </div>
     <div class="lobby-h">
@@ -143,6 +143,6 @@
 <script src="/assets/detroit-trail/sek.js?v=1"></script>
 <script src="/assets/detroit-trail/karta.js?v=1"></script>
 <script src="/assets/detroit-trail/dela.js?v=1"></script>
-<script src="/assets/detroit-trail/tv.js?v=1"></script>
+<script src="/assets/detroit-trail/tv.js?v=2"></script>
 </body>
 </html>
