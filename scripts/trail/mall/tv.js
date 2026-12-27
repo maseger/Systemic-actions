@@ -6,7 +6,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var DELAR = window.@@PFX@@_DELAR, SEK = window.@@PFX@@_SEK || {}, ANTAL = DELAR.length;
-  var LJUD = '/assets/@@SLUG@@/ljud/', BILD = '/assets/@@SLUG@@/bild/', OMG = '/assets/trail/omg/', V = '?v=1';
+  var LJUD = '/assets/@@SLUG@@/ljud/', BILD = '/assets/@@SLUG@@/bild/', OMG = '/assets/trail/omg/', V = '?v=2';
   function sokvag(namn) { return (namn.indexOf('omg-') === 0 ? OMG : BILD) + namn + '.jpg' + V; }   // omgivningsbilderna delas av alla engelska spår
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test

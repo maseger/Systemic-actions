@@ -23,7 +23,7 @@ DELAR = [
    ('The Detroit River runs from Lake St. Clair to one of the Great Lakes. Which?', 'Lake Erie', r'erie', None),
    ("Wordplay with a long jump: Belle is also the heroine of Beauty and the Beast. In Disney's film, what kind of object is the servant Lumière?", 'A candlestick', r'candle', None)],
   fragetal=[None, 'The Detroit River runs from Lake Saint Clair to one of the Great Lakes. Which?', None],
-  bild=('a domed glass conservatory from 1904 among palms and flower beds on a river island, a wide river and a distant skyline behind',
+  bild=("the Anna Scripps Whitcomb Conservatory on Belle Isle, painted from photographs: a large ribbed glass dome crowned by a small glazed lantern with a spire, long low glasshouse wings on both sides, a clipped hedge and tall pink and purple lupins in front, flat parkland, evening light",
         'a large white marble fountain with tiers of basins on a park lawn at the tip of an island, a city skyline across the water'),
   kallor=W + 'Belle Isle Park', punkt=''),
 
@@ -68,7 +68,7 @@ DELAR = [
    ('Who painted the Detroit Industry murals?', 'Diego Rivera', r'rivera', None),
    ('The muralist came to Detroit with his wife, herself a painter. Who was she?', 'Frida Kahlo', r'kahlo|frida', None),
    ('Wordplay with a long jump: read the letters D, I, A as a Spanish word. What does it mean?', 'Day', r'\bday\b', None)],
-  bild=('a broad white marble museum in Italian Renaissance style with three tall arched entrances and wide steps on a city avenue',
+  bild=("the Detroit Institute of Arts on Woodward Avenue, painted from photographs: a flat-roofed Beaux-Arts building entirely of white marble, a tall central block with three large arched bronze-and-glass doors and a plain attic, lower marble wings, very wide shallow steps, a flagpole on each side",
         'a skylit museum courtyard with pale stone walls, arched doorways and a tiled floor, seen from the entrance, soft light'),
   kallor=W + 'Detroit Institute of Arts', punkt=''),
 
@@ -129,7 +129,7 @@ DELAR = [
    ('Corktown is named for a county in which country?', 'Ireland', r'ireland|irish|eire', None),
    ('Which national passenger railroad ran the last trains from the station?', 'Amtrak', r'amtrak', None),
    ('Wordplay with a long jump: from Central to Central Perk. In which television series is that the café?', 'Friends', r'friends', None)],
-  bild=('a monumental Beaux-Arts railway station with three great arched windows and a tall office block rising behind it, a park in front',
+  bild=("Michigan Central Station from Roosevelt Park, painted from photographs: a low wide Beaux-Arts entrance hall of pale stone with three very large arched windows, and towering behind it a massive eighteen-storey office block of buff brick with regular rows of windows and a columned top, lawns and young trees in front",
         'a vast restored station waiting room with a vaulted tile ceiling, marble columns and tall arched windows, empty'),
   kallor=W + 'Michigan Central Station', punkt=''),
 
