@@ -291,3 +291,35 @@ window.DANDERYD_DELAR = [
   ]
  }
 ];
+/* Bonusdelen, spelas på begäran efter slutställningen. */
+window.DANDERYD_BONUS = [
+ {
+  "id": "noragard",
+  "plats": "Nora gård",
+  "ratt": "\\bnora\\b",
+  "steg": {
+   "10": "Gården vi söker nämns i skrift första gången år 1310, men platsen var bebodd långt tidigare.",
+   "8": "I en berghäll intill finns en runristning från 1000-talet, och i parken nedanför står en kvarn från 1700-talet.",
+   "6": "Sommaren 1827 var den unge August Blanche informator här. Gårdens äldsta bostadshus bär i dag hans namn.",
+   "4": "Gården ligger en knapp kilometer väster om sockenkyrkan. På dess ägor växte en trädgårdsstad upp under 1900-talet, och i huvudbyggnaden går barn i förskola.",
+   "2": "Namnet kommer av nor, ett smalt sund. Gården har gett namn åt villaområdet, torget och träsket intill, och heter som en stad i Bergslagen. Det slutar på gård."
+  },
+  "fragor": [
+   {
+    "q": "Runristningen i berget har fått namn efter gården. Vad kallas den?",
+    "facit": "Norahällen",
+    "ratt": "norahall|nora hall"
+   },
+   {
+    "q": "August Blanche skrev berättelser efter en yrkesman i Danderyd. Vilken: klockaren, mjölnaren eller smeden?",
+    "facit": "Klockaren",
+    "ratt": "klockar"
+   },
+   {
+    "q": "Ordlek med långt hopp: Nora heter också huvudpersonen i en pjäs av Henrik Ibsen från 1879, där hon till slut lämnar man och barn. Vad heter pjäsen?",
+    "facit": "Ett dockhem",
+    "ratt": "dockhem|dock hem|dukkehjem"
+   }
+  ]
+ }
+];

@@ -83,7 +83,7 @@
     if (fas === 'plats') {
       visa('v-plats');
       var o = lage.omgang, m = minne['o' + o];
-      $('platsrubrik').textContent = 'Del ' + lage.del + ' av 10 · Vart är vi på väg?';
+      $('platsrubrik').textContent = (lage.del > 10 ? 'Bonusdel' : 'Del ' + lage.del + ' av 10') + ' · Vart är vi på väg?';
       $('niva').textContent = lage.niva;
       $('skicka').disabled = !lage.oppen; $('svar').disabled = !lage.oppen;
       $('skicka').textContent = m ? 'Byt svar (−1 poäng)' : 'Svara';
@@ -94,7 +94,7 @@
     }
     if (fas === 'tre') {
       visa('v-tre');
-      $('trerubrik').textContent = 'Del ' + lage.del + ' av 10 · Tre frågor';
+      $('trerubrik').textContent = (lage.del > 10 ? 'Bonusdel' : 'Del ' + lage.del + ' av 10') + ' · Tre frågor';
       var q = lage.fragor || []; $('qa').textContent = q[0] || ''; $('qb').textContent = q[1] || ''; $('qc').textContent = q[2] || '';
       if (visadOmgang !== lage.omgang) {   // ny omgång: fyll i det som redan är skickat (om sidan laddats om), annars tomt
         visadOmgang = lage.omgang; var sp = minne['o' + lage.omgang] || {};
