@@ -56,3 +56,8 @@ Coordinates from OpenStreetMap (Nominatim) unless noted:
 - The Art Institute of Chicago: 
 - Wrigley Field: 
 - Willis Tower: 
+
+
+## New cover images 2026-12-27: `watertower-a.jpg`, `watertower-f.jpg`
+
+The first two images showed a squat castle. The real Water Tower is a tall, slender octagonal shaft (about 47 m) rising from a low castellated base, checked against photos on Wikimedia Commons. New images made in ChatGPT with prompts listing those facts; originals `chicago-trail-watertower-a-v2.png` and `-f-v2.png` in `Downloads/luminus-foton`. The Detroit cover (Guardian Building) was reviewed and left as it is.
