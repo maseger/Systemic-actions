@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#183229">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="The Chicago Trail">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>The Chicago Trail</title>
+<meta property="og:title" content="The Chicago Trail">
+<meta property="og:description" content="A quiz journey through Chicago, from the river and the Loop to the stockyards and Pullman, in ten parts. Play on your own or compete in a group.">
+<meta property="og:image" content="https://systemicactions.com/assets/chicago-trail/bild/watertower-f.jpg">
+<meta property="og:url" content="https://systemicactions.com/chicago-trail">
+<meta property="og:type" content="website">
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
+<link rel="stylesheet" href="/assets/chicago-trail/tv.css?v=1">
+</head>
+<body>
+<div class="vrid">Turn the screen to landscape to show The Chicago Trail on the TV.</div>
+<div id="scen">
+  <header class="topp">
+    <span class="mono">The Chicago Trail</span>
+    <span class="mono" id="resa"></span>
+    <span class="hoger"><span class="mono" id="kodruta"></span><button class="poangknapp mono" id="poangknapp" aria-expanded="false" aria-controls="panel">Points</button></span>
+  </header>
+
+  <section id="v-val" class="vy" hidden>
+    <div class="mitten bred">
+      <p class="mono kicker">Ten parts · ten places · Chicago, from the river to Pullman</p>
+      <h1>The Chicago <em>Trail</em></h1>
+      <p class="ingress">A quiz journey: first you guess where we are going, then come three questions about the place. How would you like to play?</p>
+      <div class="val">
+        <button class="valkort" id="valj-solo"><b>I am playing on my own</b><span>Everything happens on this screen, on a computer, tablet or phone. You type your answers right here.</span></button>
+        <button class="valkort" id="valj-sallskap"><b>We are a group</b><span>Show the game on a TV or big screen from a computer or phone. Everyone competes and answers on their own phone.</span></button>
+      </div>
+      <div id="delaquiz" class="delaquiz" hidden></div>
+      <p class="tips mono">When the journey is over you can share your score on Instagram or Facebook</p>
+    </div>
+  </section>
+
+  <section id="v-solo" class="vy" hidden>
+    <div class="mitten bred">
+      <p class="mono kicker">You are playing on your own</p>
+      <h1>What is <em>your name?</em></h1>
+      <form id="f-solo" class="soloform start"><label class="tips mono" for="solonamn">Your name</label>
+        <input id="solonamn" maxlength="24" autocomplete="given-name" required>
+        <button class="knapp" id="solostart">Start the journey</button></form>
+      <p class="ingress liten">Ten parts, about half an hour. Where are we going: 10, 8, 6, 4 or 2 points, changing your answer costs 1. Three questions: 60 seconds, 1 point per correct answer.</p>
+      <p><button class="lank" id="bytlage1">Switch to group play</button></p>
+    </div>
+  </section>
+
+  <section id="v-lobby" class="vy" hidden>
+    <div class="lobby-v">
+      <p class="mono kicker">Ten parts · ten places · Chicago, from the river to Pullman</p>
+      <h1>The Chicago <em>Trail</em></h1>
+      <ol class="sahar">
+        <li><b>Show it on the TV.</b> Share the screen from your computer, tablet or phone to the TV, so everyone can see and hear.</li>
+        <li><b>Join with your phone.</b> Each player points the camera at the QR code, types a name and comes along on the journey.</li>
+        <li><b>Start the journey.</b> Ten parts: first where we are going, then three questions about the place.</li>
+      </ol>
+      <ul id="spelare" class="chips" aria-live="polite"></ul>
+      <p class="tips mono" id="lobbytips"></p>
+      <p><button class="knapp" id="fortsatt" hidden></button> <button class="knapp" id="starta">Start the journey</button> <button class="lank" id="lyssna" aria-pressed="false">Listen to the introduction</button> <button class="lank" id="nytt">New game</button> <button class="lank" id="bytlage2">Play on my own instead</button></p>
+      <p class="tips mono">Where are we going: 10 · 8 · 6 · 4 · 2 points, changing your answer −1 · Three questions: 60 seconds, 1 point per correct answer</p>
+      <p class="airplay">Apple TV: choose Screen Mirroring in Control Center on a Mac, iPad or iPhone (landscape). Chromecast: choose Cast in the browser menu. An HDMI cable works too. The sound follows to the TV. The Points button at the top right (or the P key) shows the standings at any time.</p>
+    </div>
+    <div class="lobby-h">
+      <div id="qr" class="qr"></div>
+      <p class="mono" id="adress"></p>
+    </div>
+  </section>
+
+  <section id="v-text" class="vy" hidden><div class="mitten"><p class="mono kicker" id="t-kicker"></p><h1 id="t-rubrik"></h1><p class="ingress" id="t-under"></p></div></section>
+
+  <section id="v-fraga" class="vy" hidden>
+    <div class="poang"><span id="niva">10</span><small class="mono">points</small></div>
+    <div class="mitt">
+      <div id="bilder" class="bilder"></div>
+      <p id="ledtrad" class="ledtrad"></p>
+      <div class="tid"><i id="tidbar"></i></div>
+      <form id="soloplats" class="soloform" hidden><label class="tips mono" for="solosvar">Where are we going?</label>
+        <input id="solosvar" maxlength="80" autocomplete="off" enterkeyhint="send"><button class="knapp">Answer</button>
+        <span class="tips mono" id="solomitt" role="status"></span></form>
+    </div>
+    <ul id="svarat" class="chips nere"></ul>
+  </section>
+
+  <section id="v-tre" class="vy" hidden>
+    <div class="tre-v">
+      <div id="trebild" class="bilder liten"></div>
+      <div class="klockrad"><span id="klocka" class="klocka">60</span><small class="mono">seconds</small></div>
+    </div>
+    <div class="tre-h">
+      <p class="mono kicker">Three questions about</p>
+      <h1 id="tre-rubrik"></h1>
+      <ol id="trefragor" class="trefragor"></ol>
+      <div class="tid"><i id="trebar"></i></div>
+      <p class="tips mono" id="tre-status"></p>
+      <p><button class="knapp" id="soloklar" hidden>I am done, show the answers</button></p>
+    </div>
+    <ul id="svarat3" class="chips nere"></ul>
+  </section>
+
+  <section id="v-karta" class="vy kartvy" hidden>
+    <div class="kartruta" id="kartruta"></div>
+    <div class="kartsida">
+      <p class="mono kicker">Ten parts · ten places</p>
+      <h1>Where we have <em>been</em></h1>
+      <ol id="kartlista" class="kartlista"></ol>
+      <p class="mono kartkalla">Map: Stamen Design, CC BY 4.0 · data © OpenStreetMap</p>
+    </div>
+  </section>
+
+  <section id="v-tavla" class="vy" hidden>
+    <div id="tavelbild" class="bilder sida" hidden></div>
+    <div class="mitten bred">
+      <p class="mono kicker" id="f-kicker"></p>
+      <h1 id="f-rubrik"></h1>
+      <p class="facitrad" id="f-under" hidden></p>
+      <table id="tavla"></table>
+      <div class="auto" id="auto" hidden><div class="tid smal"><i id="autobar"></i></div><span class="tips mono" id="autotext"></span> <button class="lank" id="vanta" hidden>Wait</button></div>
+      <div id="dela" class="dela" hidden></div>
+      <p><button class="lank" id="nytt2" hidden>New game</button></p>
+      <p class="tips mono" id="domtips">Press ✓ or ✗ to change a ruling. The game then waits until you press Continue.</p>
+    </div>
+  </section>
+</div>
+<aside id="panel" class="panel" hidden aria-label="Standings">
+  <div class="panelhuvud"><h2>Points</h2><button class="lank" id="panelstang" aria-label="Close the points panel">Close</button></div>
+  <ol id="panellista"></ol>
+  <p class="tips mono" id="panelnot"></p>
+</aside>
+<div class="mark">Direction, Ideas, text and design by MS, editing and generation by AI · narration: Mattias Seger, AI-generated · the images are AI-generated and do not show the places as they look</div>
+<script src="/assets/julklapp/qr.js?v=1"></script>
+<script src="/assets/julklapp/gemensam.js?v=1"></script>
+<script src="/assets/chicago-trail/innehall.js?v=1"></script>
+<script src="/assets/chicago-trail/sek.js?v=1"></script>
+<script src="/assets/chicago-trail/karta.js?v=1"></script>
+<script src="/assets/chicago-trail/dela.js?v=1"></script>
+<script src="/assets/chicago-trail/tv.js?v=1"></script>
+</body>
+</html>

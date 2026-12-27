@@ -40,3 +40,21 @@ Punkterna i `karta.js` är räknade ur platsernas koordinater i OpenStreetMap (N
 ## Berättarrösten (`ljud/`), 2026-12-26
 
 ElevenLabs, röst `wQAxcy6Lt3471wIcuqzG`, modell `eleven_v4`, 21 tagningar (en med intro, välkommen och slut; per del en med de fem ledtrådarna och en med plats, frågor och facit). Klippta till 83 klipp i den tystnad som slutar närmast nästa repliks första ord (ffmpeg silencedetect, ordtiderna som ankare). Längderna står i `sek.js`.
+
+
+## Ny framsida 2026-12-26: `slottet-f.jpg`
+
+Den första bilden stämde inte med den verkliga platsen (granskning mot foton på Wikimedia Commons). Ny bild gjord i ChatGPT (arbetsytan Luminus) med en prompt som räknar upp platsens faktiska utseende. Original: `gavlesparet-slottet-f-v2.png` i `Downloads/luminus-foton`. Bilden är en illustration, inte ett fotografi av platsen.
+
+Prompt:
+
+> Create an image: Photorealistic photograph, natural light, documentary style. It must show the real Gävle Castle (Gävle slott), the county governor's residence in Gävle, Sweden, as it actually looks. Do not add wrought iron gates, gate pillars, pediments, towers or a forecourt. Facts to follow: a plain, heavy, rectangular three-storey 18th century building in warm ochre-yellow plaster with slightly lighter corner bands and window surrounds; a green copper hipped mansard-style roof with a few small dormers and plain chimneys; long regular rows of small-paned windows; a simple central door at the top of a wide granite staircase; no decoration beyond that. It stands in a small park with old deciduous trees on the south bank of the small river Gavleån. Low winter morning light, thin snow on the lawn and the steps. Camera at eye level in the park, the building seen slightly from one corner so that two facades show. No people, no cars, no text, no signature. Wide landscape format 16:9.
+
+
+## Ny akvarell 2026-12-27: `slottet-a.jpg`
+
+Den första akvarellen stämde inte med den verkliga platsen. Ny bild gjord i ChatGPT (arbetsytan Luminus) med en prompt som räknar upp platsens faktiska utseende. Original: `gavlesparet-slottet-a-v2.png` i `Downloads/luminus-foton`. Samma bild används på Facebookkortet.
+
+Prompt:
+
+> Create an image: Loose, luminous watercolour painting on textured paper, wet-on-wet washes, soft edges, muted palette of forest green, moss, warm copper and cream. It must show the real Gävle Castle (Gävle slott), the county governor's residence in Gävle, Sweden, as it actually looks. Do not add side wings, a pediment, towers, gates or a stone bridge. Facts to follow: one plain, heavy, rectangular three-storey 18th century block in warm ochre-yellow plaster with slightly lighter corner bands and window surrounds; a green copper hipped mansard-style roof with a few small dormers and plain chimneys; long regular rows of small-paned windows; a simple central door at the top of a wide granite staircase. It stands in a small park with old deciduous trees in summer leaf, seen slightly from one corner so that two facades show, with a glimpse of the small river Gavleån at one side. No people, no text, no signature. Wide landscape format 16:9.
