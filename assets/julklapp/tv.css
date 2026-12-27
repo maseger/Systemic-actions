@@ -71,3 +71,10 @@ table.fyra { font-size: 2.1vh; min-width: 88vw; } table.fyra td small { font-siz
   .vrid { display: flex; position: fixed; inset: 0; z-index: 5; align-items: center; justify-content: center; text-align: center; padding: 8vw; font-size: 6vw; line-height: 1.35; }
 }
 .airplay { font-size: 1.5vh; color: var(--cream-soft); margin-top: 1.5vh; text-transform: none; letter-spacing: .02em; }
+
+/* Tempo: reglaget i sidhuvudet, synligt hela tiden */
+.fart { display: inline-flex; align-items: center; border: 1px solid currentColor; border-radius: 999px; overflow: hidden; margin-right: 2vh; vertical-align: middle; }
+.fart .fartnamn { padding: 0 1.2vh 0 1.6vh; }
+.fart button { background: none; border: 0; border-left: 1px solid currentColor; color: inherit; padding: .6vh 1.4vh; font: inherit; cursor: pointer; }
+.fart button[aria-pressed="true"] { background: #c9966b; color: #16261f; }
+.fart button:focus-visible { outline: 3px solid #c9966b; outline-offset: -3px; }
