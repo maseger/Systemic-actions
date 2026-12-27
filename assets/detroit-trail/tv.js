@@ -6,7 +6,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var DELAR = window.DETROIT_DELAR, SEK = window.DETROIT_SEK || {}, ANTAL = DELAR.length;
-  var LJUD = '/assets/detroit-trail/ljud/', BILD = '/assets/detroit-trail/bild/', OMG = '/assets/trail/omg/', V = '?v=1';
+  var LJUD = '/assets/detroit-trail/ljud/', BILD = '/assets/detroit-trail/bild/', OMG = '/assets/trail/omg/', V = '?v=2';
   function sokvag(namn) { return (namn.indexOf('omg-') === 0 ? OMG : BILD) + namn + '.jpg' + V; }   // omgivningsbilderna delas av alla engelska spår
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
