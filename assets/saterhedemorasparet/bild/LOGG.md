@@ -47,3 +47,12 @@ Den första bilden stämde inte med den verkliga platsen (granskning mot foton p
 Prompt:
 
 > Create an image: Photorealistic photograph, natural light, documentary style. It must show the real Säterdalen nature reserve at Säter in Dalarna, Sweden, as it actually looks: a deep ravine that the small river Ljusterån has cut into fine sand and silt. Do not show a rocky mountain stream, boulders, a waterfall, a water wheel or a large stone building. Facts to follow: steep earth slopes, up to fifty metres high, densely covered with lush deciduous forest of grey alder, bird cherry and birch; the ravine floor is flat and narrow, with a slow, shallow, slightly brown river winding in soft bends between low sandy and silty banks; tall ostrich ferns, waist to chest high, in dense stands along the water; a narrow trodden footpath and a simple wooden plank footbridge with a handrail; at one side, almost hidden in the greenery, a low, moss-covered fragment of an old stone foundation wall from a mill, no more than knee to waist high. Midsummer, green filtered light. No people, no signs, no text, no signature. Wide landscape format 16:9.
+
+
+## Ny akvarell 2026-12-27: `saterdalen-a.jpg`
+
+Den första akvarellen stämde inte med den verkliga platsen. Ny bild gjord i ChatGPT (arbetsytan Luminus) med en prompt som räknar upp platsens faktiska utseende. Original: `saterhedemorasparet-saterdalen-a-v2.png` i `Downloads/luminus-foton`. Samma bild används på Facebookkortet.
+
+Prompt:
+
+> Create an image: Loose, luminous watercolour painting on textured paper, wet-on-wet washes, soft edges, muted palette of forest green, moss, warm copper and cream. It must show the real Säterdalen nature reserve at Säter in Dalarna, Sweden, as it actually looks: a deep ravine that the small river Ljusterån has cut into fine sand and silt. Do not paint rock cliffs, boulders, rapids or a waterfall. Facts to follow: steep earth slopes, up to fifty metres high, with patches of bare pale sand, densely covered with lush deciduous forest of grey alder, bird cherry and birch; a flat narrow ravine floor with a slow, shallow, slightly brown river winding in soft bends between low sandy banks; dense stands of tall ostrich ferns along the water; a narrow trodden footpath and a simple straight wooden plank footbridge with a handrail. Midsummer, green filtered light. No people, no text, no signature. Wide landscape format 16:9.
