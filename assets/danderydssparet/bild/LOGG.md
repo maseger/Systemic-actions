@@ -52,3 +52,12 @@ Den första akvarellen stämde inte med den verkliga platsen. Ny bild gjord i Ch
 Prompt:
 
 > Create an image: Loose, luminous watercolour painting on textured paper, wet-on-wet washes, soft edges, muted palette of forest green, moss, warm copper and cream. It must show the real Djursholm Castle (Djursholms slott) in Danderyd north of Stockholm, Sweden, as it actually looks. Do not paint a generic white manor house. Facts to follow: a compact three-storey building in pale beige-yellow plaster with a steep black roof, small dormers and tall chimneys; tall ornamental curved and stepped renaissance-style gables at both short ends and a matching gable rising over the middle of the long front; a central arched door reached by a broad stone staircase with iron railings; evenly spaced tall small-paned windows. It stands on a low rise among old linden and oak trees in early summer leaf, a gravel path leading up to it. The whole front facade visible. No people, no text, no signature. Wide landscape format 16:9.
+
+
+## Slottet efter Mattias foto 2026-12-27: `slottet-a.jpg` och `slottet-f.jpg`
+
+Båda bilderna gjordes om i ChatGPT (arbetsytan Luminus) med Mattias fotografi av slottets entréfasad som bifogad förlaga. De tidigare versionerna hade tre gavlar, utskjutande flyglar och hög trappa, vilket inte stämmer. Nu: plan fasad i grågul puts med nio fönsteraxlar, rundbågade fönster i bottenvåningen, ankarslut i kryss, en mittgavel med ur, svart brutet tak med fyra tegelskorstenar, gröna kopparvoluter vid takfallen, låg trappa, grusplan med rund fontänbassäng och vita vaktkurer i kanterna. Original: `danderydssparet-slottet-a-v3.png` och `danderydssparet-slottet-f-v3.png` i `Downloads/luminus-foton`. Bilderna är illustrationer, inte fotografier av platsen.
+
+Akvarellen: stilblocket `-a` + "Paint the building in the attached photograph, Djursholms slott in Danderyd, Sweden, faithfully and from the same straight-on viewpoint. Keep every architectural fact of the photo: …" (uppräkningen ovan på engelska), tidig vår, "Do not add side wings, extra gables or a tall staircase."
+
+Den fotografiska: stilblocket `-f` + samma uppräkning, vinter med tunn snö och lågt sidoljus.
