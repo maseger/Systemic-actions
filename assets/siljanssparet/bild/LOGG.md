@@ -45,3 +45,12 @@ Den första bilden stämde inte med den verkliga platsen (granskning mot foton p
 Prompt:
 
 > Create an image: Photorealistic photograph, natural light, documentary style. It must show the real Långbryggan in Rättvik on Lake Siljan in Dalarna, Sweden, as it actually looks: the 628 metre long wooden pier from 1895. Do not make it a short jetty and do not add mooring bollards along the sides. Facts to follow: a dead straight wooden pier about three metres wide, built on rows of timber piles over very shallow water, with a deck of planks laid crosswise; sturdy wooden railings along BOTH sides for the entire length, made of square posts with horizontal rails, weathered grey-brown; plain lamp posts at regular intervals along one side; the pier runs so far that it shrinks to a thin line towards a small platform at the far end. Around it the wide, calm lake, and on the far shore long low blue forested hills. Camera standing on the pier near the land end, looking straight out along it. Early summer morning, light mist, soft sun. No boat at the pier, no people, no text, no signature. Wide landscape format 16:9.
+
+
+## Ny akvarell 2026-12-27: `langbryggan-a.jpg`
+
+Den första akvarellen stämde inte med den verkliga platsen. Ny bild gjord i ChatGPT (arbetsytan Luminus) med en prompt som räknar upp platsens faktiska utseende. Original: `siljanssparet-langbryggan-a-v2.png` i `Downloads/luminus-foton`. Samma bild används på Facebookkortet.
+
+Prompt:
+
+> Create an image: Loose, luminous watercolour painting on textured paper, wet-on-wet washes, soft edges, muted palette of forest green, moss, warm copper and cream. It must show the real Långbryggan in Rättvik on Lake Siljan in Dalarna, Sweden, as it actually looks: the 628 metre long wooden pier from 1895. Do not paint a short jetty and do not add mooring bollards. Facts to follow: a dead straight wooden pier about three metres wide on rows of timber piles over shallow water, the deck planks laid crosswise; sturdy weathered wooden railings with square posts and horizontal rails along BOTH sides for the entire length; plain lamp posts at regular intervals along one side; the pier runs so far out that it shrinks to a thin line. Around it the wide calm lake, and on the far shore long low blue forested hills. View from on the pier near the land end, looking straight out along it, summer evening light. No boat, no people, no text, no signature. Wide landscape format 16:9.

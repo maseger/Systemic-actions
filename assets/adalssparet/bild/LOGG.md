@@ -47,3 +47,12 @@ Den första bilden stämde inte med den verkliga platsen (granskning mot foton p
 Prompt:
 
 > Create an image: Photorealistic photograph, natural light, documentary style. It must show the real Sandö Bridge (Sandöbron) over the river Ångermanälven in Kramfors, northern Sweden, opened 1943, as it actually looks. Do not place it in a narrow gorge. Facts to follow: one single, very long, flat and slender concrete arch with a span of 264 metres, the roadway about 40 metres above the water; the thin road deck rides on top of the arch, touching it at the crown and carried on rows of slim concrete columns standing on the arch towards both ends; continuing approach viaducts on tall slim columns at each end; plain pale grey concrete. The river here is several hundred metres wide and calm, like a long lake, with low forested banks and rounded forested ridges in the distance. Camera on the shore far enough away that the entire arch from abutment to abutment is visible, a few birches and spruces at the edge of the frame. Overcast, bright summer light, the arch reflected in the water. No people, no text, no signature. Wide landscape format 16:9.
+
+
+## Ny akvarell 2026-12-27: `sandobron-a.jpg`
+
+Den första akvarellen stämde inte med den verkliga platsen. Ny bild gjord i ChatGPT (arbetsytan Luminus) med en prompt som räknar upp platsens faktiska utseende. Original: `adalssparet-sandobron-a-v2.png` i `Downloads/luminus-foton`. Samma bild används på Facebookkortet.
+
+Prompt:
+
+> Create an image: Loose, luminous watercolour painting on textured paper, wet-on-wet washes, soft edges, muted palette of forest green, moss, warm copper and cream. It must show the real Sandö Bridge (Sandöbron) over the river Ångermanälven in Kramfors, northern Sweden, opened 1943, as it actually looks. Do not place it in a narrow gorge. Facts to follow: one single, very long, flat and slender pale concrete arch with a span of 264 metres, about 40 metres above the water; the thin road deck rides on top of the arch, touching it at the crown and carried on rows of slim columns standing on the arch towards both ends; approach viaducts on tall slim columns continue at each end. The river is several hundred metres wide and calm like a long lake, with low forested banks and rounded forested ridges far away. Seen from the shore at a distance so the entire arch is visible, a few birches at the edge of the picture, soft evening light, the arch reflected in the water. No people, no text, no signature. Wide landscape format 16:9.
