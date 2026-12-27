@@ -61,3 +61,9 @@ Båda bilderna gjordes om i ChatGPT (arbetsytan Luminus) med Mattias fotografi a
 Akvarellen: stilblocket `-a` + "Paint the building in the attached photograph, Djursholms slott in Danderyd, Sweden, faithfully and from the same straight-on viewpoint. Keep every architectural fact of the photo: …" (uppräkningen ovan på engelska), tidig vår, "Do not add side wings, extra gables or a tall staircase."
 
 Den fotografiska: stilblocket `-f` + samma uppräkning, vinter med tunn snö och lågt sidoljus.
+
+## Bonusdelen Nora gård, 2026-12-27
+
+- `noragard-a.jpg` (akvarell, ChatGPT): Nora gård som den ser ut på foto i Wikimedia Commons: gulputsad herrgård i två våningar, valmat mörkt tak, vita hörnpilastrar, lägre flygel vid varje gavel, grusplan och lövträd. Prompten angav de uppgifterna och att inga torn, kolonner eller balkonger får läggas till.
+- `noragard-f.jpg` (foto, ChatGPT): kvarnen i Kvarnparken med herrgården skymtande i bakgrunden. Kvarnens utseende (röd träbyggnad) är inte kontrollerat mot foto.
+- Original: `danderydssparet-noragard-a.png` och `-f.png` i `Downloads/luminus-foton`.

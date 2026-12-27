@@ -5,7 +5,8 @@
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
-  var DELAR = window.DANDERYD_DELAR, SEK = window.DANDERYD_SEK || {}, ANTAL = DELAR.length;
+  var HUVUD = window.DANDERYD_DELAR, BONUS = window.DANDERYD_BONUS || [], DELAR = HUVUD.concat(BONUS), SEK = window.DANDERYD_SEK || {}, ANTAL = HUVUD.length, ALLA = DELAR.length;
+  function delnamn(d) { return d > ANTAL ? 'Bonusdel' : 'Del ' + d + ' av ' + ANTAL; }   // bonusdelen spelas på begäran efter slutställningen
   var LJUD = '/assets/danderydssparet/ljud/', BILD = '/assets/danderydssparet/bild/', V = '?v=10';
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
@@ -16,7 +17,7 @@
   var LS = 'danderydssparet-tv', mem = {};
   try { mem = JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) {}
   function nyKod() { var a = 'ABCDEFGHJKLMNPRSTUVXYZ', s = ''; for (var i = 0; i < 4; i++) s += a[Math.floor(Math.random() * a.length)]; return s; }
-  function nyttSpel() { mem = { kod: nyKod(), spel: Date.now(), del: 0, klar: 0, spelare: {}, solo: false, fart: mem.fart || 0 }; }
+  function nyttSpel() { mem = { kod: nyKod(), spel: Date.now(), del: 0, klar: 0, spelare: {}, solo: false, fart: mem.fart || 0, bonus: false }; }
   if (!mem.kod || !mem.spelare) nyttSpel();
   var kod = mem.kod;
   var spelare = mem.spelare;   // nyckel (namn i gemener) -> { namn, plats: {del: [{svar, niva}]}, tre: {del: {0,1,2: svar}}, dom: {} }
@@ -49,7 +50,7 @@
   function trePoang(k, d) { return treRes(k, d).filter(function (x) { return x.ratt; }).length; }
   function summa(k) {   // bara omgångar vars facit har visats, så att poängpanelen inte avslöjar något i förväg
     var pl = 0, tr = 0;
-    for (var d = 1; d <= ANTAL; d++) { if (2 * d - 1 <= klar) pl += platsRes(k, d).p; if (2 * d <= klar) tr += trePoang(k, d); }
+    for (var d = 1; d <= ALLA; d++) { if (2 * d - 1 <= klar) pl += platsRes(k, d).p; if (2 * d <= klar) tr += trePoang(k, d); }
     return { plats: pl, tre: tr, tot: pl + tr };
   }
   function stallning() {
@@ -124,7 +125,7 @@
       var li = el('li'); li.appendChild(el('span', (i + 1) + '.', 'plac')); li.appendChild(el('span', x.namn, 'namn')); li.appendChild(el('b', String(x.p)));
       ol.appendChild(li);
     });
-    $('panelnot').textContent = klar ? 'Efter ' + (klar % 2 ? 'platsfrågan' : 'de tre frågorna') + ' i del ' + Math.ceil(klar / 2) + ' av ' + ANTAL : 'Poängen räknas när första facit har visats';
+    $('panelnot').textContent = klar ? 'Efter ' + (klar % 2 ? 'platsfrågan' : 'de tre frågorna') + ' i ' + (Math.ceil(klar / 2) > ANTAL ? 'bonusdelen' : 'del ' + Math.ceil(klar / 2) + ' av ' + ANTAL) : 'Poängen räknas när första facit har visats';
   }
   function panel(pa) {
     var p = $('panel'); if (pa == null) pa = p.hidden; p.hidden = !pa;
@@ -145,7 +146,7 @@
     var n = ((d - 1) * 7 + i * 3) % OMGIVNING + 1; return 'omg-' + (n < 10 ? '0' : '') + n;
   }
   function forladda(d) {
-    if (d > ANTAL) return;
+    if (d > ALLA) return;
     ['-a', '-f'].forEach(function (s) { new Image().src = BILD + DELAR[d - 1].id + s + '.jpg' + V; });
     NIVAER.forEach(function (niva) { if (niva > 2) new Image().src = BILD + nivabild(d, niva) + '.jpg' + V; });
   }
@@ -203,7 +204,7 @@
 
   function platsTavla(d) {
     var D = DELAR[d - 1], t = $('tavla'); t.textContent = ''; t.className = '';
-    $('f-kicker').textContent = 'Del ' + d + ' av ' + ANTAL + ' · Rätt svar'; $('f-rubrik').textContent = D.plats; $('f-under').textContent = ''; $('f-under').hidden = true;
+    $('f-kicker').textContent = delnamn(d) + ' · Rätt svar'; $('f-rubrik').textContent = D.plats; $('f-under').textContent = ''; $('f-under').hidden = true;
     t.appendChild(rad([{ th: 1, t: 'Spelare' }, { th: 1, t: 'Svar' }, { th: 1, t: 'Rätt?' }, { th: 1, t: 'Den här frågan', c: 'n' }, { th: 1, t: 'Totalt', c: 'n' }]));
     stallning().forEach(function (x) {
       var r = platsRes(x.k, d), svar = el('span', r.tom ? 'Inget svar' : r.svar);
@@ -215,7 +216,7 @@
   }
   function treTavla(d) {
     var D = DELAR[d - 1], t = $('tavla'); t.textContent = ''; t.className = 'tre';
-    $('f-kicker').textContent = 'Del ' + d + ' av ' + ANTAL + ' · ' + D.plats + ' · Rätt svar'; $('f-rubrik').textContent = '';
+    $('f-kicker').textContent = delnamn(d) + ' · ' + D.plats + ' · Rätt svar'; $('f-rubrik').textContent = '';
     var u = $('f-under'); u.textContent = ''; u.hidden = false;
     D.fragor.forEach(function (f, i) { var s = el('span', null, 'facit'); s.appendChild(el('i', BOKSTAV[i] + ') ')); s.appendChild(document.createTextNode(f.facit)); u.appendChild(s); });
     t.appendChild(rad([{ th: 1, t: 'Spelare' }, { th: 1, t: 'a' }, { th: 1, t: 'b' }, { th: 1, t: 'c' }, { th: 1, t: 'Rätt', c: 'n' }, { th: 1, t: 'Totalt', c: 'n' }]));
@@ -266,8 +267,8 @@
 
   function platsRunda(d) {
     var D = DELAR[d - 1], kedja;
-    $('resa').textContent = 'Del ' + d + ' av ' + ANTAL + ' · Vart är vi på väg?';
-    textvy('Del ' + d + ' av ' + ANTAL, 'Vart är vi <em>på väg?</em>', 'Svara på mobilen. Tidigt svar ger mest: 10, 8, 6, 4 eller 2 poäng. Byte av svar kostar 1 poäng.');
+    $('resa').textContent = delnamn(d) + ' · Vart är vi på väg?';
+    textvy(delnamn(d), 'Vart är vi <em>på väg?</em>', 'Svara på mobilen. Tidigt svar ger mest: 10, 8, 6, 4 eller 2 poäng. Byte av svar kostar 1 poäng.');
     satt({ fas: 'mellan', del: d, omgang: 0, niva: 0, oppen: false, fragor: null, slutar: 0 });
     bild('bilder', nivabild(d, 10), 'in'); forladda(d); forladda(d + 1);
     $('soloplats').hidden = !solo; $('solosvar').value = ''; $('solosvar').disabled = false; $('solomitt').textContent = '';
@@ -281,7 +282,7 @@
   }
   function treRunda(d) {
     var D = DELAR[d - 1], ol = $('trefragor'); ol.textContent = '';
-    $('resa').textContent = 'Del ' + d + ' av ' + ANTAL + ' · Tre frågor om ' + D.plats;
+    $('resa').textContent = delnamn(d) + ' · Tre frågor om ' + D.plats;
     $('tre-rubrik').textContent = D.plats;
     D.fragor.forEach(function (f, i) {
       var li = el('li'), sp = el('span', f.q); li.appendChild(el('b', BOKSTAV[i] + ')')); li.appendChild(sp);
@@ -326,7 +327,7 @@
     var ruta = $('kartruta'), lista = $('kartlista'); ruta.innerHTML = ''; lista.innerHTML = '';
     ruta.style.setProperty('--f', K.forhallande);
     var img = new Image(); img.alt = 'Karta över de tio platserna'; img.src = BILD + K.bild + '.jpg' + V; ruta.appendChild(img);
-    DELAR.forEach(function (D, i) {
+    HUVUD.forEach(function (D, i) {
       var p = K.punkter[i]; if (!p) return;
       var m = document.createElement('span'); m.className = 'kartpunkt'; m.textContent = i + 1; m.style.left = p[0] + '%'; m.style.top = p[1] + '%'; m.style.animationDelay = (i * 0.25) + 's'; ruta.appendChild(m);
       var li = document.createElement('li'); li.textContent = D.plats; lista.appendChild(li);
@@ -348,9 +349,20 @@
     return kedja.then(kartvy).then(function () {
       mem.del = ANTAL + 1; spara(); $('resa').textContent = 'Slutställning';
       satt({ fas: 'slut', oppen: false, fragor: null }); slutTavla(); $('nytt2').hidden = false; delaResultat();
+      $('bonus').hidden = !BONUS.length || !!mem.bonus;
       return spela('slut');
     });
   }
+  /* Bonusdelen: spelas bara om någon ber om den, efter slutställningen. Poängen läggs till i en ny slutställning. */
+  function korBonus() {
+    var d = ALLA; mem.bonus = true; spara();
+    $('bonus').hidden = true; $('nytt2').hidden = true; $('dela').hidden = true;
+    return platsRunda(d).then(function () { return treRunda(d); }).then(function () {
+      $('resa').textContent = 'Slutställning med bonusdelen';
+      satt({ fas: 'slut', oppen: false, fragor: null }); slutTavla(); $('f-kicker').textContent = 'Tio delar och en bonusdel'; $('nytt2').hidden = false;
+    });
+  }
+  $('bonus').addEventListener('click', korBonus);
 
   /* ---------- Start ---------- */
   var adress = location.origin + '/danderydssparet/spela?k=' + kod;
@@ -403,7 +415,7 @@
   function rensaFran(d) {   // börja om en del: ta bort svar och bedömningar från den delen och framåt
     Object.keys(spelare).forEach(function (k) {
       var s = spelare[k];
-      for (var x = d; x <= ANTAL; x++) { delete s.plats[x]; delete s.tre[x]; delete s.dom['p' + x]; [0, 1, 2].forEach(function (i) { delete s.dom['t' + x + '_' + i]; }); }
+      for (var x = d; x <= ALLA; x++) { delete s.plats[x]; delete s.tre[x]; delete s.dom['p' + x]; [0, 1, 2].forEach(function (i) { delete s.dom['t' + x + '_' + i]; }); }
     });
     klar = 2 * (d - 1); spara();
   }
