@@ -38,3 +38,8 @@ Inte AI-genererad. Stamen Designs akvarellkartblad (CC BY 4.0, data © OpenStree
 ## Berättarrösten (`ljud/`), 2026-12-26
 
 ElevenLabs, röst `wQAxcy6Lt3471wIcuqzG`, modell `eleven_v4`, 21 tagningar i ett flöde, klippta till 83 klipp vid tystnaden före varje repliks första ord.
+
+
+## Ny akvarell 2026-12-27: `slottet-a.jpg`
+
+Den första akvarellen visade runda torn med gröna kupoler. Tyresö slott har fyrkantiga torn med svarta lökformade huvar, gräddgul puts, en hög gavel mitt på huvudbyggnaden med portal i röd sandsten och två flyglar kring en gård (jämfört med foton på Wikimedia Commons). Ny bild gjord i ChatGPT med de uppgifterna i prompten; original `tyresosparet-slottet-a-v2.png` i `Downloads/luminus-foton`. Samma bild används på Facebookkortet.
