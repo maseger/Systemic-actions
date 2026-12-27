@@ -7,7 +7,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var HUVUD = window.DANDERYD_DELAR, BONUS = window.DANDERYD_BONUS || [], DELAR = HUVUD.concat(BONUS), SEK = window.DANDERYD_SEK || {}, ANTAL = HUVUD.length, ALLA = DELAR.length;
   function delnamn(d) { return d > ANTAL ? 'Bonusdel' : 'Del ' + d + ' av ' + ANTAL; }   // bonusdelen spelas på begäran efter slutställningen
-  var LJUD = '/assets/danderydssparet/ljud/', BILD = '/assets/danderydssparet/bild/', V = '?v=9';
+  var LJUD = '/assets/danderydssparet/ljud/', BILD = '/assets/danderydssparet/bild/', V = '?v=10';
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
   var TANKE0 = PROV ? 1200 : 5000, SVAR0 = PROV ? 6 : 60, TANKESTEG = PROV ? 1000 : 5000, SVARSTEG = PROV ? 2 : 15, NAD = PROV ? 1800 : 3500;
