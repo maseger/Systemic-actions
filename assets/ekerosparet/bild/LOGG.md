@@ -30,3 +30,12 @@ Stilblock `-f`: Photorealistic photograph, natural light, documentary style. Mot
 | birka-f | hundreds of small grassy burial mounds under birch trees on an island, low evening sun, a lake glimpsed behind, Sweden |
 
 `ska-f` skickades med en bit av akvarellprompten först i texten (ett utkast som följde med från den andra fliken); resultatet är ändå en fotografisk bild.
+
+
+## Ny framsida 2026-12-26: `drottningholm-f.jpg`
+
+Den första bilden stämde inte med den verkliga platsen (granskning mot foton på Wikimedia Commons). Ny bild gjord i ChatGPT (arbetsytan Luminus) med en prompt som räknar upp platsens faktiska utseende. Original: `ekerosparet-drottningholm-f-v2.png` i `Downloads/luminus-foton`. Bilden är en illustration, inte ett fotografi av platsen.
+
+Prompt:
+
+> Create an image: Photorealistic photograph, natural light, documentary style. It must show the real Drottningholm Palace on Lovön outside Stockholm, Sweden, exactly as it looks in reality, seen from the baroque garden side. Do not invent or simplify the building. Facts to follow: a very wide, symmetrical 17th century baroque palace in pale yellow plaster with light grey-white pilasters and window frames; a tall three-storey central block under a high, dark, nearly black hipped roof; lower long wings on both sides, each ending in a square corner pavilion crowned by a rounded dome with a small lantern; all roofs dark, the domes slightly green-black. In front: the flat formal baroque parterre with low clipped box hedges in scroll patterns, wide pale gravel paths, and straight avenues of lime trees along both sides. Early summer, soft morning light, camera at eye level on the central gravel axis, the whole palace width visible. No statues in the foreground, no people, no text, no signature. Wide landscape format 16:9.
