@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap); punkter som låg på varandra är isärskjutna. */
+window.LOSANGELES_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[61.87, 27.51], [57.84, 18.49], [57.2, 29.6], [58.96, 24.28], [54.45, 33.24], [49.57, 23.6], [50.85, 15.09], [54.25, 13.96], [40.63, 37.3], [54.65, 86.0]]};
