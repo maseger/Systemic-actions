@@ -46,7 +46,7 @@ async def solo(pw, bredd, hojd, namn):
         await p.wait_for_function('document.getElementById("niva").textContent=="6" && !document.getElementById("solosvar").disabled', timeout=60000)
         await p.fill('#solosvar', delar[d - 1]['plats'] if d % 2 else 'wrong answer'); await p.keyboard.press('Enter')
         await p.wait_for_selector('#v-tre:not([hidden])', timeout=90000); await p.wait_for_selector('#st0', timeout=20000)
-        await p.fill('#st0', delar[d - 1]['fragor'][0]['facit']); await p.fill('#st2', 'nonsense'); await p.click('#soloklar') if await p.is_visible('#soloklar') else None
+        await p.fill('#st0', delar[d - 1]['fragor'][0]['facit']); await p.fill('#st2', 'zzz'); await p.click('#soloklar') if await p.is_visible('#soloklar') else None
         await p.wait_for_selector('#v-tavla:not([hidden])', timeout=90000)
     await p.wait_for_selector('#v-karta:not([hidden])', timeout=120000)
     karta = await p.evaluate('({p: document.querySelectorAll(".kartpunkt").length, n: document.querySelectorAll("#kartlista li").length, bild: (document.querySelector("#kartruta img")||{}).naturalWidth||0})')

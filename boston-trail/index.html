@@ -17,8 +17,8 @@
 <meta property="og:url" content="https://systemicactions.com/boston-trail">
 <meta property="og:type" content="website">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/boston-trail/tv.css?v=1">
+<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1" onerror="var l=this;if(!l.r){l.r=1;setTimeout(function(){l.href+='&amp;r=1'},1500)}">
+<link rel="stylesheet" href="/assets/boston-trail/tv.css?v=1" onerror="var l=this;if(!l.r){l.r=1;setTimeout(function(){l.href+='&amp;r=1'},1500)}">
 </head>
 <body>
 <div class="vrid">Turn the screen to landscape to show The Boston Trail on the TV.</div>
@@ -137,12 +137,22 @@
   <p class="tips mono" id="panelnot"></p>
 </aside>
 <div class="mark">Direction, Ideas, text and design by MS, editing and generation by AI · narration: Mattias Seger, AI-generated · the images are AI-generated and do not show the places as they look</div>
-<script src="/assets/julklapp/qr.js?v=1"></script>
-<script src="/assets/julklapp/gemensam.js?v=1"></script>
-<script src="/assets/boston-trail/innehall.js?v=2"></script>
-<script src="/assets/boston-trail/sek.js?v=1"></script>
-<script src="/assets/boston-trail/karta.js?v=1"></script>
-<script src="/assets/boston-trail/dela.js?v=2"></script>
-<script src="/assets/boston-trail/tv.js?v=2"></script>
+<script>
+/* Scripts are loaded one at a time, and a script that fails is tried again up to four times. If it still fails the page says so instead of standing still. */
+(function () {
+  var L = ["/assets/julklapp/qr.js?v=1", "/assets/julklapp/gemensam.js?v=1", "/assets/boston-trail/innehall.js?v=2", "/assets/boston-trail/sek.js?v=1", "/assets/boston-trail/karta.js?v=1", "/assets/boston-trail/dela.js?v=2", "/assets/boston-trail/tv.js?v=3"], i = 0;
+  function fel() { var p = document.createElement('p'); p.setAttribute('role', 'alert'); p.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99;margin:0;padding:14px 16px;background:#c9966b;color:#16261f;font:600 17px/1.3 system-ui,sans-serif;text-align:center'; p.textContent = 'This page did not load completely. '; var b = document.createElement('button'); b.textContent = 'Reload'; b.style.cssText = 'font:inherit;padding:6px 14px;margin-left:8px;border-radius:999px;border:0;background:#16261f;color:#efe9da'; b.onclick = function () { location.reload(); }; p.appendChild(b); document.body.appendChild(p); }
+  function nasta() {
+    if (i >= L.length) return; var forsok = 0;
+    (function ladda() {
+      var s = document.createElement('script'); s.src = L[i] + (forsok ? '&r=' + forsok : '');
+      s.onload = function () { i++; nasta(); };
+      s.onerror = function () { s.remove(); if (++forsok < 4) setTimeout(ladda, 1200 * forsok); else fel(); };
+      document.body.appendChild(s);
+    })();
+  }
+  nasta();
+})();
+</script>
 </body>
 </html>
