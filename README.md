@@ -236,6 +236,10 @@ The Vretaspåret game for Tyresö: Kumla herrgård, Tyresö centrum, Alby friluf
 - The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
 - It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images and the map are logged in `assets/tyresosparet/bild/LOGG.md`.
 
+## Start pages for sverigesparet.com and trailofplaces.com
+
+`/sverigesparet` lists the Swedish trails and `/trailofplaces` the English ones. `python3 scripts/startsidor.py` reads every trail's own `index.html`, makes the small cover images in `assets/startsidor/`, writes both pages and the redirects by host name in `vercel.json` (the domain root goes to its start page, `sverigesparet.com/nacka` to `/nackasparet`, `trailofplaces.com/boston` to `/boston-trail`). Run it again when a trail is added. All addresses on systemicactions.com work as before.
+
 ## The English trails (`/<city>-trail`)
 
 The Vretaspåret game in English for American cities, at `/chicago-trail` and so on; see the Vretaspåret section for how the game works. Each city has its page in `<city>-trail/` and its content, narration, place images and map in `assets/<city>-trail/`.

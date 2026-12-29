@@ -57,6 +57,292 @@
       "source": "/adventskalender",
       "destination": "/jul",
       "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet",
+      "permanent": false
+    },
+    {
+      "source": "/danderyd",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/danderydssparet",
+      "permanent": false
+    },
+    {
+      "source": "/ekero",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/ekerosparet",
+      "permanent": false
+    },
+    {
+      "source": "/fagersta",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/fagerstasparet",
+      "permanent": false
+    },
+    {
+      "source": "/gotland",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/gotlandssparet",
+      "permanent": false
+    },
+    {
+      "source": "/gavle",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/gavlesparet",
+      "permanent": false
+    },
+    {
+      "source": "/lidingo",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/lidingosparet",
+      "permanent": false
+    },
+    {
+      "source": "/nacka",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/nackasparet",
+      "permanent": false
+    },
+    {
+      "source": "/norrmalm",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/norrmalmssparet",
+      "permanent": false
+    },
+    {
+      "source": "/sigtuna",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sigtunasparet",
+      "permanent": false
+    },
+    {
+      "source": "/siljan",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/siljanssparet",
+      "permanent": false
+    },
+    {
+      "source": "/solna",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/solnasparet",
+      "permanent": false
+    },
+    {
+      "source": "/sater-hedemora",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/saterhedemorasparet",
+      "permanent": false
+    },
+    {
+      "source": "/soder",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sodersparet",
+      "permanent": false
+    },
+    {
+      "source": "/tyreso",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/tyresosparet",
+      "permanent": false
+    },
+    {
+      "source": "/uppsala",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/uppsalasparet",
+      "permanent": false
+    },
+    {
+      "source": "/vallentuna",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/vallentunasparet",
+      "permanent": false
+    },
+    {
+      "source": "/vreta",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/vretasparet",
+      "permanent": false
+    },
+    {
+      "source": "/vaddo",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/vaddosparet",
+      "permanent": false
+    },
+    {
+      "source": "/varmdo",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/varmdosparet",
+      "permanent": false
+    },
+    {
+      "source": "/adalen",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/adalssparet",
+      "permanent": false
+    },
+    {
+      "source": "/ostermalm",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/ostermalmssparet",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "trailofplaces.com"
+        }
+      ],
+      "destination": "/trailofplaces",
+      "permanent": false
+    },
+    {
+      "source": "/boston",
+      "has": [
+        {
+          "type": "host",
+          "value": "trailofplaces.com"
+        }
+      ],
+      "destination": "/boston-trail",
+      "permanent": false
+    },
+    {
+      "source": "/chicago",
+      "has": [
+        {
+          "type": "host",
+          "value": "trailofplaces.com"
+        }
+      ],
+      "destination": "/chicago-trail",
+      "permanent": false
+    },
+    {
+      "source": "/detroit",
+      "has": [
+        {
+          "type": "host",
+          "value": "trailofplaces.com"
+        }
+      ],
+      "destination": "/detroit-trail",
+      "permanent": false
     }
   ],
   "rewrites": [
