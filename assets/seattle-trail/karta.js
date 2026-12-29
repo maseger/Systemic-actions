@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap); punkter som låg på varandra är isärskjutna. */
+window.SEATTLE_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[59.71, 87.34], [56.19, 82.06], [59.58, 81.18], [54.64, 74.34], [51.45, 62.5], [65.01, 50.14], [51.27, 33.21], [57.26, 35.77], [68.11, 24.88], [31.89, 14.0]]};
