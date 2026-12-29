@@ -343,6 +343,17 @@
       ],
       "destination": "/detroit-trail",
       "permanent": false
+    },
+    {
+      "source": "/los-angeles",
+      "has": [
+        {
+          "type": "host",
+          "value": "trailofplaces.com"
+        }
+      ],
+      "destination": "/los-angeles-trail",
+      "permanent": false
     }
   ],
   "rewrites": [
