@@ -6,7 +6,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var DELAR = window.SODER_DELAR, SEK = window.SODER_SEK || {}, ANTAL = DELAR.length;
-  var LJUD = '/assets/sodersparet/ljud/', BILD = '/assets/sodersparet/bild/', V = '?v=1';
+  var LJUD = '/assets/sodersparet/ljud/', BILD = '/assets/sodersparet/bild/', V = '?v=20';
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
   var TANKE0 = PROV ? 1200 : 5000, SVAR0 = PROV ? 6 : 60, TANKESTEG = PROV ? 1000 : 5000, SVARSTEG = PROV ? 2 : 15, NAD = PROV ? 1800 : 3500;

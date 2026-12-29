@@ -16,7 +16,7 @@ Stilblock `-f`: Photorealistic photograph, natural light, documentary style. Mot
 | stortorget-f | an eighteenth-century stone well in the middle of a cobbled old-town square, narrow gabled houses behind, winter morning |
 | trotzig-a | a very narrow stepped alley between tall ochre and rust-coloured old-town houses, an old iron lantern, light at the top of the steps |
 | trotzig-f | worn stone steps climbing through an extremely narrow alley less than a metre wide between plastered walls, seen from below |
-| riddarholmskyrkan-a | a medieval brick church with a tall openwork cast-iron spire, on a small island seen across the water, low evening light |
+| riddarholmskyrkan-a | Riddarholmen seen across Riddarfjärden from Söder Mälarstrand, painted from photographs: a stone quay with an unbroken row of 17th and 18th century palaces in white, yellow and ochre, Wrangel Palace with its green dome at the left, and behind the roofs the red brick tower of Riddarholmen Church with its tall black openwork cast-iron spire, a white passenger boat, evening light |
 | riddarholmskyrkan-f | the openwork black cast-iron spire of a medieval red brick church against a pale sky, bare trees in front |
 | slussen-a | a wide golden steel bridge between an old town and a rocky hillside district, lock gates and quays below, boats on the water |
 | slussen-f | an old lock chamber with heavy gates between a lake and the sea in a city, a small boat passing through, bridges above |
