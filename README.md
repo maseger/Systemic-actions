@@ -244,6 +244,8 @@ The Vretaspåret game for Tyresö: Kumla herrgård, Tyresö centrum, Alby friluf
 
 Shared by all trails and loaded last. It never opens by itself: when the final standings are shown, a quiet "Avsluta resan" link leads to a page with three amounts (9, 19 and 99 kr) through Swish, as a link on a phone and as a QR code on larger screens. The English trails show nothing until a payment link is set in `LANK`.
 
+After choosing an amount the giver presses "Klart, jag har swishat" (Swish to a private number sends nothing back, so the page cannot see the payment). That opens a thank-you screen with a short fanfare made with Web Audio and the question which place should come next. The wish goes to the Supabase table `quizko` (`onskan`, `spar`, `status`), where visitors can insert but not read.
+
 ## The English trails (`/<city>-trail`)
 
 The Vretaspåret game in English for American cities, at `/chicago-trail` and so on; see the Vretaspåret section for how the game works. Each city has its page in `<city>-trail/` and its content, narration, place images and map in `assets/<city>-trail/`.
