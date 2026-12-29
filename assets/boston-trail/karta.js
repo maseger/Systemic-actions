@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap); punkter som låg på varandra är isärskjutna. */
+window.BOSTON_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[58.42, 35.21], [59.49, 29.36], [62.94, 29.75], [63.39, 23.71], [62.73, 17.66], [60.4, 13.17], [53.84, 39.28], [46.67, 41.96], [45.87, 49.64], [36.75, 86.0]]};

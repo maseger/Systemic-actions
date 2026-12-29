@@ -122,7 +122,7 @@ def bygg(META, DELAR, argv=()):
     stansa('index.html', ROT / slug / 'index.html'); stansa('spela.html', ROT / slug / 'spela.html')
     for f in ('tv.js', 'tv.css', 'mobil.js', 'dela.js'): stansa(f, A / f)
     logg = ['# Image log, %s' % namn, '',
-            'Place images made in ChatGPT, cropped to 1600 × 900 JPEG. `-a` is a watercolour, `-f` a photographic image. A motif that begins with the name of the place and says "painted from photographs" was written from, and the finished image compared with, photographs of the real place (Wikipedia and Wikimedia Commons); the others are illustrations from a written description and have not been compared with photographs.', '',
+            'Place images made in ChatGPT, cropped to 1600 × 900 JPEG. `-a` is a watercolour, `-f` a photographic image. A motif that begins with the name of the place and says "painted from photographs" or "made from photographs" was written from, and the finished image compared with, photographs of the real place (Wikipedia and Wikimedia Commons); the others are illustrations from a written description and have not been compared with photographs.', '',
             'Style block `-a`: Loose, luminous watercolour painting on textured paper, wet-on-wet washes, soft edges, muted palette of forest green, moss, warm copper and cream. Motif: … No people, no text, no signature. Wide landscape format 16:9.', '',
             'Style block `-f`: Photorealistic photograph, natural light, documentary style. Motif: … No people, no text. Wide landscape format 16:9.', '',
             '| File | Motif in the prompt |', '|---|---|']
