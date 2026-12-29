@@ -240,6 +240,10 @@ The Vretaspåret game for Tyresö: Kumla herrgård, Tyresö centrum, Alby friluf
 
 `/sverigesparet` lists the Swedish trails and `/trailofplaces` the English ones. `python3 scripts/startsidor.py` reads every trail's own `index.html`, makes the small cover images in `assets/startsidor/`, writes both pages and the redirects by host name in `vercel.json` (the domain root goes to its start page, `sverigesparet.com/nacka` to `/nackasparet`, `trailofplaces.com/boston` to `/boston-trail`). Run it again when a trail is added. All addresses on systemicactions.com work as before.
 
+## Last stop: support for the game (`assets/spar/stod.js`)
+
+Shared by all trails and loaded last. It never opens by itself: when the final standings are shown, a quiet "Avsluta resan" link leads to a page with three amounts (9, 19 and 99 kr) through Swish, as a link on a phone and as a QR code on larger screens. The English trails show nothing until a payment link is set in `LANK`.
+
 ## The English trails (`/<city>-trail`)
 
 The Vretaspåret game in English for American cities, at `/chicago-trail` and so on; see the Vretaspåret section for how the game works. Each city has its page in `<city>-trail/` and its content, narration, place images and map in `assets/<city>-trail/`.

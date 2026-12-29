@@ -13,11 +13,13 @@
 .stodqr svg { width: 100%; height: 100%; display: block; }
 .stodnot { font-size: 1.9vh; color: var(--cream-soft); margin: 2.5vh auto 1vh; }
 .stodslut { margin: 0; } .stodslut .lank { margin: 0 1.2vh; }
-body.staende #v-stod h1 { font-size: 12vw; }
-body.staende #v-stod .ingress { font-size: 5vw; margin-bottom: 6vw; }
-body.staende .stodval { flex-direction: column; gap: 3vw; }
-body.staende .stodkort { flex-direction: row; justify-content: space-between; padding: 4vw 5vw; border-radius: 4vw; }
-body.staende .stodkort b { font-size: 7vw; } body.staende .stodkort span { font-size: 4.6vw; }
-body.staende .stodkod { font-size: 4.4vw; gap: 4vw; margin-top: 5vw; } body.staende .stodqr { width: 36vw; height: 36vw; border-radius: 3vw; padding: 2.5vw; }
-body.staende .stodnot { font-size: 4vw; line-height: 1.45; margin: 6vw auto 3vw; }
-body.staende .stodslut { display: flex; flex-direction: column; gap: 4vw; } body.staende .stodslut .lank { font-size: 4.4vw; margin: 0; }
+@media (orientation: portrait) {
+  body.staende #v-stod h1 { font-size: 12vw; }
+  body.staende #v-stod .ingress { font-size: 5vw; margin-bottom: 6vw; }
+  body.staende .stodval { flex-direction: column; gap: 3vw; }
+  body.staende .stodkort { flex-direction: row; justify-content: space-between; padding: 4vw 5vw; border-radius: 4vw; }
+  body.staende .stodkort b { font-size: 7vw; } body.staende .stodkort span { font-size: 4.6vw; }
+  body.staende .stodkod { font-size: 4.4vw; gap: 4vw; margin-top: 5vw; } body.staende .stodqr { width: 36vw; height: 36vw; border-radius: 3vw; padding: 2.5vw; }
+  body.staende .stodnot { font-size: 4vw; line-height: 1.45; margin: 6vw auto 3vw; }
+  body.staende .stodslut { display: flex; flex-direction: column; gap: 4vw; } body.staende .stodslut .lank { font-size: 4.4vw; margin: 0; }
+}
