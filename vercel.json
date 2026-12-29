@@ -354,6 +354,17 @@
       ],
       "destination": "/los-angeles-trail",
       "permanent": false
+    },
+    {
+      "source": "/san-diego",
+      "has": [
+        {
+          "type": "host",
+          "value": "trailofplaces.com"
+        }
+      ],
+      "destination": "/san-diego-trail",
+      "permanent": false
     }
   ],
   "rewrites": [

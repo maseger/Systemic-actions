@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap); punkter som låg på varandra är isärskjutna. */
+window.SANDIEGO_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[41.18, 86.0], [59.89, 52.64], [50.31, 70.0], [50.07, 76.08], [49.88, 83.66], [53.79, 79.89], [52.06, 64.68], [53.99, 72.25], [55.35, 66.58], [40.11, 14.0]]};
