@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap). Punkterna kring Älmsta är isärdragna upp till drygt en kilometer för att inte täcka varandra. */
+window.VADDO_KARTA = {"bild": "karta", "forhallande": 1.1, "punkter": [[61.24, 82.43], [54.2, 74.48], [59.55, 76.5], [55.02, 68.33], [60.67, 68.66], [70.88, 90.0], [29.12, 49.8], [35.87, 26.77], [50.24, 10.0], [57.17, 36.05]]};

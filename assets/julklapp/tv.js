@@ -6,7 +6,10 @@
   var LJUD = '/assets/julklapp/ljud/';
   var NIVAER = [10, 8, 6, 4, 2];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
-  var TANKETID = PROV ? 1500 : 5000;
+  var TANKE0 = PROV ? 1500 : 5000, TANKESTEG = PROV ? 1000 : 5000;
+  /* Tempo: betänketiden efter varje ledtråd är 5, 10 eller 15 sekunder och går att byta när som helst i sidhuvudet. */
+  var fart = 0; try { fart = Number(localStorage.getItem('julsparet-fart')) || 0; } catch (e) {} if (!(fart >= 0 && fart <= 2)) fart = 0;
+  function tanketid() { return TANKE0 + fart * TANKESTEG; }
 
   /* ---------- Innehåll ---------- */
   /* Bilder: { img } = ChatGPT-bild i /assets/julklapp/bild/, { foto } = fritt foto från Wikimedia Commons (med byline), sträng = tecknad i kod. */
@@ -273,8 +276,8 @@
     var klocka = setInterval(function () { if (i < bilder.length - 1) { i++; byt(); } }, per);
     $('tidbar').classList.remove('gar'); visa('v-fraga'); ritaSpelare();
     await spela(s.ljud, s.sek, niva + ' poäng. ' + s.text);
-    void $('tidbar').offsetWidth; $('tidbar').classList.add('gar');
-    await vanta(TANKETID);
+    var tanke = tanketid(); $('tidbar').style.animationDuration = tanke + 'ms'; void $('tidbar').offsetWidth; $('tidbar').classList.add('gar');
+    await vanta(tanke);
     $('tidbar').classList.remove('gar'); clearInterval(klocka);
   }
 
@@ -369,6 +372,9 @@
     try { if (navigator.wakeLock) { navigator.wakeLock.request('screen').catch(function () {}); document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').catch(function () {}); }); } } catch (e) {}
     try { var d = document.documentElement; if (!document.fullscreenElement && d.requestFullscreen) d.requestFullscreen().catch(function () {}); } catch (e) {}
   }
+  function ritaFart() { [].forEach.call(document.querySelectorAll('#fart button'), function (b) { b.setAttribute('aria-pressed', Number(b.getAttribute('data-fart')) === fart ? 'true' : 'false'); }); }
+  $('fart').addEventListener('click', function (e) { var b = e.target.closest ? e.target.closest('button[data-fart]') : null; if (!b) return; fart = Number(b.getAttribute('data-fart')); try { localStorage.setItem('julsparet-fart', String(fart)); } catch (err) {} ritaFart(); });
+  ritaFart();
   $('starta').onclick = function () { $('starta').disabled = true; if (!PROV) lasUpp(); kor(); };
   forladda(); ritaSpelare(); skickaLage(); hamta();
 })();

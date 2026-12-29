@@ -9,25 +9,50 @@
   var LJUD = '/assets/vallentunasparet/ljud/', BILD = '/assets/vallentunasparet/bild/', V = '?v=1';
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
-  var TANKETID = PROV ? 1200 : 5000, SVARSTID = PROV ? 6 : 60, NAD = PROV ? 1800 : 3500;
+  var TANKE0 = PROV ? 1200 : 5000, SVAR0 = PROV ? 6 : 60, TANKESTEG = PROV ? 1000 : 5000, SVARSTEG = PROV ? 2 : 15, NAD = PROV ? 1800 : 3500;
   var VISA_PLATS = PROV ? 1500 : 9000, VISA_TRE = PROV ? 1500 : 13000;
 
   /* ---------- Tillstånd ---------- */
   var LS = 'vallentunasparet-tv', mem = {};
   try { mem = JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) {}
   function nyKod() { var a = 'ABCDEFGHJKLMNPRSTUVXYZ', s = ''; for (var i = 0; i < 4; i++) s += a[Math.floor(Math.random() * a.length)]; return s; }
-  function nyttSpel() { mem = { kod: nyKod(), spel: Date.now(), del: 0, klar: 0, spelare: {}, solo: false }; }
+  function nyttSpel() { mem = { kod: nyKod(), spel: Date.now(), del: 0, klar: 0, spelare: {}, solo: false, fart: mem.fart || 0 }; }
   if (!mem.kod || !mem.spelare) nyttSpel();
   var kod = mem.kod;
   var spelare = mem.spelare;   // nyckel (namn i gemener) -> { namn, plats: {del: [{svar, niva}]}, tre: {del: {0,1,2: svar}}, dom: {} }
   var klar = mem.klar || 0;    // högsta omgång vars facit har visats; bara de räknas i poängen
   var solo = !!mem.solo;       // spelar själv: svaren skrivs på den här skärmen, inget nätverk behövs
+  /* Tempo: tre lägen som går att byta när som helst med reglaget i sidhuvudet. Svarstiden på de tre frågorna är
+     60, 75 eller 90 sekunder, och pausen mellan poängnivåerna (10, 8, 6, 4, 2) är 5, 10 eller 15 sekunder. */
+  var fart = mem.fart === 1 || mem.fart === 2 ? mem.fart : 0, fartAndrad = null;
+  function tanketid() { return TANKE0 + fart * TANKESTEG; }
+  function svarstid() { return SVAR0 + fart * SVARSTEG; }
   var sistaId = 0, forraNiva = 0, nivaStart = 0, nadTill = 0, nadOmgang = 0;
   var lage = { fas: 'lobby', del: 0, omgang: 0, niva: 0, oppen: false, spel: mem.spel };
   function spara() { try { mem.spelare = spelare; mem.klar = klar; localStorage.setItem(LS, JSON.stringify(mem)); } catch (e) {} }
 
   function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
-  function stammer(monster, s) { try { return new RegExp(monster).test(norm(s)); } catch (e) { return false; } }
+  function avstand(a, b) {
+    var rad = [], i, j, forra, ny;
+    for (i = 0; i <= a.length; i++) rad[i] = i;
+    for (j = 1; j <= b.length; j++) {
+      forra = rad[0]; rad[0] = j;
+      for (i = 1; i <= a.length; i++) { ny = Math.min(rad[i] + 1, rad[i - 1] + 1, forra + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1)); forra = rad[i]; rad[i] = ny; }
+    }
+    return rad[a.length];
+  }
+  function stammer(monster, s) {
+    var n = norm(s); if (!n) return false;
+    try { if (new RegExp(monster).test(n)) return true; } catch (e) { return false; }
+    /* Överseende med felstavning: om mönstret inte träffar får ett vanligt alternativ på minst fem bokstäver avvika från lika många hela ord i svaret med en bokstav (två från nio bokstäver). Första bokstaven måste stämma. */
+    var ord = n.split(' ');
+    return String(monster).split('|').some(function (alt) {
+      var m = alt.replace(/\\b/g, '').trim(); if (!/^[a-z0-9 ]+$/.test(m) || m.length < 5) return false;
+      var antal = m.split(' ').length, k = m.length >= 9 ? 2 : 1, i, j, bit;
+      for (i = 0; i + antal <= ord.length; i++) { bit = ord.slice(i, i + antal).join(' '); if (bit.charAt(0) !== m.charAt(0)) continue; if (avstand(m, bit) <= k) return true; if (antal === 1) for (j = m.length - k; j <= m.length + k; j++) if (avstand(m, bit.slice(0, j)) <= k) return true; }   // mönstret kan vara en ordstam
+      return false;
+    });
+  }
 
   function platsRes(k, d) {
     var a = spelare[k].plats[d] || []; if (!a.length) return { p: 0, tom: true };
@@ -244,8 +269,17 @@
     satt({ fas: 'plats', del: d, omgang: 2 * d - 1, niva: niva, oppen: true });
     ritaSpelare();
     return spela('d' + d + '_' + niva, D.steg[niva]).then(function () {
-      bar.style.width = ''; bar.style.animationDuration = TANKETID + 'ms'; void bar.offsetWidth; bar.classList.add('gar');
-      return vanta(TANKETID);
+      return tanke(bar);
+    });
+  }
+  function tanke(bar) {   // pausen efter en ledtråd; ändras tempot under tiden flyttas slutet direkt
+    return new Promise(function (ok) {
+      var hel = tanketid(), slut = Date.now() + hel;
+      fartAndrad = function (steg) { hel += steg * TANKESTEG; slut += steg * TANKESTEG; };
+      (function tick() {
+        var kvar = slut - Date.now(); bar.style.width = Math.max(0, Math.min(100, 100 * kvar / hel)) + '%';
+        if (kvar <= 0) { fartAndrad = null; ok(); } else setTimeout(tick, 100);
+      })();
     });
   }
   function stang(o) { nadOmgang = o; nadTill = Date.now() + NAD; satt({ oppen: false }); return vanta(solo ? 700 : NAD + 400); }
@@ -275,19 +309,20 @@
       ol.appendChild(li);
     });
     var klarTidigt = false; $('soloklar').hidden = !solo; $('soloklar').onclick = function () { klarTidigt = true; };
-    var klocka = $('klocka'), bar = $('trebar'); klocka.textContent = SVARSTID; klocka.className = 'klocka vantar'; bar.style.width = '100%';
+    var klocka = $('klocka'), bar = $('trebar'); klocka.textContent = svarstid(); klocka.className = 'klocka vantar'; bar.style.width = '100%';
     $('tre-status').textContent = 'Lyssna på frågorna. Klockan startar när de är upplästa.';
     bild('trebild', D.id + '-f'); visa('v-tre');
-    satt({ fas: 'tre', del: d, omgang: 2 * d, niva: 0, oppen: true, fragor: D.fragor.map(function (f) { return f.q; }), slutar: 0 });
+    satt({ fas: 'tre', del: d, omgang: 2 * d, niva: 0, oppen: true, fragor: D.fragor.map(function (f) { return f.q; }), slutar: 0, svarstid: svarstid() });
     ritaSpelare();
     return spela('d' + d + '_fragor', D.fragor.map(function (f) { return f.q; }).join(' ')).then(function () {
-      var slut = Date.now() + SVARSTID * 1000; satt({ slutar: slut });
+      var hel = svarstid() * 1000, slut = Date.now() + hel; satt({ slutar: slut });
+      fartAndrad = function (steg) { hel += steg * SVARSTEG * 1000; slut += steg * SVARSTEG * 1000; satt({ slutar: slut }); };
       klocka.className = 'klocka'; $('tre-status').textContent = solo ? 'Skriv dina svar. En poäng per rätt svar.' : 'Svara på mobilen: a, b och c. En poäng per rätt svar.';
       return new Promise(function (ok) {
         (function tick() {
           var kvar = slut - Date.now(), s = Math.max(0, Math.ceil(kvar / 1000));
-          klocka.textContent = s; bar.style.width = Math.max(0, 100 * kvar / (SVARSTID * 1000)) + '%'; klocka.classList.toggle('snart', s <= 10);
-          if (kvar <= 0 || klarTidigt) ok(); else setTimeout(tick, 200);
+          klocka.textContent = s; bar.style.width = Math.max(0, Math.min(100, 100 * kvar / hel)) + '%'; klocka.classList.toggle('snart', s <= 10);
+          if (kvar <= 0 || klarTidigt) { fartAndrad = null; ok(); } else setTimeout(tick, 200);
         })();
       });
     }).then(function () {
@@ -411,6 +446,16 @@
     [$('nytt'), $('nytt2')].forEach(function (b) { b.textContent = 'Tryck igen för nytt spel och ny kod'; }); return false;
   }
   $('nytt').addEventListener('click', nytt); $('nytt2').addEventListener('click', nytt);
+  function ritaFart() { [].forEach.call(document.querySelectorAll('#fart button'), function (b) { b.setAttribute('aria-pressed', Number(b.getAttribute('data-fart')) === fart ? 'true' : 'false'); }); }
+  function sattFart(n) {
+    if (n === fart || !(n >= 0 && n <= 2)) return;
+    var steg = n - fart; fart = n; mem.fart = n; spara(); ritaFart();
+    if ($('klocka').classList.contains('vantar')) $('klocka').textContent = svarstid();
+    if (lage.fas === 'tre') lage.svarstid = svarstid();
+    if (fartAndrad) fartAndrad(steg); else if (lage.fas === 'tre') skickaLage();
+  }
+  $('fart').addEventListener('click', function (e) { var b = e.target.closest ? e.target.closest('button[data-fart]') : null; if (b) sattFart(Number(b.getAttribute('data-fart'))); });
+  ritaFart();
   $('poangknapp').addEventListener('click', function () { panel(); });
   $('panelstang').addEventListener('click', function () { panel(false); });
   document.addEventListener('keydown', function (e) {

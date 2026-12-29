@@ -13,12 +13,12 @@
 <title>Ådalsspåret</title>
 <meta property="og:title" content="Ådalsspåret">
 <meta property="og:description" content="En frågeresa i tio delar genom Kramfors och Ådalen, från Sandöbron till Häxberget och Styresholm. Spela själv eller tävla i ett sällskap.">
-<meta property="og:image" content="https://systemicactions.com/assets/adalssparet/bild/sandobron-f.jpg">
+<meta property="og:image" content="https://systemicactions.com/assets/adalssparet/bild/sandobron-f.jpg?v=2">
 <meta property="og:url" content="https://systemicactions.com/adalssparet">
 <meta property="og:type" content="website">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/adalssparet/tv.css?v=6">
+<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1" onerror="var l=this;if(!l.r){l.r=1;setTimeout(function(){l.href+='&amp;r=1'},1500)}">
+<link rel="stylesheet" href="/assets/adalssparet/tv.css?v=7" onerror="var l=this;if(!l.r){l.r=1;setTimeout(function(){l.href+='&amp;r=1'},1500)}">
 </head>
 <body>
 <div class="vrid">Vrid skärmen till liggande läge för att visa Ådalsspåret på tv:n.</div>
@@ -26,7 +26,7 @@
   <header class="topp">
     <span class="mono">Ådalsspåret</span>
     <span class="mono" id="resa"></span>
-    <span class="hoger"><span class="mono" id="kodruta"></span><button class="poangknapp mono" id="poangknapp" aria-expanded="false" aria-controls="panel">Poäng</button></span>
+    <span class="hoger"><span class="fart" id="fart" role="group" aria-label="Tempo: svarstid på frågorna"><span class="mono fartnamn">Tempo</span><button class="mono" data-fart="0" aria-pressed="true" title="Standard: 60 sekunder på frågorna, 5 sekunder mellan poängnivåerna">60 s</button><button class="mono" data-fart="1" aria-pressed="false" title="Lugnare: 75 sekunder på frågorna, 10 sekunder mellan poängnivåerna">75 s</button><button class="mono" data-fart="2" aria-pressed="false" title="Lugnast: 90 sekunder på frågorna, 15 sekunder mellan poängnivåerna">90 s</button></span><span class="mono" id="kodruta"></span><button class="poangknapp mono" id="poangknapp" aria-expanded="false" aria-controls="panel">Poäng</button></span>
   </header>
 
   <section id="v-val" class="vy" hidden>
@@ -50,7 +50,7 @@
       <form id="f-solo" class="soloform start"><label class="tips mono" for="solonamn">Ditt namn</label>
         <input id="solonamn" maxlength="24" autocomplete="given-name" required>
         <button class="knapp" id="solostart">Starta resan</button></form>
-      <p class="ingress liten">Tio delar, ungefär en halvtimme. Vart är vi på väg: 10, 8, 6, 4 eller 2 poäng, byte av svar kostar 1. Tre frågor: 60 sekunder, 1 poäng per rätt svar.</p>
+      <p class="ingress liten">Tio delar, ungefär en halvtimme. Vart är vi på väg: 10, 8, 6, 4 eller 2 poäng, byte av svar kostar 1. Tre frågor: 60 sekunder, 1 poäng per rätt svar. Går det för fort? Välj 75 s eller 90 s vid Tempo, när som helst: då blir det också längre paus mellan poängnivåerna.</p>
       <p><button class="lank" id="bytlage1">Byt till sällskap</button></p>
     </div>
   </section>
@@ -67,7 +67,7 @@
       <ul id="spelare" class="chips" aria-live="polite"></ul>
       <p class="tips mono" id="lobbytips"></p>
       <p><button class="knapp" id="fortsatt" hidden></button> <button class="knapp" id="starta">Starta resan</button> <button class="lank" id="lyssna" aria-pressed="false">Lyssna på introduktionen</button> <button class="lank" id="nytt">Nytt spel</button> <button class="lank" id="bytlage2">Spela själv i stället</button></p>
-      <p class="tips mono">Vart är vi på väg: 10 · 8 · 6 · 4 · 2 poäng, byte av svar −1 · Tre frågor: 60 sekunder, 1 poäng per rätt svar</p>
+      <p class="tips mono">Vart är vi på väg: 10 · 8 · 6 · 4 · 2 poäng, byte av svar −1 · Tre frågor: 60 sekunder, 1 poäng per rätt svar · Går det för fort? Välj 75 s eller 90 s vid Tempo uppe till höger, när som helst</p>
       <p class="airplay">Apple TV: välj Skärmdubblering i Kontrollcenter på Mac, iPad eller iPhone (liggande läge). Chromecast: välj Casta i webbläsarens meny. Det går också bra med en hdmi-kabel. Ljudet följer med till tv:n. Knappen Poäng uppe till höger (eller tangenten P) visar ställningen när som helst.</p>
     </div>
     <div class="lobby-h">
@@ -137,12 +137,22 @@
   <p class="tips mono" id="panelnot"></p>
 </aside>
 <div class="mark">Direction, Ideas, text and design by MS, editing and generation by AI · berättarröst: Mattias Seger, AI-genererad · bilderna är AI-genererade och visar inte platserna som de ser ut</div>
-<script src="/assets/julklapp/qr.js?v=1"></script>
-<script src="/assets/julklapp/gemensam.js?v=1"></script>
-<script src="/assets/adalssparet/innehall.js?v=3"></script>
-<script src="/assets/adalssparet/sek.js?v=3"></script>
-<script src="/assets/adalssparet/karta.js?v=1"></script>
-<script src="/assets/adalssparet/dela.js?v=4"></script>
-<script src="/assets/adalssparet/tv.js?v=7"></script>
+<script>
+/* Skripten laddas ett i taget, och ett som inte kommer fram provas igen upp till fyra gånger. Går det ändå inte säger sidan det i stället för att stå still. */
+(function () {
+  var L = ["/assets/julklapp/qr.js?v=1", "/assets/julklapp/gemensam.js?v=1", "/assets/adalssparet/innehall.js?v=3", "/assets/adalssparet/sek.js?v=3", "/assets/adalssparet/karta.js?v=1", "/assets/adalssparet/dela.js?v=4", "/assets/adalssparet/tv.js?v=11"], i = 0;
+  function fel() { var p = document.createElement('p'); p.setAttribute('role', 'alert'); p.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99;margin:0;padding:14px 16px;background:#c9966b;color:#16261f;font:600 17px/1.3 system-ui,sans-serif;text-align:center'; p.textContent = 'Sidan laddades inte helt. '; var b = document.createElement('button'); b.textContent = 'Ladda om'; b.style.cssText = 'font:inherit;padding:6px 14px;margin-left:8px;border-radius:999px;border:0;background:#16261f;color:#efe9da'; b.onclick = function () { location.reload(); }; p.appendChild(b); document.body.appendChild(p); }
+  function nasta() {
+    if (i >= L.length) return; var forsok = 0;
+    (function ladda() {
+      var s = document.createElement('script'); s.src = L[i] + (forsok ? '&r=' + forsok : '');
+      s.onload = function () { i++; nasta(); };
+      s.onerror = function () { s.remove(); if (++forsok < 4) setTimeout(ladda, 1200 * forsok); else fel(); };
+      document.body.appendChild(s);
+    })();
+  }
+  nasta();
+})();
+</script>
 </body>
 </html>

@@ -63,6 +63,16 @@ The Vretaspåret game for Nacka: Hellasgården, Nacka gård, Kristinas jaktslott
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with Vretaspåret (games are keyed by their random code) but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/nackasparet/bild/LOGG.md`.
 
+## Söderspåret (`/sodersparet`)
+
+The Vretaspåret game for Gamla stan and Södermalm: Kungliga slottet, Storkyrkan, Stortorget, Mårten Trotzigs gränd, Riddarholmskyrkan, Slussen, Mosebacke, Katarina kyrka, Münchenbryggeriet and Långholmen. Same code as Nackaspåret, copied to `sodersparet/` and `assets/sodersparet/`; see the Vretaspåret section for how it works.
+
+- `assets/sodersparet/innehall.py` is the single source and writes `innehall.js` (`window.SODER_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts were checked on 2026-12-26 against English Wikipedia and web searches; the ones that rest on general reference only are listed as unconfirmed in the pull request that added the game.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- The map before the final standings is built from Stamen Design's watercolour tiles (zoom level 15).
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/sodersparet/bild/LOGG.md`.
+
 ## Väddöspåret (`/vaddosparet`)
 
 The Vretaspåret game for Väddö and the country around it: Väddö kanal, Älmsta, Roslagens sjöfartsmuseum at Kaplansbacken, Ortala bruk, Väddö kyrka, Barnens ö, Hallstavik, Herräng, Singö and Grisslehamn. Same code, copied to `vaddosparet/` and `assets/vaddosparet/` with its own content, narration and place images; see the Vretaspåret section for how it works.
@@ -72,6 +82,7 @@ The Vretaspåret game for Väddö and the country around it: Väddö kanal, Älm
 - Narration: ElevenLabs, the same voice and tone as the other two. Parts 3–10 were recorded as two takes per part and cut at the silences between clips, located with the word timings.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with Vretaspåret (games are keyed by their random code) but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/vaddosparet/bild/LOGG.md`.
+- Before the final standings the screen shows the map of the ten places (`karta.js` + `bild/karta.jpg`), built like Vretaspåret's from Stamen Design's watercolour tiles (zoom 12) and OpenStreetMap coordinates. Four places lie within three kilometres of each other around Älmsta, so their markers are pushed apart by up to about one kilometre to stay readable; the other six sit on their coordinates. Barnens ö is placed at the nature reserve's point and Singö at the island's.
 
 ## Fagerstaspåret (`/fagerstasparet`)
 
@@ -90,6 +101,16 @@ The same game for Gävle, along Gavleån from Storsjön to the sea: Forsbacka br
 - The map before the final score has two panels: an overview on the left (Forsbacka, Furuvik, Limön) and central Gävle on the right, because seven of the places lie within a few kilometres of each other.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key. Narration, place images and the map are logged in `assets/gavlesparet/bild/LOGG.md`.
 
+## Östermalmsspåret (`/ostermalmssparet`)
+
+The Vretaspåret game for Östermalm, Gärdet and Djurgården: Dramaten, Östermalms saluhall, Hedvig Eleonora kyrka, Humlegården, Stockholms stadion, Kaknästornet, Rosendals slott, Skansen, Gröna Lund and Vasamuseet. Same code as Nackaspåret, copied to `ostermalmssparet/` and `assets/ostermalmssparet/`; see the Vretaspåret section for how it works.
+
+- `assets/ostermalmssparet/innehall.py` is the single source and writes `innehall.js` (`window.OSTERMALM_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts were checked on 2026-12-26 against English Wikipedia and web searches; the ones that rest on general reference only are listed as unconfirmed in the pull request that added the game.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- The map before the final standings is built from Stamen Design's watercolour tiles (zoom level 15).
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/ostermalmssparet/bild/LOGG.md`.
+
 ## Danderydsspåret (`/danderydssparet`)
 
 The same game for Danderyd: Stocksundet, Cedergrenska tornet, Tranholmen, Danderyds sjukhus, Danderyds kyrka, Ekebysjön, Institut Mittag-Leffler, Djursholms slott, Djursholms kapell and Enebyberg. Same code, copied to `danderydssparet/` and `assets/danderydssparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
@@ -99,6 +120,16 @@ The same game for Danderyd: Stocksundet, Cedergrenska tornet, Tranholmen, Dander
 - The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips). It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` and keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/danderydssparet/bild/LOGG.md`.
 
+## Norrmalmsspåret (`/norrmalmssparet`)
+
+The Vretaspåret game for Stockholm's northern inner city (Skeppsholmen, Blasieholmen, Norrmalm, Vasastan, Birkastan and Kungsholmen): af Chapman, Nationalmuseum, Kungsträdgården, Sergels torg, Adolf Fredriks kyrka, Observatorielunden, Stadsbiblioteket, Rörstrand, Rålambshovsparken and Stadshuset. Same code as Nackaspåret, copied to `norrmalmssparet/` and `assets/norrmalmssparet/`; see the Vretaspåret section for how it works.
+
+- `assets/norrmalmssparet/innehall.py` is the single source and writes `innehall.js` (`window.NORRMALM_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts were checked on 2026-12-26 against English Wikipedia and web searches; the ones that rest on general reference only are listed as unconfirmed in the pull request that added the game.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- The map before the final standings is built from Stamen Design's watercolour tiles (zoom level 15; the points for Stadsbiblioteket and Rörstrand were set by hand).
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/norrmalmssparet/bild/LOGG.md`.
+
 ## Lidingöspåret (`/lidingosparet`)
 
 The same game for Lidingö: Lidingöbron, Millesgården, Lidingö kyrka, the AGA factory in Skärsätra, Kappsta, Långängens gård, Elfviks gård, Fågelöudde, Bosön and Grönsta gärde. Same code, copied to `lidingosparet/` and `assets/lidingosparet/` with its own content, narration, place images and map; see the Vretaspåret section for how it works.
@@ -107,6 +138,16 @@ The same game for Lidingö: Lidingöbron, Millesgården, Lidingö kyrka, the AGA
 - Facts come from Lidingö stad's kulturmiljöprogram, Naturkartan, Länsstyrelsen, Millesgården, Lidingöloppet and general reference works.
 - It shares the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the other games but keeps its own `localStorage` key.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images and the map are logged in `assets/lidingosparet/bild/LOGG.md`. The place images show the settings, not the artworks at Millesgården or Kappsta.
+
+## Solnaspåret (`/solnasparet`)
+
+The Vretaspåret game for Solna, Sundbyberg and Haga: Karlbergs slott, Solna kyrka, Norra begravningsplatsen, Haga slott, Koppartälten, Ulriksdals slott, Strawberry Arena, Filmstaden, Lötsjön and Marabouparken. Same code as Nackaspåret, copied to `solnasparet/` and `assets/solnasparet/`; see the Vretaspåret section for how it works.
+
+- `assets/solnasparet/innehall.py` is the single source and writes `innehall.js` (`window.SOLNA_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts were checked on 2026-12-26 against English Wikipedia and web searches; the ones that rest on general reference only are listed as unconfirmed in the pull request that added the game.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- The map before the final standings is built from Stamen Design's watercolour tiles (zoom level 13).
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/solnasparet/bild/LOGG.md`.
 
 ## Uppsalaspåret (`/uppsalasparet`)
 
@@ -169,6 +210,32 @@ The Vretaspåret game for Ekerö kommun: Drottningholms slott, Ekebyhovs slott, 
 - The map (`karta.js`, `bild/karta.jpg`) is Stamen Design's watercolour tiles at zoom 13, with markers from OpenStreetMap coordinates. Two markers are approximations: Barnbyn Skå sits on the hamlet Skå-Edeby, and Stenhamra on the village centre rather than the quarry.
 - The sixteen `omg-*` surroundings watercolours are the same files as Vretaspåret's; the twenty place images are logged in `assets/ekerosparet/bild/LOGG.md`.
 
+## Gotlandsspåret (`/gotlandssparet`)
+
+The Vretaspåret game for Gotland: Visby ringmur, Almedalen, Lummelundagrottan, Slite, Bungemuseet, Langhammars on Fårö, Roma kloster, Torsburgen, Stora Karlsö and Hoburgen. Same code as Sigtunaspåret, copied to `gotlandssparet/` and `assets/gotlandssparet/`; see the Vretaspåret section for how it works.
+
+- `assets/gotlandssparet/innehall.py` is the single source and writes `innehall.js` (`window.GOTLAND_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Länsstyrelsen i Gotlands län's pages on the reserves and heritage sites, Naturkartan, Region Gotland, Sjöfartsverket, Heidelberg Materials, Bungemuseet and Wikipedia.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- The map before the final standings shows the whole island with an inset of Visby's old town for the first two places.
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images, the map and the narration are logged in `assets/gotlandssparet/bild/LOGG.md`.
+
+## Värmdöspåret (`/varmdosparet`)
+
+The Vretaspåret game for Värmdö kommun: Gustavsbergs porslinsfabrik, Skeviks grotta, Artipelag, Björnö naturreservat, Strömma kanal, Värmdö kyrka, Siggesta gård, Fredriksborgs fästning, Sandhamn and Bullerön. Same code as Sigtunaspåret, copied to `varmdosparet/` and `assets/varmdosparet/`; see the Vretaspåret section for how it works.
+
+- `assets/varmdosparet/innehall.py` is the single source and writes `innehall.js` (`window.VARMDO_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump.
+- Facts come from Stockholms stift's church description (Värmdö kyrka), Länsstyrelsen and Naturkartan (Björnö, Skevik, Bullerö), Svenska kyrkan's text on the Skevik community, Artipelag's own site, Gustavsberg's company history and Nationalmuseum, Värmdö kommun's planning documents (Siggesta), Vaxholm's and Destination Vaxholm's fortress guides (Fredriksborg) and Sandhamn's own history page. Strömma kanal has no dated facts because no good source for its building years was found; Baggensstäket is left out because Nackaspåret has it.
+- The map (`bild/karta.jpg`, `karta.js`) is one overview at zoom 12. The point for Björnö is the beach Torpesand.
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images are logged in `assets/varmdosparet/bild/LOGG.md`.
+
+## Tyresöspåret (`/tyresosparet`)
+
+The Vretaspåret game for Tyresö: Kumla herrgård, Tyresö centrum, Alby friluftsgård, Nyfors, Uddby kraftstation, Tyresö slott, Tyresö kyrka, Prinsvillan, Telegrafberget and Tyresta nationalpark. Same code as Sigtunaspåret, copied to `tyresosparet/` and `assets/tyresosparet/`; see the Vretaspåret section for how it works.
+
+- `assets/tyresosparet/innehall.py` is the single source and writes `innehall.js` (`window.TYRESO_DELAR`). No question can be answered from the clues of its own travel question, and question c is a word play with a long jump. Facts come from Naturkartan and Tyresö kommun's signs (Nyfors, Uddby, Alby, Kumla, Telegrafberget), Svenska kyrkan Tyresö, Nordiska museet, Länsstyrelsen and Wikipedia.
+- The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
+- It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images and the map are logged in `assets/tyresosparet/bild/LOGG.md`.
+
 ## The English trails (`/<city>-trail`)
 
 The Vretaspåret game in English for American cities, at `/chicago-trail` and so on; see the Vretaspåret section for how the game works. Each city has its page in `<city>-trail/` and its content, narration, place images and map in `assets/<city>-trail/`.
@@ -176,3 +243,9 @@ The Vretaspåret game in English for American cities, at `/chicago-trail` and so
 - `assets/<city>-trail/innehall.py` is the single source for a city: `META` (name, tagline) and ten places with five clues, three questions, answer patterns, image motifs and sources. Running it writes `innehall.js`, stamps the code out of the English template in `scripts/trail/mall/` (so `tv.js`, `mobil.js`, `dela.js`, `tv.css` and the two pages are generated, not edited by hand) and writes `bild/LOGG.md`. Numbers and years are written as digits on screen and turned into words for the narration by `scripts/trail/bygg.py`, which also checks that every answer matches its own pattern and no other place's.
 - `scripts/trail/tagningar.py` splits the narration script into takes, `ljud.py` cuts the recorded takes into one clip per line (it transcribes each take with faster-whisper, fits the transcript to the script and cuts in the real silence before the next line) and writes `sek.js`, `bilder.py` turns the image originals into 1600 × 900 JPEGs, `karta.py` builds the map before the final standings, and `prov.py` plays a whole game locally with Playwright.
 - The sixteen surroundings watercolours shown during the clues are American scenes shared by all English trails, in `assets/trail/omg/`. The trails share the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the Swedish games and keep their own `localStorage` keys.
+
+## Presentationskort (delning på Facebook)
+
+Every trail has a share card, `assets/<slug>/bild/kort.jpg` (1080 × 1350). All cards follow one template, the Vretaspåret card: vignette watercolour, kicker, title with the last part in italic copper, one intro sentence, three lines on how the game works, the address and a QR code. The template is documented in the design system *Ortsspåren* (component Presentationskort).
+
+`python3 scripts/kort.py <slug>` (or `alla`) reads the title, the cover image (`og:image`, the `-a` watercolour) and the description from the trail's `index.html` and draws the card; `--bild` and `--ingress` override. It exits with an error if text collides with the address or the QR code. Run it again whenever a trail's cover image or description changes. Needs `qrcode`, `pillow` and `playwright` with Chromium.

@@ -150,29 +150,50 @@ DELAR = [
    ('Ordlek med långt hopp: en by och ett berg. Vilket berg är högst i världen?', 'Mount Everest', r'everest', None)]),
 ]
 
+# Bonusdelen spelas på begäran efter slutställningen: västra Danderyd, det gamla Danderyd kring sockenkyrkan.
+# Källor: Danderyds kommuns kulturmiljöhandbok (B5 Nora gård) och Wikipedia (Nora, Danderyds kommun; Danderyds socken).
+BONUS = [
+ dict(id='noragard', plats='Nora gård', ratt=r'\bnora\b',
+  steg=[
+   (10, 'Gården vi söker nämns i skrift första gången år 1310, men platsen var bebodd långt tidigare.',
+        'Gården vi söker nämns i skrift första gången år trettonhundratio, men platsen var bebodd långt tidigare.'),
+   (8, 'I en berghäll intill finns en runristning från 1000-talet, och i parken nedanför står en kvarn från 1700-talet.',
+       'I en berghäll intill finns en runristning från tiohundratalet, och i parken nedanför står en kvarn från sjuttonhundratalet.'),
+   (6, 'Sommaren 1827 var den unge August Blanche informator här. Gårdens äldsta bostadshus bär i dag hans namn.',
+       'Sommaren artonhundratjugosju var den unge August Blanche informator här. Gårdens äldsta bostadshus bär i dag hans namn.'),
+   (4, 'Gården ligger en knapp kilometer väster om sockenkyrkan. På dess ägor växte en trädgårdsstad upp under 1900-talet, och i huvudbyggnaden går barn i förskola.',
+       'Gården ligger en knapp kilometer väster om sockenkyrkan. På dess ägor växte en trädgårdsstad upp under nittonhundratalet, och i huvudbyggnaden går barn i förskola.'),
+   (2, 'Namnet kommer av nor, ett smalt sund. Gården har gett namn åt villaområdet, torget och träsket intill, och heter som en stad i Bergslagen. Det slutar på gård.', None)],
+  fragor=[
+   ('Runristningen i berget har fått namn efter gården. Vad kallas den?', 'Norahällen', r'norahall|nora hall', None),
+   ('August Blanche skrev berättelser efter en yrkesman i Danderyd. Vilken: klockaren, mjölnaren eller smeden?', 'Klockaren', r'klockar', None),
+   ('Ordlek med långt hopp: Nora heter också huvudpersonen i en pjäs av Henrik Ibsen från 1879, där hon till slut lämnar man och barn. Vad heter pjäsen?', 'Ett dockhem', r'dockhem|dock hem|dukkehjem', None)],
+  fragetal=[None, None, 'Ordlek med långt hopp: Nora heter också huvudpersonen i en pjäs av Henrik Ibsen från artonhundrasjuttionio, där hon till slut lämnar man och barn. Vad heter pjäsen?']),
+]
+
 ORD = ['ett', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio']
 POANG = {10: 'Tio', 8: 'Åtta', 6: 'Sex', 4: 'Fyra', 2: 'Två'}
 
-tal, js = {}, []
+tal, js, bonusjs = {}, [], []
 tal['intro'] = ('Välkomna till Danderydsspåret. Tio resor genom Danderyd, från Stocksundet till Enebyberg. '
                 'Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. '
                 'Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.')
 tal['valkommen'] = 'Välkomna till Danderydsspåret. Visa den här skärmen på en teve eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.'
 tal['slut'] = 'Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Danderydsspåret.'
-for i, d in enumerate(DELAR):
-    n = i + 1
+for i, d in enumerate(DELAR + BONUS):
+    n = i + 1; arbonus = i >= len(DELAR)
     steg = {}
     for p, s, t in d['steg']:
         steg[p] = s
-        pre = ('Del %s. Vart är vi på väg? ' % ORD[i]) if p == 10 else ''
+        pre = (('Bonusdel. Vart är vi på väg? ' if arbonus else 'Del %s. Vart är vi på väg? ' % ORD[i])) if p == 10 else ''
         tal['d%d_%d' % (n, p)] = pre + POANG[p] + ' poäng. ' + (t or s)
     tal['d%d_plats' % n] = 'Rätt svar är %s.' % d['plats']
     ft = d.get('fragetal', [None, None, None])
     tal['d%d_fragor' % n] = 'Tre frågor om %s. ' % d['plats'] + ' '.join('Fråga %s. %s' % (b, ft[k] or f[0]) for k, (b, f) in enumerate(zip('ABC', d['fragor']))) + ' Ni har sextio sekunder.'
     tal['d%d_facit' % n] = 'Rätt svar. ' + ' '.join('%s: %s.' % (b, f[3] or f[1]) for b, f in zip('ABC', d['fragor']))
-    js.append(dict(id=d['id'], plats=d['plats'], ratt=d['ratt'], steg=steg,
+    (bonusjs if arbonus else js).append(dict(id=d['id'], plats=d['plats'], ratt=d['ratt'], steg=steg,
                    fragor=[dict(q=f[0], facit=f[1], ratt=f[2]) for f in d['fragor']]))
 
-open(sys.argv[1], 'w').write('/* Danderydsspåret: frågor och facit. Laddas bara av skärmen, aldrig av mobilerna. Skapad av innehall.py. */\nwindow.DANDERYD_DELAR = ' + json.dumps(js, ensure_ascii=False, indent=1) + ';\n')
+open(sys.argv[1], 'w').write('/* Danderydsspåret: frågor och facit. Laddas bara av skärmen, aldrig av mobilerna. Skapad av innehall.py. */\nwindow.DANDERYD_DELAR = ' + json.dumps(js, ensure_ascii=False, indent=1) + ';\n/* Bonusdelen, spelas på begäran efter slutställningen. */\nwindow.DANDERYD_BONUS = ' + json.dumps(bonusjs, ensure_ascii=False, indent=1) + ';\n')
 json.dump(tal, open(sys.argv[2], 'w'), ensure_ascii=False, indent=1)
 print(len(tal), 'klipp,', sum(len(v) for v in tal.values()), 'tecken')

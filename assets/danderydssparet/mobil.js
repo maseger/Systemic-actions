@@ -57,7 +57,7 @@
   function klocka() {
     if (!lage || lage.fas !== 'tre') return;
     var k = $('klocka');
-    if (!lage.slutar) { k.textContent = '60'; k.className = 'niva vantar'; $('klocktext').textContent = 'klockan startar när frågorna är upplästa'; return; }
+    if (!lage.slutar) { k.textContent = lage.svarstid || 60; k.className = 'niva vantar'; $('klocktext').textContent = 'klockan startar när frågorna är upplästa'; return; }
     var kvar = Math.max(0, Math.ceil((lage.slutar - tvNu()) / 1000));
     k.textContent = kvar; k.className = 'niva'; $('klocktext').textContent = kvar ? 'sekunder kvar' : 'tiden är ute';
     if (kvar <= 0 && autoSkickad !== lage.omgang) { autoSkickad = lage.omgang; skickaTre(true); FALT.forEach(function (id) { $(id).disabled = true; }); $('skicka3').disabled = true; }
@@ -83,7 +83,7 @@
     if (fas === 'plats') {
       visa('v-plats');
       var o = lage.omgang, m = minne['o' + o];
-      $('platsrubrik').textContent = 'Del ' + lage.del + ' av 10 · Vart är vi på väg?';
+      $('platsrubrik').textContent = (lage.del > 10 ? 'Bonusdel' : 'Del ' + lage.del + ' av 10') + ' · Vart är vi på väg?';
       $('niva').textContent = lage.niva;
       $('skicka').disabled = !lage.oppen; $('svar').disabled = !lage.oppen;
       $('skicka').textContent = m ? 'Byt svar (−1 poäng)' : 'Svara';
@@ -94,7 +94,7 @@
     }
     if (fas === 'tre') {
       visa('v-tre');
-      $('trerubrik').textContent = 'Del ' + lage.del + ' av 10 · Tre frågor';
+      $('trerubrik').textContent = (lage.del > 10 ? 'Bonusdel' : 'Del ' + lage.del + ' av 10') + ' · Tre frågor';
       var q = lage.fragor || []; $('qa').textContent = q[0] || ''; $('qb').textContent = q[1] || ''; $('qc').textContent = q[2] || '';
       if (visadOmgang !== lage.omgang) {   // ny omgång: fyll i det som redan är skickat (om sidan laddats om), annars tomt
         visadOmgang = lage.omgang; var sp = minne['o' + lage.omgang] || {};

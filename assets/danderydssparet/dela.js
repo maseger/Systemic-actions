@@ -10,7 +10,7 @@
   }
   function bild(o) {
     var fonter = document.fonts && document.fonts.load ? Promise.all([document.fonts.load('500 96px Newsreader'), document.fonts.load('400 30px "Plex Mono"')]).catch(function () {}) : Promise.resolve();
-    return Promise.all([laddaBild('/assets/danderydssparet/bild/slottet-a.jpg?v=1'), fonter]).then(function (r) {
+    return Promise.all([laddaBild('/assets/danderydssparet/bild/slottet-a.jpg?v=3'), fonter]).then(function (r) {
       var W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H; var c = cv.getContext('2d'), img = r[0];
       var g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#22433A'); g.addColorStop(.6, '#183229'); g.addColorStop(1, '#0F211B'); c.fillStyle = g; c.fillRect(0, 0, W, H);
       if (img) { var h = 520, s = Math.max(W / img.width, h / img.height), w2 = img.width * s, h2 = img.height * s; c.save(); c.beginPath(); c.rect(0, 0, W, h); c.clip(); c.drawImage(img, (W - w2) / 2, (h - h2) / 2, w2, h2); c.restore();
