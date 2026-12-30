@@ -5,8 +5,8 @@
 
 motiv.json: {"<id>-a": {"motiv": "detaljerad beskrivning", "forlagor": ["Filnamn på Commons.jpg", "..."]}, "<id>-f": {...}}
 Bara bilder som finns i mappen (<slug>-<id>-a.png) läggs in, och varje bild måste ha minst två förlagor och vara jämförd med dem.
-Skriver assets/<slug>/bild/<id>-a.jpg, för in motiv och förlagor i bild/motiv.json och bild/LOGG.md, och höjer versionen på
-bilderna och tv.js så att de nya bilderna syns direkt. Kör sedan prov.py, och kort.py + startsidor.py om delningsbilden är bytt."""
+Skriver assets/<slug>/bild/<id>-a.jpg, för in motiv och förlagor i bild/motiv.json och bild/LOGG.md, och höjer versionen i
+paketet (paket.json) så att de nya bilderna syns direkt. Kör sedan prov.py, och kort.py + startsidor.py om delningsbilden är bytt."""
 import json, pathlib, re, sys
 from PIL import Image
 ROT = pathlib.Path(__file__).resolve().parent.parent.parent
@@ -40,19 +40,11 @@ def main(slug, mapp, fil):
     if not inlagda: sys.exit('inga nya bilder')
     p = B / 'motiv.json'; M = json.loads(p.read_text()) if p.exists() else {}; M.update(inlagda)
     p.write_text(json.dumps(dict(sorted(M.items())), ensure_ascii=False, indent=1) + '\n'); logga(slug)
-    def hoj(fil, monster):
-        s = fil.read_text(); s, n = re.subn(monster, lambda m: m[1] + str(int(m[2]) + 1), s)
-        assert n, '%s: hittar ingen version' % fil; fil.write_text(s)
-    hoj(A / 'tv.js', r"(\bV = '\?v=)(\d+)"); hoj(ROT / slug / 'index.html', r'(/assets/%s/tv\.js\?v=)(\d+)' % slug)
-    d = (A / 'dela.js').read_text(); m = re.search(r'/bild/([\w-]+)\.jpg(\?v=\d+)?', d)
-    if m and m[1] in inlagda:
-        v = int((m[2] or '?v=1')[3:]) + 1; (A / 'dela.js').write_text(d.replace(m[0], '/bild/%s.jpg?v=%d' % (m[1], v)))
-        for f in ('index.html', 'spela.html'): hoj(ROT / slug / f, r'(/assets/%s/dela\.js\?v=)(\d+)' % slug)
-        print('delningsbilden %s är bytt: kör kort.py %s, höj VERSION i startsidor.py och kör den' % (m[1], slug))
-    t = A / 'innehall.py'
-    if not slug.endswith('sparet') and t.exists():   # de engelska byggs om ur innehall.py: håll versionen lika där
-        v = int(re.search(r"\bV = '\?v=(\d+)", (A / 'tv.js').read_text())[1]); v = max(v, int(re.search(r'tv\.js\?v=(\d+)', (ROT / slug / 'index.html').read_text())[1]))
-        s = t.read_text(); s = re.sub(r'version=\d+', 'version=%d' % v, s) if 'version=' in s else re.sub(r"(delningsbild='[\w-]+')\)", r'\1, version=%d)' % v, s, count=1); t.write_text(s)
+    from paket import las, spara
+    P = las(slug)
+    if P['bild'] + '-a' in inlagda or P.get('ogbild', P['bild']) + '-f' in inlagda:
+        P['ogv'] = P.get('ogv', 1) + 1; print('delningsbilden är bytt: kör kort.py %s, höj VERSION i startsidor.py och kör den' % slug)
+    spara(P, hoj=True)
     print(slug, len(inlagda), 'nya bilder:', ' '.join(inlagda))
 
 if __name__ == '__main__': main(*sys.argv[1:4])

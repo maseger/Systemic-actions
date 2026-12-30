@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """De svenska spåren (/<ort>sparet): ett bibliotek som ortens innehall.py anropar. Svensk motsvarighet till bygg.py.
 
-    python3 assets/<ort>sparet/innehall.py            skriver innehall.js, koden (ur scripts/trail/mall_sv), omgivningsbilderna och LOGG.md
+    python3 assets/<ort>sparet/innehall.py            skriver innehall.js, paketet (paket.json och de två tunna sidorna), omgivningsbilderna och LOGG.md
     python3 assets/<ort>sparet/innehall.py tal.json   skriver dessutom röstmanuset och meta.json dit
 
 Ortens fil börjar så här:
@@ -20,9 +20,9 @@ Direction, Ideas, text and design by MS, editing and generation by AI.
 """
 import json, pathlib, re, shutil, unicodedata
 from bygg import kontroll
+from paket import bygg_paket
 
 ROT = pathlib.Path(__file__).resolve().parent.parent.parent
-MALL = pathlib.Path(__file__).resolve().parent / 'mall_sv'
 ETT = 'noll ett två tre fyra fem sex sju åtta nio tio elva tolv tretton fjorton femton sexton sjutton arton nitton'.split()
 TIO = 'x x tjugo trettio fyrtio femtio sextio sjuttio åttio nittio'.split()
 ORDN = dict(zip(range(1, 13), 'första andra tredje fjärde femte sjätte sjunde åttonde nionde tionde elfte tolfte'.split()))
@@ -93,15 +93,12 @@ def bygg(META, DELAR, argv=()):
     kvar = [k for k, v in tal.items() if re.search(r'\d', v)]
     if kvar: print('FEL siffror kvar i uppläsningen:', kvar)
     A = ROT / 'assets' / slug; (A / 'bild').mkdir(parents=True, exist_ok=True); (A / 'ljud').mkdir(exist_ok=True); (ROT / slug).mkdir(exist_ok=True)
-    (A / 'innehall.js').write_text('/* %s: frågor och facit. Laddas bara av skärmen, aldrig av mobilerna. Skapad av innehall.py. */\nwindow.%s_DELAR = ' % (namn, pfx) + json.dumps(js, ensure_ascii=False, indent=1) + ';\n')
-    byt = {'@@SLUG@@': slug, '@@PFX@@': pfx, '@@CAMEL@@': camel, '@@NAMNUP@@': namn.upper(), '@@NAMN@@': namn, '@@STAM@@': namn[:-6], '@@TRAKT@@': META.get('kort', trakt),
-           '@@TAG@@': META['tagline'], '@@BLURB@@': META['blurb'], '@@IMG@@': META['delningsbild']}
-    def stansa(fil, mal):
-        s = (MALL / fil).read_text()
-        for a, b in byt.items(): s = s.replace(a, b.replace("'", "\\'") if fil.endswith('.js') else b)
-        assert '@@' not in s, fil; mal.write_text(s)
-    stansa('index.html', ROT / slug / 'index.html'); stansa('spela.html', ROT / slug / 'spela.html')
-    for f in ('tv.js', 'tv.css', 'mobil.js', 'dela.js'): stansa(f, A / f)
+    innehall = '/* %s: frågor och facit. Laddas bara av skärmen, aldrig av mobilerna. Skapad av innehall.py. */\nwindow.%s_DELAR = ' % (namn, pfx) + json.dumps(js, ensure_ascii=False, indent=1) + ';\n'
+    kort = META.get('kort', trakt)
+    bygg_paket(dict(slug=slug, sprak='sv', pfx=pfx, namn=namn, tag=META['tagline'], resa='frågeresa ' + META['blurb'],
+                    quiztext='%s: en frågeresa i tio delar %s. Hur väl kan du %s?' % (namn, META['blurb'], kort),
+                    beskrivning='En frågeresa i tio delar %s. Spela själv eller tävla i ett sällskap.' % META['blurb'],
+                    kicker=namn.upper() + ' · TIO PLATSER I TRAKTEN', bild=META['delningsbild']), innehall)
     for f in (ROT / 'assets/vretasparet/bild').glob('omg-*.jpg'):
         if not (A / 'bild' / f.name).exists(): shutil.copy(f, A / 'bild' / f.name)
     logg = ['# Bildlogg, %s' % namn, '', 'Platsbilder gjorda i ChatGPT, beskurna till 1600 × 900 JPEG. `-a` är akvarell, `-f` fotografisk bild. Motiv som säger "painted from photographs" eller "made from photographs" är skrivna efter foton av den verkliga platsen, och den färdiga bilden är jämförd med dem; övriga är illustrationer som inte har jämförts.', ''] + STIL + ['', '| Fil | Motiv i prompten |', '|---|---|']

@@ -1,0 +1,35 @@
+/* Spelmotorn: start. Varje spår har bara en tunn sida med sitt paket (window.SPAR) och den här raden; allt annat hämtas härifrån.
+   Den här filen får inte ligga kvar i webbläsaren (se vercel.json). De andra filerna gör det en vecka: HÖJ MOTOR när någon av dem ändras.
+   Skripten körs i tur och ordning, och ett som inte kommer fram provas igen upp till fyra gånger. Går det ändå inte säger sidan det.
+   Direction, Ideas, text and design by MS, editing and generation by AI. */
+(function () {
+  'use strict';
+  var MOTOR = 1;
+  var P = window.SPAR, sv = P.sprak === 'sv', A = '/assets/' + P.slug + '/', M = '/assets/spar/motor/', v = '?v=' + P.v, m = '?v=' + MOTOR;
+  P.S = function (a, b) { return sv ? a : b; };
+  P.rubrik = P.rubrik || (sv ? P.namn.replace(/spåret$/, '<em>spåret</em>') : P.namn.replace(/Trail$/, '<em>Trail</em>'));
+  var L = P.mobil
+    ? [M + 'sida.js' + m, '/assets/julklapp/gemensam.js?v=1', M + 'dela.js' + m, M + 'mobil.js' + m]
+    : [M + 'sida.js' + m, '/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', A + 'innehall.js' + v, A + 'sek.js' + v, A + 'karta.js' + v, M + 'dela.js' + m, M + 'tv.js' + m, '/assets/spar/stod.js?v=3'];
+  function fel() {
+    var p = document.createElement('p'), b = document.createElement('button'); p.setAttribute('role', 'alert');
+    p.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99;margin:0;padding:14px 16px;background:#c9966b;color:#16261f;font:600 17px/1.3 system-ui,sans-serif;text-align:center';
+    p.textContent = P.S('Sidan laddades inte helt. ', 'This page did not load completely. '); b.textContent = P.S('Ladda om', 'Reload');
+    b.style.cssText = 'font:inherit;padding:6px 14px;margin-left:8px;border-radius:999px;border:0;background:#16261f;color:#efe9da';
+    b.onclick = function () { location.reload(); }; p.appendChild(b); document.body.appendChild(p);
+  }
+  function hamta(gor, adress, klart) {   // lägger in elementet, provar igen om det inte kommer fram
+    var forsok = 0;
+    (function ladda() {
+      var e = gor(adress + (forsok ? '&r=' + forsok : ''));
+      e.onload = klart; e.onerror = function () { e.remove(); if (++forsok < 4) setTimeout(ladda, 1200 * forsok); else fel(); };
+      document.head.appendChild(e);
+    })();
+  }
+  function skript(u) { var s = document.createElement('script'); s.src = u; return s; }
+  function stil(u) { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = u; return l; }
+  L.forEach(function (u) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'script'; l.href = u; document.head.appendChild(l); });
+  hamta(stil, '/assets/julklapp/julklapp.css?v=1', function () { hamta(stil, M + (P.mobil ? 'mobil.css' : 'tv.css') + m, function () {
+    var i = 0; (function nasta() { if (i < L.length) hamta(skript, L[i++], nasta); })();
+  }); });
+})();

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """De engelska spåren (/<stad>-trail): ett bibliotek som varje stads innehall.py anropar.
 
-    python3 assets/chicago-trail/innehall.py            skriver innehall.js, koden (ur scripts/trail/mall) och LOGG.md
+    python3 assets/chicago-trail/innehall.py            skriver innehall.js, paketet (paket.json och de två tunna sidorna) och LOGG.md
     python3 assets/chicago-trail/innehall.py tal.json   skriver dessutom röstmanuset dit
 
 Stadens fil har META (slug, stad, tagline, blurb, delningsbild) och DELAR (tio platser). En del kan ha vyer = {10: motiv, 8: …, 6: …, 4: …}:
@@ -12,7 +12,6 @@ Direction, Ideas, text and design by MS, editing and generation by AI.
 import json, pathlib, re, sys, unicodedata
 
 ROT = pathlib.Path(__file__).resolve().parent.parent.parent
-MALL = pathlib.Path(__file__).resolve().parent / 'mall'
 
 ETT = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TIO = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -113,16 +112,12 @@ def bygg(META, DELAR, argv=()):
     kvar = [k for k, v in tal.items() if re.search(r'\d', v)]
     if kvar: print('FEL siffror kvar i uppläsningen:', kvar)
     A = ROT / 'assets' / slug; (A / 'bild').mkdir(parents=True, exist_ok=True); (A / 'ljud').mkdir(exist_ok=True); (ROT / slug).mkdir(exist_ok=True)
-    (A / 'innehall.js').write_text('/* %s: frågor och facit. Laddas bara av skärmen, aldrig av mobilerna. Skapad av innehall.py. */\nwindow.%s_DELAR = ' % (namn, pfx) + json.dumps(js, ensure_ascii=False, indent=1) + ';\n')
-    byt = {'@@SLUG@@': slug, '@@PFX@@': pfx, '@@CAMEL@@': camel, '@@NAMEUP@@': namn.upper(), '@@NAME@@': namn, '@@CITY@@': stad, '@@TAG@@': META['tagline'],
-           '@@BLURBCAP@@': META['blurb'][0].upper() + META['blurb'][1:], '@@BLURB@@': META['blurb'], '@@IMG@@': META['delningsbild'],
-           '@@VB@@': str(META.get('version', 2)), '@@VT@@': str(META.get('version', 3))}   # höj META['version'] när bilder, frågor eller kod ändras: filerna ligger kvar i webbläsaren en vecka
-    def stansa(fil, mal):
-        s = (MALL / fil).read_text()
-        for a, b in byt.items(): s = s.replace(a, b.replace("'", "\\'") if fil.endswith('.js') and a in ('@@BLURB@@', '@@TAG@@') else b)
-        assert '@@' not in s, fil; mal.write_text(s)
-    stansa('index.html', ROT / slug / 'index.html'); stansa('spela.html', ROT / slug / 'spela.html')
-    for f in ('tv.js', 'tv.css', 'mobil.js', 'dela.js'): stansa(f, A / f)
+    innehall = '/* %s: frågor och facit. Laddas bara av skärmen, aldrig av mobilerna. Skapad av innehall.py. */\nwindow.%s_DELAR = ' % (namn, pfx) + json.dumps(js, ensure_ascii=False, indent=1) + ';\n'
+    from paket import bygg_paket
+    bygg_paket(dict(slug=slug, sprak='en', pfx=pfx, namn=namn, tag=META['tagline'], resa=re.sub('^a ', '', META['blurb']),
+                    quiztext='%s: %s, in ten parts. How well do you know %s?' % (namn, META['blurb'], stad),
+                    beskrivning='%s, in ten parts. Play on your own or compete in a group.' % (META['blurb'][0].upper() + META['blurb'][1:]),
+                    kicker=namn.upper() + ' · TEN PLACES', bild=META['delningsbild'], omg='/assets/trail/omg/'), innehall)
     logg = ['# Image log, %s' % namn, '',
             'Place images made in ChatGPT, cropped to 1600 × 900 JPEG. `-a` is a watercolour, `-f` a photographic image. A motif that begins with the name of the place and says "painted from photographs" or "made from photographs" was written from, and the finished image compared with, photographs of the real place (Wikipedia and Wikimedia Commons); the others are illustrations from a written description and have not been compared with photographs.', '',
             'Style block `-a`: Loose, luminous watercolour painting on textured paper, wet-on-wet washes, soft edges, muted palette of forest green, moss, warm copper and cream. Motif: … No people, no text, no signature. Wide landscape format 16:9.', '',

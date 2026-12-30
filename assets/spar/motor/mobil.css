@@ -1,0 +1,29 @@
+/* Spelmotorn: mobilen. Bygger på /assets/julklapp/julklapp.css. */
+html, body { height: auto; min-height: 100%; }
+main { position: relative; z-index: 2; max-width: 30rem; margin: 0 auto; padding: 5vh 1.3rem 5rem; text-align: center; }
+h1 { font-weight: 500; font-size: 2.2rem; margin: .2em 0; }
+h1 em { color: var(--copper-light); }
+p { font-size: 1.1rem; line-height: 1.45; color: var(--cream); }
+.liten { font-size: .8rem; color: var(--cream-soft); }
+label { display: block; text-align: left; font-size: 1rem; line-height: 1.35; margin: 1.1rem 0 .35rem; }
+label b { color: var(--copper-light); font-weight: 500; margin-right: .3em; }
+input { width: 100%; font: inherit; font-size: 1.25rem; padding: .65em .8em; border-radius: 14px; border: 2px solid var(--moss); background: var(--night); color: var(--paper); }
+input:disabled { opacity: .55; }
+#f-namn input, #f-svar input { text-align: center; margin: .8rem 0; }
+#f-namn label, #f-svar label { text-align: center; }
+.knapp { font-size: 1.2rem; width: 100%; margin-top: 1rem; }
+.niva { font-size: 5.5rem; line-height: 1; font-weight: 500; color: var(--copper-light); margin: .1em 0 0; font-variant-numeric: tabular-nums; }
+.niva.vantar { opacity: .4; }
+.kort { background: rgba(15,33,27,.6); border: 1px solid var(--moss); border-radius: 18px; padding: 1rem 1.1rem; margin-top: 1.1rem; text-align: left; font-size: 1rem; line-height: 1.5; }
+.kort b { color: var(--copper-light); font-weight: 500; }
+details { margin-top: 2rem; text-align: left; border: 1px solid var(--moss); border-radius: 18px; background: rgba(15,33,27,.6); }
+summary { cursor: pointer; padding: .9rem 1.1rem; font-family: var(--mono); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--copper-light); }
+summary:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; border-radius: 18px; }
+details ol { list-style: none; margin: 0; padding: 0 1.1rem .8rem; }
+details li { display: flex; gap: .6rem; align-items: baseline; padding: .5rem 0; border-top: 1px solid var(--moss); font-size: 1.1rem; }
+details li span { flex: 1; } details li b { color: var(--copper-light); font-weight: 500; font-variant-numeric: tabular-nums; }
+details li.jag span { color: var(--copper-light); }
+.dela { margin-top: 1.5rem; } .delarubrik { font-size: .8rem; color: var(--copper-light); } .delabild { width: 78%; border-radius: 14px; border: 1px solid var(--moss); }
+.delarad { display: flex; flex-direction: column; gap: .6rem; } .delaknapp { margin-top: 0; } .delanot { font-size: .85rem; color: var(--cream-soft); }
+[hidden] { display: none !important; }
+.pausrad { background: var(--copper-light); color: var(--night); border-radius: 14px; padding: .7rem 1rem; margin: 1rem 0; }

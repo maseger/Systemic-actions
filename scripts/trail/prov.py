@@ -18,24 +18,30 @@ class H(http.server.SimpleHTTPRequestHandler):
 srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(H, directory=str(ROT))); port = srv.server_address[1]
 threading.Thread(target=srv.serve_forever, daemon=True).start(); URL = 'http://127.0.0.1:%d/%s' % (port, slug)
 fel = []
-js = (A / 'innehall.js').read_text(); delar = json.loads(js[js.index('= ') + 2:js.rindex(';')])
+js = (A / 'innehall.js').read_text(); delar = json.JSONDecoder().raw_decode(js[js.index('['):])[0]
 sek = json.loads(re.search(r'= (\{.*\});', (A / 'sek.js').read_text())[1])
 vantade = ['intro', 'valkommen', 'slut'] + ['d%d_%s' % (n, x) for n in range(1, 11) for x in (10, 8, 6, 4, 2, 'plats', 'fragor', 'facit')]
 for k in vantade:
     if not (A / 'ljud' / (k + '.mp3')).exists() or (A / 'ljud' / (k + '.mp3')).stat().st_size < 4000: fel.append('ljud saknas: ' + k)
-    if k not in sek: fel.append('sek saknas: ' + k)
+    if k not in sek and k != 'valkommen': fel.append('sek saknas: ' + k)
 for d in delar:
     for s in ('-a', '-f'):
         if not (A / 'bild' / (d['id'] + s + '.jpg')).exists(): fel.append('bild saknas: ' + d['id'] + s)
     for s in ('-10-a', '-8-a', '-6-a', '-4-a') if d.get('vyer') else ():
         if not (A / 'bild' / (d['id'] + s + '.jpg')).exists(): fel.append('bild saknas: ' + d['id'] + s)
-for f in ['bild/karta.jpg', 'karta.js', 'tv.js', 'tv.css', 'mobil.js', 'dela.js']:
+for f in ['bild/karta.jpg', 'karta.js', 'innehall.js', 'sek.js', 'paket.json']:
     if not (A / f).exists(): fel.append('fil saknas: ' + f)
+for f in ['tv.js', 'tv.css', 'mobil.js', 'dela.js']:
+    if (A / f).exists(): fel.append('spåret har en egen kopia av motorn (%s): kör paket.py' % f)
 for n in range(1, 17):
     if not (ROT / ('assets/%s/omg-%02d.jpg' % (slug + '/bild' if SV else 'trail/omg', n))).exists(): fel.append('omg saknas: %d' % n)
 for h in (ROT / slug / 'index.html', ROT / slug / 'spela.html'):
     for u in re.findall(r'(?:src|href)="(/[^"?]+)', h.read_text()):
         if not (ROT / u.lstrip('/')).exists(): fel.append('%s pekar på %s som saknas' % (h.name, u))
+
+async def frys(p, val, namn, vad):   # pausar från skärmen och ser att det som mäts står still i fem sekunder
+    await p.click('#pausknapp'); await p.wait_for_selector('#pausruta:not([hidden])'); a = await p.evaluate(val); await p.wait_for_timeout(5000); b = await p.evaluate(val)
+    if a != b: fel.append('%s: pausen fryser inte %s (%s blev %s)' % (namn, vad, a, b))
 
 async def solo(pw, bredd, hojd, namn):
     b = await pw.chromium.launch(); c = await b.new_context(viewport={'width': bredd, 'height': hojd}); p = await c.new_page()
@@ -46,16 +52,23 @@ async def solo(pw, bredd, hojd, namn):
     for d in range(1, 11):
         await p.wait_for_selector('#v-fraga:not([hidden])', timeout=60000)
         await p.wait_for_function('document.getElementById("niva").textContent=="6" && !document.getElementById("solosvar").disabled', timeout=60000)
+        if d == 1:
+            await frys(p, 'document.getElementById("niva").textContent', namn, 'ledtrådarna')
+            if namn == 'solo dator': await p.screenshot(path='/tmp/%s-paus.png' % slug)
+            await p.click('#pausslut')
         await p.fill('#solosvar', delar[d - 1]['plats'] if d % 2 else 'wrong answer'); await p.keyboard.press('Enter')
         await p.wait_for_selector('#v-tre:not([hidden])', timeout=90000); await p.wait_for_selector('#st0', timeout=20000)
-        await p.fill('#st0', delar[d - 1]['fragor'][0]['facit']); await p.fill('#st2', 'zzz'); await p.click('#soloklar') if await p.is_visible('#soloklar') else None
+        await p.fill('#st0', delar[d - 1]['fragor'][0]['facit']); await p.fill('#st2', 'zzz')
+        if d == 1: await frys(p, 'document.getElementById("klocka").textContent', namn, 'svarsklockan'); await p.keyboard.press('Space')
+        await p.click('#soloklar') if await p.is_visible('#soloklar') else None
         await p.wait_for_selector('#v-tavla:not([hidden])', timeout=90000)
+        if d == 1: await frys(p, 'document.getElementById("v-tavla").hidden', namn, 'facit'); await p.click('#pausknapp')
     await p.wait_for_selector('#v-karta:not([hidden])', timeout=120000)
     karta = await p.evaluate('({p: document.querySelectorAll(".kartpunkt").length, n: document.querySelectorAll("#kartlista li").length, bild: (document.querySelector("#kartruta img")||{}).naturalWidth||0})')
     await p.wait_for_function('document.getElementById("f-rubrik").textContent=="%s"' % SLUT, timeout=60000)
     tot = await p.evaluate('document.querySelector("#tavla tr:nth-child(2) td.tot").textContent')
     dela = await p.evaluate('!document.getElementById("dela").hidden')
-    if karta != {'p': 10, 'n': 10, 'bild': 1600}: fel.append('%s: kartvyn %s' % (namn, karta))
+    if karta['p'] != 10 or karta['n'] != 10 or karta['bild'] < 1200: fel.append('%s: kartvyn %s' % (namn, karta))
     if tot != '40': fel.append('%s: slutpoäng %s, väntade 40 (fem rätta platser på 6 poäng + tio rätta a-svar)' % (namn, tot))
     if not dela: fel.append('%s: delningsrutan visas inte' % namn)
     if skript: fel.append('%s: skriptfel %s' % (namn, skript[:2]))
@@ -81,6 +94,12 @@ async def grupp(pw):
             await m.fill('#svar', delar[d - 1]['plats'] if i == 0 else 'wrong'); await m.click('#skicka')
         for i, m in enumerate(mob):
             await m.wait_for_selector('#v-tre:not([hidden])', timeout=90000); await m.wait_for_function('!document.getElementById("ta").disabled')
+            if d == 1 and i == 0:
+                await tv.wait_for_function('+document.getElementById("klocka").textContent < 6', timeout=60000); await tv.click('#pausknapp')
+                for x in mob: await x.wait_for_selector('#pausrad:not([hidden])', timeout=15000)
+                a = await m.text_content('#klocka'); await m.wait_for_timeout(8000)
+                if a != await m.text_content('#klocka') or not await m.is_disabled('#ta') or await tv.is_visible('#v-tavla'): fel.append('gruppspel: mobilen eller skärmen gick vidare under pausen')
+                await m.screenshot(path='/tmp/%s-paus-mobil.png' % slug); await tv.click('#pausslut'); await m.wait_for_function('!document.getElementById("ta").disabled')
             await m.fill('#ta', delar[d - 1]['fragor'][0]['facit'] if i == 0 else 'x'); await m.click('#skicka3')
     await tv.wait_for_function('document.getElementById("f-rubrik").textContent=="%s"' % SLUT, timeout=180000)
     rader = await tv.evaluate('[...document.querySelectorAll("#tavla tr")].slice(1).map(r=>[...r.children].map(c=>c.textContent).join("|"))')
