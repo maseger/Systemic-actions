@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Provkör ett spår (engelskt eller svenskt) lokalt med Playwright (?prov = snabbt och tyst).
-    python3 scripts/trail/prov.py <slug> [grupp]
+    python3 scripts/trail/prov.py <slug> [grupp] [mobil] [intesolo]
 Kontrollerar att alla ljud- och bildfiler finns, spelar solo på dator (1280×720) och mobil (390×844) genom alla tio delar,
 ser att kartvyn har tio punkter och tio namn, att Dela quizen finns, och (med 'grupp') ett gruppspel med skärm och två mobiler."""
 import asyncio, functools, http.server, json, pathlib, re, sys, threading
@@ -107,10 +107,47 @@ async def grupp(pw):
     if not rader or not rader[0].startswith('1.|Ann|100|10|110'): fel.append('gruppspel: oväntad slutställning %s' % rader)
     await b.close()
 
+async def mobil(pw):   # sällskap utan tv: värdens telefon läser upp och är med, två gäster ser ledtrådarna på sina egna
+    b = await pw.chromium.launch(); vy = {'width': 390, 'height': 844}; skript = []
+    async def ny():
+        p = await (await b.new_context(viewport=vy)).new_page(); p.on('pageerror', lambda e: skript.append(str(e))); return p
+    v = await ny(); await v.goto(URL + '?prov'); await v.screenshot(path='/tmp/%s-val.png' % slug, full_page=True); await v.click('#valj-mobil'); await v.fill('#solonamn', 'Eva'); await v.click('#solostart')
+    adr = 'http://' + (await v.text_content('#adress')); gaster = []; await v.wait_for_timeout(1500)
+    for namn in ('Eva', 'Ann', 'Bo'):   # Eva är upptaget
+        m = await ny() if namn != 'Ann' else m
+        await m.goto(adr) if namn != 'Ann' else None; await m.wait_for_timeout(1500); await m.fill('#namn', namn); await m.click('#f-namn button')
+        if namn == 'Eva':
+            if not (await m.text_content('#fel')).strip(): fel.append('mobilsällskap: gäst fick samma namn som värden')
+        else: gaster.append(m)
+    await v.wait_for_function('document.querySelectorAll("#spelare li").length==3', timeout=30000); await v.screenshot(path='/tmp/%s-qr.png' % slug, full_page=True); await v.click('#starta')
+    for d in range(1, 11):
+        for i, m in enumerate(gaster):
+            await m.wait_for_selector('#v-plats:not([hidden])', timeout=90000); await m.wait_for_function('!document.getElementById("svar").disabled')
+            if d == 1:
+                if not (await m.text_content('#gledtrad')).strip() or await m.is_hidden('#gbild1'): fel.append('mobilsällskap: gästen ser inte ledtråden eller bilden')
+                if i == 0: await m.wait_for_timeout(800); await m.screenshot(path='/tmp/%s-gast.png' % slug, full_page=True); await v.screenshot(path='/tmp/%s-vard.png' % slug, full_page=True)
+            await m.fill('#svar', delar[d - 1]['plats'] if i == 0 else 'wrong'); await m.click('#skicka')
+        await v.fill('#solosvar', delar[d - 1]['plats']); await v.keyboard.press('Enter')
+        if d == 1: await gaster[0].wait_for_selector('#gbild2:not([hidden])', timeout=60000); await gaster[0].wait_for_timeout(500); await gaster[0].screenshot(path='/tmp/%s-gastfacit.png' % slug)
+        for i, m in enumerate(gaster):
+            await m.wait_for_selector('#v-tre:not([hidden])', timeout=90000); await m.wait_for_function('!document.getElementById("ta").disabled')
+            await m.fill('#ta', delar[d - 1]['fragor'][0]['facit'] if i == 0 else 'x'); await m.click('#skicka3')
+        await v.fill('#st0', delar[d - 1]['fragor'][0]['facit']); await v.fill('#st1', delar[d - 1]['fragor'][1]['facit'])
+    await v.wait_for_function('document.getElementById("f-rubrik").textContent=="%s"' % SLUT, timeout=180000)
+    rader = await v.evaluate('[...document.querySelectorAll("#tavla tr")].slice(1).map(r=>[...r.children].map(c=>c.textContent).join("|"))'); print('mobilsällskap', rader)
+    if len(rader) != 3 or not re.match(r'1\.\|Eva\|\d+\|20\|', rader[0]) or not re.match(r'2\.\|Ann\|\d+\|10\|', rader[1]) or not rader[2].endswith('|Bo|0|0|0'): fel.append('mobilsällskap: oväntad slutställning %s' % rader)
+    if skript: fel.append('mobilsällskap: skriptfel %s' % skript[:2])
+    # tv-läget är liggande även när telefonen hålls upprätt
+    t = await ny(); await t.goto(URL); await t.click('#valj-sallskap'); await t.wait_for_timeout(400); r = await t.evaluate('(r=>[r.width,r.height])(document.getElementById("scen").getBoundingClientRect())'); await t.screenshot(path='/tmp/%s-tvstaende.png' % slug)
+    if abs(r[0] / r[1] - 16 / 9) > .02: fel.append('tv-läget är inte liggande på upprätt telefon: %s' % r)
+    await b.close()
+
 async def main():
     async with async_playwright() as pw:
-        await start(pw); await solo(pw, 1280, 720, 'solo dator'); await solo(pw, 390, 844, 'solo mobil')
+        await start(pw)
+        if 'intesolo' not in sys.argv: await solo(pw, 1280, 720, 'solo dator'); await solo(pw, 390, 844, 'solo mobil')
         if 'grupp' in sys.argv: await grupp(pw)
+        if 'mobil' in sys.argv: await mobil(pw)
 asyncio.run(main())
 for f in fel: print('FEL', f)
 print('PROV', slug, 'OK' if not fel else '%d FEL' % len(fel))

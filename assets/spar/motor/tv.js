@@ -24,7 +24,10 @@
   var kod = mem.kod;
   var spelare = mem.spelare;   // nyckel (namn i gemener) -> { namn, plats: {del: [{svar, niva}]}, tre: {del: {0,1,2: svar}}, dom: {} }
   var klar = mem.klar || 0;    // högsta omgång vars facit har visats; bara de räknas i poängen
-  var solo = !!mem.solo;       // spelar själv: svaren skrivs på den här skärmen, inget nätverk behövs
+  /* Tre sätt att spela. 'solo': allt på den här skärmen, inget nätverk. 'mobil': ett sällskap med var sin mobil; den här mobilen
+     visar QR-koden, läser upp och är själv med och svarar. 'tv': en stor skärm som alla ser, alltid i liggande format. */
+  var sorts = mem.lag || (mem.solo ? 'solo' : 'tv');
+  var solo = sorts === 'solo', har = sorts !== 'tv';   // har: spelledaren svarar på den här skärmen
   /* Tempo: tre lägen som går att byta när som helst med reglaget i sidhuvudet. Svarstiden på de tre frågorna är
      60, 75 eller 90 sekunder, och pausen mellan poängnivåerna (10, 8, 6, 4, 2) är 5, 10 eller 15 sekunder. */
   var fart = mem.fart === 1 || mem.fart === 2 ? mem.fart : 0, fartAndrad = null;
@@ -126,6 +129,12 @@
   function el(tag, text, cls) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; }
   function textvy(kicker, rubrik, under) { $('t-kicker').textContent = kicker; $('t-rubrik').innerHTML = rubrik; $('t-under').textContent = under || ''; visa('v-text'); }
 
+  function gast(d, namn, extra) {   // utan stor skärm visar mobilerna själva ledtråd, bild och facit
+    var o = { ledtrad: '', facit: null, bild: '' }; if (sorts !== 'mobil') return o;
+    o.bild = sokvag(namn); Object.keys(extra || {}).forEach(function (k) { o[k] = extra[k]; }); return o;
+  }
+  function med(a, b) { Object.keys(b).forEach(function (k) { a[k] = b[k]; }); return a; }
+
   function ritaSpelare() {
     var nycklar = Object.keys(spelare), d = lage.del;
     ['spelare', 'svarat', 'svarat3'].forEach(function (id) {
@@ -185,7 +194,7 @@
     return function () { clearTimeout(t); };
   }
   function sandKlocka(slut) { klockslut = slut; satt({ slutar: slut + pausTid, kvar: pausad ? slut - nu() : 0 }); }
-  function sattGar(pa) { gar = pa; $('pausknapp').hidden = !pa; }
+  function sattGar(pa) { gar = pa; $('pausknapp').hidden = !pa; document.body.classList.toggle('gar', pa); }
   function paus(pa) {
     if (pa === undefined) pa = !pausad;
     if (pa === pausad || (pa && !gar)) return;
@@ -231,7 +240,10 @@
       if (p && p.then) p.then(function () { if (!riktigtLjud) { spelarLjud.pause(); spelarLjud.currentTime = 0; spelarLjud.muted = false; } }).catch(function () { spelarLjud.muted = false; });
       else { spelarLjud.pause(); spelarLjud.muted = false; } } catch (e) { spelarLjud.muted = false; }
     try { if (navigator.wakeLock) { navigator.wakeLock.request('screen').catch(function () {}); document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').catch(function () {}); }); } } catch (e) {}
-    try { var d = document.documentElement; if (!PROV && !document.fullscreenElement && d.requestFullscreen) d.requestFullscreen().catch(function () {}); } catch (e) {}
+    try {
+      var d = document.documentElement, liggande = function () { try { if (!har && screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(function () {}); } catch (e) {} };   // Android; iPhone vrids för hand
+      if (!PROV && !document.fullscreenElement && d.requestFullscreen) d.requestFullscreen().then(liggande, function () {});
+    } catch (e) {}
   }
 
   /* ---------- Går vidare av sig självt, men går att hålla kvar ---------- */
@@ -303,7 +315,7 @@
     $('ledtrad').textContent = D.steg[niva];
     bild('bilder', nivabild(d, niva), 'in');
     var bar = $('tidbar'); bar.classList.remove('gar'); bar.style.width = '0';
-    satt({ fas: 'plats', del: d, omgang: 2 * d - 1, niva: niva, oppen: true });
+    satt(med({ fas: 'plats', del: d, omgang: 2 * d - 1, niva: niva, oppen: true }, gast(d, nivabild(d, niva), { ledtrad: D.steg[niva] })));
     ritaSpelare();
     return spela('d' + d + '_' + niva, D.steg[niva]).then(function () {
       return tanke(bar);
@@ -324,15 +336,15 @@
   function platsRunda(d) {
     var D = DELAR[d - 1], kedja;
     $('resa').textContent = delnamn(d) + S(' · Vart är vi på väg?', ' · Where are we going?');
-    textvy(delnamn(d), S('Vart är vi <em>på väg?</em>', 'Where are we <em>going?</em>'), solo ? S('Tidigt svar ger mest: 10, 8, 6, 4 eller 2 poäng. Byte av svar kostar 1 poäng.', 'An early answer scores most: 10, 8, 6, 4 or 2 points. Changing your answer costs 1 point.') : S('Svara på mobilen. Tidigt svar ger mest: 10, 8, 6, 4 eller 2 poäng. Byte av svar kostar 1 poäng.', 'Answer on your phone. An early answer scores most: 10, 8, 6, 4 or 2 points. Changing your answer costs 1 point.'));
-    satt({ fas: 'mellan', del: d, omgang: 0, niva: 0, oppen: false, fragor: null, slutar: 0 });
+    textvy(delnamn(d), S('Vart är vi <em>på väg?</em>', 'Where are we <em>going?</em>'), har ? S('Tidigt svar ger mest: 10, 8, 6, 4 eller 2 poäng. Byte av svar kostar 1 poäng.', 'An early answer scores most: 10, 8, 6, 4 or 2 points. Changing your answer costs 1 point.') : S('Svara på mobilen. Tidigt svar ger mest: 10, 8, 6, 4 eller 2 poäng. Byte av svar kostar 1 poäng.', 'Answer on your phone. An early answer scores most: 10, 8, 6, 4 or 2 points. Changing your answer costs 1 point.'));
+    satt({ facit: null, ledtrad: '', bild: '', fas: 'mellan', del: d, omgang: 0, niva: 0, oppen: false, fragor: null, slutar: 0 });
     bild('bilder', nivabild(d, 10), 'in'); forladda(d); forladda(d + 1);
-    $('soloplats').hidden = !solo; $('solosvar').value = ''; $('solosvar').disabled = false; $('solomitt').textContent = '';
+    $('soloplats').hidden = !har; $('solosvar').value = ''; $('solosvar').disabled = false; $('solomitt').textContent = '';
     kedja = vanta(PROV ? 400 : 2200).then(function () { visa('v-fraga'); });
     NIVAER.forEach(function (niva) { kedja = kedja.then(function () { return steg(d, niva); }); });
     return kedja.then(function () { $('ledtrad').textContent = S('Sista chansen har gått. Nu kommer svaret.', 'The last chance has passed. Here comes the answer.'); $('solosvar').disabled = true; return stang(2 * d - 1); })
       .then(function () {
-        klar = 2 * d - 1; spara(); villVanta = false; satt({ fas: 'facit' }); platsTavla(d);
+        klar = 2 * d - 1; spara(); villVanta = false; satt(med({ fas: 'facit' }, gast(d, D.id + '-a', { facit: [D.plats] }))); platsTavla(d);
         return spela('d' + d + '_plats', S('Rätt svar är ', 'The correct answer is ') + D.plats);
       }).then(function () { return nedrakning(VISA_PLATS); });
   }
@@ -342,19 +354,19 @@
     $('tre-rubrik').textContent = D.plats;
     D.fragor.forEach(function (f, i) {
       var li = el('li'), sp = el('span', f.q); li.appendChild(el('b', BOKSTAV[i] + ')')); li.appendChild(sp);
-      if (solo) { var inp = document.createElement('input'); inp.id = 'st' + i; inp.maxLength = 80; inp.autocomplete = 'off'; inp.setAttribute('aria-label', S('Svar ', 'Answer ') + BOKSTAV[i]); sp.appendChild(inp); }
+      if (har) { var inp = document.createElement('input'); inp.id = 'st' + i; inp.maxLength = 80; inp.autocomplete = 'off'; inp.setAttribute('aria-label', S('Svar ', 'Answer ') + BOKSTAV[i]); sp.appendChild(inp); }
       ol.appendChild(li);
     });
     var klarTidigt = false; $('soloklar').hidden = !solo; $('soloklar').onclick = function () { klarTidigt = true; };
     var klocka = $('klocka'), bar = $('trebar'); klocka.textContent = svarstid(); klocka.className = 'klocka vantar'; bar.style.width = '100%';
     $('tre-status').textContent = S('Lyssna på frågorna. Klockan startar när de är upplästa.', 'Listen to the questions. The clock starts when they have been read.');
     bild('trebild', D.id + '-f'); visa('v-tre');
-    satt({ fas: 'tre', del: d, omgang: 2 * d, niva: 0, oppen: true, fragor: D.fragor.map(function (f) { return f.q; }), slutar: 0, svarstid: svarstid() });
+    satt({ fas: 'tre', del: d, omgang: 2 * d, niva: 0, oppen: true, fragor: D.fragor.map(function (f) { return f.q; }), slutar: 0, svarstid: svarstid(), bild: gast(d, D.id + '-f').bild });
     ritaSpelare();
     return spela('d' + d + '_fragor', D.fragor.map(function (f) { return f.q; }).join(' ')).then(function () {
       var hel = svarstid() * 1000, slut = nu() + hel; sandKlocka(slut);
       fartAndrad = function (steg) { hel += steg * SVARSTEG * 1000; slut += steg * SVARSTEG * 1000; sandKlocka(slut); };
-      klocka.className = 'klocka'; $('tre-status').textContent = solo ? S('Skriv dina svar. En poäng per rätt svar.', 'Type your answers. One point per correct answer.') : S('Svara på mobilen: a, b och c. En poäng per rätt svar.', 'Answer on your phone: a, b and c. One point per correct answer.');
+      klocka.className = 'klocka'; $('tre-status').textContent = har ? S('Skriv dina svar. En poäng per rätt svar.', 'Type your answers. One point per correct answer.') : S('Svara på mobilen: a, b och c. En poäng per rätt svar.', 'Answer on your phone: a, b and c. One point per correct answer.');
       return new Promise(function (ok) {
         (function tick() {
           var kvar = slut - nu(), s = Math.max(0, Math.ceil(kvar / 1000));
@@ -364,14 +376,14 @@
       });
     }).then(function () {
       $('soloklar').hidden = true;
-      if (solo) {   // samla in det som står i rutorna
+      if (har) {   // samla in det som står i rutorna
         var r = []; [0, 1, 2].forEach(function (i) { var inp = $('st' + i), v = inp ? inp.value.trim().slice(0, 80) : ''; if (inp) inp.disabled = true; if (v) r.push({ id: 0, spelare: soloNamn(), typ: 'svar', omgang: 2 * d, niva: i + 1, svar: v }); });
         if (r.length) taEmot(r);
       }
-      klocka.textContent = '0'; $('tre-status').textContent = solo ? S('Svaren kontrolleras …', 'Checking the answers …') : S('Tiden är ute. Svaren kontrolleras …', 'Time is up. Checking the answers …'); return stang(2 * d);
+      klocka.textContent = '0'; $('tre-status').textContent = har ? S('Svaren kontrolleras …', 'Checking the answers …') : S('Tiden är ute. Svaren kontrolleras …', 'Time is up. Checking the answers …'); return stang(2 * d);
     })
       .then(function () {
-        klar = 2 * d; spara(); villVanta = false; satt({ fas: 'facit' }); treTavla(d);
+        klar = 2 * d; spara(); villVanta = false; satt(med({ fas: 'facit' }, gast(d, D.id + '-f', { facit: D.fragor.map(function (f, i) { return BOKSTAV[i] + ') ' + f.facit; }) }))); treTavla(d);
         return spela('d' + d + '_facit', D.fragor.map(function (f) { return f.facit; }).join('. '));
       }).then(function () { return nedrakning(VISA_TRE); });
   }
@@ -404,7 +416,7 @@
     })(d);
     return kedja.then(kartvy).then(function () {
       mem.del = ANTAL + 1; spara(); sattGar(false); $('resa').textContent = S('Slutställning', 'Final standings');
-      satt({ fas: 'slut', oppen: false, fragor: null }); slutTavla(); $('bonus').hidden = !BONUS.length || !!mem.bonus; $('nytt2').hidden = false; delaResultat();
+      satt({ fas: 'slut', oppen: false, fragor: null, facit: null, bild: '' }); slutTavla(); $('bonus').hidden = !BONUS.length || !!mem.bonus; $('nytt2').hidden = false; delaResultat();
       return spela('slut');
     });
   }
@@ -415,7 +427,7 @@
     $('bonus').hidden = true; $('nytt2').hidden = true; $('dela').hidden = true;
     return platsRunda(d).then(function () { return treRunda(d); }).then(function () {
       sattGar(false); $('resa').textContent = S('Slutställning med bonusdelen', 'Final standings with the bonus part');
-      satt({ fas: 'slut', oppen: false, fragor: null }); slutTavla(); $('f-kicker').textContent = S('Tio delar och en bonusdel', 'Ten parts and a bonus part'); $('nytt2').hidden = false;
+      satt({ fas: 'slut', oppen: false, fragor: null, facit: null, bild: '' }); slutTavla(); $('f-kicker').textContent = S('Tio delar och en bonusdel', 'Ten parts and a bonus part'); $('nytt2').hidden = false;
     });
   }
   if (P.bonus) $('bonus').textContent = P.bonus;
@@ -431,28 +443,48 @@
   var pagaende = onskad >= 1 && onskad <= ANTAL ? onskad : (mem.del >= 1 && mem.del <= ANTAL ? mem.del : 0);
   if (pagaende) {
     $('fortsatt').hidden = false; $('fortsatt').textContent = S('Fortsätt från del ', 'Continue from part ') + pagaende; $('starta').textContent = S('Börja om från del 1', 'Start over from part 1'); $('starta').className = 'lank';
-    if (solo && soloNamn()) $('solostart').textContent = S('Fortsätt från del ', 'Continue from part ') + pagaende;
   }
 
   /* Inledningen: spela själv eller i sällskap */
-  function soloNamn() { var k = Object.keys(spelare)[0]; return k ? spelare[k].namn : ''; }
-  function lageSallskap() { solo = false; mem.solo = false; spara(); document.body.classList.remove('staende', 'solo'); visa('v-lobby'); ritaSpelare(); skickaLage(); }
-  function lageSolo() { solo = true; mem.solo = true; spara(); document.body.classList.add('staende', 'solo'); visa('v-solo'); if (soloNamn()) $('solonamn').value = soloNamn(); }
-  $('valj-solo').addEventListener('click', function () { lageSolo(); $('solonamn').focus(); });
-  $('valj-sallskap').addEventListener('click', lageSallskap);
-  $('bytlage1').addEventListener('click', lageSallskap);
-  $('bytlage2').addEventListener('click', function () { introSlut(); lageSolo(); });
+  function jag() { return mem.jag && spelare[mem.jag] ? mem.jag : solo ? Object.keys(spelare)[0] || '' : ''; }   // spelledarens egen nyckel när hen själv är med
+  function soloNamn() { var k = jag(); return k ? spelare[k].namn : ''; }
+  function sattLage(n) {
+    sorts = n; solo = n === 'solo'; har = n !== 'tv'; mem.lag = n; mem.solo = solo; spara();
+    ['solo', 'mobil', 'tv'].forEach(function (x) { document.body.classList.toggle('l-' + x, x === n); });
+    document.body.classList.toggle('solo', solo); document.body.classList.toggle('staende', har);
+    lage.mobil = n === 'mobil'; lage.vard = n === 'mobil' ? soloNamn() : '';
+  }
+  function valj() { introSlut(); ['l-solo', 'l-mobil', 'l-tv', 'solo'].forEach(function (x) { document.body.classList.remove(x); }); document.body.classList.add('staende'); visa('v-val'); }
+  function lobby() { visa('v-lobby'); ritaSpelare(); skickaLage(); }
+  function lageTv() { if (jag()) delete spelare[jag()]; mem.jag = ''; sattLage('tv'); lobby(); }   // spelledaren är inte själv med
+  function namnvy(n) { sattLage(n); visa('v-solo'); $('solostart').textContent = n === 'mobil' ? S('Visa QR-koden', 'Show the QR code') : pagaende && soloNamn() ? S('Fortsätt från del ', 'Continue from part ') + pagaende : S('Starta resan', 'Start the journey'); if (soloNamn()) $('solonamn').value = soloNamn(); }
+  $('valj-solo').addEventListener('click', function () { namnvy('solo'); $('solonamn').focus(); });
+  $('valj-mobil').addEventListener('click', function () { namnvy('mobil'); $('solonamn').focus(); });
+  $('valj-sallskap').addEventListener('click', lageTv);
+  $('bytlage1').addEventListener('click', valj);
+  $('bytlage2').addEventListener('click', valj);
   $('f-solo').addEventListener('submit', function (e) {
     e.preventDefault();
-    var n = $('solonamn').value.trim().slice(0, 24); if (!n) return;
-    var fortsatt = pagaende && soloNamn() && soloNamn().toLowerCase() === n.toLowerCase();
-    if (!fortsatt) { Object.keys(spelare).forEach(function (k) { delete spelare[k]; }); spelare[n.toLowerCase()] = { namn: n, plats: {}, tre: {}, dom: {} }; }
+    var n = $('solonamn').value.trim().slice(0, 24), k = n.toLowerCase(); if (!n) return;
+    var fortsatt = pagaende && jag() === k;
+    if (!fortsatt) {
+      if (solo) Object.keys(spelare).forEach(function (x) { delete spelare[x]; }); else if (jag()) delete spelare[jag()];
+      spelare[k] = { namn: n, plats: {}, tre: {}, dom: {} };
+    }
+    mem.jag = k; spara();
+    if (!solo) { lage.vard = n; lobby(); return; }
     lasUpp(); rensaFran(fortsatt ? pagaende : 1); ritaPanel(); kor(fortsatt ? pagaende : 1);
   });
+  $('delalank').addEventListener('click', function () {
+    var b = this, klart = function () { b.textContent = S('Länken är kopierad', 'Link copied'); setTimeout(function () { b.textContent = S('Skicka länken', 'Send the link'); }, 2500); };
+    if (navigator.share) navigator.share({ title: P.namn, text: S('Var med och spela ', 'Come and play ') + P.namn + S(' med mig:', ' with me:'), url: adress }).catch(function () {});
+    else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(adress).then(klart, function () {});
+  });
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && har && gar) paus(true); });   // telefonen låstes eller en annan app öppnades: ingen ska missa något
   $('soloplats').addEventListener('submit', function (e) {
     e.preventDefault();
-    if (!solo || pausad || !lage.oppen || lage.fas !== 'plats') return;
-    var v = $('solosvar').value.trim().slice(0, 80), d = lage.del, k = Object.keys(spelare)[0]; if (!v) return;
+    if (!har || pausad || !lage.oppen || lage.fas !== 'plats') return;
+    var v = $('solosvar').value.trim().slice(0, 80), d = lage.del, k = jag(); if (!v) return;
     var a = spelare[k].plats[d] || [];
     if (a.length && a[a.length - 1].svar.toLowerCase() === v.toLowerCase()) { $('solomitt').textContent = S('Det är samma svar som du redan har.', 'That is the same answer you already have.'); return; }
     taEmot([{ id: 0, spelare: spelare[k].namn, typ: 'svar', omgang: lage.omgang, niva: lage.niva, svar: v }]);
@@ -517,6 +549,6 @@
   });
 
   if (window.SparDela && SparDela.quiz) SparDela.quiz($('delaquiz'));
-  if (pagaende && solo) lageSolo(); else if (pagaende) { visa('v-lobby'); } else { solo = false; document.body.classList.add('staende'); visa('v-val'); }
+  if (pagaende && sorts === 'solo') namnvy('solo'); else if (pagaende && sorts === 'mobil' && jag()) { sattLage('mobil'); visa('v-lobby'); } else if (pagaende) { sattLage('tv'); visa('v-lobby'); } else { sorts = 'tv'; solo = har = false; valj(); }
   ritaSpelare(); ritaPanel(); skickaLage(); hamta(); forladda(pagaende || 1);
 })();

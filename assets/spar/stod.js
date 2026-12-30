@@ -38,7 +38,7 @@
   }
   var nytt = document.getElementById('nytt2'), tavla = document.getElementById('v-tavla'), scen = document.getElementById('scen');
   if (!nytt || !tavla || !scen) return;
-  var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/assets/spar/stod.css?v=2'; document.head.appendChild(l);
+  var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/assets/spar/stod.css?v=3'; document.head.appendChild(l);
   function el(tag, text, cls) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; }
 
   var vy = el('section', null, 'vy'); vy.id = 'v-stod'; vy.hidden = true;
