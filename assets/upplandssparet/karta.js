@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap); punkter som låg på varandra är isärskjutna. */
+window.UPPLANDS_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[33.16, 68.21], [40.75, 67.59], [41.88, 36.75], [37.64, 14.0], [45.26, 23.61], [45.33, 36.48], [55.11, 28.05], [66.84, 58.78], [59.61, 64.35], [53.64, 86.0]]};

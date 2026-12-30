@@ -244,6 +244,17 @@
       "permanent": false
     },
     {
+      "source": "/upplands",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/upplandssparet",
+      "permanent": false
+    },
+    {
       "source": "/uppsala",
       "has": [
         {
