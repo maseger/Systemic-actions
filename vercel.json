@@ -365,6 +365,17 @@
       ],
       "destination": "/san-diego-trail",
       "permanent": false
+    },
+    {
+      "source": "/seattle",
+      "has": [
+        {
+          "type": "host",
+          "value": "trailofplaces.com"
+        }
+      ],
+      "destination": "/seattle-trail",
+      "permanent": false
     }
   ],
   "rewrites": [
