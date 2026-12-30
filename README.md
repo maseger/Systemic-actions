@@ -257,6 +257,8 @@ Below the trails the Swedish page shows the queue and lets a visitor wish for a 
 
 **Motion.** `rorelse.css` and `rorelse.js` follow Vreta Collective 3.0, "Interaktivt och rörelse": views glide in once (700 ms, 60 ms apart), a thread is drawn under headings, in the time bars and between the ten places on the map (1.2 s), at most 40 seeds drift around headings, cards tilt at most 4° and only with a mouse, buttons answer with a ring, the place picture turns from watercolour to photo (280 ms), and hit areas are about 44 px. Everything is off with `prefers-reduced-motion`. Use the variables `--snabb`, `--lugn`, `--inglid`, `--trad` for new motion.
 
+**Joining from elsewhere.** The lobby and the pause screen have *Kopiera länken* and *Dela länken* in both group modes. The link is the QR address plus `&distans`; with it a phone shows clue, picture and answers itself even when the game runs on a TV. The narration is only heard at the host's.
+
 **Pause.** The person who started the game pauses from the screen: the Paus/Pause button in the header, or the space bar. Everything timed uses `nu()` and `efter()` in `tv.js`, so sound, clues, the answer clock and the countdown after the answers all stop. Phones learn it from `lage.paus` and `lage.kvar`, lock the answer boxes and show that the clock is stopped.
 
 New Swedish trails are built with the same tools as the English ones. `assets/<ort>sparet/innehall.py` holds `META` and ten places and calls `bygg_sv.py`, which checks the answers, turns numbers into Swedish words for the narration, and writes the package. `ljud.py`, `bilder.py`, `karta.py` and `prov.py` work for both languages. The trails made before 2026-12-30 have their own copies of the code and are not generated.

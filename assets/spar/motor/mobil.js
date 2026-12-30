@@ -3,6 +3,8 @@
   var P = window.SPAR, S = P.S;
   var $ = function (id) { return document.getElementById(id); };
   var kod = (new URLSearchParams(location.search).get('k') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+  var distans = /[?&]distans\b/.test(location.search);   // spelar från en annan plats och ser inte tv:n
+  function egenSkarm() { return !!(lage && (lage.mobil || distans)); }
   var LS = P.slug + '-' + kod, minne = {};
   try { minne = JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) {}
   function spara() { try { localStorage.setItem(LS, JSON.stringify(minne)); } catch (e) {} }
@@ -80,10 +82,10 @@
   }
 
   function gast(id, pa) {   // spelet har ingen stor skärm: visa bilden här
-    var g = $(id), u = pa && lage && lage.mobil && lage.bild || ''; if (u && g.getAttribute('src') !== u) g.src = u; g.hidden = !u;
+    var g = $(id), u = pa && egenSkarm() && lage.bild || ''; if (u && g.getAttribute('src') !== u) g.src = u; g.hidden = !u;
   }
   function rita() {
-    ritaPoang(); var egen = !!(lage && lage.mobil && minne.namn);
+    ritaPoang(); var egen = !!(egenSkarm() && minne.namn);
     document.querySelector('main').classList.toggle('medbild', egen && lage.fas === 'plats'); document.querySelector('main').classList.toggle('medfacit', egen && lage.fas === 'facit');
     gast('gbild1', egen); gast('gbild2', egen && lage.fas === 'facit'); $('gledtrad').hidden = !(egen && lage.ledtrad); $('gledtrad').textContent = lage && lage.ledtrad || '';
     if (!minne.namn) { visa('v-namn'); return; }
@@ -112,7 +114,7 @@
       if (autoSkickad === lage.omgang && lage.oppen && (lage.paus ? lage.kvar : lage.slutar - tvNu()) > 1500) autoSkickad = 0;   // spelledaren pausade eller gav mer tid just när klockan gick ut
       var oppen = !!lage.oppen && !lage.paus && autoSkickad !== lage.omgang;
       FALT.forEach(function (id) { $(id).disabled = !oppen; }); $('skicka3').disabled = !oppen;
-      if (!lage.oppen) $('trestatus').textContent = lage.mobil ? S('Tiden är ute. Svaren kommer strax.', 'Time is up. The answers are coming.') : S('Tiden är ute. Titta på skärmen.', 'Time is up. Look at the screen.');
+      if (!lage.oppen) $('trestatus').textContent = egenSkarm() ? S('Tiden är ute. Svaren kommer strax.', 'Time is up. The answers are coming.') : S('Tiden är ute. Titta på skärmen.', 'Time is up. Look at the screen.');
       klocka(); return;
     }
     visa('v-vanta');
