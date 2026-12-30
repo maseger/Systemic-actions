@@ -27,7 +27,7 @@ T = {
     sa=[('Pick a trail', 'Start at home, or somewhere you have never been.'), ('Guess where we are going', 'Five clues, from ten points down to two.'), ('Play solo or together', 'Show the game on the TV and everyone answers on their own phone.')],
     rubrik='All trails', spela='Play', andra='På svenska: Sverigespåret', lank='https://sverigesparet.com/', karta='Watercolour from '),
 }
-VERSION = {'sodersparet': 2}   # höj när ett omslag har bytts: /assets cachas en vecka
+VERSION = {'sodersparet': 2, 'detroit-trail': 2}   # höj när ett omslag har bytts: /assets cachas en vecka
 e = html.escape
 TYP = {'landskap': 'Landskap', 'huvudort': 'Huvudort', 'kommun': 'Kommun'}
 SKRIPT = '\n'.join('<script src="%s"></script>' % x for x in ('/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', '/assets/startsidor/onska.js?v=1'))

@@ -109,6 +109,7 @@ def bygg(META, DELAR, argv=()):
     logg += ['', '## Källor', ''] + ['- %s: %s' % (d['plats'], d.get('kallor', '')) for d in DELAR]
     logg += ['', '## Karta', '', 'Koordinater från OpenStreetMap (Nominatim) om inget annat sägs.', ''] + ['- %s: %s' % (d['plats'], d['punkt']) for d in DELAR if d.get('punkt')]
     (A / 'bild' / 'LOGG.md').write_text('\n'.join(logg).rstrip() + '\n')
+    from nya_bilder import logga; logga(slug)   # omgjorda bilder med egna motiv och förlagor
     if argv:
         json.dump(tal, open(argv[0], 'w'), ensure_ascii=False, indent=1)
         json.dump(dict(META, stad=namn[:-6], pfx=pfx, sprak='sv'), open(pathlib.Path(argv[0]).parent / 'meta.json', 'w'), ensure_ascii=False)

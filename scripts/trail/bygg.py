@@ -136,6 +136,7 @@ def bygg(META, DELAR, argv=()):
     if ref: logg += ['', '## Reference photographs (Wikimedia Commons)', ''] + ['- %s: %s' % r for r in ref]
     logg += ['', '## Map', '', 'Coordinates from OpenStreetMap (Nominatim) unless noted:', ''] + ['- %s: %s' % (d['plats'], d.get('punkt', '')) for d in DELAR]
     (A / 'bild' / 'LOGG.md').write_text('\n'.join(logg) + '\n')
+    from nya_bilder import logga; logga(slug)   # omgjorda bilder med egna motiv och förlagor
     if argv:
         json.dump(tal, open(argv[0], 'w'), ensure_ascii=False, indent=1)
         json.dump(META, open(pathlib.Path(argv[0]).parent / 'meta.json', 'w'), ensure_ascii=False)

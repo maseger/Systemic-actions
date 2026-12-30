@@ -7,7 +7,7 @@ import bygg
 
 META = dict(slug='detroit-trail', stad='Detroit', tagline='Detroit, from Belle Isle to the Ambassador Bridge',
             franTill='from Belle Isle and Eastern Market to Corktown and the bridge to Canada',
-            blurb='a quiz journey through Detroit, from Belle Isle and Eastern Market to Corktown and the bridge to Canada', delningsbild='guardian')
+            blurb='a quiz journey through Detroit, from Belle Isle and Eastern Market to Corktown and the bridge to Canada', delningsbild='guardian', version=4)
 W = 'Wikipedia (read 2026-12-26): '
 
 DELAR = [
