@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=1">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=2">
 </head>
 <body>
 <main class="start">
@@ -23,6 +23,7 @@
     <h1>Sverige<em>spåret</em></h1>
     <p class="ingress">Hur väl kan du din trakt? Varje spår går till tio platser. Fem ledtrådar tar dig dit, och sedan kommer tre frågor om platsen.</p>
     <ol class="sa"><li><b>Välj ett spår</b> Börja hemma eller någonstans du aldrig har varit.</li><li><b>Gissa vart vi är på väg</b> Fem ledtrådar, från tio poäng ner till två.</li><li><b>Spela själv eller ihop</b> Visa spelet på tv:n, så svarar alla på sin egen mobil.</li></ol>
+    <p class="genvag"><a href="#ko">Se kön</a> <a href="#onska">Önska en resa</a> <a href="/sverigesparet/stod">Stöd spåren</a></p>
   </header>
   <h2>Alla spår</h2>
   <ul class="spar">
@@ -48,7 +49,34 @@
     <li><a href="/adalssparet"><img src="/assets/startsidor/adalssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>Ådalsspåret</b><small>Genom Kramfors och Ådalen, från Sandöbron till Häxberget och Styresholm.</small><i>Spela</i></span></a></li>
     <li><a href="/ostermalmssparet"><img src="/assets/startsidor/ostermalmssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>Östermalmsspåret</b><small>Genom Östermalm, över Gärdet och ut på Djurgården.</small><i>Spela</i></span></a></li>
   </ul>
-  <footer><a href="https://trailofplaces.com/">In English: Trail of Places</a></footer>
+  <section class="del" id="ko">
+    <h2>Kön</h2>
+    <p>Två nya spår om dagen är målet. Önskningar går före. Däremellan reser vi genom landskapen, sedan huvudorterna och till sist kommunerna, störst först.</p>
+    <div class="koer">
+      <div><h3>Önskat</h3>
+      <ul class="ko" data-ko><li class="tom">Hämtar kön …</li></ul></div>
+      <div><h3>Står på tur</h3>
+      <ul class="ko">
+        <li><b>Uppland</b><span>Landskap</span></li>
+        <li><b>Skåne</b><span>Landskap</span></li>
+        <li><b>Västergötland</b><span>Landskap</span></li>
+        <li><b>Södermanland</b><span>Landskap</span></li>
+        <li><b>Småland</b><span>Landskap</span></li>
+        <li><b>Östergötland</b><span>Landskap</span></li>
+        <li><b>Halland</b><span>Landskap</span></li>
+        <li><b>Värmland</b><span>Landskap</span></li>
+      </ul></div>
+    </div>
+  </section>
+  <section class="del" id="onska">
+    <h2>Önska en resa</h2>
+    <p>Saknar du en ort? Swisha en slant till spåren, så får du önska vart nästa resa ska gå. <a href="/sverigesparet/stod">Vad pengarna går till</a></p>
+    <div data-stod></div>
+  </section>
+  <footer><a href="/sverigesparet/stod">Stöd spåren</a> · <a href="https://trailofplaces.com/">In English: Trail of Places</a></footer>
 </main>
+<script src="/assets/julklapp/qr.js?v=1"></script>
+<script src="/assets/julklapp/gemensam.js?v=1"></script>
+<script src="/assets/startsidor/onska.js?v=1"></script>
 </body>
 </html>

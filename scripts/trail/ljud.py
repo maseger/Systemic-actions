@@ -17,10 +17,12 @@ MEDPLAN = '--plan' in sys.argv
 tal = json.load(open(talfil)); A = ROT / 'assets' / slug; (A / 'ljud').mkdir(parents=True, exist_ok=True)
 ARB = pathlib.Path(talfil).parent / 'ratt'; ARB.mkdir(exist_ok=True)
 meta = json.load(open(pathlib.Path(talfil).parent / 'meta.json'))
-pfx = re.sub(r'[^A-Z]', '', meta['stad'].upper())
+SV = meta.get('sprak') == 'sv'   # svenska spår (bygg_sv.py): flerspråkig modell och svenska räkneord
+pfx = meta['pfx'] if SV else re.sub(r'[^A-Z]', '', meta['stad'].upper())
 platt = lambda s: re.sub(r'\s+', ' ', s).strip()
 SIFFRA = {'10': 'ten', '8': 'eight', '6': 'six', '4': 'four', '2': 'two', '1': 'one', '3': 'three', '5': 'five', '7': 'seven', '9': 'nine'}
-enkel = lambda w: (lambda x: SIFFRA.get(x, x))(re.sub(r'[^a-z0-9]', '', w.lower()))
+if SV: SIFFRA = {'10': 'tio', '8': 'åtta', '6': 'sex', '4': 'fyra', '2': 'två', '1': 'ett', '3': 'tre', '5': 'fem', '7': 'sju', '9': 'nio'}
+enkel = lambda w: (lambda x: SIFFRA.get(x, x))(re.sub(r'[^a-zåäöé0-9]', '', w.lower()))
 medier, skapad = {}, {}
 for f in statusar:
     d = json.load(open(f))
@@ -35,7 +37,7 @@ if MEDPLAN:
     ordning = sorted(medier, key=lambda g: skapad.get(g, 0))
     if len(ordning) != len(PLAN): sys.exit('Väntade %d tagningar, fick %d' % (len(PLAN), len(ordning)))
     plan = dict(zip(ordning, PLAN))
-modell = WhisperModel('base.en', device='cpu', compute_type='int8')
+modell = WhisperModel('small' if SV else 'base.en', device='cpu', compute_type='int8'); SPRAK = {'language': 'sv'} if SV else {}
 kvar = dict(tal); sek = {}; varningar = []
 def las(fil): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', str(fil), '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, dtype=np.float32)
 def tystnader(fil):
@@ -57,7 +59,7 @@ for gid, m in medier.items():
     ra = ARB / (gid + '.mp3')
     if not ra.exists(): urllib.request.urlretrieve(m.get('master_url') or m['url'], ra)
     langd = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(ra)], capture_output=True, text=True).stdout)
-    ljudet = las(ra); segs, _ = modell.transcribe(ljudet, word_timestamps=True, vad_filter=False)
+    ljudet = las(ra); segs, _ = modell.transcribe(ljudet, word_timestamps=True, vad_filter=False, **SPRAK)
     hort = [(enkel(x.word), float(x.start), float(x.end)) for s in segs for x in s.words if enkel(x.word)]
     text, start = [], []
     for p in stycken: start.append(len(text)); text += [enkel(w) for w in p.split() if enkel(w)]
@@ -65,7 +67,7 @@ for gid, m in medier.items():
     karta = {}
     for a, b, n in sm.get_matching_blocks():
         for i in range(n): karta[a + i] = b + i
-    if sm.ratio() < 0.9: varningar.append('%s …: avskriften stämmer bara till %.0f %% med manuset' % (nycklar[0], 100 * sm.ratio()))
+    if sm.ratio() < (0.8 if SV else 0.9): varningar.append('%s …: avskriften stämmer bara till %.0f %% med manuset' % (nycklar[0], 100 * sm.ratio()))
     def tid(i):   # första ordet i ett stycke -> index i avskriften (närmaste träff framåt, högst åtta ord bort)
         for d in range(9):
             if i + d in karta: return max(0, karta[i + d] - d)
@@ -76,7 +78,7 @@ for gid, m in medier.items():
         if j is None:   # avskriften hoppade över stället: skriv av fönstret mellan närmaste träffar en gång till och leta där
             i = start[n]; js = [tid(x) for x in start]
             t0 = max([hort[q][1] for q in js[:n] if q is not None] or [0.0]); t1 = min([hort[q][2] for q in js[n + 1:] if q is not None] or [langd])
-            seg2, _ = modell.transcribe(ljudet[int(t0 * 16000):int(t1 * 16000)], word_timestamps=True, vad_filter=False)
+            seg2, _ = modell.transcribe(ljudet[int(t0 * 16000):int(t1 * 16000)], word_timestamps=True, vad_filter=False, **SPRAK)
             h2 = [(enkel(x.word), float(x.start) + t0, float(x.end) + t0) for s_ in seg2 for x in s_.words if enkel(x.word)]
             mal = text[i:i + 3]; traff = [q for q in range(1, len(h2) - 2) if [h[0] for h in h2[q:q + 3]] == mal]
             if not traff: varningar.append('%s: hittade inte början (%.1f-%.1f s): %s' % (nycklar[n], t0, t1, ' '.join(h[0] for h in h2)[:200])); granser.append(None); continue
@@ -99,6 +101,6 @@ for gid, m in medier.items():
                         '-ac', '1', '-ar', '44100', '-b:a', '96k', str(A / 'ljud' / (k + '.mp3'))], check=True)
         sek[k] = round(b - a, 2); kvar.pop(k, None)
     print('  tagning %s: %d repliker, %.0f s, avskrift %.0f %%' % (gid[:6], len(nycklar), langd, 100 * sm.ratio()))
-(A / 'sek.js').write_text('/* The %s Trail: klippens längd i sekunder (reservtid om ljudet inte går att spela). */\nwindow.%s_SEK = %s;\n' % (meta['stad'], pfx, json.dumps(dict(sorted(sek.items())))))
+(A / 'sek.js').write_text('/* %s: klippens längd i sekunder (reservtid om ljudet inte går att spela). */\nwindow.%s_SEK = %s;\n' % (meta['namn'] if SV else 'The %s Trail' % meta['stad'], pfx, json.dumps(dict(sorted(sek.items())))))
 for v in varningar: print('VARNING', v)
 print(len(sek), 'klipp klippta,', len(kvar), 'saknas:', ' '.join(sorted(kvar))[:300])

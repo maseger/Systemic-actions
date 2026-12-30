@@ -240,6 +240,12 @@ The Vretaspåret game for Tyresö: Kumla herrgård, Tyresö centrum, Alby friluf
 
 `/sverigesparet` lists the Swedish trails and `/trailofplaces` the English ones. `python3 scripts/startsidor.py` reads every trail's own `index.html`, makes the small cover images in `assets/startsidor/`, writes both pages and the redirects by host name in `vercel.json` (the domain root goes to its start page, `sverigesparet.com/nacka` to `/nackasparet`, `trailofplaces.com/boston` to `/boston-trail`). Run it again when a trail is added. All addresses on systemicactions.com work as before.
 
+Below the trails the Swedish page shows the queue and lets a visitor wish for a place, and `/sverigesparet/stod` (`sverigesparet.com/stod`) is the support page. Both use `assets/startsidor/onska.js`: choose 9, 19 or 99 kr, Swish, press "Klart, jag har swishat", write a wish. As in the games the page cannot see the payment. Wishes go to `quizko`. Visitors can read only `id`, `skapad`, `plats`, `slug` and `status`, and only rows that have been read and given a `plats` and one of the statuses `planerad`, `byggs` or `klar`; the text they typed (`onskan`) is never shown. "Står på tur" is written by `startsidor.py` from `assets/startsidor/plan.json`: provinces, then their main towns, then municipalities, largest first (population from SCB), skipping what already has a trail. The main town is the county seat, or the largest town where there is none.
+
+## Building a new Swedish trail (`scripts/trail/bygg_sv.py`)
+
+New Swedish trails are built with the same tools as the English ones. `assets/<ort>sparet/innehall.py` holds `META` and ten places and calls `bygg_sv.py`, which checks the answers, turns numbers into Swedish words for the narration, and stamps the pages and code out of `scripts/trail/mall_sv/` (taken from Solnaspåret). `ljud.py`, `bilder.py`, `karta.py` and `prov.py` work for both languages. The trails made before 2026-12-30 have their own copies of the code and are not generated.
+
 ## Last stop: support for the game (`assets/spar/stod.js`)
 
 Shared by all trails and loaded last. It never opens by itself: when the final standings are shown, a quiet "Avsluta resan" link leads to a page with three amounts (9, 19 and 99 kr) through Swish, as a link on a phone and as a QR code on larger screens. The English trails show nothing until a payment link is set in `LANK`.
