@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Provkör ett engelskt spår lokalt med Playwright (?prov = snabbt och tyst).
+"""Provkör ett spår (engelskt eller svenskt) lokalt med Playwright (?prov = snabbt och tyst).
     python3 scripts/trail/prov.py <slug> [grupp]
 Kontrollerar att alla ljud- och bildfiler finns, spelar solo på dator (1280×720) och mobil (390×844) genom alla tio delar,
 ser att kartvyn har tio punkter och tio namn, att Dela quizen finns, och (med 'grupp') ett gruppspel med skärm och två mobiler."""
 import asyncio, functools, http.server, json, pathlib, re, sys, threading
 from playwright.async_api import async_playwright
 ROT = pathlib.Path(__file__).resolve().parent.parent.parent
-slug = sys.argv[1]; A = ROT / 'assets' / slug
+slug = sys.argv[1]; A = ROT / 'assets' / slug; SV = slug.endswith('sparet'); SLUT = 'Slutställning' if SV else 'Final standings'
 class H(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
     def translate_path(self, path):
@@ -30,7 +30,7 @@ for d in delar:
 for f in ['bild/karta.jpg', 'karta.js', 'tv.js', 'tv.css', 'mobil.js', 'dela.js']:
     if not (A / f).exists(): fel.append('fil saknas: ' + f)
 for n in range(1, 17):
-    if not (ROT / ('assets/trail/omg/omg-%02d.jpg' % n)).exists(): fel.append('omg saknas: %d' % n)
+    if not (ROT / ('assets/%s/omg-%02d.jpg' % (slug + '/bild' if SV else 'trail/omg', n))).exists(): fel.append('omg saknas: %d' % n)
 for h in (ROT / slug / 'index.html', ROT / slug / 'spela.html'):
     for u in re.findall(r'(?:src|href)="(/[^"?]+)', h.read_text()):
         if not (ROT / u.lstrip('/')).exists(): fel.append('%s pekar på %s som saknas' % (h.name, u))
@@ -50,7 +50,7 @@ async def solo(pw, bredd, hojd, namn):
         await p.wait_for_selector('#v-tavla:not([hidden])', timeout=90000)
     await p.wait_for_selector('#v-karta:not([hidden])', timeout=120000)
     karta = await p.evaluate('({p: document.querySelectorAll(".kartpunkt").length, n: document.querySelectorAll("#kartlista li").length, bild: (document.querySelector("#kartruta img")||{}).naturalWidth||0})')
-    await p.wait_for_function('document.getElementById("f-rubrik").textContent=="Final standings"', timeout=60000)
+    await p.wait_for_function('document.getElementById("f-rubrik").textContent=="%s"' % SLUT, timeout=60000)
     tot = await p.evaluate('document.querySelector("#tavla tr:nth-child(2) td.tot").textContent')
     dela = await p.evaluate('!document.getElementById("dela").hidden')
     if karta != {'p': 10, 'n': 10, 'bild': 1600}: fel.append('%s: kartvyn %s' % (namn, karta))
@@ -64,7 +64,7 @@ async def start(pw):
     b = await pw.chromium.launch(); p = await b.new_page(viewport={'width': 1280, 'height': 720}); await p.goto(URL)
     q = await p.evaluate('({quiz: !document.getElementById("delaquiz").hidden && document.querySelectorAll("#delaquiz button").length, sv: /[åäö]/i.test(document.body.innerText), titel: document.title})')
     if not q['quiz']: fel.append('Dela quizen saknas på startsidan')
-    if q['sv']: fel.append('svensk text på startsidan')
+    if q['sv'] and not SV: fel.append('svensk text på startsidan')
     await p.screenshot(path='/tmp/%s-start.png' % slug); print('start', q); await b.close()
 
 async def grupp(pw):
@@ -80,7 +80,7 @@ async def grupp(pw):
         for i, m in enumerate(mob):
             await m.wait_for_selector('#v-tre:not([hidden])', timeout=90000); await m.wait_for_function('!document.getElementById("ta").disabled')
             await m.fill('#ta', delar[d - 1]['fragor'][0]['facit'] if i == 0 else 'x'); await m.click('#skicka3')
-    await tv.wait_for_function('document.getElementById("f-rubrik").textContent=="Final standings"', timeout=180000)
+    await tv.wait_for_function('document.getElementById("f-rubrik").textContent=="%s"' % SLUT, timeout=180000)
     rader = await tv.evaluate('[...document.querySelectorAll("#tavla tr")].slice(1).map(r=>[...r.children].map(c=>c.textContent).join("|"))')
     print('grupp', rader)
     if not rader or not rader[0].startswith('1.|Ann|100|10|110'): fel.append('gruppspel: oväntad slutställning %s' % rader)

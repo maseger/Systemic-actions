@@ -70,6 +70,17 @@
       "permanent": false
     },
     {
+      "source": "/stod",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/stod",
+      "permanent": false
+    },
+    {
       "source": "/danderyd",
       "has": [
         {
