@@ -164,11 +164,20 @@
   }
 
   function bild(hallare, namn, klass) {
-    var h = $(hallare); h.textContent = '';
-    var img = new Image(); img.alt = ''; img.className = klass || ''; img.src = sokvag(namn);
+    var h = $(hallare), forra = klass === 'in' ? h.lastElementChild : null; if (!forra) h.textContent = '';   // ledtrådsbilderna tonar över i varandra
+    h.classList.remove('vandbar'); var img = new Image(); img.alt = ''; img.className = klass || ''; img.src = sokvag(namn);
     img.onerror = function () { h.classList.add('utanbild'); img.remove(); }; h.classList.remove('utanbild');
-    h.appendChild(img);
+    h.appendChild(img); if (forra) setTimeout(function () { while (h.firstElementChild && h.firstElementChild !== h.lastElementChild) h.firstElementChild.remove(); }, 800);
     return img;
+  }
+  function vandbild(hallare, id) {   // platsens bild: akvarellen först, sedan vänds den till fotot; går att vända igen
+    var h = $(hallare), b = el('button', null, 'vand'), tips = el('p', S('Tryck på bilden för att vända den', 'Press the picture to turn it'), 'vandtips mono');
+    if (h.getAttribute('data-id') === id && h.querySelector('.vand')) return;
+    h.setAttribute('data-id', id); h.textContent = ''; h.classList.remove('utanbild'); h.classList.add('vandbar'); b.type = 'button'; b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', S('Vänd bilden: akvarell och foto', 'Turn the picture: watercolour and photo'));
+    ['-a', '-f'].forEach(function (s) { var img = new Image(); img.alt = ''; img.src = BILD + id + s + '.jpg' + V; b.appendChild(img); });
+    b.onclick = function () { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); clearTimeout(t); };
+    var t = setTimeout(function () { b.setAttribute('aria-pressed', 'true'); }, 1400);
+    h.appendChild(b); h.appendChild(tips);
   }
   /* Ledtrådsrundan visar en ny akvarell från trakten på varje nivå (16 stycken, olika urval för varje del); platsens egen bild kommer först på två poäng. */
   var OMGIVNING = 16;
@@ -279,7 +288,7 @@
       if (!r.tom) svar.appendChild(el('small', ' ' + r.niva + ' p' + (r.byten ? ', ' + r.byten + S(' byte', ' change') + (r.byten > 1 ? S('n', 's') : '') : '')));
       t.appendChild(rad([{ t: x.namn }, { nod: svar, c: r.tom ? 'tomt' : '' }, r.tom ? { t: '' } : { nod: domknapp(x.k, 'p' + d, r.ratt, function () { platsTavla(d); }) }, { t: (r.p > 0 ? '+' : '') + r.p, c: 'n' }, { t: String(x.p), c: 'n tot' }]));
     });
-    $('tavelbild').hidden = false; bild('tavelbild', D.id + '-f');
+    $('tavelbild').hidden = false; vandbild('tavelbild', D.id);
     visa('v-tavla');
   }
   function treTavla(d) {
@@ -397,9 +406,13 @@
     var img = new Image(); img.alt = S('Karta över de tio platserna', 'Map of the ten places'); img.src = BILD + K.bild + '.jpg' + V; ruta.appendChild(img);
     HUVUD.forEach(function (D, i) {
       var p = K.punkter[i]; if (!p) return;
-      var m = document.createElement('span'); m.className = 'kartpunkt'; m.textContent = i + 1; m.style.left = p[0] + '%'; m.style.top = p[1] + '%'; m.style.animationDelay = (i * 0.25) + 's'; ruta.appendChild(m);
+      var m = document.createElement('span'); m.className = 'kartpunkt'; m.textContent = i + 1; m.style.left = p[0] + '%'; m.style.top = p[1] + '%'; m.style.animationDelay = (300 + i * 120) + 'ms'; ruta.appendChild(m);
       var li = document.createElement('li'); li.textContent = D.plats; lista.appendChild(li);
     });
+    try {   // tråden genom resan, från första platsen till sista
+      var ns = 'http://www.w3.org/2000/svg', sv = document.createElementNS(ns, 'svg'), pa = document.createElementNS(ns, 'path'); sv.setAttribute('class', 'karttrad'); sv.setAttribute('viewBox', '0 0 ' + 100 * K.forhallande + ' 100'); sv.setAttribute('aria-hidden', 'true');
+      pa.setAttribute('d', 'M' + K.punkter.slice(0, ANTAL).map(function (p) { return p[0] * K.forhallande + ' ' + p[1]; }).join('L')); pa.setAttribute('pathLength', '1'); sv.appendChild(pa); ruta.insertBefore(sv, img.nextSibling);
+    } catch (e) {}
     visa('v-karta');
     return vanta(PROV ? 1500 : 15000);
   }

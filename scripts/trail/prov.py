@@ -110,7 +110,7 @@ async def grupp(pw):
 async def mobil(pw):   # sällskap utan tv: värdens telefon läser upp och är med, två gäster ser ledtrådarna på sina egna
     b = await pw.chromium.launch(); vy = {'width': 390, 'height': 844}; skript = []
     async def ny():
-        p = await (await b.new_context(viewport=vy)).new_page(); p.on('pageerror', lambda e: skript.append(str(e))); return p
+        p = await (await b.new_context(viewport=vy, reduced_motion='reduce')).new_page(); p.on('pageerror', lambda e: skript.append(str(e))); return p   # hinner med provlägets korta tider, och prövar minskad rörelse
     v = await ny(); await v.goto(URL + '?prov'); await v.screenshot(path='/tmp/%s-val.png' % slug, full_page=True); await v.click('#valj-mobil'); await v.fill('#solonamn', 'Eva'); await v.click('#solostart')
     adr = 'http://' + (await v.text_content('#adress')); gaster = []; await v.wait_for_timeout(1500)
     for namn in ('Eva', 'Ann', 'Bo'):   # Eva är upptaget
@@ -135,7 +135,7 @@ async def mobil(pw):   # sällskap utan tv: värdens telefon läser upp och är 
         await v.fill('#st0', delar[d - 1]['fragor'][0]['facit']); await v.fill('#st1', delar[d - 1]['fragor'][1]['facit'])
     await v.wait_for_function('document.getElementById("f-rubrik").textContent=="%s"' % SLUT, timeout=180000)
     rader = await v.evaluate('[...document.querySelectorAll("#tavla tr")].slice(1).map(r=>[...r.children].map(c=>c.textContent).join("|"))'); print('mobilsällskap', rader)
-    if len(rader) != 3 or not re.match(r'1\.\|Eva\|\d+\|20\|', rader[0]) or not re.match(r'2\.\|Ann\|\d+\|10\|', rader[1]) or not rader[2].endswith('|Bo|0|0|0'): fel.append('mobilsällskap: oväntad slutställning %s' % rader)
+    if len(rader) != 3 or not any(re.search(r'\|Eva\|\d+\|20\|', r) for r in rader[:2]) or not any(re.search(r'\|Ann\|\d+\|10\|', r) for r in rader[:2]) or not rader[2].endswith('|Bo|0|0|0'): fel.append('mobilsällskap: oväntad slutställning %s' % rader)   # platspoängen beror på hur snabbt provet hinner skriva
     if skript: fel.append('mobilsällskap: skriptfel %s' % skript[:2])
     # tv-läget är liggande även när telefonen hålls upprätt
     t = await ny(); await t.goto(URL); await t.click('#valj-sallskap'); await t.wait_for_timeout(400); r = await t.evaluate('(r=>[r.width,r.height])(document.getElementById("scen").getBoundingClientRect())'); await t.screenshot(path='/tmp/%s-tvstaende.png' % slug)
