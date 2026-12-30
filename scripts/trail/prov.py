@@ -27,6 +27,8 @@ for k in vantade:
 for d in delar:
     for s in ('-a', '-f'):
         if not (A / 'bild' / (d['id'] + s + '.jpg')).exists(): fel.append('bild saknas: ' + d['id'] + s)
+    for s in ('-10-a', '-8-a', '-6-a', '-4-a') if d.get('vyer') else ():
+        if not (A / 'bild' / (d['id'] + s + '.jpg')).exists(): fel.append('bild saknas: ' + d['id'] + s)
 for f in ['bild/karta.jpg', 'karta.js', 'tv.js', 'tv.css', 'mobil.js', 'dela.js']:
     if not (A / f).exists(): fel.append('fil saknas: ' + f)
 for n in range(1, 17):

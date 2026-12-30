@@ -4,7 +4,8 @@
     python3 assets/chicago-trail/innehall.py            skriver innehall.js, koden (ur scripts/trail/mall) och LOGG.md
     python3 assets/chicago-trail/innehall.py tal.json   skriver dessutom röstmanuset dit
 
-Stadens fil har META (slug, stad, tagline, blurb, delningsbild) och DELAR (tio platser). Texten på skärmen har siffror,
+Stadens fil har META (slug, stad, tagline, blurb, delningsbild) och DELAR (tio platser). En del kan ha vyer = {10: motiv, 8: …, 6: …, 4: …}:
+egna akvareller av platsen till ledtrådarna (<id>-10-a.jpg …) i stället för den delade bildbanken. Texten på skärmen har siffror,
 uppläsningen får dem i ord av tala() nedan; ange en egen uppläsningstext (t) där det inte räcker.
 Direction, Ideas, text and design by MS, editing and generation by AI.
 """
@@ -108,13 +109,14 @@ def bygg(META, DELAR, argv=()):
         ft = d.get('fragetal', [None, None, None])
         tal['d%d_fragor' % n] = 'Three questions about %s. ' % pt + ' '.join('Question %s. %s' % (b, ft[k] or tala(f[0])) for k, (b, f) in enumerate(zip('ABC', d['fragor']))) + ' You have sixty seconds.'
         tal['d%d_facit' % n] = 'The correct answers. ' + ' '.join('%s: %s.' % (b, (f[3] or tala(f[1])).rstrip('.')) for b, f in zip('ABC', d['fragor']))
-        js.append(dict(id=d['id'], plats=d['plats'], ratt=d['ratt'], steg=steg, fragor=[dict(q=f[0], facit=f[1], ratt=f[2]) for f in d['fragor']]))
+        js.append(dict(id=d['id'], plats=d['plats'], ratt=d['ratt'], steg=steg, fragor=[dict(q=f[0], facit=f[1], ratt=f[2]) for f in d['fragor']], **({'vyer': 1} if d.get('vyer') else {})))
     kvar = [k for k, v in tal.items() if re.search(r'\d', v)]
     if kvar: print('FEL siffror kvar i uppläsningen:', kvar)
     A = ROT / 'assets' / slug; (A / 'bild').mkdir(parents=True, exist_ok=True); (A / 'ljud').mkdir(exist_ok=True); (ROT / slug).mkdir(exist_ok=True)
     (A / 'innehall.js').write_text('/* %s: frågor och facit. Laddas bara av skärmen, aldrig av mobilerna. Skapad av innehall.py. */\nwindow.%s_DELAR = ' % (namn, pfx) + json.dumps(js, ensure_ascii=False, indent=1) + ';\n')
     byt = {'@@SLUG@@': slug, '@@PFX@@': pfx, '@@CAMEL@@': camel, '@@NAMEUP@@': namn.upper(), '@@NAME@@': namn, '@@CITY@@': stad, '@@TAG@@': META['tagline'],
-           '@@BLURBCAP@@': META['blurb'][0].upper() + META['blurb'][1:], '@@BLURB@@': META['blurb'], '@@IMG@@': META['delningsbild']}
+           '@@BLURBCAP@@': META['blurb'][0].upper() + META['blurb'][1:], '@@BLURB@@': META['blurb'], '@@IMG@@': META['delningsbild'],
+           '@@VB@@': str(META.get('version', 2)), '@@VT@@': str(META.get('version', 3))}   # höj META['version'] när bilder, frågor eller kod ändras: filerna ligger kvar i webbläsaren en vecka
     def stansa(fil, mal):
         s = (MALL / fil).read_text()
         for a, b in byt.items(): s = s.replace(a, b.replace("'", "\\'") if fil.endswith('.js') and a in ('@@BLURB@@', '@@TAG@@') else b)
@@ -128,7 +130,10 @@ def bygg(META, DELAR, argv=()):
             '| File | Motif in the prompt |', '|---|---|']
     for d in DELAR:
         logg += ['| %s-a | %s |' % (d['id'], d['bild'][0]), '| %s-f | %s |' % (d['id'], d['bild'][1])]
+        logg += ['| %s-%s-a (shown with the %s-point clue) | %s |' % (d['id'], p, p, t) for p, t in d.get('vyer', {}).items()]
     logg += ['', '## Sources', ''] + ['- %s: %s' % (d['plats'], d.get('kallor', '')) for d in DELAR]
+    ref = [(d['plats'], d['referens']) for d in DELAR if d.get('referens')]
+    if ref: logg += ['', '## Reference photographs (Wikimedia Commons)', ''] + ['- %s: %s' % r for r in ref]
     logg += ['', '## Map', '', 'Coordinates from OpenStreetMap (Nominatim) unless noted:', ''] + ['- %s: %s' % (d['plats'], d.get('punkt', '')) for d in DELAR]
     (A / 'bild' / 'LOGG.md').write_text('\n'.join(logg) + '\n')
     if argv:
