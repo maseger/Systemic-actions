@@ -15,7 +15,7 @@ Bilder av djur, växter, inredning och hantverk räknas också: rätt art, rätt
 ## Läge
 - [x] chicago-trail (2026-12-30, 19 nya bilder; floddelen har egna ledtrådsbilder)
 - [x] detroit-trail (2026-12-30, 17 nya bilder)
-- [ ] uppsalasparet (kyrkan i gamlauppsala-a och -f är fel, Gustavianums kupol och Carolinas fasad ska kontrolleras)
+- [ ] uppsalasparet (påbörjad 2026-12-30: 18 nya bilder är beställda, 17 ligger på Google Drive. Motiv, förlagor och Drive-id står i `scripts/trail/granskning/uppsalasparet.json`. Kvar: domkyrkan-a görs om, tornen blev för låga (ny beskrivning finns, sök `uppsalasparet-domkyrkan-a2` på Drive); ekebybruk-a och -f behöver en andra förlaga var; hämta och jämför alla 17 med förlagorna en sista gång, lägg in, prova. kungsangen-a och -f är kvar från förr: granska mot foton av kungsängsliljan)
 - [ ] solnasparet
 - [ ] norrmalmssparet
 - [ ] sodersparet
