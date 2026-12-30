@@ -27,7 +27,8 @@ window.CHICAGO_DELAR = [
     "facit": "A wolf",
     "ratt": "wol(f|ves)"
    }
-  ]
+  ],
+  "vyer": 1
  },
  {
   "id": "watertower",

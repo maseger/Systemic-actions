@@ -6,7 +6,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var DELAR = window.CHICAGO_DELAR, SEK = window.CHICAGO_SEK || {}, ANTAL = DELAR.length;
-  var LJUD = '/assets/chicago-trail/ljud/', BILD = '/assets/chicago-trail/bild/', OMG = '/assets/trail/omg/', V = '?v=2';
+  var LJUD = '/assets/chicago-trail/ljud/', BILD = '/assets/chicago-trail/bild/', OMG = '/assets/trail/omg/', V = '?v=4';
   function sokvag(namn) { return (namn.indexOf('omg-') === 0 ? OMG : BILD) + namn + '.jpg' + V; }   // omgivningsbilderna delas av alla engelska spår
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
@@ -159,10 +159,11 @@
     h.appendChild(img);
     return img;
   }
-  /* Ledtrådsrundan visar en ny akvarell på varje nivå (16 amerikanska vyer i /assets/trail/omg, olika urval för varje del); platsens egen bild kommer först på två poäng. */
+  /* Ledtrådsrundan visar en ny akvarell på varje nivå (16 amerikanska vyer i /assets/trail/omg, olika urval för varje del); platsens egen bild kommer först på två poäng. En del med vyer (innehall.py) visar i stället egna bilder. */
   var OMGIVNING = 16;
   function nivabild(d, niva) {
     var i = NIVAER.indexOf(niva); if (niva <= 2 || i < 0) return DELAR[d - 1].id + '-a';
+    if (DELAR[d - 1].vyer) return DELAR[d - 1].id + '-' + niva + '-a';   // delen har egna vyer av platsen, en per ledtråd
     var n = ((d - 1) * 7 + i * 3) % OMGIVNING + 1; return 'omg-' + (n < 10 ? '0' : '') + n;
   }
   function forladda(d) {
