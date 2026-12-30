@@ -6,7 +6,7 @@
    Direction, Ideas, text and design by MS, editing and generation by AI. */
 (function () {
   'use strict';
-  var NUMMER = '0735310131', LANK = '';   // t.ex. 'https://paypal.me/NAMN/{belopp}USD'
+  var NUMMER = '0735310131', LANK = '';   // t.ex. 'https://ko-fi.com/NAMN' (givaren väljer beloppet där) eller 'https://paypal.me/NAMN/{belopp}USD' (tre fasta belopp)
   var sv = document.documentElement.lang === 'sv';
   if (!sv && !LANK) return;
   var T = sv ? {
@@ -32,6 +32,7 @@
     fraga: 'Where should the next trip go?', ledtext: 'Wish for a city or place', skicka: 'Send my wish',
     kort: 'Write a city or place first.', fel: 'Your wish did not get through. Please try again.', inne: 'Thank you! {ort} is now in the queue for coming trails.'
   };
+  if (!sv && LANK.indexOf('{belopp}') < 0) { T.val = [[0, 'Ko-fi', 'You choose the amount']]; T.skanna = 'Scan with your phone and choose an amount. Card, Apple Pay, Google Pay or PayPal.'; }
   function adress(b) {
     return sv ? 'https://app.swish.nu/1/p/sw/?sw=' + NUMMER + '&amt=' + b + '&cur=SEK&msg=' + encodeURIComponent('Tack för resan') + '&src=qr' : LANK.replace('{belopp}', b);
   }
