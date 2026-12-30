@@ -27,3 +27,6 @@ details li.jag span { color: var(--copper-light); }
 .delarad { display: flex; flex-direction: column; gap: .6rem; } .delaknapp { margin-top: 0; } .delanot { font-size: .85rem; color: var(--cream-soft); }
 [hidden] { display: none !important; }
 .pausrad { background: var(--copper-light); color: var(--night); border-radius: 14px; padding: .7rem 1rem; margin: 1rem 0; }
+.gbild { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 1px solid var(--moss); background: var(--night); margin: .8rem 0; }
+.gledtrad { font-style: italic; font-size: 1.25rem; text-align: left; } .medbild .niva { font-size: 3.4rem; } .medbild { padding-top: 2.5vh; }
+#vantetext { white-space: pre-line; } .medfacit #vantetext { font-size: 1.5rem; color: var(--copper-light); }

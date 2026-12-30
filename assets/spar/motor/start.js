@@ -4,13 +4,13 @@
    Direction, Ideas, text and design by MS, editing and generation by AI. */
 (function () {
   'use strict';
-  var MOTOR = 1;
+  var MOTOR = 2;
   var P = window.SPAR, sv = P.sprak === 'sv', A = '/assets/' + P.slug + '/', M = '/assets/spar/motor/', v = '?v=' + P.v, m = '?v=' + MOTOR;
   P.S = function (a, b) { return sv ? a : b; };
   P.rubrik = P.rubrik || (sv ? P.namn.replace(/spåret$/, '<em>spåret</em>') : P.namn.replace(/Trail$/, '<em>Trail</em>'));
   var L = P.mobil
     ? [M + 'sida.js' + m, '/assets/julklapp/gemensam.js?v=1', M + 'dela.js' + m, M + 'mobil.js' + m]
-    : [M + 'sida.js' + m, '/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', A + 'innehall.js' + v, A + 'sek.js' + v, A + 'karta.js' + v, M + 'dela.js' + m, M + 'tv.js' + m, '/assets/spar/stod.js?v=3'];
+    : [M + 'sida.js' + m, '/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', A + 'innehall.js' + v, A + 'sek.js' + v, A + 'karta.js' + v, M + 'dela.js' + m, M + 'tv.js' + m, '/assets/spar/stod.js?v=4'];
   function fel() {
     var p = document.createElement('p'), b = document.createElement('button'); p.setAttribute('role', 'alert');
     p.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99;margin:0;padding:14px 16px;background:#c9966b;color:#16261f;font:600 17px/1.3 system-ui,sans-serif;text-align:center';

@@ -19,6 +19,7 @@
   $('f-namn').addEventListener('submit', function (e) {
     e.preventDefault();
     var n = $('namn').value.trim().slice(0, 24); if (!n) return;
+    if (lage && lage.vard && lage.vard.toLowerCase() === n.toLowerCase()) { fel(S('Spelledaren heter också så. Lägg till en bokstav.', 'The host has the same name. Add a letter.')); return; }
     skicka({ kod: kod, spelare: n, typ: 'anslut' })
       .then(function () { minne.namn = n; spara(); fel(''); rita(); })
       .catch(function () { fel(S('Det gick inte att ansluta. Försök igen.', 'Could not join. Try again.')); });
@@ -78,8 +79,13 @@
     });
   }
 
+  function gast(id, pa) {   // spelet har ingen stor skärm: visa bilden här
+    var g = $(id), u = pa && lage && lage.mobil && lage.bild || ''; if (u && g.getAttribute('src') !== u) g.src = u; g.hidden = !u;
+  }
   function rita() {
-    ritaPoang();
+    ritaPoang(); var egen = !!(lage && lage.mobil && minne.namn);
+    document.querySelector('main').classList.toggle('medbild', egen && lage.fas === 'plats'); document.querySelector('main').classList.toggle('medfacit', egen && lage.fas === 'facit');
+    gast('gbild1', egen); gast('gbild2', egen && lage.fas === 'facit'); $('gledtrad').hidden = !(egen && lage.ledtrad); $('gledtrad').textContent = lage && lage.ledtrad || '';
     if (!minne.namn) { visa('v-namn'); return; }
     $('halsning').innerHTML = S('Hej <em></em>!', 'Hello <em></em>!'); $('halsning').querySelector('em').textContent = minne.namn;
     var fas = lage && lage.fas; $('pausrad').hidden = !(lage && lage.paus);
@@ -106,7 +112,7 @@
       if (autoSkickad === lage.omgang && lage.oppen && (lage.paus ? lage.kvar : lage.slutar - tvNu()) > 1500) autoSkickad = 0;   // spelledaren pausade eller gav mer tid just när klockan gick ut
       var oppen = !!lage.oppen && !lage.paus && autoSkickad !== lage.omgang;
       FALT.forEach(function (id) { $(id).disabled = !oppen; }); $('skicka3').disabled = !oppen;
-      if (!lage.oppen) $('trestatus').textContent = S('Tiden är ute. Titta på skärmen.', 'Time is up. Look at the screen.');
+      if (!lage.oppen) $('trestatus').textContent = lage.mobil ? S('Tiden är ute. Svaren kommer strax.', 'Time is up. The answers are coming.') : S('Tiden är ute. Titta på skärmen.', 'Time is up. Look at the screen.');
       klocka(); return;
     }
     visa('v-vanta');
@@ -120,6 +126,12 @@
         text: S('Jag fick ', 'I scored ') + st[i][1] + S(' av ', ' of ') + SparDela.MAX + S(' poäng i ', ' points on ') + P.namn + S(', en ', ', a ') + P.resa + S('. Prova själv:', '. Try it yourself:') }); }
     }
     if (fas !== 'slut') { $('dela').hidden = true; delat = false; }
+    if (egen) {   // ingen stor skärm att titta på
+      if (fas === 'lobby') t = S('Du är med. Resan börjar när alla är här.', 'You are in. The journey starts when everyone is here.');
+      if (fas === 'facit') t = (lage.facit || []).join('\n');
+      if (fas === 'slut') t = S('Resan är slut. Öppna Visa poäng här nedanför för slutställningen.', 'The journey is over. Open Show points below for the final standings.');
+      if (fas === 'facit') $('halsning').textContent = S('Rätt svar', 'Correct answer');
+    }
     $('vantetext').textContent = t;
   }
 
