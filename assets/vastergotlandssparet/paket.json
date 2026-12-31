@@ -14,7 +14,7 @@
   "valkommen": "Välkomna till Västergötlandsspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
   "slut": "Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Västergötlandsspåret."
  },
- "v": 2,
+ "v": 3,
  "andra": {
   "sprak": "en",
   "rubrik": "The Västergötland <em>Trail</em>",
@@ -29,5 +29,6 @@
    "valkommen": "Welcome to The Västergötland Trail. Show this screen on a TV or a big screen, for example by sharing the screen from your computer or phone. Each player joins on their own phone: scan the code on the screen, or type in the address and the game code. When everyone is in, press start.",
    "slut": "That was the last journey. Here are the final standings. Thank you for travelling with us on The Västergötland Trail."
   }
- }
+ },
+ "ogv": 2
 }
