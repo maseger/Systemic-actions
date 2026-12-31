@@ -1,0 +1,107 @@
+# Läs mer efteråt: Nackaspåret. Direction, Ideas, text and design by MS, editing and generation by AI.
+# Varje plats: == id, sedan SV/EN (berättelse), BSV/BEN (besök), OSM (sökord för kartan) och K (källa | adress). Byggs av scripts/lasmer.py.
+
+== hellasgarden
+SV: Idrottsklubben Hellas grundades 1899 av prästen Ernst Klefbeck i Katarina församling på Södermalm. Drygt fyrtio år senare, 1943, byggde klubbens egna medlemmar den äldsta delen av Hellasgården, av timmer från Dalarna.
+SV: Sedan dess har anläggningen vuxit. Gården ägs av Stockholms stad men ligger i Nacka, mitt i Nackareservatet. Några av vandringslederna har samma sträckning som på 1920-talet.
+EN: The sports club Hellas was founded in 1899 by Ernst Klefbeck, a priest in Katarina parish on Södermalm. Some forty years later, in 1943, the club's own members built the oldest part of Hellasgården, using timber from Dalarna.
+EN: It has grown since then. The city of Stockholm owns the place, although it lies in Nacka, in the middle of the Nacka nature reserve. Some of the walking trails still follow the same routes as in the 1920s.
+BSV: Härifrån utgår vandringsslingor av olika längd och svårighet. Här finns bad, restaurang och fik, och en informationstavla med karta över slingorna.
+BEN: Walking loops of different lengths start here. There is bathing, a restaurant and a café, and a board with a map of the trails.
+OSM: Hellasgården, Nacka
+K: Nacka kommun, kulturmiljöprogrammet: gårdar och torp | https://www.nacka.se/499625/globalassets/stadsutveckling-trafik/dokument/stadsutveckling/sektorprogram/kulturmiljoprogram-gard-torp.pdf
+K: Naturkartan: Hellasgården | https://naturkartan.se/sv/nacka/hellasgarden
+
+== nackagard
+SV: Nacka gård nämns första gången 1505. På 1550-talet gjorde Gustav Vasa platsen till järnbruk med en hammarsmedja, där det smiddes lås, hackor, hästskor, kedjor och rustningar. I slutet av århundradet arbetade omkring 50 personer vid åns verkstäder.
+SV: År 1625 startade holländarna Abraham Werden och Abraham Melis ett mässingsbruk. Under stora nordiska kriget gjordes här knappar och spännen till den karolinska armén. Bruket var det första större område som hette Nacka, och därifrån kommer kommunens namn.
+EN: Nacka gård is first mentioned in 1505. In the 1550s King Gustav Vasa turned the place into an ironworks with a hammer forge that made locks, hoes, horseshoes, chains and armour. By the end of the century about 50 people worked in the workshops along the stream.
+EN: In 1625 two Dutchmen, Abraham Werden and Abraham Melis, started a brassworks. During the Great Northern War it made buttons and buckles for the army of Charles XII. The works was the first larger area to be called Nacka, and that is where the municipality got its name.
+BSV: Längs strömmen står flera av husen kvar: Kvarngården från 1787, Mellankvarn från 1842, den stora vitputsade Nedre kvarn, huvudbyggnaden från 1874 och ladugården från 1881 med sin vällingklocka på gaveln.
+BEN: Several buildings still stand along the stream: Kvarngården from 1787, the middle mill from 1842, the large whitewashed lower mill, the main building from 1874 and the barn from 1881 with a bell on its gable.
+OSM: Nacka gård, Nacka
+K: Nacka kommun, skylten Nacka ström | https://www.nacka.se/49a490/globalassets/uppleva-gora/dokument/kultur/kulturhistoria/skyltar/nacka-strom_skylt.pdf
+
+== jaktslottet
+SV: Marken där Sickla köpkvarter ligger hörde länge till herrgården Stora Sickla. Här var ängar, berg i dagen och sankmark. Det ändrades när Saltsjöbanan kom på 1890-talet.
+SV: 1898 byggdes de första verkstäderna för AB Diesels Motorer. 1917 gick bolaget ihop med Atlas, och 1956 tog det namnet Atlas Copco. Tillverkningen flyttade ut på 1980-talet. Av själva gården finns i dag bara en allé kvar. Att huset kallades Kristinas jaktslott är ett folkligt namn; vi har inte hittat någon källa som visar att drottningen ägde det.
+EN: The land under today's shopping district once belonged to the manor Stora Sickla: meadows, bare rock and marsh. That changed when the railway to Saltsjöbaden arrived in the 1890s.
+EN: In 1898 the first workshops for the engine company AB Diesels Motorer were built. In 1917 it merged with Atlas, and in 1956 it took the name Atlas Copco. Manufacturing moved out in the 1980s. All that is left of the manor today is an avenue of trees. Queen Christina's hunting lodge is a name used by local people; we have found no source showing that the queen owned the house.
+BSV: Gå gärna runt Dieselverkstaden, monteringshallen från 1908 till 1911. Den är i dag en del av Sickla köpkvarter.
+BEN: Take a walk around Dieselverkstaden, the assembly hall from 1908 to 1911. It is now part of the Sickla shopping district.
+OSM: Dieselverkstaden, Sickla
+K: Nacka kommun, kulturmiljöprogrammet: industri | https://www.nacka.se/499625/globalassets/stadsutveckling-trafik/dokument/stadsutveckling/sektorprogram/kulturmiljoprogram-industri.pdf
+K: Antikvarisk bedömning av Sickla köpkvarter, 2007 | https://handlingar.nacka.se/Handlingar/sickla/Miljo_och_stadsbyggnadsnamnden/2007/20070530/12_plan_dp_Sickla_Kopkvarter_antikvarisk_bedomning.doc.pdf
+
+== svindersvik
+SV: Svindersvik är ett av Sveriges äldsta sommarnöjen, byggt på 1740-talet. På den tiden flyttade stadens rika ut till vattnet när värmen kom.
+SV: Det mesta är sig likt: huvudbyggnaden, paviljongen och köksflygeln är alla i rokoko, och inne finns sidenklädda möbler och kinesiska tapeter.
+EN: Svindersvik is one of Sweden's oldest summer residences, built in the 1740s. In those days the wealthy of the city moved out to the water when the warm weather came.
+EN: Much is unchanged: the main house, the pavilion and the kitchen wing are all in rococo style, and inside there is silk-clad furniture and Chinese wallpaper.
+BSV: Trädgården är öppen utomhus varje dag. Husen ser man på en guidad visning. Tider och biljetter finns på Svindersviks egen sida.
+BEN: The garden is open every day. The houses can be seen on a guided tour. Times and tickets are on Svindersvik's own website.
+OSM: Svindersvik, Nacka
+K: Svindersviks sommarnöje | https://www.svindersviksommarnoje.se/en/
+
+== danvikshem
+SV: Danvikshem byggdes 1915 och ersatte det gamla Danvikens hospital vid Danvikstull, som hade anor från Gustav Vasas tid. Arkitekten Aron Johansson hade tidigare ritat riksdagshuset. Portalen har inhuggna vasakärvar, en hälsning till kungen.
+SV: Det gick åt 770 000 tegelstenar, men bakom murarna döljer sig betong. Huset var mycket modernt, med hissar, elektriskt ljus och varmt vatten. Kyrktornet användes också som vattenreservoar.
+EN: Danvikshem was built in 1915 and replaced the old Danviken Hospital, which went back to the time of Gustav Vasa. The architect Aron Johansson had earlier designed the Swedish parliament building. The portal has carved sheaves, the emblem of the Vasa family.
+EN: It took 770,000 bricks, but there is concrete behind the walls. The house was very modern, with lifts, electric light and hot water. The church tower also served as a water tank.
+BSV: Danvikshem är ett hem för äldre, så titta utifrån och visa hänsyn. På berget öster om huset står tre villor från Finnboda varv, byggda 1886, 1890 och 1920.
+BEN: Danvikshem is a home for elderly people, so look from the outside and be considerate. On the hill to the east stand three villas from the Finnboda shipyard, built in 1886, 1890 and 1920.
+OSM: Danvikshem, Nacka
+K: Nacka kommun, skylten Danviken, Danvikshem, Finnboda | https://www.nacka.se/49a491/globalassets/uppleva-gora/dokument/kultur/kulturhistoria/skyltar/danviken_danvikshem_finnboda_skylt.pdf
+
+== nackastrand
+SV: Villan Augustendal byggdes på 1860-talet och gav området dess gamla namn. 1898 startade Johan Viktor Svenson en bilfabrik här, men bytte snart inriktning. 1937 såldes fabriken till Philipssons Automobil, och mellan 1988 och 1992 byggdes det Nacka strand vi ser i dag.
+SV: Skulpturen på bågen började som en skiss av Carl Milles 1946, tänkt som fredsmonument vid FN-huset i New York. Det blev aldrig av där. Hans medarbetare Marshall Fredericks gjorde den i full skala, och kung Carl XVI Gustaf invigde den här den 8 september 1995.
+EN: The villa Augustendal was built in the 1860s and gave the area its old name. In 1898 Johan Viktor Svenson started a car factory here, but soon changed direction. In 1937 the factory was sold to a car dealer, and the Nacka strand we see today was built between 1988 and 1992.
+EN: The sculpture on the arc began as a sketch by Carl Milles in 1946, meant as a peace monument for the United Nations building in New York. It was never built there. His assistant Marshall Fredericks made it in full scale, and King Carl XVI Gustaf unveiled it here on 8 September 1995.
+BSV: Skulpturen står vid vattnet och syns bra från kajen.
+BEN: The sculpture stands by the water and is easy to see from the quay.
+OSM: Nacka strand
+K: Nacka kommun, kulturmiljöprogrammet: industri | https://www.nacka.se/499625/globalassets/stadsutveckling-trafik/dokument/stadsutveckling/sektorprogram/kulturmiljoprogram-industri.pdf
+K: Saginaw Valley State University, Marshall M. Fredericks arkiv | https://omeka.svsu.edu/items/show/2171
+
+== nyckelviken
+SV: Namnet är äldre än herrgården. På 1600-talet låg sjökrogen Nyckeln nära dagens ångbåtsbrygga, och sjöfarare stannade här för att äta och vila.
+SV: På 1740-talet lät Herman Petersen, direktör i Ostindiska kompaniet, bygga sommarherrgården Stora Nyckelviken. På 1760-talet tillkom en fransk salong och en biljardflygel. Långt tidigare, när inlandsisen drog bort för ungefär 10 000 år sedan, bildades jättegrytorna vid Kulberget.
+EN: The name is older than the manor. In the 1600s an inn called Nyckeln, the Key, stood near today's steamboat jetty, and sailors stopped here to eat and rest.
+EN: In the 1740s Herman Petersen, a director of the Swedish East India Company, had the summer manor Stora Nyckelviken built. A French salon and a billiard wing were added in the 1760s. Long before that, when the inland ice melted some 10,000 years ago, the potholes at Kulberget were formed.
+BSV: Kulturpromenaden är ungefär 3,5 kilometer med några branta backar. Den går förbi herrgården, trädgården med lusthuset och Kulberget, med utsikt över Stockholms inlopp.
+BEN: The heritage walk is about 3.5 kilometres with a few steep hills. It passes the manor, the garden with its pavilion and Kulberget, with a view over the approach to Stockholm.
+OSM: Stora Nyckelviken, Nacka
+K: Nacka kommun, Kulturpromenad Nyckelviken | https://www.nacka.se/49a696/globalassets/uppleva-gora/dokument/kultur/kulturhistoria/kulturpromenader/kulturpromenad-nyckelviken-72dpi.pdf
+
+== baggensstaket
+SV: Den 13 augusti 1719 möttes svenska och ryska trupper på Skogsö. Tsar Peters galärflotta hade plundrat i skärgården, och nu var målet Stockholm. Ryssarna steg i land vid det som i dag kallas Utsiktsklippan och mötte motstånd på ängarna vid Skogsöträsk.
+SV: Striden varade en hel dag och kostade flera hundra människor livet. Ryssarna vände, och staden räddades. Arkeologer har hittat kulor och delar av uniformer där striden stod.
+EN: On 13 August 1719 Swedish and Russian troops met on Skogsö. The galley fleet of Tsar Peter had plundered the archipelago, and now Stockholm was the goal. The Russians landed at what is now called Utsiktsklippan, the viewpoint cliff, and met resistance in the meadows by Skogsöträsk.
+EN: The fighting lasted a whole day and cost several hundred lives. The Russians turned back, and the city was saved. Archaeologists have found musket balls and pieces of uniform where the battle stood.
+BSV: Skogsömonumentet från 1905 står på berget ovanför ångbåtsbryggan. Kulturpromenaden runt Skogsö är ungefär 7 kilometer på stigar och vägar.
+BEN: The Skogsö monument from 1905 stands on the hill above the steamboat jetty. The heritage walk around Skogsö is about 7 kilometres on paths and roads.
+OSM: Skogsö naturreservat, Nacka
+K: Nacka kommun, Kulturpromenad Skogsö | https://www.nacka.se/49a694/globalassets/uppleva-gora/dokument/kultur/kulturhistoria/kulturpromenader/kulturpromenad-skogso-72dpi.pdf
+
+== erstavik
+SV: Redan under järnåldern odlades den goda jorden i dalen. På 1400-talet var Erstavik ett herresäte som ägdes av riddaren Otto Ulfsson Björnram.
+SV: Herman Petersen, samme man som lät bygga Nyckelviken, köpte egendomen 1763. Han rev den gamla herrgården och lät Jean Eric Rehn rita en ny. Gården blev fideikommiss på 1760-talet och har varit i släktens ägo sedan dess. Kapellet, från 1723, är äldre än huset.
+EN: The good soil in the valley was farmed as early as the Iron Age. In the 1400s Erstavik was a manor owned by the knight Otto Ulfsson Björnram.
+EN: Herman Petersen, the same man who built Nyckelviken, bought the estate in 1763. He pulled down the old manor and had Jean Eric Rehn design a new one. In the 1760s it became an entailed estate, passed down undivided, and it has stayed in the family since. The chapel, from 1723, is older than the house.
+BSV: Herrgården är privat, men landskapet omkring är värt en promenad: raka vägar med kastanjealléer, öppna fält och många dovhjortar.
+BEN: The manor is private, but the landscape around it is worth a walk: straight roads lined with chestnut trees, open fields and many fallow deer.
+OSM: Erstavik, Nacka
+K: Nacka kommun, kulturmiljöprogrammet: gårdar och torp | https://www.nacka.se/499625/globalassets/stadsutveckling-trafik/dokument/stadsutveckling/sektorprogram/kulturmiljoprogram-gard-torp.pdf
+K: Naturkartan: Erstaviks herrgårdslandskap | https://www.naturkartan.se/en/stockholms-lan/erstaviks-herrgardslandskap
+
+== saltsjobaden
+SV: 1891 köpte bankiren Knut Agathon Wallenberg jordbruksmark vid Baggensfjärden. Två år senare gick tågen från Stockholm till hans nya badort, och vid midsommar 1893 invigdes Grand Hôtel med 120 rum, ritat av Erik Josephson.
+SV: På hotellet skrev arbetsgivarna och LO den 20 december 1938 under Saltsjöbadsavtalet. Uppe på höjden invigdes ett observatorium 1931. Astronomerna flyttade därifrån 2001.
+EN: In 1891 the banker Knut Agathon Wallenberg bought farmland by the bay Baggensfjärden. Two years later trains ran from Stockholm to his new seaside resort, and at midsummer 1893 the Grand Hôtel opened with 120 rooms, designed by Erik Josephson.
+EN: At the hotel, on 20 December 1938, the employers and the trade union confederation LO signed the agreement that shaped Swedish working life. An observatory opened on the hill in 1931. The astronomers left in 2001.
+BSV: Saltsjöbanan går från Slussen. Från slutstationen är det nära till hotellet, Restaurangholmen och badet från 1925, ritat av Torben Grut.
+BEN: The Saltsjöbanan railway runs from Slussen. From the last station it is a short walk to the hotel, Restaurangholmen and the open-air baths from 1925, designed by Torben Grut.
+OSM: Grand Hotel Saltsjöbaden
+K: Nacka kommun, Historisk vandring i Saltsjöbaden | https://www.nacka.se/49ef0c/globalassets/uppleva-gora/dokument/kultur/kulturhistoria/historiska-vandringar/historisk-vandring-i-saltsjobaden.pdf
+K: Wikipedia: Saltsjöbaden | https://en.wikipedia.org/wiki/Saltsj%C3%B6baden

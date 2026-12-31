@@ -207,6 +207,11 @@
    "Mot",
    "Utmana orten",
    "Månadens tabell"
+  ],
+  "skola": [
+   "Skol- och föreningspaket",
+   "Skriv ut ett helt spår på papper: ledarblad, ledtrådar att läsa högt, svarsblad, facit, karta och ett blad för att göra ett eget spår. Utan skärmar och inloggning.",
+   "Öppna paketet"
   ]
  },
  "en": {
@@ -417,6 +422,11 @@
    "Against",
    "Challenge the place",
    "This month’s table"
+  ],
+  "skola": [
+   "School and club package",
+   "Print a whole trail on paper: a leader’s sheet, clues to read aloud, answer sheets, the answers, a map and a sheet for making your own trail. No screens, no accounts.",
+   "Open the package"
   ]
  },
  "es": {
@@ -627,6 +637,11 @@
    "Contra",
    "Desafiar al lugar",
    "La tabla del mes"
+  ],
+  "skola": [
+   "Paquete para escuelas y asociaciones",
+   "Imprime una ruta entera en papel: guía, pistas para leer en voz alta, hojas de respuestas, soluciones, mapa y una hoja para crear vuestra propia ruta. El material está en sueco y en inglés.",
+   "Abrir el paquete"
   ]
  },
  "fr": {
@@ -837,6 +852,11 @@
    "Contre",
    "Défier ce lieu",
    "Le tableau du mois"
+  ],
+  "skola": [
+   "Dossier pour écoles et associations",
+   "Imprimez un parcours entier : fiche d’animation, indices à lire à voix haute, feuilles de réponses, solutions, carte et une feuille pour créer votre propre parcours. Le dossier existe en suédois et en anglais.",
+   "Ouvrir le dossier"
   ]
  },
  "de": {
@@ -1047,6 +1067,11 @@
    "Gegen",
    "Ort herausfordern",
    "Die Tabelle des Monats"
+  ],
+  "skola": [
+   "Paket für Schulen und Vereine",
+   "Druck eine ganze Tour auf Papier: Leitfaden, Hinweise zum Vorlesen, Antwortbögen, Lösungen, Karte und ein Blatt für eine eigene Tour. Das Material gibt es auf Schwedisch und Englisch.",
+   "Paket öffnen"
   ]
  },
  "fi": {
@@ -1257,6 +1282,11 @@
    "Vastaan",
    "Haasta paikka",
    "Kuukauden taulukko"
+  ],
+  "skola": [
+   "Paketti kouluille ja yhdistyksille",
+   "Tulosta koko reitti paperille: ohjaajan sivu, ääneen luettavat vihjeet, vastauslomakkeet, oikeat vastaukset, kartta ja sivu oman reitin tekemiseen. Aineisto on ruotsiksi ja englanniksi.",
+   "Avaa paketti"
   ]
  },
  "ar": {
@@ -1467,6 +1497,11 @@
    "ضد",
    "تحدَّ المكان",
    "جدول الشهر"
+  ],
+  "skola": [
+   "حزمة للمدارس والجمعيات",
+   "اطبع مسارًا كاملًا على الورق: ورقة للمشرف، وتلميحات تُقرأ بصوت عالٍ، وأوراق إجابة، والحلول، وخريطة، وورقة لتصميم مسار خاص بكم. المواد متوفرة بالسويدية والإنجليزية.",
+   "افتح الحزمة"
   ]
  }
 }

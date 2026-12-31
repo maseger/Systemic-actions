@@ -107,3 +107,6 @@ html, body { height: auto; } html { background: var(--night); } body { min-heigh
 /* Ort mot ort (ortskamp.js) */
 .kampval { max-width: 640px; } .kampval label { display: block; color: var(--copper-light); } .duellrad { max-width: 640px; margin: 18px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; font-size: 19px; color: var(--cream-soft); } .duellrad b { font-weight: 500; font-size: 23px; color: var(--cream); } .frammest b { color: var(--copper-light); }
 .bana { flex: 1 0 100%; height: 12px; border-radius: 999px; background: var(--moss); overflow: hidden; } .bana i { display: block; height: 100%; border-radius: 999px; background: var(--copper-light); } .duellslut { font-size: 21px; margin: 16px 0 0; color: var(--copper-light); } #kampdela { margin-top: 20px; } #kamptabell { max-width: 640px; } #kamptabell li { flex-wrap: wrap; }
+
+/* Länkar som ser ut som knappar */
+.del a.lankad { display: inline-block; line-height: 1.25; color: var(--paper); text-decoration: none; }
