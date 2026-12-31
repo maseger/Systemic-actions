@@ -221,6 +221,13 @@
   "tema": [
    "Temaresor",
    "Tio platser ur olika spår, samlade kring ett tema. En resa genom hela landet i stället för en enda trakt."
+  ],
+  "fran": "Ett spår från",
+  "flikar": [
+   "Spela",
+   "Kartan",
+   "Passet",
+   "Sällskap"
   ]
  },
  "en": {
@@ -445,6 +452,13 @@
   "tema": [
    "Theme trips",
    "Ten places from different trails, gathered around one theme. A journey through the whole country instead of a single area."
+  ],
+  "fran": "A trail from",
+  "flikar": [
+   "Play",
+   "Map",
+   "Passport",
+   "Together"
   ]
  },
  "es": {
@@ -669,6 +683,13 @@
   "tema": [
    "Viajes temáticos",
    "Diez lugares de distintas rutas reunidos en torno a un tema. Un viaje por todo el país en lugar de una sola zona. En inglés."
+  ],
+  "fran": "Una ruta de",
+  "flikar": [
+   "Jugar",
+   "Mapa",
+   "Pasaporte",
+   "En grupo"
   ]
  },
  "fr": {
@@ -893,6 +914,13 @@
   "tema": [
    "Voyages à thème",
    "Dix lieux tirés de différents parcours, réunis autour d’un thème. Un voyage à travers tout le pays plutôt qu’une seule région. En anglais."
+  ],
+  "fran": "Un parcours de",
+  "flikar": [
+   "Jouer",
+   "Carte",
+   "Passeport",
+   "Ensemble"
   ]
  },
  "de": {
@@ -1117,6 +1145,13 @@
   "tema": [
    "Themenreisen",
    "Zehn Orte aus verschiedenen Touren rund um ein Thema. Eine Reise durch das ganze Land statt durch eine einzige Gegend. Auf Englisch."
+  ],
+  "fran": "Eine Tour von",
+  "flikar": [
+   "Spielen",
+   "Karte",
+   "Reisepass",
+   "Gemeinsam"
   ]
  },
  "fi": {
@@ -1341,6 +1376,13 @@
   "tema": [
    "Teemamatkat",
    "Kymmenen paikkaa eri reiteiltä yhden teeman ympärillä. Matka koko maan halki yhden seudun sijaan. Englanniksi."
+  ],
+  "fran": "Tekijä:",
+  "flikar": [
+   "Pelaa",
+   "Kartta",
+   "Passi",
+   "Yhdessä"
   ]
  },
  "ar": {
@@ -1565,6 +1607,13 @@
   "tema": [
    "رحلات حسب الموضوع",
    "عشرة أماكن من مسارات مختلفة يجمعها موضوع واحد. رحلة عبر البلاد كلها بدلًا من منطقة واحدة. باللغة الإنجليزية."
+  ],
+  "fran": "مسار من",
+  "flikar": [
+   "العب",
+   "الخريطة",
+   "الجواز",
+   "معًا"
   ]
  }
 }

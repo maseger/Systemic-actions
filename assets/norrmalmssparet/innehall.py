@@ -149,8 +149,8 @@ DELAR = [
 
  dict(id='ralambshov', plats='Rålambshovsparken', ratt=r'ralambshov|ralis|ralambs',
   steg=[
-   (10, 'Platsen vi söker har namn efter en malmgård, byggd 1801 åt en friherre.',
-        'Platsen vi söker har namn efter en malmgård, byggd artonhundraett åt en friherre.'),
+   (10, 'Platsen vi söker har namn efter en friherre, som hyrde en gård här från 1706. Efter tio år blev han vräkt.',
+        'Platsen vi söker har namn efter en friherre, som hyrde en gård här från sjuttonhundrasex. Efter tio år blev han vräkt.'),
    (8, 'Parken anlades 1936, ritad av Erik Glemme, och var en av stadens första i funktionalistisk stil.',
         'Parken anlades nittonhundratrettiosex, ritad av Erik Glemme, och var en av stadens första i funktionalistisk stil.'),
    (6, 'Till stadens sjuhundraårsjubileum 1953 byggdes här en amfiteater för femtusen åskådare.',

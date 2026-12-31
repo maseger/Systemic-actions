@@ -480,6 +480,17 @@
       "permanent": false
     },
     {
+      "source": "/vastergotlands",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/vastergotlandssparet",
+      "permanent": false
+    },
+    {
       "source": "/adalen",
       "has": [
         {
