@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap); punkter som låg på varandra är isärskjutna. */
+window.VASTERGOTLANDS_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[26.57, 41.88], [29.14, 74.46], [47.44, 86.0], [62.89, 69.65], [73.43, 24.26], [54.64, 43.24], [52.6, 38.33], [55.33, 34.53], [50.09, 19.38], [46.18, 14.0]]};

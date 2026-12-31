@@ -46,6 +46,14 @@ A family Christmas quiz in the style of *På spåret*, Swedish only and `noindex
 
 The sign-up form posts to `/api/sparbrev` (double opt-in, nothing stored before the link is opened). Confirmed addresses go to Resend with the topic *Sverigespåret · Nya orter* and `spar_sprak`; letters are sent as a broadcast to the General segment with that topic, so unsubscribing is handled by Resend.
 
+### The look: Vreta Collective
+
+The Sverigespåret pages carry the class `vc` on `<main>` (Trail of Places does not): big capitals in Instrument Sans with the last part of the name in Bodoni Moda italic, the nine team colours of Vreta Collective as a band, the map of the whole country in the page header with rails out to every place, and the watercolours as tall posters in one row per map. The rules are at the end of `assets/startsidor/start.css`; `liv.js` lets posters and headings glide in. A dot on a map shows that trail's card under the same map (`pass.js` copies the poster marked `data-kort`).
+
+The bar at the top (`topp()` in `startsidor.py`) has the name, four tabs and the languages in a small menu. The tabs (Play, Map, Passport, Together) each show their part of the page, so it stays short: every part carries `data-grupp`, `<main data-vy>` says which one is shown, and `assets/startsidor/flikar.js` switches. Newsletter, queue and wishes belong to the group `mer` and are reached from the footer. A link to anything on the page (`#pass=…`, `#tips`, `#kvall=…`, `#karta-stockholm`) opens the right tab first, so **give a new part a `data-grupp`**, or it shows under every tab. `flikar.js` must stay first among the page's scripts. Without scripts the whole page is shown.
+
+`assets/spar/motor/bakgrund.js` puts the trail's own watercolour behind the content instead of a plain green surface: soft, veiled and faint, like a painted backdrop. It uses the cover in `assets/startsidor/<slug>.jpg`, so **a new trail gets its background by itself** once `startsidor.py` has run. The start page fades slowly between the trails' watercolours and shows a place's own when its dot on the map is pressed. The backdrop is clearest on the opening page of a game and fainter during play, off in high-contrast mode and in print, and still when reduced motion is asked for.
+
 ### The map of Sweden and the travel passport
 
 `assets/startsidor/orter.json` holds each trail's place name, province and position. **Add a new trail there**, or `startsidor.py` stops with a KeyError. The three watercolour maps come from `scripts/sverigekarta.py` (run again only when a crop changes); each dot lands on the most detailed map that has room for it.
@@ -302,6 +310,12 @@ The Vretaspåret game for the province of Uppland, from lake Mälaren to the riv
 The Vretaspåret game for the province of Skåne, from Öresund to Hanöbukten: Kullens fyr, Sofiero slott, Ven, Söderåsens nationalpark, Lunds domkyrka, Malmöhus slott, Smygehuk, Ales stenar, Glimmingehus and Heliga Trefaldighetskyrkan in Kristianstad. A package on the shared engine, built with `bygg_sv.py`.
 
 - `assets/skanesparet/innehall.py` is the single source. Sources for every part are listed in `assets/skanesparet/bild/LOGG.md`: Svenska kyrkan, Sveriges nationalparker, Länsstyrelsen Skåne, Malmö stad, Visit Trelleborg, Svenska Fyrsällskapet, Lex.dk and Wikipedia.
+
+## Västergötlandsspåret (`/vastergotlandssparet`)
+
+The Vretaspåret game for the province of Västergötland, from the river Göta älv to Lake Vättern: Trollhättefallen, Nääs slott, Torpa stenhus, Habo kyrka, Karlsborgs fästning, Ekornavallen, Hornborgasjön, Varnhems klosterkyrka, Kinnekulle and Läckö slott. A package on the shared engine, built with `bygg_sv.py`.
+
+- `assets/vastergotlandssparet/innehall.py` is the single source. Sources for every part are listed in `assets/vastergotlandssparet/bild/LOGG.md`: Länsstyrelsen Västra Götaland, Naturvårdsverket, Trafikverket, Riksarkivet, Svenska kyrkan, Läckö slott, Västsverige and Wikipedia.
 
 ## Start pages for sverigesparet.com and trailofplaces.com
 
