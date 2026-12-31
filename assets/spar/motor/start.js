@@ -4,7 +4,7 @@
    Direction, Ideas, text and design by MS, editing and generation by AI. */
 (function () {
   'use strict';
-  var MOTOR = 3;
+  var MOTOR = 4;
   var P = window.SPAR, sv = P.sprak === 'sv', A = '/assets/' + P.slug + '/', M = '/assets/spar/motor/', v = '?v=' + P.v, m = '?v=' + MOTOR;
   P.S = function (a, b) { return sv ? a : b; };
   P.rubrik = P.rubrik || (sv ? P.namn.replace(/spåret$/, '<em>spåret</em>') : P.namn.replace(/Trail$/, '<em>Trail</em>'));

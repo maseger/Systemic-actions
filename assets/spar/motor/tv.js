@@ -129,8 +129,8 @@
   function el(tag, text, cls) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; }
   function textvy(kicker, rubrik, under) { $('t-kicker').textContent = kicker; $('t-rubrik').innerHTML = rubrik; $('t-under').textContent = under || ''; visa('v-text'); }
 
-  function gast(d, namn, extra) {   // utan stor skärm visar mobilerna själva ledtråd, bild och facit
-    var o = { ledtrad: '', facit: null, bild: '' }; if (sorts !== 'mobil') return o;
+  function gast(d, namn, extra) {   // mobiler utan stor skärm i närheten visar själva ledtråd, bild och facit
+    var o = { ledtrad: '', facit: null, bild: '' }; if (solo) return o;
     o.bild = sokvag(namn); Object.keys(extra || {}).forEach(function (k) { o[k] = extra[k]; }); return o;
   }
   function med(a, b) { Object.keys(b).forEach(function (k) { a[k] = b[k]; }); return a; }
@@ -488,10 +488,17 @@
     if (!solo) { lage.vard = n; lobby(); return; }
     lasUpp(); rensaFran(fortsatt ? pagaende : 1); ritaPanel(); kor(fortsatt ? pagaende : 1);
   });
-  $('delalank').addEventListener('click', function () {
-    var b = this, klart = function () { b.textContent = S('Länken är kopierad', 'Link copied'); setTimeout(function () { b.textContent = S('Skicka länken', 'Send the link'); }, 2500); };
-    if (navigator.share) navigator.share({ title: P.namn, text: S('Var med och spela ', 'Come and play ') + P.namn + S(' med mig:', ' with me:'), url: adress }).catch(function () {});
-    else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(adress).then(klart, function () {});
+  /* Länken till dem som sitter någon annanstans: &distans gör att deras skärm visar ledtråd, bild och facit även när spelet körs på tv */
+  var lank = adress + '&distans';
+  function kopiera(b) {
+    var forr = S('Kopiera länken', 'Copy the link'), klart = function () { b.textContent = S('Länken är kopierad', 'Link copied'); setTimeout(function () { b.textContent = forr; }, 2500); };
+    var reserv = function () { var t = document.createElement('textarea'); t.value = lank; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); if (ok) klart(); else window.prompt(forr, lank); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(lank).then(klart, reserv); else reserv();
+  }
+  [].forEach.call(document.querySelectorAll('.kopieralank'), function (b) { b.addEventListener('click', function () { kopiera(b); }); });
+  [].forEach.call(document.querySelectorAll('.delalank'), function (b) {
+    b.hidden = !navigator.share;
+    b.addEventListener('click', function () { navigator.share({ title: P.namn, text: S('Var med och spela ', 'Come and play ') + P.namn + S(' med mig:', ' with me:'), url: lank }).catch(function () {}); });
   });
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && har && gar) paus(true); });   // telefonen låstes eller en annan app öppnades: ingen ska missa något
   $('soloplats').addEventListener('submit', function (e) {

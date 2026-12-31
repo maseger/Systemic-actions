@@ -86,11 +86,13 @@ async def grupp(pw):
     b = await pw.chromium.launch(); tv = await b.new_page(viewport={'width': 1280, 'height': 720}); await tv.goto(URL + '?prov'); await tv.click('#valj-sallskap')
     kod = (await tv.text_content('#kodruta')).split()[-1]; mob = []
     for namn in ('Ann', 'Bo'):
-        m = await (await b.new_context(viewport={'width': 390, 'height': 844})).new_page(); await m.goto(URL + '/spela?k=' + kod); await m.fill('#namn', namn); await m.click('#f-namn button'); mob.append(m)
+        m = await (await b.new_context(viewport={'width': 390, 'height': 844}, reduced_motion='reduce')).new_page(); await m.goto(URL + '/spela?k=' + kod + ('&distans' if namn == 'Ann' else '')); await m.fill('#namn', namn); await m.click('#f-namn button'); mob.append(m)
     await tv.wait_for_function('document.querySelectorAll("#spelare li").length==2', timeout=30000); await tv.click('#starta')
     for d in range(1, 11):
         for i, m in enumerate(mob):
             await m.wait_for_selector('#v-plats:not([hidden])', timeout=90000); await m.wait_for_function('!document.getElementById("svar").disabled')
+            if d == 1 and (await m.is_visible('#gledtrad') and await m.is_visible('#gbild1')) != (i == 0): fel.append('gruppspel: ledtråden ska synas på mobilen bara för den som spelar på distans')
+            if d == 1 and i == 0: await m.screenshot(path='/tmp/%s-distans.png' % slug)
             await m.fill('#svar', delar[d - 1]['plats'] if i == 0 else 'wrong'); await m.click('#skicka')
         for i, m in enumerate(mob):
             await m.wait_for_selector('#v-tre:not([hidden])', timeout=90000); await m.wait_for_function('!document.getElementById("ta").disabled')
