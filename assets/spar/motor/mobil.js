@@ -125,9 +125,9 @@
     if (fas === 'slut' && !delat && window.SparDela) {
       var st = lage.stallning || [], i = -1; st.forEach(function (x, n) { if (x[0].toLowerCase() === minne.namn.toLowerCase()) i = n; });
       if (i >= 0) { delat = true; SparDela.visa($('dela'), { rubrik: minne.namn + ': ' + st[i][1] + S(' av ', ' of ') + SparDela.MAX + S(' poäng', ' points'), under: S('Plats ', 'Place ') + (i + 1) + S(' av ', ' of ') + st.length + S(' i sällskapet', ' in the group'),
-        text: S('Jag fick ', 'I scored ') + st[i][1] + S(' av ', ' of ') + SparDela.MAX + S(' poäng i ', ' points on ') + P.namn + S(', en ', ', a ') + P.resa + S('. Prova själv:', '. Try it yourself:') }); }
+        text: S('Jag fick ', 'I scored ') + st[i][1] + S(' av ', ' of ') + SparDela.MAX + S(' poäng i ', ' points on ') + P.namn + S(', en ', ', a ') + P.resa + S('. Prova själv:', '. Try it yourself:') }); if (window.SparPass) SparPass.visa($('dela'), P.slug, Number(st[i][1])); }
     }
-    if (fas !== 'slut') { $('dela').hidden = true; delat = false; }
+    if (fas !== 'slut') { $('dela').hidden = true; delat = false; if ($('passrad')) $('passrad').hidden = true; }
     if (egen) {   // ingen stor skärm att titta på
       if (fas === 'lobby') t = S('Du är med. Resan börjar när alla är här.', 'You are in. The journey starts when everyone is here.');
       if (fas === 'facit') t = (lage.facit || []).join('\n');

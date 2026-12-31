@@ -46,6 +46,12 @@ A family Christmas quiz in the style of *På spåret*, Swedish only and `noindex
 
 The sign-up form posts to `/api/sparbrev` (double opt-in, nothing stored before the link is opened). Confirmed addresses go to Resend with the topic *Sverigespåret · Nya orter* and `spar_sprak`; letters are sent as a broadcast to the General segment with that topic, so unsubscribing is handled by Resend.
 
+### The map of Sweden and the travel passport
+
+`assets/startsidor/orter.json` holds each trail's place name, province and position. **Add a new trail there**, or `startsidor.py` stops with a KeyError. The three watercolour maps come from `scripts/sverigekarta.py` (run again only when a crop changes); each dot lands on the most detailed map that has room for it.
+
+The passport (`assets/spar/motor/pass.js`) stamps a trail when the final standings are shown. Stamps live in the browser's own storage: no account, nothing sent to a server. The games also run on systemicactions.com, a different origin from sverigesparet.com, so the link to the passport carries the stamps after `#pass=` and the start page merges them. The same link moves a passport to another device.
+
 ## Vretaspåret (`/vretasparet`)
 
 The same *På spåret* format as Julspåret, for the area around Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo and Dalby. Swedish only and `noindex`. `/vretasparet` is the screen, `/vretasparet/spela?k=KOD` the phone page behind the QR code.

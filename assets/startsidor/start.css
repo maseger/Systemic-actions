@@ -49,3 +49,23 @@ html, body { height: auto; } html { background: var(--night); } body { min-heigh
 .sprakrad { font-size: 19px; line-height: 1.45; color: var(--cream-soft); margin: -12px 0 34px; } .sprakrad a { color: var(--copper-light); text-underline-offset: 4px; }
 .falla { position: absolute; inset-inline-start: -9999px; width: 1px !important; height: 1px; padding: 0 !important; border: 0 !important; } .onskan [aria-invalid] { border-color: var(--copper-light); }
 [dir="rtl"] .start { font-family: var(--serif), "Noto Naskh Arabic", "Geeza Pro", "Segoe UI", serif; line-height: 1.6; } [dir="rtl"] .kicker { letter-spacing: 0; font-family: inherit; font-size: 18px; }
+
+/* Sverigekartan */
+.kartor { display: grid; gap: 22px; } .karta { margin: 0; scroll-margin-top: 16px; } .karta figcaption { font-size: 21px; color: var(--copper-light); margin: 0 0 8px; }
+.karta > div { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid var(--moss); } .karta img { display: block; width: 100%; height: auto; }
+.punkt { position: absolute; width: 36px; height: 36px; margin: -18px 0 0 -18px; border-radius: 50%; } .punkt::before { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: var(--paper); border: 4px solid var(--copper); box-shadow: 0 1px 5px rgba(15,33,27,.55); box-sizing: border-box; }
+.punkt.har::before { background: var(--copper); border-color: var(--paper); border-width: 3px; } .punkt[aria-current]::before { inset: 2px; }
+.punkt span { position: absolute; left: 50%; bottom: 100%; transform: translate(-50%, 4px); background: var(--forest); color: var(--cream); font-size: 17px; line-height: 1; padding: 6px 10px; border-radius: 999px; white-space: nowrap; pointer-events: none; opacity: 0; }
+.punkt:hover, .punkt:focus-visible, .punkt[aria-current] { z-index: 2; } .punkt:hover span, .punkt:focus-visible span, .punkt[aria-current] span { opacity: 1; } .punkt:focus-visible, .klunga:focus-visible { outline: 3px solid var(--forest); outline-offset: 0; }
+.klunga { position: absolute; transform: translate(-50%, -50%); background: var(--copper); color: var(--paper) !important; font-size: 17px; line-height: 1; padding: 12px 14px; border-radius: 999px; border: 2px solid var(--paper); white-space: nowrap; text-decoration: none; box-shadow: 0 1px 6px rgba(15,33,27,.5); }
+#kartkort { display: block; } #kartkort:empty { display: none; } #kartkort a { height: auto; }
+@media (min-width: 900px) { .kartor { grid-template-columns: minmax(0, 36fr) minmax(0, 64fr); align-items: start; } .k-sverige { grid-column: 1; grid-row: 1 / span 2; } .k-malardalen { grid-column: 2; } .k-stockholm { grid-column: 2; grid-row: 2 / span 2; } #kartkort { grid-column: 1; grid-row: 3; } }
+
+/* Resepasset: tomma ringar tills orten är spelad */
+.passantal { color: var(--copper-light) !important; } .stamplar { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 18px 14px; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); }
+@media (max-width: 560px) { .stamplar { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 8px; } .stamplar b { font-size: 15px !important; } .stamplar small { font-size: 12px !important; } .stamplar a { padding: 6px !important; } }
+.stamplar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; box-sizing: border-box; width: 100%; max-width: 148px; margin: 0 auto; aspect-ratio: 1; padding: 8px; border-radius: 50%; text-align: center; text-decoration: none; color: var(--cream-soft); border: 2px dashed var(--moss); }
+.stamplar a:hover { border-color: var(--copper-light); } .stamplar a:focus-visible, .stamplar + .knapp:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; }
+.stamplar b { font-weight: 500; font-size: 18px; line-height: 1.1; overflow-wrap: anywhere; hyphens: auto; } .stamplar small { font-size: 14px; line-height: 1.2; } .stamplar small:empty { display: none; }
+.stamplar .har a { color: var(--copper-light); border: 3px double var(--copper-light); box-shadow: inset 0 0 0 5px var(--night), inset 0 0 0 6px var(--copper); transform: rotate(-7deg); } .stamplar .har:nth-child(3n) a { transform: rotate(5deg); } .stamplar .har:nth-child(4n+1) a { transform: rotate(-2deg); }
+.passlank { display: block; width: 100%; max-width: 480px; box-sizing: border-box; margin-top: 10px; font: inherit; font-size: 17px; padding: .6em .8em; border-radius: 14px; border: 2px solid var(--moss); background: var(--night); color: var(--paper); }

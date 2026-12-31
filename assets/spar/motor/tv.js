@@ -429,7 +429,7 @@
     })(d);
     return kedja.then(kartvy).then(function () {
       mem.del = ANTAL + 1; spara(); sattGar(false); $('resa').textContent = S('Slutställning', 'Final standings');
-      satt({ fas: 'slut', oppen: false, fragor: null, facit: null, bild: '' }); slutTavla(); $('bonus').hidden = !BONUS.length || !!mem.bonus; $('nytt2').hidden = false; delaResultat();
+      satt({ fas: 'slut', oppen: false, fragor: null, facit: null, bild: '' }); slutTavla(); $('bonus').hidden = !BONUS.length || !!mem.bonus; $('nytt2').hidden = false; delaResultat(); stampel();
       return spela('slut');
     });
   }
@@ -440,7 +440,7 @@
     $('bonus').hidden = true; $('nytt2').hidden = true; $('dela').hidden = true;
     return platsRunda(d).then(function () { return treRunda(d); }).then(function () {
       sattGar(false); $('resa').textContent = S('Slutställning med bonusdelen', 'Final standings with the bonus part');
-      satt({ fas: 'slut', oppen: false, fragor: null, facit: null, bild: '' }); slutTavla(); $('f-kicker').textContent = S('Tio delar och en bonusdel', 'Ten parts and a bonus part'); $('nytt2').hidden = false;
+      satt({ fas: 'slut', oppen: false, fragor: null, facit: null, bild: '' }); slutTavla(); $('f-kicker').textContent = S('Tio delar och en bonusdel', 'Ten parts and a bonus part'); $('nytt2').hidden = false; stampel();
     });
   }
   if (P.bonus) $('bonus').textContent = P.bonus;
@@ -511,6 +511,11 @@
     a = spelare[k].plats[d]; $('solosvar').value = '';
     $('solomitt').textContent = S('Ditt svar: ', 'Your answer: ') + v + S(' · lämnat på ', ' · given at ') + a[a.length - 1].niva + S(' poäng', ' points') + (a.length > 1 ? ' · ' + (a.length - 1) + S(' byte', ' change') + (a.length > 2 ? S('n', 's') : '') : '');
   });
+
+  function stampel() {   // resepasset: den som spelar på den här skärmen får sin poäng, på en tv blir det en stämpel utan poäng
+    if (!window.SparPass || !Object.keys(spelare).length) return;
+    var k = jag(); SparPass.visa($('dela'), P.slug, k ? summa(k).tot : null);
+  }
 
   /* Dela poängen när resan är slut */
   function delaResultat() {

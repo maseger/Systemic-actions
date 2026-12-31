@@ -83,8 +83,29 @@
    "fel": "Önskan kom inte fram. Försök igen.",
    "not": "Swish till Mattias Seger, 073-531 01 31. Helt frivilligt. Alla spår är gratis att spela.",
    "tom": "Inga önskningar just nu.",
-   "kofel": "Kön gick inte att hämta just nu."
-  }
+   "kofel": "Kön gick inte att hämta just nu.",
+   "pass": {
+    "p": "p",
+    "spelad": "spelad",
+    "antal": "{n} av {m} stämplar",
+    "inne": "Nya stämplar i passet: {n}.",
+    "kopierad": "Länken är kopierad. Öppna den på den andra enheten, så följer stämplarna med.",
+    "sjalv": "Kopiera länken och öppna den på den andra enheten:"
+   }
+  },
+  "karta": [
+   "Sverigekartan",
+   "Tryck på en punkt, så ser du spåret. Fyllda punkter har du redan spelat.",
+   "Hela landet",
+   "Mälardalen och Roslagen",
+   "Stockholm",
+   "{n} spår"
+  ],
+  "pass": [
+   "Resepasset",
+   "Varje ort du spelar ger en stämpel. Passet finns i den här webbläsaren, utan konto.",
+   "Flytta passet till en annan enhet"
+  ]
  },
  "en": {
   "namn": "English",
@@ -170,8 +191,29 @@
    "fel": "Your wish did not arrive. Please try again.",
    "not": "Swish (a Swedish payment app) to Mattias Seger, +46 73 531 01 31. Entirely voluntary. All trails are free to play.",
    "tom": "No wishes right now.",
-   "kofel": "The queue could not be loaded right now."
-  }
+   "kofel": "The queue could not be loaded right now.",
+   "pass": {
+    "p": "pts",
+    "spelad": "played",
+    "antal": "{n} of {m} stamps",
+    "inne": "New stamps added to your passport: {n}.",
+    "kopierad": "Link copied. Open it on the other device and your stamps come along.",
+    "sjalv": "Copy the link and open it on the other device:"
+   }
+  },
+  "karta": [
+   "The map of Sweden",
+   "Tap a dot to see the trail. Filled dots are places you have already played.",
+   "The whole country",
+   "Mälaren valley and Roslagen",
+   "Stockholm",
+   "{n} trails"
+  ],
+  "pass": [
+   "Your travel passport",
+   "Every place you play earns a stamp. The passport is kept in this browser, with no account.",
+   "Move the passport to another device"
+  ]
  },
  "es": {
   "namn": "Español",
@@ -257,8 +299,29 @@
    "fel": "Tu deseo no ha llegado. Inténtalo de nuevo.",
    "not": "Swish (una aplicación de pago sueca) a Mattias Seger, +46 73 531 01 31. Totalmente voluntario. Todas las rutas son gratis.",
    "tom": "Ahora mismo no hay deseos.",
-   "kofel": "No se ha podido cargar la cola."
-  }
+   "kofel": "No se ha podido cargar la cola.",
+   "pass": {
+    "p": "ptos.",
+    "spelad": "jugada",
+    "antal": "{n} de {m} sellos",
+    "inne": "Sellos nuevos en tu pasaporte: {n}.",
+    "kopierad": "Enlace copiado. Ábrelo en el otro dispositivo y tus sellos irán con él.",
+    "sjalv": "Copia el enlace y ábrelo en el otro dispositivo:"
+   }
+  },
+  "karta": [
+   "El mapa de Suecia",
+   "Toca un punto para ver la ruta. Los puntos rellenos son lugares que ya has jugado.",
+   "Todo el país",
+   "Valle de Mälaren y Roslagen",
+   "Estocolmo",
+   "{n} rutas"
+  ],
+  "pass": [
+   "Tu pasaporte de viaje",
+   "Cada lugar que juegas te da un sello. El pasaporte se guarda en este navegador, sin cuenta.",
+   "Llevar el pasaporte a otro dispositivo"
+  ]
  },
  "fr": {
   "namn": "Français",
@@ -344,8 +407,29 @@
    "fel": "Votre souhait n’est pas arrivé. Réessayez.",
    "not": "Swish (une application de paiement suédoise) à Mattias Seger, +46 73 531 01 31. Entièrement volontaire. Tous les parcours sont gratuits.",
    "tom": "Aucun souhait pour le moment.",
-   "kofel": "La file n’a pas pu être chargée."
-  }
+   "kofel": "La file n’a pas pu être chargée.",
+   "pass": {
+    "p": "pts",
+    "spelad": "déjà joué",
+    "antal": "{n} tampons sur {m}",
+    "inne": "Nouveaux tampons dans votre passeport : {n}.",
+    "kopierad": "Lien copié. Ouvrez-le sur l’autre appareil et vos tampons suivront.",
+    "sjalv": "Copiez le lien et ouvrez-le sur l’autre appareil :"
+   }
+  },
+  "karta": [
+   "La carte de Suède",
+   "Touchez un point pour voir le parcours. Les points pleins sont les lieux déjà joués.",
+   "Tout le pays",
+   "Vallée du Mälaren et Roslagen",
+   "Stockholm",
+   "{n} parcours"
+  ],
+  "pass": [
+   "Votre passeport de voyage",
+   "Chaque lieu joué vous donne un tampon. Le passeport est gardé dans ce navigateur, sans compte.",
+   "Transférer le passeport vers un autre appareil"
+  ]
  },
  "de": {
   "namn": "Deutsch",
@@ -431,8 +515,29 @@
    "fel": "Dein Wunsch ist nicht angekommen. Versuch es noch einmal.",
    "not": "Swish (eine schwedische Bezahl-App) an Mattias Seger, +46 73 531 01 31. Ganz freiwillig. Alle Touren sind kostenlos.",
    "tom": "Im Moment keine Wünsche.",
-   "kofel": "Die Liste konnte gerade nicht geladen werden."
-  }
+   "kofel": "Die Liste konnte gerade nicht geladen werden.",
+   "pass": {
+    "p": "Pkt.",
+    "spelad": "gespielt",
+    "antal": "{n} von {m} Stempeln",
+    "inne": "Neue Stempel in deinem Pass: {n}.",
+    "kopierad": "Link kopiert. Öffne ihn auf dem anderen Gerät, dann kommen deine Stempel mit.",
+    "sjalv": "Kopier den Link und öffne ihn auf dem anderen Gerät:"
+   }
+  },
+  "karta": [
+   "Die Schwedenkarte",
+   "Tipp auf einen Punkt, um die Tour zu sehen. Gefüllte Punkte hast du schon gespielt.",
+   "Das ganze Land",
+   "Mälartal und Roslagen",
+   "Stockholm",
+   "{n} Touren"
+  ],
+  "pass": [
+   "Dein Reisepass",
+   "Für jeden gespielten Ort gibt es einen Stempel. Der Pass liegt in diesem Browser, ganz ohne Konto.",
+   "Pass auf ein anderes Gerät mitnehmen"
+  ]
  },
  "fi": {
   "namn": "Suomi",
@@ -518,8 +623,29 @@
    "fel": "Toive ei mennyt perille. Yritä uudelleen.",
    "not": "Swish (ruotsalainen maksusovellus) saajalle Mattias Seger, +46 73 531 01 31. Täysin vapaaehtoista. Kaikki reitit ovat ilmaisia.",
    "tom": "Ei toiveita juuri nyt.",
-   "kofel": "Jonoa ei voitu hakea juuri nyt."
-  }
+   "kofel": "Jonoa ei voitu hakea juuri nyt.",
+   "pass": {
+    "p": "p.",
+    "spelad": "pelattu",
+    "antal": "{n}/{m} leimaa",
+    "inne": "Uusia leimoja passissasi: {n}.",
+    "kopierad": "Linkki on kopioitu. Avaa se toisessa laitteessa, niin leimat tulevat mukana.",
+    "sjalv": "Kopioi linkki ja avaa se toisessa laitteessa:"
+   }
+  },
+  "karta": [
+   "Ruotsin kartta",
+   "Napauta pistettä, niin näet reitin. Täytetyt pisteet olet jo pelannut.",
+   "Koko maa",
+   "Mälarinlaakso ja Roslagen",
+   "Tukholma",
+   "{n} reittiä"
+  ],
+  "pass": [
+   "Matkapassi",
+   "Jokaisesta pelatusta paikasta saat leiman. Passi säilyy tässä selaimessa ilman tiliä.",
+   "Siirrä passi toiseen laitteeseen"
+  ]
  },
  "ar": {
   "namn": "العربية",
@@ -605,7 +731,28 @@
    "fel": "لم يصل طلبك. حاول مرة أخرى.",
    "not": "عبر Swish (تطبيق دفع سويدي) إلى Mattias Seger، ‎+46 73 531 01 31. الدعم اختياري تمامًا، وكل المسارات مجانية.",
    "tom": "لا توجد طلبات الآن.",
-   "kofel": "تعذّر تحميل القائمة الآن."
-  }
+   "kofel": "تعذّر تحميل القائمة الآن.",
+   "pass": {
+    "p": "نقطة",
+    "spelad": "تم اللعب",
+    "antal": "الأختام: {n} من {m}",
+    "inne": "أختام جديدة في جوازك: {n}.",
+    "kopierad": "تم نسخ الرابط. افتحه على الجهاز الآخر لتنتقل أختامك معه.",
+    "sjalv": "انسخ الرابط وافتحه على الجهاز الآخر:"
+   }
+  },
+  "karta": [
+   "خريطة السويد",
+   "اضغط على نقطة لترى المسار. النقاط الممتلئة هي الأماكن التي لعبتها.",
+   "البلد كله",
+   "وادي Mälaren وRoslagen",
+   "ستوكهولم",
+   "المسارات: {n}"
+  ],
+  "pass": [
+   "جواز سفرك",
+   "كل مكان تلعبه يمنحك ختمًا. يُحفظ الجواز في هذا المتصفح من دون حساب.",
+   "انقل الجواز إلى جهاز آخر"
+  ]
  }
 }

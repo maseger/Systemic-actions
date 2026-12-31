@@ -71,6 +71,8 @@ async def solo(pw, bredd, hojd, namn):
     if karta['p'] != 10 or karta['n'] != 10 or karta['bild'] < 1200: fel.append('%s: kartvyn %s' % (namn, karta))
     if tot != '40': fel.append('%s: slutpoäng %s, väntade 40 (fem rätta platser på 6 poäng + tio rätta a-svar)' % (namn, tot))
     if not dela: fel.append('%s: delningsrutan visas inte' % namn)
+    st = await p.evaluate('({s: JSON.parse(localStorage.getItem("sparpass") || "{}")["%s"], r: (document.getElementById("passrad") || {}).textContent || ""})' % slug)
+    if not st['s'] or st['s']['p'] != int(tot) or (SV and 'stämpel' not in st['r']): fel.append('%s: stämpeln i resepasset %s' % (namn, st))
     if skript: fel.append('%s: skriptfel %s' % (namn, skript[:2]))
     if saknas: fel.append('%s: %d filer svarade inte, t.ex. %s' % (namn, len(saknas), saknas[0]))
     print(namn, 'klar: karta', karta, 'poäng', tot); await b.close()
