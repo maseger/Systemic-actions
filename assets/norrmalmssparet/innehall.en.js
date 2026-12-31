@@ -43,7 +43,7 @@ window.NORRMALM_DELAR = [
   "fragor": [
    {
     "q": "Which artist painted Midwinter's Sacrifice, which hangs in the great staircase?",
-    "facit": "Carl Larsson |",
+    "facit": "Carl Larsson",
     "ratt": "larsson"
    },
    {
@@ -53,7 +53,7 @@ window.NORRMALM_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: a nation. Which band made the song Seven Nation Army?",
-    "facit": "The White Stripes |",
+    "facit": "The White Stripes",
     "ratt": "stripes"
    }
   ]
@@ -77,7 +77,7 @@ window.NORRMALM_DELAR = [
    },
    {
     "q": "Every spring some sixty cherry trees blossom here. From which country does the custom of celebrating the blossom come?",
-    "facit": "Japan |",
+    "facit": "Japan",
     "ratt": "japan"
    },
    {
@@ -101,7 +101,7 @@ window.NORRMALM_DELAR = [
   "fragor": [
    {
     "q": "Which architect designed Kulturhuset?",
-    "facit": "Peter Celsing |",
+    "facit": "Peter Celsing",
     "ratt": "celsing"
    },
    {
@@ -111,7 +111,7 @@ window.NORRMALM_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: from superellipse to Superman. Which planet did he come from?",
-    "facit": "Krypton |",
+    "facit": "Krypton",
     "ratt": "krypton"
    }
   ]
@@ -130,7 +130,7 @@ window.NORRMALM_DELAR = [
   "fragor": [
    {
     "q": "Which queen had invited Descartes to Stockholm?",
-    "facit": "Christina |",
+    "facit": "Christina",
     "ratt": "kristina|christina"
    },
    {
@@ -159,17 +159,17 @@ window.NORRMALM_DELAR = [
   "fragor": [
    {
     "q": "Which Swedish astronomer gave his name to the temperature scale with a hundred degrees?",
-    "facit": "Anders Celsius |",
+    "facit": "Anders Celsius",
     "ratt": "celsius"
    },
    {
     "q": "Which planet was discovered in 1781 by William Herschel?",
-    "facit": "Uranus |",
+    "facit": "Uranus",
     "ratt": "uranus"
    },
    {
     "q": "Wordplay with a long jump: from stargazing to Star Wars. What is Luke Skywalker's father called?",
-    "facit": "Darth Vader (Anakin Skywalker) |",
+    "facit": "Darth Vader (Anakin Skywalker)",
     "ratt": "vader|anakin"
    }
   ]
@@ -193,12 +193,12 @@ window.NORRMALM_DELAR = [
    },
    {
     "q": "What is the decimal system for libraries that an American created in the 1870s called?",
-    "facit": "Dewey |",
+    "facit": "Dewey",
     "ratt": "dewey"
    },
    {
     "q": "Wordplay with a long jump: bibliotek comes from the Greek for book. Which book, with almost the same name, is the world's most widely spread?",
-    "facit": "The Bible |",
+    "facit": "The Bible",
     "ratt": "bibel|bible"
    }
   ]
@@ -217,17 +217,17 @@ window.NORRMALM_DELAR = [
   "fragor": [
    {
     "q": "Which German town got Europe's first porcelain factory, in 1710?",
-    "facit": "Meissen |",
+    "facit": "Meissen",
     "ratt": "meis"
    },
    {
     "q": "To which town by Lake Vänern did production move in the 1930s?",
-    "facit": "Lidköping |",
+    "facit": "Lidköping",
     "ratt": "lidkoping"
    },
    {
     "q": "Wordplay with a long jump: those who work with pipes are plumbers. Which plumber in a red cap has been jumping around in video games since the 1980s?",
-    "facit": "Mario |",
+    "facit": "Mario",
     "ratt": "mario"
    }
   ]
@@ -246,12 +246,12 @@ window.NORRMALM_DELAR = [
   "fragor": [
    {
     "q": "Which island does Västerbron cross on its way to Södermalm?",
-    "facit": "Långholmen |",
+    "facit": "Långholmen",
     "ratt": "langholm"
    },
    {
     "q": "Which morning newspaper has its tower block right beside the park?",
-    "facit": "Dagens Nyheter |",
+    "facit": "Dagens Nyheter",
     "ratt": "dagens nyheter|\\bdn\\b"
    },
    {
@@ -280,12 +280,12 @@ window.NORRMALM_DELAR = [
    },
    {
     "q": "How tall is the tower in metres, to within ten?",
-    "facit": "106 metres |",
+    "facit": "106 metres",
     "ratt": "\\b(9[6-9]|10\\d|11[0-6])\\b|hundrasex"
    },
    {
     "q": "Wordplay with a long jump: a blue that never was. Which painter had a Blue Period in the early 1900s?",
-    "facit": "Pablo Picasso |",
+    "facit": "Pablo Picasso",
     "ratt": "picasso"
    }
   ]

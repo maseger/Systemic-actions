@@ -14,7 +14,7 @@ window.UPPSALA_DELAR = [
   "fragor": [
    {
     "q": "What was the German chronicler who described the temple called?",
-    "facit": "Adam of Bremen |",
+    "facit": "Adam of Bremen",
     "ratt": "adam|bremen"
    },
    {
@@ -24,7 +24,7 @@ window.UPPSALA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: old. In which city is the football ground Old Trafford?",
-    "facit": "Manchester |",
+    "facit": "Manchester",
     "ratt": "manchester"
    }
   ]
@@ -48,12 +48,12 @@ window.UPPSALA_DELAR = [
    },
    {
     "q": "Which architect led the rebuilding in the 1880s? He also left his mark on the cathedral in Lund.",
-    "facit": "Helgo Zettervall |",
+    "facit": "Helgo Zettervall",
     "ratt": "zetterval|setterval"
    },
    {
     "q": "Wordplay with a long jump: in German such a church is called a Dom, and the most famous one stands in Cologne. Which river flows past it?",
-    "facit": "The Rhine |",
+    "facit": "The Rhine",
     "ratt": "rhen|rhein|rhine"
    }
   ]
@@ -72,17 +72,17 @@ window.UPPSALA_DELAR = [
   "fragor": [
    {
     "q": "Which professor had the anatomical theatre built?",
-    "facit": "Olof Rudbeck (the Elder) |",
+    "facit": "Olof Rudbeck (the Elder)",
     "ratt": "rudbeck"
    },
    {
     "q": "The museum's most famous object is an art cabinet full of secret compartments and curiosities. Which German city is it named after?",
-    "facit": "Augsburg |",
+    "facit": "Augsburg",
     "ratt": "augsburg"
    },
    {
     "q": "Wordplay with a long jump: the dome. The world's most famous brick dome was designed by Brunelleschi. In which Italian city does it stand?",
-    "facit": "Florence |",
+    "facit": "Florence",
     "ratt": "florens|firenze|florence"
    }
   ]
@@ -101,17 +101,17 @@ window.UPPSALA_DELAR = [
   "fragor": [
    {
     "q": "In which extinct language is the Silver Bible written?",
-    "facit": "Gothic |",
+    "facit": "Gothic",
     "ratt": "gotisk|gothic"
    },
    {
     "q": "Which chancellor gave the Silver Bible to the university in 1669?",
-    "facit": "Magnus Gabriel De la Gardie |",
+    "facit": "Magnus Gabriel De la Gardie",
     "ratt": "gardie"
    },
    {
     "q": "Wordplay with a long jump: Carolina also exists in the USA, one north and one south. In the northern one two brothers made the world's first powered flight in 1903. What was their last name?",
-    "facit": "Wright |",
+    "facit": "Wright",
     "ratt": "wright"
    }
   ]
@@ -130,12 +130,12 @@ window.UPPSALA_DELAR = [
   "fragor": [
    {
     "q": "Which king had the building begun in 1549?",
-    "facit": "Gustav Vasa |",
+    "facit": "Gustav Vasa",
     "ratt": "vasa"
    },
    {
     "q": "What are the murders of 1567 called, after the family that was struck?",
-    "facit": "The Sture murders |",
+    "facit": "The Sture murders",
     "ratt": "sture"
    },
    {
@@ -159,17 +159,17 @@ window.UPPSALA_DELAR = [
   "fragor": [
    {
     "q": "Into which bay of Lake Mälaren does the river flow?",
-    "facit": "Ekoln |",
+    "facit": "Ekoln",
     "ratt": "ekoln"
    },
    {
     "q": "What was the river called before it changed its name? It is also the name of a town with a silver mine in Västmanland.",
-    "facit": "Sala (Salaån) |",
+    "facit": "Sala (Salaån)",
     "ratt": "\\bsala"
    },
    {
     "q": "Wordplay with a long jump: a fyr is a lighthouse in Swedish. The most famous lighthouse of antiquity stood on the island of Pharos. Outside which city?",
-    "facit": "Alexandria |",
+    "facit": "Alexandria",
     "ratt": "alexandria"
    }
   ]
@@ -188,17 +188,17 @@ window.UPPSALA_DELAR = [
   "fragor": [
    {
     "q": "Vicke Lindstrand is best known for another material than ceramics, at Orrefors and Kosta. Which one?",
-    "facit": "Glass |",
+    "facit": "Glass",
     "ratt": "glas"
    },
    {
     "q": "The group eventually owned Sweden's oldest porcelain factory, founded in 1726. What is it called?",
-    "facit": "Rörstrand |",
+    "facit": "Rörstrand",
     "ratt": "rorstrand"
    },
    {
     "q": "Wordplay with a long jump: Ekeby is also the manor where the cavaliers live it up in a novel from 1891. Which Nobel laureate wrote it?",
-    "facit": "Selma Lagerlöf (Gösta Berling's Saga) |",
+    "facit": "Selma Lagerlöf (Gösta Berling's Saga)",
     "ratt": "lagerlof"
    }
   ]
@@ -222,12 +222,12 @@ window.UPPSALA_DELAR = [
    },
    {
     "q": "The roar is said to be a way of screaming out exam nerves. What is Edvard Munch's famous painting on the same theme called?",
-    "facit": "The Scream |",
+    "facit": "The Scream",
     "ratt": "skri|scream"
    },
    {
     "q": "Wordplay with a long jump: ten o'clock at night is twenty-two hundred hours. Which novel by Joseph Heller has the number twenty-two in its title?",
-    "facit": "Catch-22 |",
+    "facit": "Catch-22",
     "ratt": "moment|catch"
    }
   ]
@@ -256,7 +256,7 @@ window.UPPSALA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: a lily and a king. Which country's kings had golden lilies in their coat of arms?",
-    "facit": "France |",
+    "facit": "France",
     "ratt": "frankrike|france"
    }
   ]
@@ -275,7 +275,7 @@ window.UPPSALA_DELAR = [
   "fragor": [
    {
     "q": "Linnaeus gave humans their scientific name. Which one?",
-    "facit": "Homo sapiens |",
+    "facit": "Homo sapiens",
     "ratt": "homo|sapiens"
    },
    {
@@ -285,7 +285,7 @@ window.UPPSALA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: start with the hammer. Which rapper in baggy trousers had a worldwide hit in 1990 with U Can't Touch This?",
-    "facit": "MC Hammer |",
+    "facit": "MC Hammer",
     "ratt": "hammer"
    }
   ]

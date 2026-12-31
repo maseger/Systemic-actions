@@ -14,7 +14,7 @@ window.ATLANTA_DELAR = [
   "fragor": [
    {
     "q": "Vad heter hjältinnan i Borta med vinden?",
-    "facit": "Scarlett O'Hara |",
+    "facit": "Scarlett O'Hara",
     "ratt": "scarlet|\\bo ?hara"
    },
    {
@@ -43,7 +43,7 @@ window.ATLANTA_DELAR = [
   "fragor": [
    {
     "q": "En jordnötsodlare från Plains var guvernör här, och har en staty utanför. Senare blev han president. Vem är han?",
-    "facit": "Jimmy Carter |",
+    "facit": "Jimmy Carter",
     "ratt": "carter"
    },
    {
@@ -101,12 +101,12 @@ window.ATLANTA_DELAR = [
   "fragor": [
    {
     "q": "En boxare tände elden vid invigningen. Vem var det?",
-    "facit": "Muhammad Ali |",
+    "facit": "Muhammad Ali",
     "ratt": "\\bali\\b|muham+ad|cassius"
    },
    {
     "q": "Vilken amerikansk gymnast landade sitt sista hopp på en skadad fot, och bars till prispallen av sin tränare?",
-    "facit": "Kerri Strug |",
+    "facit": "Kerri Strug",
     "ratt": "strug"
    },
    {
@@ -130,7 +130,7 @@ window.ATLANTA_DELAR = [
   "fragor": [
    {
     "q": "Mannen med pengarna var med och grundade en kedja byggvaruhus där personalen har orange förkläden. Vilken?",
-    "facit": "The Home Depot |",
+    "facit": "The Home Depot",
     "ratt": "depot"
    },
    {
@@ -140,7 +140,7 @@ window.ATLANTA_DELAR = [
    },
    {
     "q": "Ordlek med långt hopp: Aquarius är Vattumannen. Från vilken musikal kommer sången om Vattumannens tidsålder?",
-    "facit": "Hair |",
+    "facit": "Hair",
     "ratt": "\\bhair\\b"
    }
   ]
@@ -159,7 +159,7 @@ window.ATLANTA_DELAR = [
   "fragor": [
    {
     "q": "I april 2016 gav en sångare sin sista konsert här, en vecka innan han dog. Hans färg var lila. Vem var han?",
-    "facit": "Prince |",
+    "facit": "Prince",
     "ratt": "\\bprince\\b"
    },
    {
@@ -193,12 +193,12 @@ window.ATLANTA_DELAR = [
    },
    {
     "q": "Sears byggde också en skyskrapa i Chicago som var högst i världen. Vad heter den i dag?",
-    "facit": "Willis Tower |",
+    "facit": "Willis Tower",
     "ratt": "willis"
    },
    {
     "q": "Ordlek med långt hopp: från ungdomens källa till en man som blir yngre för varje år, spelad av Brad Pitt. Vad heter han?",
-    "facit": "Benjamin Button |",
+    "facit": "Benjamin Button",
     "ratt": "button"
    }
   ]
@@ -217,7 +217,7 @@ window.ATLANTA_DELAR = [
   "fragor": [
    {
     "q": "Booker T. Washington höll ett berömt tal här 1895. Vilken skola i Alabama ledde han?",
-    "facit": "Tuskegee |",
+    "facit": "Tuskegee",
     "ratt": "tuske"
    },
    {
@@ -246,12 +246,12 @@ window.ATLANTA_DELAR = [
   "fragor": [
    {
     "q": "Vem spelade huvudpersonen, Katniss Everdeen, i filmerna?",
-    "facit": "Jennifer Lawrence |",
+    "facit": "Jennifer Lawrence",
     "ratt": "lawrence"
    },
    {
     "q": "Här var målet i en säsong av ett tv-program där lag tävlar runt jorden. Vad heter programmet?",
-    "facit": "The Amazing Race |",
+    "facit": "The Amazing Race",
     "ratt": "amazing"
    },
    {
@@ -280,7 +280,7 @@ window.ATLANTA_DELAR = [
    },
    {
     "q": "Vandringsleden som korsar floden börjar i Georgia. I vilken delstat slutar den?",
-    "facit": "Maine |",
+    "facit": "Maine",
     "ratt": "\\bmaine\\b"
    },
    {

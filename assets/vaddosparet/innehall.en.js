@@ -19,12 +19,12 @@ window.VADDO_DELAR = [
    },
    {
     "q": "Sweden's first steam dredger was used. The designer was an Englishman who has been called the father of Swedish engineering industry. What was his name?",
-    "facit": "Samuel Owen |",
+    "facit": "Samuel Owen",
     "ratt": "owen"
    },
    {
     "q": "Wordplay with a long jump: Väddö sounds like vad, a bet. Who bet that he could travel around the world in eighty days, in Jules Verne's novel?",
-    "facit": "Phileas Fogg |",
+    "facit": "Phileas Fogg",
     "ratt": "fogg|phileas|fileas"
    }
   ]
@@ -43,12 +43,12 @@ window.VADDO_DELAR = [
   "fragor": [
    {
     "q": "The folk high school is a Nordic invention. In which country was the first one founded, in 1844?",
-    "facit": "Denmark |",
+    "facit": "Denmark",
     "ratt": "danmark|denmark"
    },
    {
     "q": "A bascule bridge opens in the middle. Which world-famous one crosses the Thames in London?",
-    "facit": "Tower Bridge |",
+    "facit": "Tower Bridge",
     "ratt": "tower"
    },
    {
@@ -72,7 +72,7 @@ window.VADDO_DELAR = [
   "fragor": [
    {
     "q": "The most famous lighthouse of antiquity was one of the seven wonders of the world. In which city did it stand?",
-    "facit": "Alexandria (the lighthouse of Pharos) |",
+    "facit": "Alexandria (the lighthouse of Pharos)",
     "ratt": "alexandria|faros|pharos"
    },
    {
@@ -82,7 +82,7 @@ window.VADDO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: pigg is Swedish for a spike. What kind of animal with spikes is the video game character Sonic?",
-    "facit": "Hedgehog |",
+    "facit": "Hedgehog",
     "ratt": "igelkott|hedgehog"
    }
   ]
@@ -101,7 +101,7 @@ window.VADDO_DELAR = [
   "fragor": [
    {
     "q": "The Walloons gave their name to a kind of forging. In which present-day country is Wallonia?",
-    "facit": "Belgium |",
+    "facit": "Belgium",
     "ratt": "belgien|belgium"
    },
    {
@@ -111,7 +111,7 @@ window.VADDO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: split the name into ort and tala, to speak. Who gave the speech I Have a Dream in Washington in 1963?",
-    "facit": "Martin Luther King |",
+    "facit": "Martin Luther King",
     "ratt": "luther king|\\bking\\b|mlk"
    }
   ]
@@ -130,12 +130,12 @@ window.VADDO_DELAR = [
   "fragor": [
    {
     "q": "Which American showed in the 1700s, with the help of a kite, that lightning is electricity, and invented the lightning rod?",
-    "facit": "Benjamin Franklin |",
+    "facit": "Benjamin Franklin",
     "ratt": "franklin"
    },
    {
     "q": "The foot of the font is of Gotland limestone. What is the town on Gotland called that is known for its city wall?",
-    "facit": "Visby |",
+    "facit": "Visby",
     "ratt": "visby"
    },
    {
@@ -188,17 +188,17 @@ window.VADDO_DELAR = [
   "fragor": [
    {
     "q": "What is the local speedway team called, which has won several Swedish championships?",
-    "facit": "Rospiggarna |",
+    "facit": "Rospiggarna",
     "ratt": "rospigg"
    },
    {
     "q": "Paper was invented about two thousand years ago. In which country?",
-    "facit": "China |",
+    "facit": "China",
     "ratt": "kina|china"
    },
    {
     "q": "Wordplay with a long jump: a hall. In which American city is the Rock and Roll Hall of Fame?",
-    "facit": "Cleveland |",
+    "facit": "Cleveland",
     "ratt": "cleveland|cleavland|cliveland"
    }
   ]
@@ -217,17 +217,17 @@ window.VADDO_DELAR = [
   "fragor": [
    {
     "q": "Which dance, named after an aviator, is danced at the camp?",
-    "facit": "Lindy hop |",
+    "facit": "Lindy hop",
     "ratt": "lindy"
    },
    {
     "q": "In which district of New York was the dance born, at the Savoy Ballroom?",
-    "facit": "Harlem |",
+    "facit": "Harlem",
     "ratt": "harlem"
    },
    {
     "q": "Wordplay with a long jump: mister. Who owns the monkey Mr Nilsson?",
-    "facit": "Pippi Longstocking |",
+    "facit": "Pippi Longstocking",
     "ratt": "pippi"
    }
   ]
@@ -251,12 +251,12 @@ window.VADDO_DELAR = [
    },
    {
     "q": "From Ellan the boat goes to an island where scouts have had camps for generations. What is the island called?",
-    "facit": "Vässarö |",
+    "facit": "Vässarö",
     "ratt": "vassaro|vasaro"
    },
    {
     "q": "Wordplay with a long jump: who sang and danced with an umbrella in the film Singin' in the Rain?",
-    "facit": "Gene Kelly |",
+    "facit": "Gene Kelly",
     "ratt": "kelly"
    }
   ]
@@ -275,12 +275,12 @@ window.VADDO_DELAR = [
   "fragor": [
    {
     "q": "Which artist and author, creator of the tramp Kolingen, bought a house here in 1900?",
-    "facit": "Albert Engström |",
+    "facit": "Albert Engström",
     "ratt": "engstrom"
    },
    {
     "q": "The ferry goes to Eckerö on Åland. What is Åland's only town called?",
-    "facit": "Mariehamn |",
+    "facit": "Mariehamn",
     "ratt": "marieham"
    },
    {

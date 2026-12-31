@@ -46,6 +46,12 @@ A family Christmas quiz in the style of *På spåret*, Swedish only and `noindex
 
 The sign-up form posts to `/api/sparbrev` (double opt-in, nothing stored before the link is opened). Confirmed addresses go to Resend with the topic *Sverigespåret · Nya orter* and `spar_sprak`; letters are sent as a broadcast to the General segment with that topic, so unsubscribing is handled by Resend.
 
+### The look: Vreta Collective
+
+The Sverigespåret pages carry the class `vc` on `<main>` (Trail of Places does not): big capitals in Instrument Sans with the last part of the name in Bodoni Moda italic, the nine team colours of Vreta Collective as a band, the map of the whole country in the page header with rails out to every place, and the watercolours as tall posters in one row per map. The rules are at the end of `assets/startsidor/start.css`; `liv.js` lets posters and headings glide in. A dot on a map shows that trail's card under the same map (`pass.js` copies the poster marked `data-kort`).
+
+`assets/spar/motor/bakgrund.js` draws thin lines behind the content instead of a plain green surface: one motif per trail, taken from the place (tree rings for Vreta, the royal mounds for Uppsala, waves for Gotland …), and contour lines with a gold thread on the start page. **A new trail gets a motif of its own worked out from its slug**; to give it a hand-made one, add a line to `MOTIV` in that file. The motif is full on the opening page of a game and faint during play, off in high-contrast mode, and still when reduced motion is asked for.
+
 ### The map of Sweden and the travel passport
 
 `assets/startsidor/orter.json` holds each trail's place name, province and position. **Add a new trail there**, or `startsidor.py` stops with a KeyError. The three watercolour maps come from `scripts/sverigekarta.py` (run again only when a crop changes); each dot lands on the most detailed map that has room for it.
@@ -74,7 +80,7 @@ After the final standings a player can add the score to a home place (`assets/sp
 
 ### Read more afterwards, and the school package
 
-`python3 scripts/lasmer.py` turns `assets/lasmer/<slug>.txt` into `/<slug>/las-mer` (Swedish) and `/<slug>/read-more` (English): a short story, visiting tips, a map link and the sources for each of the ten places. Every fact must be found in a listed source. Three trails have it so far (Nacka, Uppsala, Vreta); a new one also goes into the list in `assets/spar/motor/lasmer.js`, which shows the link after the final standings. Run the script again when a trail's images, names or map change.
+`python3 scripts/lasmer.py` turns `assets/lasmer/<slug>.txt` into `/<slug>/las-mer` (Swedish) and `/<slug>/read-more` (English): a short story, visiting tips, a map link and the sources for each of the ten places. Every fact must be found in a listed source. Five trails have it so far (Nacka, Norrmalm, Söder, Uppsala, Vreta); a new one also goes into the list in `assets/spar/motor/lasmer.js`, which shows the link after the final standings. Run the script again when a trail's images, names or map change.
 
 `/skolpaket?spar=<slug>&sprak=sv|en` (`assets/skolpaket/`) prints any trail on paper: leader's sheet, clues and answers to read aloud, answer sheet, question sheet, map with answers and a sheet for making a trail of one's own. It reads the trail's own package, so nothing needs updating when a trail is added.
 
@@ -88,7 +94,7 @@ After the final standings a player can add the score to a home place (`assets/sp
 
 `assets/tema/teman.json` gathers ten places from different trails around a theme: Slottsresan, Kyrkoresan, Bruksresan, Naturresan and Forntidsresan. `python3 scripts/tema.py` writes each one as a thin package (`/slottsresan` and so on). Clues and questions are copied from the trails, pictures and narration are used where they already are: the image names point into the trails' folders, and `SparTema` in `sek.js` tells `tv.js` where each clip is. **Run it again, and then `startsidor.py`, when a trail that is part of a theme has changed.** The introduction and the closing line have no narration. Theme trips do not count in the passport or Place against place.
 
-`api/sparutskick.js` makes the letter about new trails. After a push to `main` that changes `orter.json`, `.github/workflows/sparbrev.yml` waits for Vercel and calls it. It compares the trails on the site with the letters already in Resend (the slugs are in the broadcast's name), and makes one letter in Swedish and English about what is new, at most one a day. **The letter stays a draft until the environment variable `SPARBREV_SKICKA` is `ja` in Vercel, which needs Mattias' yes.** `GET /api/sparutskick?visa=<slug>` shows what a letter looks like.
+`api/sparutskick.js` makes the letter about new trails. After a push to `main` that changes `orter.json`, `.github/workflows/sparbrev.yml` waits for Vercel and calls it. It compares the trails on the site with the letters already in Resend (the slugs are in the broadcast's name), and makes one letter about what is new, at most one a day. The letter is in Swedish with a button to the English version, which opens in the browser (`?visa=<slug>&sprak=en`) and has a button back. **The letter stays a draft until the environment variable `SPARBREV_SKICKA` is `ja` in Vercel, which needs Mattias' yes.** `GET /api/sparutskick?visa=<slug>` shows what a letter looks like.
 
 ## Vretaspåret (`/vretasparet`)
 

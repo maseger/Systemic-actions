@@ -14,7 +14,7 @@ window.SOLNA_DELAR = [
   "fragor": [
    {
     "q": "Magnus Gabriel De la Gardie also extended a castle by Lake Vänern. Which one?",
-    "facit": "Läckö |",
+    "facit": "Läckö",
     "ratt": "lacko"
    },
    {
@@ -24,7 +24,7 @@ window.SOLNA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: add two letters to the dog's name and get a town that was buried in ash in the year 79. Which volcano was behind it?",
-    "facit": "Vesuvius |",
+    "facit": "Vesuvius",
     "ratt": "vesuv"
    }
   ]
@@ -43,17 +43,17 @@ window.SOLNA_DELAR = [
   "fragor": [
    {
     "q": "On which Danish island do four famous round churches stand?",
-    "facit": "Bornholm |",
+    "facit": "Bornholm",
     "ratt": "bornholm"
    },
    {
     "q": "A painting by Albertus Pictor in Täby Church inspired a famous film scene. What does the knight play against Death?",
-    "facit": "Chess |",
+    "facit": "Chess",
     "ratt": "schack|chess|shack"
    },
    {
     "q": "Wordplay with a long jump: split the city's name into sol and Na. Which element has the chemical symbol Na?",
-    "facit": "Sodium |",
+    "facit": "Sodium",
     "ratt": "natrium|sodium"
    }
   ]
@@ -72,17 +72,17 @@ window.SOLNA_DELAR = [
   "fragor": [
    {
     "q": "Where was the engineer Andrée heading in his balloon in 1897?",
-    "facit": "The North Pole |",
+    "facit": "The North Pole",
     "ratt": "nordpol|north pole"
    },
    {
     "q": "In which film from 1942 does Ingrid Bergman play opposite Humphrey Bogart?",
-    "facit": "Casablanca |",
+    "facit": "Casablanca",
     "ratt": "casablanca"
    },
    {
     "q": "Wordplay with a long jump: north, and a little more. In which Hitchcock film is Cary Grant chased by an aeroplane across a cornfield?",
-    "facit": "North by Northwest |",
+    "facit": "North by Northwest",
     "ratt": "sista minuten|north by"
    }
   ]
@@ -101,7 +101,7 @@ window.SOLNA_DELAR = [
   "fragor": [
    {
     "q": "What is the Crown Princess couple's eldest child, born in 2012, called?",
-    "facit": "Estelle |",
+    "facit": "Estelle",
     "ratt": "estell"
    },
    {
@@ -135,12 +135,12 @@ window.SOLNA_DELAR = [
    },
    {
     "q": "A Swedish poet wrote a song about the butterfly seen at Haga. He is the country's best-loved songwriter of the 1700s. What was his name?",
-    "facit": "Carl Michael Bellman |",
+    "facit": "Carl Michael Bellman",
     "ratt": "bellman"
    },
    {
     "q": "Wordplay with a long jump: the metal has the chemical symbol Cu, after the Latin name of an island in the Mediterranean. Which island?",
-    "facit": "Cyprus |",
+    "facit": "Cyprus",
     "ratt": "cypern|cyprus"
    }
   ]
@@ -159,17 +159,17 @@ window.SOLNA_DELAR = [
   "fragor": [
    {
     "q": "What is the Rococo theatre by the palace called?",
-    "facit": "Confidencen |",
+    "facit": "Confidencen",
     "ratt": "confiden|konfiden"
    },
    {
     "q": "Which opera singer brought the theatre back to life, and led it for decades?",
-    "facit": "Kjerstin Dellert |",
+    "facit": "Kjerstin Dellert",
     "ratt": "dellert"
    },
    {
     "q": "Wordplay with a long jump: add two letters to the man's name and get a mountain with a cable car. In which Norwegian city is Ulriken?",
-    "facit": "Bergen |",
+    "facit": "Bergen",
     "ratt": "bergen"
    }
   ]
@@ -188,17 +188,17 @@ window.SOLNA_DELAR = [
   "fragor": [
    {
     "q": "Which country won the World Cup final at the old Råsunda in 1958?",
-    "facit": "Brazil |",
+    "facit": "Brazil",
     "ratt": "brasil|brazil"
    },
    {
     "q": "Who scored all four of Sweden's goals in the opening match against England in 2012?",
-    "facit": "Zlatan Ibrahimović |",
+    "facit": "Zlatan Ibrahimović",
     "ratt": "zlatan|ibra"
    },
    {
     "q": "Wordplay with a long jump: the berries with cream. Which tennis tournament are they closely associated with?",
-    "facit": "Wimbledon |",
+    "facit": "Wimbledon",
     "ratt": "wimbledon|wimbeldon"
    }
   ]
@@ -222,12 +222,12 @@ window.SOLNA_DELAR = [
    },
    {
     "q": "Who wrote the novel that The Phantom Carriage is based on?",
-    "facit": "Selma Lagerlöf |",
+    "facit": "Selma Lagerlöf",
     "ratt": "lagerlof"
    },
    {
     "q": "Wordplay with a long jump: another film town has a sign on a hill. What did the sign say at first?",
-    "facit": "Hollywoodland |",
+    "facit": "Hollywoodland",
     "ratt": "hollywoodland|hollywood land"
    }
   ]
@@ -246,7 +246,7 @@ window.SOLNA_DELAR = [
   "fragor": [
    {
     "q": "What is the neighbouring lake in Solna called, only a few hundred metres to the east?",
-    "facit": "Råstasjön |",
+    "facit": "Råstasjön",
     "ratt": "rasta"
    },
    {
@@ -256,7 +256,7 @@ window.SOLNA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: golf and birds. What is it called in golf when you finish a hole one stroke under par?",
-    "facit": "Birdie |",
+    "facit": "Birdie",
     "ratt": "birdie|birdy"
    }
   ]
@@ -280,7 +280,7 @@ window.SOLNA_DELAR = [
    },
    {
     "q": "In which city is Freia's chocolate factory?",
-    "facit": "Oslo |",
+    "facit": "Oslo",
     "ratt": "oslo"
    },
    {

@@ -19,12 +19,12 @@ window.VASTERGOTLANDS_DELAR = [
    },
    {
     "q": "Which make of car was built in the town for many years?",
-    "facit": "Saab |",
+    "facit": "Saab",
     "ratt": "\\bsa+b\\b"
    },
    {
     "q": "Wordplay with a long jump: which Bond film from 2012 ends in fall?",
-    "facit": "Skyfall |",
+    "facit": "Skyfall",
     "ratt": "sky ?fal"
    }
   ]
@@ -43,17 +43,17 @@ window.VASTERGOTLANDS_DELAR = [
   "fragor": [
    {
     "q": "What was the merchant's surname?",
-    "facit": "Abrahamson |",
+    "facit": "Abrahamson",
     "ratt": "abraham"
    },
    {
     "q": "The school subject that made the place known got its own word in English, borrowed from Swedish. Which word?",
-    "facit": "Sloyd |",
+    "facit": "Sloyd",
     "ratt": "sloyd|sloid|slojd"
    },
    {
     "q": "Wordplay with a long jump: which carved wooden puppet had a nose that grew when he lied?",
-    "facit": "Pinocchio |",
+    "facit": "Pinocchio",
     "ratt": "pin+oc+h?i?o|pin+o[ck]+[ij]?o"
    }
   ]
@@ -72,7 +72,7 @@ window.VASTERGOTLANDS_DELAR = [
   "fragor": [
    {
     "q": "Which king found his third wife here?",
-    "facit": "Gustav Vasa |",
+    "facit": "Gustav Vasa",
     "ratt": "\\bvasa\\b|gusta[fv] (den )?(i|1|forste)\\b"
    },
    {
@@ -101,17 +101,17 @@ window.VASTERGOTLANDS_DELAR = [
   "fragor": [
    {
     "q": "In which county is the church, although it lies in the province of Västergötland?",
-    "facit": "Jönköping County |",
+    "facit": "Jönköping County",
     "ratt": "jonkoping|jkpg"
    },
    {
     "q": "Vättern is Sweden's second largest lake. Which is the third largest?",
-    "facit": "Mälaren |",
+    "facit": "Mälaren",
     "ratt": "\\bmalar"
    },
    {
     "q": "Wordplay with a long jump: change the a to an o, and Habo becomes a hobo. Who played the tramp with a cane and a bowler hat in the silent films?",
-    "facit": "Charlie Chaplin |",
+    "facit": "Charlie Chaplin",
     "ratt": "chap+lin|charl[iey]+"
    }
   ]
@@ -130,17 +130,17 @@ window.VASTERGOTLANDS_DELAR = [
   "fragor": [
    {
     "q": "Sweden had lost a large area in 1809, and wanted to be able to defend itself in the middle of the country. Which area?",
-    "facit": "Finland |",
+    "facit": "Finland",
     "ratt": "finland|finsk"
    },
    {
     "q": "Who suggested the place? He is best known for leading the building of the Göta Canal.",
-    "facit": "Baltzar von Platen |",
+    "facit": "Baltzar von Platen",
     "ratt": "platen|balt[sz]+ar"
    },
    {
     "q": "Wordplay with a long jump: Borg is also a surname. Who lost to Björn Borg in the 1980 Wimbledon final?",
-    "facit": "John McEnroe |",
+    "facit": "John McEnroe",
     "ratt": "m[a]?c ?[ie]n+r"
    }
   ]
@@ -169,7 +169,7 @@ window.VASTERGOTLANDS_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: in Norse mythology a squirrel runs up and down the world tree. What is it called?",
-    "facit": "Ratatosk |",
+    "facit": "Ratatosk",
     "ratt": "rat+[ao]?[td]?[ao]?t?[ao]sk"
    }
   ]
@@ -198,7 +198,7 @@ window.VASTERGOTLANDS_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: what is the first name of the psychiatrist Crane in the TV series from Seattle?",
-    "facit": "Frasier |",
+    "facit": "Frasier",
     "ratt": "fra[sz]+i?e?r|niles"
    }
   ]
@@ -217,7 +217,7 @@ window.VASTERGOTLANDS_DELAR = [
   "fragor": [
    {
     "q": "Which city is Birger Jarl usually said to have founded?",
-    "facit": "Stockholm |",
+    "facit": "Stockholm",
     "ratt": "stoc?k+?holm|sthlm"
    },
    {
@@ -227,7 +227,7 @@ window.VASTERGOTLANDS_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: jarl is earl in English. Which citrus fruit gives Earl Grey tea its flavour?",
-    "facit": "Bergamot |",
+    "facit": "Bergamot",
     "ratt": "bergamot"
    }
   ]
@@ -251,12 +251,12 @@ window.VASTERGOTLANDS_DELAR = [
    },
    {
     "q": "The limestone holds fossils of an extinct sea animal with its shell in three parts. What is it called?",
-    "facit": "Trilobite |",
+    "facit": "Trilobite",
     "ratt": "tril+obit"
    },
    {
     "q": "Wordplay with a long jump: wild garlic smells of garlic. Which count from Transylvania would have kept away?",
-    "facit": "Dracula |",
+    "facit": "Dracula",
     "ratt": "dra[ck]+ula"
    }
   ]
@@ -285,7 +285,7 @@ window.VASTERGOTLANDS_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: a leak to the newspapers brought down an American president in 1974. What is the scandal called, which begins with water?",
-    "facit": "Watergate |",
+    "facit": "Watergate",
     "ratt": "water ?gate"
    }
   ]

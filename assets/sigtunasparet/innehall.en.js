@@ -24,7 +24,7 @@ window.SIGTUNA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: the street would be Main Street in English. Which band released the album Exile on Main St. in 1972?",
-    "facit": "The Rolling Stones |",
+    "facit": "The Rolling Stones",
     "ratt": "stones"
    }
   ]
@@ -53,7 +53,7 @@ window.SIGTUNA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: in which musical does Tony sing about a girl he has just met, called Maria?",
-    "facit": "West Side Story |",
+    "facit": "West Side Story",
     "ratt": "west ?side"
    }
   ]
@@ -72,7 +72,7 @@ window.SIGTUNA_DELAR = [
   "fragor": [
    {
     "q": "In which battle did the royal saint fall, in 1030?",
-    "facit": "Stiklestad |",
+    "facit": "Stiklestad",
     "ratt": "stiklestad|stikklestad"
    },
    {
@@ -82,7 +82,7 @@ window.SIGTUNA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: without a roof, in the middle of winter. In which Disney film does the snowman Olaf long for summer?",
-    "facit": "Frozen |",
+    "facit": "Frozen",
     "ratt": "frost|frozen"
    }
   ]
@@ -101,7 +101,7 @@ window.SIGTUNA_DELAR = [
   "fragor": [
    {
     "q": "Stockholm's is considerably larger. Which architect designed it?",
-    "facit": "Ragnar Östberg |",
+    "facit": "Ragnar Östberg",
     "ratt": "ostberg"
    },
    {
@@ -111,7 +111,7 @@ window.SIGTUNA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: råd means advice. Which small green Jedi Master gives his advice with the words in reverse order?",
-    "facit": "Yoda |",
+    "facit": "Yoda",
     "ratt": "yoda"
    }
   ]
@@ -159,7 +159,7 @@ window.SIGTUNA_DELAR = [
   "fragor": [
    {
     "q": "What was the count who bought the estate in 1653 called? He also left his mark on Läckö Castle.",
-    "facit": "Magnus Gabriel De la Gardie |",
+    "facit": "Magnus Gabriel De la Gardie",
     "ratt": "gardie"
    },
    {
@@ -169,7 +169,7 @@ window.SIGTUNA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: yarn is thread. Who gave Theseus a thread, so that he found his way out of the labyrinth?",
-    "facit": "Ariadne |",
+    "facit": "Ariadne",
     "ratt": "ariadne"
    }
   ]
@@ -188,17 +188,17 @@ window.SIGTUNA_DELAR = [
   "fragor": [
    {
     "q": "Which architect designed both this palace and the one in Stockholm?",
-    "facit": "Nicodemus Tessin the Younger |",
+    "facit": "Nicodemus Tessin the Younger",
     "ratt": "tessin"
    },
    {
     "q": "The man who was killed in 1810 was called Axel von Fersen. Which French queen was he close to?",
-    "facit": "Marie Antoinette |",
+    "facit": "Marie Antoinette",
     "ratt": "antoinet|antoanet"
    },
    {
     "q": "Wordplay with a long jump: one more stone. Which stone made it possible to read the Egyptian hieroglyphs?",
-    "facit": "The Rosetta Stone |",
+    "facit": "The Rosetta Stone",
     "ratt": "rosett"
    }
   ]
@@ -222,12 +222,12 @@ window.SIGTUNA_DELAR = [
    },
    {
     "q": "As a young woman Desideria had been engaged to a man who became emperor. Who?",
-    "facit": "Napoleon |",
+    "facit": "Napoleon",
     "ratt": "napoleon"
    },
    {
     "q": "Wordplay with a long jump: roses and gunpowder. In which band do the guitarist Slash and the singer Axl Rose play?",
-    "facit": "Guns N' Roses |",
+    "facit": "Guns N' Roses",
     "ratt": "guns"
    }
   ]
@@ -246,7 +246,7 @@ window.SIGTUNA_DELAR = [
   "fragor": [
    {
     "q": "What is the capital of Ireland called?",
-    "facit": "Dublin |",
+    "facit": "Dublin",
     "ratt": "dublin"
    },
    {
@@ -256,7 +256,7 @@ window.SIGTUNA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: in the middle of the name is a la. In which film from 2016 do Emma Stone and Ryan Gosling dance through Los Angeles?",
-    "facit": "La La Land |",
+    "facit": "La La Land",
     "ratt": "la ?la"
    }
   ]
@@ -275,12 +275,12 @@ window.SIGTUNA_DELAR = [
   "fragor": [
    {
     "q": "Which airport, opened in 1936, was Stockholm's main one before that?",
-    "facit": "Bromma |",
+    "facit": "Bromma",
     "ratt": "bromma"
    },
    {
     "q": "Which three-letter code is on the luggage tag when you fly here?",
-    "facit": "ARN |",
+    "facit": "ARN",
     "ratt": "\\barn\\b|\\ba r n\\b"
    },
    {
