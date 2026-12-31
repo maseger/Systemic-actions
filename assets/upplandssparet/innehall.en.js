@@ -24,7 +24,7 @@ window.UPPLANDS_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: pictor is Latin for painter. What is the board game called where you draw a word for your team to guess?",
-    "facit": "Pictionary |",
+    "facit": "Pictionary",
     "ratt": "pictionar|piktionar|picktionar"
    }
   ]
@@ -43,17 +43,17 @@ window.UPPLANDS_DELAR = [
   "fragor": [
    {
     "q": "What was the count and field marshal who had it built called?",
-    "facit": "Carl Gustaf Wrangel |",
+    "facit": "Carl Gustaf Wrangel",
     "ratt": "wrangel|vrangel"
    },
    {
     "q": "The castle's most famous painting shows an emperor with a face of fruit and vegetables. Which Italian painted it?",
-    "facit": "Giuseppe Arcimboldo |",
+    "facit": "Giuseppe Arcimboldo",
     "ratt": "arc[a-z]*bold"
    },
    {
     "q": "Wordplay with a long jump: in an abbey in northern Italy the monk William of Baskerville solves a series of murders. What is the novel by Umberto Eco called?",
-    "facit": "The Name of the Rose |",
+    "facit": "The Name of the Rose",
     "ratt": "rosens namn|name of the rose"
    }
   ]
@@ -111,7 +111,7 @@ window.UPPLANDS_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: swap v for f, and älv becomes alf, almost an elf. What is the elf with the bow in The Lord of the Rings called?",
-    "facit": "Legolas |",
+    "facit": "Legolas",
     "ratt": "leg[aeo]las"
    }
   ]
@@ -130,17 +130,17 @@ window.UPPLANDS_DELAR = [
   "fragor": [
    {
     "q": "What was the family that owned the works called?",
-    "facit": "De Geer |",
+    "facit": "De Geer",
     "ratt": "de ?geer|\\bgeer\\b|de ?jer|de ?ger\\b"
    },
    {
     "q": "The organ in the church from the 1720s is widely known, and is named after its builder. What was he called?",
-    "facit": "Cahman |",
+    "facit": "Cahman",
     "ratt": "[ck]ah?man"
    },
    {
     "q": "Wordplay with a long jump: löv is a leaf. Which Norseman with almost the same first name sailed to Vinland around the year 1000?",
-    "facit": "Leif Eriksson |",
+    "facit": "Leif Eriksson",
     "ratt": "\\bleif\\b|\\blejf\\b"
    }
   ]
@@ -159,12 +159,12 @@ window.UPPLANDS_DELAR = [
   "fragor": [
    {
     "q": "What was the inventor who built the steam engine called?",
-    "facit": "Mårten Triewald |",
+    "facit": "Mårten Triewald",
     "ratt": "tri+e?[vw]ald"
    },
    {
     "q": "The famous iron went to England and became steel. In which city, known for its knives and cutlery?",
-    "facit": "Sheffield |",
+    "facit": "Sheffield",
     "ratt": "sh?ef+i?e?ld"
    },
    {
@@ -188,7 +188,7 @@ window.UPPLANDS_DELAR = [
   "fragor": [
    {
     "q": "Which neighbouring town did the first burghers come from?",
-    "facit": "Östhammar |",
+    "facit": "Östhammar",
     "ratt": "osthammar|osthamar"
    },
    {
@@ -222,12 +222,12 @@ window.UPPLANDS_DELAR = [
    },
    {
     "q": "The island's church is a mission house that was moved here from Stockholm in 1928. On which of Stockholm's islands did it stand before?",
-    "facit": "Kungsholmen |",
+    "facit": "Kungsholmen",
     "ratt": "kungsholm"
    },
    {
     "q": "Wordplay with a long jump: a beacon. Remove an e. What do you then have on your breakfast plate?",
-    "facit": "Bacon |",
+    "facit": "Bacon",
     "ratt": "bacon|bejkon|flask"
    }
   ]
@@ -251,12 +251,12 @@ window.UPPLANDS_DELAR = [
    },
    {
     "q": "In the famous theorem: what is the longest side of the triangle called?",
-    "facit": "The hypotenuse |",
+    "facit": "The hypotenuse",
     "ratt": "h[yi]p+ot"
    },
    {
     "q": "Wordplay with a long jump: Fram was also a polar ship. Which Norwegian sailed south in it and was first to the South Pole?",
-    "facit": "Roald Amundsen |",
+    "facit": "Roald Amundsen",
     "ratt": "amundsen|amundson"
    }
   ]
@@ -275,7 +275,7 @@ window.UPPLANDS_DELAR = [
   "fragor": [
    {
     "q": "It lies between two islands. One is Vaxön with the town. What is the other called?",
-    "facit": "Rindö |",
+    "facit": "Rindö",
     "ratt": "\\brindo"
    },
    {
@@ -285,7 +285,7 @@ window.UPPLANDS_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: wax does not like heat. Who in the Greek legend flew too close to the sun, so that his wings fell apart?",
-    "facit": "Icarus |",
+    "facit": "Icarus",
     "ratt": "i[kc]+ar[ou]"
    }
   ]

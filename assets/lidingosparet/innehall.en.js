@@ -14,17 +14,17 @@ window.LIDINGO_DELAR = [
   "fragor": [
    {
     "q": "What is the strait that it crosses called?",
-    "facit": "Lilla Värtan |",
+    "facit": "Lilla Värtan",
     "ratt": "vartan"
    },
    {
     "q": "What is the tramway that crosses to the island called?",
-    "facit": "Lidingöbanan |",
+    "facit": "Lidingöbanan",
     "ratt": "lidingobana"
    },
    {
     "q": "Wordplay with a long jump: which duo sang about one over troubled water?",
-    "facit": "Simon & Garfunkel |",
+    "facit": "Simon & Garfunkel",
     "ratt": "garfunkel"
    }
   ]
@@ -43,17 +43,17 @@ window.LIDINGO_DELAR = [
   "fragor": [
    {
     "q": "What was the sculptor's wife called, who was an artist herself?",
-    "facit": "Olga |",
+    "facit": "Olga",
     "ratt": "olga"
    },
    {
     "q": "Which god of the sea stands as a fountain by the same sculptor in Gothenburg?",
-    "facit": "Poseidon |",
+    "facit": "Poseidon",
     "ratt": "poseidon"
    },
    {
     "q": "Wordplay with a long jump: take away an l from Milles and get a jazz legend. Which instrument did Miles Davis play?",
-    "facit": "Trumpet |",
+    "facit": "Trumpet",
     "ratt": "trumpet"
    }
   ]
@@ -72,7 +72,7 @@ window.LIDINGO_DELAR = [
   "fragor": [
    {
     "q": "Which noble family at Djursholm had it built? The councillor's first name was Svante.",
-    "facit": "Banér |",
+    "facit": "Banér",
     "ratt": "baner"
    },
    {
@@ -82,7 +82,7 @@ window.LIDINGO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: a lind is a lime tree. Which Lind was called the Swedish Nightingale?",
-    "facit": "Jenny Lind |",
+    "facit": "Jenny Lind",
     "ratt": "jenny"
    }
   ]
@@ -101,7 +101,7 @@ window.LIDINGO_DELAR = [
   "fragor": [
    {
     "q": "Which prize did Gustaf Dalén receive in 1912?",
-    "facit": "The Nobel Prize in Physics |",
+    "facit": "The Nobel Prize in Physics",
     "ratt": "nobel"
    },
    {
@@ -111,7 +111,7 @@ window.LIDINGO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: the company's name is the same backwards. What is a word called that reads the same both ways?",
-    "facit": "Palindrome |",
+    "facit": "Palindrome",
     "ratt": "palindrom"
    }
   ]
@@ -130,7 +130,7 @@ window.LIDINGO_DELAR = [
   "fragor": [
    {
     "q": "In which capital did Raoul Wallenberg save thousands of people in 1944?",
-    "facit": "Budapest |",
+    "facit": "Budapest",
     "ratt": "budapest"
    },
    {
@@ -140,7 +140,7 @@ window.LIDINGO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: kappa is also a Greek letter. Which letter comes right after it in the Greek alphabet?",
-    "facit": "Lambda |",
+    "facit": "Lambda",
     "ratt": "lambda|lamda"
    }
   ]
@@ -188,7 +188,7 @@ window.LIDINGO_DELAR = [
   "fragor": [
    {
     "q": "Which estate on the mainland long owned large parts of Lidingö?",
-    "facit": "Djursholm |",
+    "facit": "Djursholm",
     "ratt": "djursholm"
    },
    {
@@ -198,7 +198,7 @@ window.LIDINGO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: what is the elf with the bow in The Lord of the Rings called?",
-    "facit": "Legolas |",
+    "facit": "Legolas",
     "ratt": "legolas"
    }
   ]
@@ -217,7 +217,7 @@ window.LIDINGO_DELAR = [
   "fragor": [
    {
     "q": "Which bank owns the conference centre Södergarn next door?",
-    "facit": "Handelsbanken |",
+    "facit": "Handelsbanken",
     "ratt": "handelsbank|\\bshb\\b"
    },
    {
@@ -251,12 +251,12 @@ window.LIDINGO_DELAR = [
    },
    {
     "q": "The medal is awarded by a newspaper. Which one?",
-    "facit": "Svenska Dagbladet |",
+    "facit": "Svenska Dagbladet",
     "ratt": "svenska dagbladet|\\bsvd\\b|svenskan"
    },
    {
     "q": "Wordplay with a long jump: take the dots off the place and get a particle. Which one was found at CERN in 2012?",
-    "facit": "The Higgs boson |",
+    "facit": "The Higgs boson",
     "ratt": "higgs"
    }
   ]
@@ -275,7 +275,7 @@ window.LIDINGO_DELAR = [
   "fragor": [
    {
     "q": "Which country has the most wins in the men's thirty kilometres of the race?",
-    "facit": "Kenya |",
+    "facit": "Kenya",
     "ratt": "kenya"
    },
    {
@@ -285,7 +285,7 @@ window.LIDINGO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: it is not easy being green. Which frog in the Muppets sang that?",
-    "facit": "Kermit |",
+    "facit": "Kermit",
     "ratt": "kermit"
    }
   ]

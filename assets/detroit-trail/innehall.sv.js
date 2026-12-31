@@ -14,12 +14,12 @@ window.DETROIT_DELAR = [
   "fragor": [
    {
     "q": "Frederick Law Olmsted är mest känd för en park på Manhattan. Vilken?",
-    "facit": "Central Park |",
+    "facit": "Central Park",
     "ratt": "central park"
    },
    {
     "q": "Detroitfloden rinner från Lake St. Clair till en av de stora sjöarna. Vilken?",
-    "facit": "Lake Erie (Eriesjön) |",
+    "facit": "Lake Erie (Eriesjön)",
     "ratt": "erie"
    },
    {
@@ -43,7 +43,7 @@ window.DETROIT_DELAR = [
   "fragor": [
    {
     "q": "Cadillac Square är uppkallat efter fransmannen som grundade Detroit. Vilket år: 1601, 1701 eller 1801?",
-    "facit": "1701 |",
+    "facit": "1701",
     "ratt": "1701"
    },
    {
@@ -53,7 +53,7 @@ window.DETROIT_DELAR = [
    },
    {
     "q": "Ordlek med långt hopp: från öster till Orientexpressen. Vem är Agatha Christies detektiv på tåget?",
-    "facit": "Hercule Poirot |",
+    "facit": "Hercule Poirot",
     "ratt": "poirot"
    }
   ]
@@ -77,12 +77,12 @@ window.DETROIT_DELAR = [
    },
    {
     "q": "Tidningen The Guardian grundades 1821 i vilken engelsk stad?",
-    "facit": "Manchester |",
+    "facit": "Manchester",
     "ratt": "manchester"
    },
    {
     "q": "Ordlek med långt hopp: från Guardian till Guardians of the Galaxy. Vem i gänget är en talande tvättbjörn?",
-    "facit": "Rocket |",
+    "facit": "Rocket",
     "ratt": "rocket"
    }
   ]
@@ -101,12 +101,12 @@ window.DETROIT_DELAR = [
   "fragor": [
    {
     "q": "Vem målade väggmålningarna Detroit Industry?",
-    "facit": "Diego Rivera |",
+    "facit": "Diego Rivera",
     "ratt": "rivera"
    },
    {
     "q": "Målaren kom till Detroit med sin hustru, som själv var målare. Vem var hon?",
-    "facit": "Frida Kahlo |",
+    "facit": "Frida Kahlo",
     "ratt": "kahlo|frida"
    },
    {
@@ -140,7 +140,7 @@ window.DETROIT_DELAR = [
    },
    {
     "q": "Ordlek med långt hopp: från Ford till Harrison Ford. Vilken arkeolog med piska spelade han?",
-    "facit": "Indiana Jones |",
+    "facit": "Indiana Jones",
     "ratt": "indiana|jones"
    }
   ]
@@ -169,7 +169,7 @@ window.DETROIT_DELAR = [
    },
    {
     "q": "Ordlek med långt hopp: från Fisher till Bobby Fischer. I vilken huvudstad blev han världsmästare i schack 1972?",
-    "facit": "Reykjavik |",
+    "facit": "Reykjavik",
     "ratt": "reykjav"
    }
   ]
@@ -188,17 +188,17 @@ window.DETROIT_DELAR = [
   "fragor": [
    {
     "q": "Vem grundade skivbolaget Motown?",
-    "facit": "Berry Gordy |",
+    "facit": "Berry Gordy",
     "ratt": "gordy"
    },
    {
     "q": "Vilken Motowngrupp började som fem bröder från Gary i Indiana?",
-    "facit": "The Jackson 5 |",
+    "facit": "The Jackson 5",
     "ratt": "jackson"
    },
    {
     "q": "Ordlek med långt hopp: från en hit till baseboll. Vad kallas slaget som låter slagmannen springa runt alla baser?",
-    "facit": "Home run |",
+    "facit": "Home run",
     "ratt": "home ?run|homer"
    }
   ]
@@ -222,7 +222,7 @@ window.DETROIT_DELAR = [
    },
    {
     "q": "Vilket nationellt järnvägsbolag körde de sista tågen härifrån?",
-    "facit": "Amtrak |",
+    "facit": "Amtrak",
     "ratt": "amtrak"
    },
    {
@@ -275,17 +275,17 @@ window.DETROIT_DELAR = [
   "fragor": [
    {
     "q": "Vilken kanadensisk stad ligger i andra änden?",
-    "facit": "Windsor |",
+    "facit": "Windsor",
     "ratt": "windsor"
    },
    {
     "q": "Vilken hockeyspelare, känd som Mr. Hockey, har gett namn åt den nya övergången?",
-    "facit": "Gordie Howe |",
+    "facit": "Gordie Howe",
     "ratt": "howe"
    },
    {
     "q": "Ordlek med långt hopp: Ambassadörerna är en målning från 1533 med en utdragen dödskalle över golvet. Vem målade den?",
-    "facit": "Hans Holbein |",
+    "facit": "Hans Holbein",
     "ratt": "holbein"
    }
   ]

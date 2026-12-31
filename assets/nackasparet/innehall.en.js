@@ -14,7 +14,7 @@ window.NACKA_DELAR = [
   "fragor": [
    {
     "q": "Which god ruled the sea in Greek mythology?",
-    "facit": "Poseidon |",
+    "facit": "Poseidon",
     "ratt": "poseidon"
    },
    {
@@ -24,7 +24,7 @@ window.NACKA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: cut Hellas in half. Which band sang about a highway there?",
-    "facit": "AC/DC (Highway to Hell) |",
+    "facit": "AC/DC (Highway to Hell)",
     "ratt": "ac ?dc"
    }
   ]
@@ -43,12 +43,12 @@ window.NACKA_DELAR = [
   "fragor": [
    {
     "q": "Which king had the hammer forge built in the 1550s?",
-    "facit": "Gustav Vasa |",
+    "facit": "Gustav Vasa",
     "ratt": "vasa"
    },
    {
     "q": "Brass is an alloy of two metals. One is copper. Which is the other?",
-    "facit": "Zinc |",
+    "facit": "Zinc",
     "ratt": "zink|zinc"
    },
    {
@@ -77,12 +77,12 @@ window.NACKA_DELAR = [
    },
    {
     "q": "Which company, today world famous for compressors, had its workshops in Sickla?",
-    "facit": "Atlas Copco |",
+    "facit": "Atlas Copco",
     "ratt": "atlas|copco"
    },
    {
     "q": "Wordplay with a long jump: Sickla rhymes with cykla, to cycle. In which town does the great bicycle ride around Lake Vättern start and finish?",
-    "facit": "Motala |",
+    "facit": "Motala",
     "ratt": "motala"
    }
   ]
@@ -101,7 +101,7 @@ window.NACKA_DELAR = [
   "fragor": [
    {
     "q": "What was the merchant who built the house called? His last name is also a way to cook outdoors.",
-    "facit": "Claes Grill |",
+    "facit": "Claes Grill",
     "ratt": "grill"
    },
    {
@@ -135,12 +135,12 @@ window.NACKA_DELAR = [
    },
    {
     "q": "The islet that the institution moved from was then called Gråmunkeholmen. What is it called today?",
-    "facit": "Riddarholmen |",
+    "facit": "Riddarholmen",
     "ratt": "riddarholm"
    },
    {
     "q": "Wordplay with a long jump: below lies Danvikstull. Which British rock band with a flute has Tull as its last name?",
-    "facit": "Jethro Tull |",
+    "facit": "Jethro Tull",
     "ratt": "jethro"
    }
   ]
@@ -159,7 +159,7 @@ window.NACKA_DELAR = [
   "fragor": [
    {
     "q": "Which sculptor created the work on the arc, God our Father on the Rainbow?",
-    "facit": "Carl Milles |",
+    "facit": "Carl Milles",
     "ratt": "milles"
    },
    {
@@ -169,7 +169,7 @@ window.NACKA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: the place was called Augustendal. Which August wrote The Red Room and Miss Julie?",
-    "facit": "August Strindberg |",
+    "facit": "August Strindberg",
     "ratt": "strindberg"
    }
   ]
@@ -188,12 +188,12 @@ window.NACKA_DELAR = [
   "fragor": [
    {
     "q": "What was the director who built the manor called? The last name is enough.",
-    "facit": "Herman Petersen |",
+    "facit": "Herman Petersen",
     "ratt": "peters"
    },
    {
     "q": "From which country did the East India Company bring its tea and porcelain?",
-    "facit": "China |",
+    "facit": "China",
     "ratt": "kina|china"
    },
    {
@@ -217,7 +217,7 @@ window.NACKA_DELAR = [
   "fragor": [
    {
     "q": "Which tsar ruled Russia when the galley fleet ravaged the Swedish coast?",
-    "facit": "Peter the Great |",
+    "facit": "Peter the Great",
     "ratt": "peter"
    },
    {
@@ -227,7 +227,7 @@ window.NACKA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: what is the first name of the Baggins who found the ring?",
-    "facit": "Bilbo |",
+    "facit": "Bilbo",
     "ratt": "bilbo"
    }
   ]
@@ -251,12 +251,12 @@ window.NACKA_DELAR = [
    },
    {
     "q": "Sörmlandsleden begins at a metro station in southern Stockholm. Which one?",
-    "facit": "Björkhagen |",
+    "facit": "Björkhagen",
     "ratt": "bjorkhagen"
    },
    {
     "q": "Wordplay with a long jump: erste means the first in German. Who was the first person on the moon?",
-    "facit": "Neil Armstrong |",
+    "facit": "Neil Armstrong",
     "ratt": "armstrong"
    }
   ]
@@ -275,7 +275,7 @@ window.NACKA_DELAR = [
   "fragor": [
    {
     "q": "Which banking family founded the town?",
-    "facit": "Wallenberg |",
+    "facit": "Wallenberg",
     "ratt": "wallenberg|vallenberg"
    },
    {

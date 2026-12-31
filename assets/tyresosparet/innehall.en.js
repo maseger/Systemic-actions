@@ -19,12 +19,12 @@ window.TYRESO_DELAR = [
    },
    {
     "q": "The lake below the manor is called Drevviken and is shared by four municipalities: Tyresö, Stockholm, Haninge and one more. Which one?",
-    "facit": "Huddinge |",
+    "facit": "Huddinge",
     "ratt": "huddinge"
    },
    {
     "q": "Wordplay with a long jump: the residential area is called Trollbäcken, the Troll Stream. Which Norwegian composer wrote In the Hall of the Mountain King, where the trolls dance?",
-    "facit": "Edvard Grieg |",
+    "facit": "Edvard Grieg",
     "ratt": "grieg"
    }
   ]
@@ -48,7 +48,7 @@ window.TYRESO_DELAR = [
    },
    {
     "q": "What is an indoor shopping centre called in Swedish, with a word borrowed from Italian?",
-    "facit": "Galleria |",
+    "facit": "Galleria",
     "ratt": "galleria"
    },
    {
@@ -82,7 +82,7 @@ window.TYRESO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: Al is also a chemical symbol. For which metal?",
-    "facit": "Aluminium |",
+    "facit": "Aluminium",
     "ratt": "alumin"
    }
   ]
@@ -101,17 +101,17 @@ window.TYRESO_DELAR = [
   "fragor": [
    {
     "q": "The dipper is the national bird of one of Sweden's neighbours. Which one?",
-    "facit": "Norway |",
+    "facit": "Norway",
     "ratt": "norge|norway"
    },
    {
     "q": "What is the largest paper size in the A series called, which is one square metre?",
-    "facit": "A0 |",
+    "facit": "A0",
     "ratt": "\\ba ?0\\b|a noll"
    },
    {
     "q": "Wordplay with a long jump: fors sounds like force. In which film series do people wish that it may be with you?",
-    "facit": "Star Wars |",
+    "facit": "Star Wars",
     "ratt": "star ?wars|stjarnornas krig"
    }
   ]
@@ -130,12 +130,12 @@ window.TYRESO_DELAR = [
   "fragor": [
    {
     "q": "Which unit of power is named after the Scottish steam engine builder James?",
-    "facit": "Watt |",
+    "facit": "Watt",
     "ratt": "watt"
    },
    {
     "q": "Which hero in a novel by Cervantes attacked windmills?",
-    "facit": "Don Quixote |",
+    "facit": "Don Quixote",
     "ratt": "quijote|quixote|kijote|kichote"
    },
    {
@@ -164,7 +164,7 @@ window.TYRESO_DELAR = [
    },
    {
     "q": "The builder's brother Axel Oxenstierna was chancellor. For which young queen did he govern the realm?",
-    "facit": "Christina |",
+    "facit": "Christina",
     "ratt": "kristina|christina"
    },
    {
@@ -188,7 +188,7 @@ window.TYRESO_DELAR = [
   "fragor": [
    {
     "q": "The procession left from Storkyrkan in Stockholm. Which saint fights a dragon in there, in a famous wooden sculpture?",
-    "facit": "Saint George |",
+    "facit": "Saint George",
     "ratt": "goran|george|georg"
    },
    {
@@ -198,7 +198,7 @@ window.TYRESO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: a church on a hill. Which British prime minister in the Second World War had a last name that sounds just like that?",
-    "facit": "Winston Churchill |",
+    "facit": "Winston Churchill",
     "ratt": "churchill"
    }
   ]
@@ -217,17 +217,17 @@ window.TYRESO_DELAR = [
   "fragor": [
    {
     "q": "What is the painter's home on Djurgården in Stockholm called, which today is an art museum?",
-    "facit": "Waldemarsudde |",
+    "facit": "Waldemarsudde",
     "ratt": "waldemars|valdemars"
    },
    {
     "q": "Which king was Eugen's father?",
-    "facit": "Oscar II |",
+    "facit": "Oscar II",
     "ratt": "oscar|oskar"
    },
    {
     "q": "Wordplay with a long jump: Prince is also an artist. What colour is the rain in his best-known song?",
-    "facit": "Purple |",
+    "facit": "Purple",
     "ratt": "lila|purple|purpur"
    }
   ]
@@ -256,7 +256,7 @@ window.TYRESO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: drop tele, and graf becomes the beginning of a substance of pure carbon found in pencils. Which one?",
-    "facit": "Graphite |",
+    "facit": "Graphite",
     "ratt": "grafit|graphite"
    }
   ]
@@ -275,7 +275,7 @@ window.TYRESO_DELAR = [
   "fragor": [
    {
     "q": "Sweden got its first national parks in 1909. One of them is by Torneträsk and shares its name with a mountain station. Which one?",
-    "facit": "Abisko |",
+    "facit": "Abisko",
     "ratt": "abisko"
    },
    {
@@ -285,7 +285,7 @@ window.TYRESO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: tyre. Which French maker of tyres awards stars to restaurants?",
-    "facit": "Michelin |",
+    "facit": "Michelin",
     "ratt": "michelin"
    }
   ]

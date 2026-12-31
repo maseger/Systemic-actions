@@ -14,7 +14,7 @@ window.ADALEN_DELAR = [
   "fragor": [
    {
     "q": "The record as the world's longest concrete arch lasted until 1964. In which city in the southern hemisphere was the bridge that took over built?",
-    "facit": "Sydney (Gladesville Bridge) |",
+    "facit": "Sydney (Gladesville Bridge)",
     "ratt": "sydney|gladesville"
    },
    {
@@ -43,17 +43,17 @@ window.ADALEN_DELAR = [
   "fragor": [
    {
     "q": "Who directed the film Ådalen 31, released in 1969?",
-    "facit": "Bo Widerberg |",
+    "facit": "Bo Widerberg",
     "ratt": "widerberg|viderberg"
    },
    {
     "q": "What was the prime minister who led the government in the spring of 1931 called?",
-    "facit": "Carl Gustaf Ekman |",
+    "facit": "Carl Gustaf Ekman",
     "ratt": "ekman"
    },
    {
     "q": "Wordplay with a long jump: lunde is the Norwegian name of a seabird with a colourful beak. What is it called in English, just like a famous publisher of children's books?",
-    "facit": "Puffin |",
+    "facit": "Puffin",
     "ratt": "puffin"
    }
   ]
@@ -72,17 +72,17 @@ window.ADALEN_DELAR = [
   "fragor": [
    {
     "q": "In which event did Sandra Näslund win Olympic gold in Beijing in 2022?",
-    "facit": "Ski cross |",
+    "facit": "Ski cross",
     "ratt": "ski ?cross|skidcross|skier ?cross"
    },
    {
     "q": "The town shares its airport with a neighbouring town further up the river. Which one?",
-    "facit": "Sollefteå |",
+    "facit": "Sollefteå",
     "ratt": "solleftea"
    },
    {
     "q": "Wordplay with a long jump: a kram is a hug. What was the first name of the author Hugo, who wrote Les Misérables?",
-    "facit": "Victor |",
+    "facit": "Victor",
     "ratt": "victor|viktor"
    }
   ]
@@ -111,7 +111,7 @@ window.ADALEN_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: in Berlin they say ick instead of ich. Which American president said Ich bin ein Berliner?",
-    "facit": "John F. Kennedy |",
+    "facit": "John F. Kennedy",
     "ratt": "kennedy|jfk"
    }
   ]
@@ -140,7 +140,7 @@ window.ADALEN_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: from boxes to boxing. Which boxer said he floated like a butterfly and stung like a bee?",
-    "facit": "Muhammad Ali |",
+    "facit": "Muhammad Ali",
     "ratt": "\\bali\\b|cassius|clay"
    }
   ]
@@ -159,17 +159,17 @@ window.ADALEN_DELAR = [
   "fragor": [
    {
     "q": "Which town was founded in the 1580s and took over as the centre of the province?",
-    "facit": "Härnösand |",
+    "facit": "Härnösand",
     "ratt": "harnosand"
    },
    {
     "q": "The bailiffs were not always popular. Who led the revolt against King Eric's bailiffs that began in Bergslagen in 1434?",
-    "facit": "Engelbrekt |",
+    "facit": "Engelbrekt",
     "ratt": "engelbre"
    },
    {
     "q": "Wordplay with a long jump: the king's farm. What is the estate in Memphis called where The King, Elvis Presley, lived?",
-    "facit": "Graceland |",
+    "facit": "Graceland",
     "ratt": "graceland|grace land"
    }
   ]
@@ -198,7 +198,7 @@ window.ADALEN_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: borrow some sand and sprinkle it in their eyes. Which band recorded the song Enter Sandman?",
-    "facit": "Metallica |",
+    "facit": "Metallica",
     "ratt": "metallica|metalica"
    }
   ]
@@ -227,7 +227,7 @@ window.ADALEN_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: a Swedish ytter is a winger in football. Which Brazilian winger, whose name means wren, was world champion in 1958 and 1962?",
-    "facit": "Garrincha |",
+    "facit": "Garrincha",
     "ratt": "gar+inch?a"
    }
   ]
@@ -256,7 +256,7 @@ window.ADALEN_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: häx sounds like hex, which means six in Greek. Who is said to have composed the Iliad and the Odyssey in hexameter?",
-    "facit": "Homer |",
+    "facit": "Homer",
     "ratt": "homer"
    }
   ]
@@ -280,12 +280,12 @@ window.ADALEN_DELAR = [
    },
    {
     "q": "In 1398 the castle passed to a Nordic queen, who created the Kalmar Union. What was her name?",
-    "facit": "Margaret (Margareta) |",
+    "facit": "Margaret (Margareta)",
     "ratt": "margaret|margret|margrete"
    },
    {
     "q": "Wordplay with a long jump: from holm to Holmes. On which street in London does Sherlock Holmes live?",
-    "facit": "Baker Street |",
+    "facit": "Baker Street",
     "ratt": "baker"
    }
   ]
