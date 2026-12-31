@@ -173,7 +173,9 @@ def las(slug):
     kalla = ROT / 'assets' / slug / 'bild' / (b + '-a.jpg'); assert kalla.exists(), kalla
     Image.open(kalla).convert('RGB').resize((640, 360), Image.LANCZOS).save(UT / (slug + '.jpg'), quality=80, progressive=True)
     pk = json.loads((ROT / 'assets' / slug / 'paket.json').read_text(encoding='utf-8'))
-    return dict(slug=slug, pfx=pk['pfx'], v=pk['v'], titel=g(r'<title>([^<]*)'), text=text[0].upper() + text[1:] + '.', andra=pk['andra']['namn'], andratext=(lambda r: r[0].upper() + r[1:] + '.')(re.sub(r'^(quiz journey|frågeresa) ', '', pk['andra']['resa'])))
+    andra = pk.get('andra') or {}
+    if not andra: print('OBS', slug, 'finns bara på ett språk: skriv %s.txt och kör scripts/trail/sprak.py' % ('sv' if slug.endswith('-trail') else 'en'))
+    return dict(slug=slug, pfx=pk['pfx'], v=pk['v'], titel=g(r'<title>([^<]*)'), text=text[0].upper() + text[1:] + '.', andra=andra.get('namn') or g(r'<title>([^<]*)'), andratext=(lambda r: r[0].upper() + r[1:] + '.')(re.sub(r'^(quiz journey|frågeresa) ', '', andra.get('resa') or text)))
 SV = 'abcdefghijklmnopqrstuvwxyzåäö–- '
 def huvud(t, titel, besk, rot, vag, omslag, alt=''):
     return f'''<!doctype html>
