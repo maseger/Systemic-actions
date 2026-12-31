@@ -110,3 +110,6 @@ html, body { height: auto; } html { background: var(--night); } body { min-heigh
 
 /* Länkar som ser ut som knappar */
 .del a.lankad { display: inline-block; line-height: 1.25; color: var(--paper); text-decoration: none; }
+
+/* Guldstämplar (guld.js) */
+.stamplar .guldstampel a { color: #F3D998; border: 3px double #E9C46A; box-shadow: inset 0 0 0 5px var(--night), inset 0 0 0 6px #E9C46A; } .guldantal { color: #F3D998; } .guldrad { font-size: 20px; line-height: 1.5; max-width: 34em; margin: 26px 0 0 !important; }

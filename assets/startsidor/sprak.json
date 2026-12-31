@@ -149,7 +149,8 @@
     "fel": "Tabellen gick inte att hämta just nu.",
     "text": "{a} utmanar {b} i Ort mot ort på Sverigespåret. Spela och lägg dina poäng till din ort!",
     "kopierad": "Utmaningen är kopierad. Klistra in den i ett meddelande eller en grupp."
-   }
+   },
+   "guld": "{n} av 10 på plats"
   },
   "karta": [
    "Sverigekartan",
@@ -212,6 +213,10 @@
    "Skol- och föreningspaket",
    "Skriv ut ett helt spår på papper: ledarblad, ledtrådar att läsa högt, svarsblad, facit, karta och ett blad för att göra ett eget spår. Utan skärmar och inloggning.",
    "Öppna paketet"
+  ],
+  "guld": [
+   "★ Guldstämpel: åk till en av platserna på riktigt, öppna spårets sida Läs mer och svara på bonusfrågan. Din position stannar i telefonen. Finns för:",
+   "Sidorna berättar också svaren, så spela först."
   ]
  },
  "en": {
@@ -364,7 +369,8 @@
     "fel": "The table could not be loaded right now.",
     "text": "{a} challenges {b} on Sverigespåret. Play and add your points to your place!",
     "kopierad": "The challenge is copied. Paste it into a message or a group."
-   }
+   },
+   "guld": "{n} of 10 visited"
   },
   "karta": [
    "The map of Sweden",
@@ -427,6 +433,10 @@
    "School and club package",
    "Print a whole trail on paper: a leader’s sheet, clues to read aloud, answer sheets, the answers, a map and a sheet for making your own trail. No screens, no accounts.",
    "Open the package"
+  ],
+  "guld": [
+   "★ Gold stamp: go to one of the places for real, open the trail’s Read more page and answer the bonus question. Your location stays in your phone. Available for:",
+   "The pages also give the answers, so play first."
   ]
  },
  "es": {
@@ -579,7 +589,8 @@
     "fel": "No se ha podido cargar la tabla.",
     "text": "{a} desafía a {b} en Sverigespåret. ¡Juega y suma tus puntos a tu lugar!",
     "kopierad": "El desafío está copiado. Pégalo en un mensaje o en un grupo."
-   }
+   },
+   "guld": "{n} de 10 visitados"
   },
   "karta": [
    "El mapa de Suecia",
@@ -642,6 +653,10 @@
    "Paquete para escuelas y asociaciones",
    "Imprime una ruta entera en papel: guía, pistas para leer en voz alta, hojas de respuestas, soluciones, mapa y una hoja para crear vuestra propia ruta. El material está en sueco y en inglés.",
    "Abrir el paquete"
+  ],
+  "guld": [
+   "★ Sello de oro: visita de verdad uno de los lugares, abre la página de la ruta y responde a la pregunta extra. Tu ubicación no sale del teléfono. Disponible para:",
+   "Las páginas, en inglés, también dan las respuestas, así que juega primero."
   ]
  },
  "fr": {
@@ -794,7 +809,8 @@
     "fel": "Le tableau n’a pas pu être chargé.",
     "text": "{a} défie {b} sur Sverigespåret. Jouez et ajoutez vos points à votre lieu !",
     "kopierad": "Le défi est copié. Collez-le dans un message ou un groupe."
-   }
+   },
+   "guld": "{n} sur 10 visités"
   },
   "karta": [
    "La carte de Suède",
@@ -857,6 +873,10 @@
    "Dossier pour écoles et associations",
    "Imprimez un parcours entier : fiche d’animation, indices à lire à voix haute, feuilles de réponses, solutions, carte et une feuille pour créer votre propre parcours. Le dossier existe en suédois et en anglais.",
    "Ouvrir le dossier"
+  ],
+  "guld": [
+   "★ Tampon d’or : rendez-vous sur l’un des lieux, ouvrez la page du parcours et répondez à la question bonus. Votre position reste dans le téléphone. Disponible pour :",
+   "Les pages, en anglais, donnent aussi les réponses : jouez d’abord."
   ]
  },
  "de": {
@@ -1009,7 +1029,8 @@
     "fel": "Die Tabelle konnte gerade nicht geladen werden.",
     "text": "{a} fordert {b} auf Sverigespåret heraus. Spiel mit und gib deine Punkte deinem Ort!",
     "kopierad": "Die Herausforderung ist kopiert. Füg sie in eine Nachricht oder Gruppe ein."
-   }
+   },
+   "guld": "{n} von 10 besucht"
   },
   "karta": [
    "Die Schwedenkarte",
@@ -1072,6 +1093,10 @@
    "Paket für Schulen und Vereine",
    "Druck eine ganze Tour auf Papier: Leitfaden, Hinweise zum Vorlesen, Antwortbögen, Lösungen, Karte und ein Blatt für eine eigene Tour. Das Material gibt es auf Schwedisch und Englisch.",
    "Paket öffnen"
+  ],
+  "guld": [
+   "★ Goldstempel: Fahr wirklich zu einem der Orte, öffne die Seite der Tour und beantworte die Bonusfrage. Dein Standort bleibt im Handy. Verfügbar für:",
+   "Die Seiten auf Englisch verraten auch die Antworten, also spiel zuerst."
   ]
  },
  "fi": {
@@ -1224,7 +1249,8 @@
     "fel": "Taulukkoa ei voitu hakea juuri nyt.",
     "text": "{a} haastaa: {b}. Pelaa Sverigespåretia ja lisää pisteesi omalle paikallesi!",
     "kopierad": "Haaste on kopioitu. Liitä se viestiin tai ryhmään."
-   }
+   },
+   "guld": "{n}/10 käyty"
   },
   "karta": [
    "Ruotsin kartta",
@@ -1287,6 +1313,10 @@
    "Paketti kouluille ja yhdistyksille",
    "Tulosta koko reitti paperille: ohjaajan sivu, ääneen luettavat vihjeet, vastauslomakkeet, oikeat vastaukset, kartta ja sivu oman reitin tekemiseen. Aineisto on ruotsiksi ja englanniksi.",
    "Avaa paketti"
+  ],
+  "guld": [
+   "★ Kultaleima: käy oikeasti jossakin paikoista, avaa reitin sivu ja vastaa lisäkysymykseen. Sijaintisi pysyy puhelimessa. Saatavilla:",
+   "Englanninkieliset sivut kertovat myös vastaukset, joten pelaa ensin."
   ]
  },
  "ar": {
@@ -1439,7 +1469,8 @@
     "fel": "تعذّر تحميل الجدول الآن.",
     "text": "{a} يتحدى {b} في Sverigespåret. العب وأضف نقاطك إلى مكانك!",
     "kopierad": "تم نسخ التحدي. الصقه في رسالة أو مجموعة."
-   }
+   },
+   "guld": "زُرت {n} من 10"
   },
   "karta": [
    "خريطة السويد",
@@ -1502,6 +1533,10 @@
    "حزمة للمدارس والجمعيات",
    "اطبع مسارًا كاملًا على الورق: ورقة للمشرف، وتلميحات تُقرأ بصوت عالٍ، وأوراق إجابة، والحلول، وخريطة، وورقة لتصميم مسار خاص بكم. المواد متوفرة بالسويدية والإنجليزية.",
    "افتح الحزمة"
+  ],
+  "guld": [
+   "★ الختم الذهبي: زُر أحد الأماكن فعلًا، وافتح صفحة المسار، وأجب عن السؤال الإضافي. موقعك يبقى في هاتفك. متوفر في:",
+   "الصفحات بالإنجليزية وتكشف الإجابات أيضًا، لذا العب أولًا."
   ]
  }
 }

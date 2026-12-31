@@ -41,7 +41,7 @@ SPRAK = json.loads((UT / 'sprak.json').read_text(encoding='utf-8')); TEXTER = js
 def namn(x, l): return x['titel'] if (l == 'sv') == x['slug'].endswith('sparet') else x['andra']   # på alla språk utom svenska är spelen på engelska
 def adr(l, del_=''): return '/sverigesparet' + ('' if l == 'sv' else '/' + l) + del_
 def skript(l, spar=()): return '<script type="application/json" id="spartext">%s</script>\n' % json.dumps(dict(SPRAK[l]['js'], spar=[[x['slug'], x['pfx'], x['v'], namn(x, l)] for x in spar]), ensure_ascii=False).replace('<', '\\u003c') + '\n'.join(
-    '<script src="%s"></script>' % x for x in ('/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', '/assets/spar/motor/pass.js?v=10', '/assets/startsidor/pass.js?v=2', '/assets/startsidor/diplom.js?v=1', '/assets/startsidor/tips.js?v=2', '/assets/startsidor/kvall.js?v=1', '/assets/startsidor/ortskamp.js?v=1', '/assets/spar/motor/ratt.js?v=8', '/assets/startsidor/dagens.js?v=2', '/assets/startsidor/onska.js?v=3', '/assets/startsidor/brev.js?v=1'))
+    '<script src="%s"></script>' % x for x in ('/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', '/assets/spar/motor/pass.js?v=13', '/assets/startsidor/guld.js?v=1', '/assets/startsidor/pass.js?v=2', '/assets/startsidor/diplom.js?v=1', '/assets/startsidor/tips.js?v=2', '/assets/startsidor/kvall.js?v=1', '/assets/startsidor/ortskamp.js?v=1', '/assets/spar/motor/ratt.js?v=8', '/assets/startsidor/dagens.js?v=2', '/assets/startsidor/onska.js?v=3', '/assets/startsidor/brev.js?v=1'))
 def sprakval(l, del_=''): return '    <nav class="sprak" aria-label="Language">' + ' '.join(
     '<a href="%s" lang="%s" hreflang="%s"%s>%s</a>' % (adr(x, del_), x, x, ' aria-current="page"' if x == l else '', SPRAK[x]['namn']) for x in SPRAK) + '</nav>\n'
 ORTER = json.loads((UT / 'orter.json').read_text(encoding='utf-8'))   # ortens namn, landskap och läge; ett nytt spår läggs till här, annars syns det varken på kartan eller i passet
@@ -94,8 +94,11 @@ def resepass(spar, l):
     </ul>
     <button class="knapp" id="passflytt" type="button" hidden>{kn}</button>
     <p class="besked" id="passbesked" role="status"></p>
-{diplom(l)}  </section>
+{guld(l)}{diplom(l)}  </section>
 '''
+def guld(l):   # spåren med sidan Läs mer har också bonusfrågor på plats
+    a, b = map(e, SPRAK[l]['guld']); s = sorted(p.stem for p in (ROT / 'assets/lasmer').glob('*.txt')); f = 'las-mer' if l == 'sv' else 'read-more'
+    return '    <p class="guldrad">%s %s. %s</p>\n' % (a, ', '.join('<a href="/%s/%s"><bdi>%s</bdi></a>' % (x, f, e(ORTER[x]['ort'])) for x in s), b)
 def diplom(l):
     r, ing, falt, tr, st = map(e, SPRAK[l]['diplom'])
     return f'''    <h3 class="under">{r}</h3>
@@ -234,7 +237,7 @@ def huvud(t, titel, besk, rot, vag, omslag, alt=''):
 <meta property="og:type" content="website">
 {alt}<link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=9">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=10">
 </head>
 <body>
 '''

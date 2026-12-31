@@ -1,0 +1,92 @@
+# Lätt läge för barn: Nackaspåret. Direction, Ideas, text and design by MS, editing and generation by AI.
+# == id. Fem ledtrådar: poäng | svenska | engelska. Tre frågor: ? | fråga med tre val i parentes | svar | samma på engelska | svar. Byggs av scripts/barn.py.
+== hellasgarden
+10 | Vi ska till en plats i skogen där många tränar och leker utomhus. | We are going to a place in the forest where many people exercise and play outdoors.
+8 | Här finns en sjö, och bredvid sjön en varm bastu. | There is a lake here, and next to the lake a warm sauna.
+6 | På vintern går det att åka skidor. Några modiga badar i det iskalla vattnet! | In winter you can ski. Some brave people swim in the ice-cold water!
+4 | Platsen har fått sitt namn av en idrottsklubb som heter Hellas. | The place is named after a sports club called Hellas.
+2 | Namnet är Hellas och sedan ordet gården. | The name is Hellas followed by gården, the Swedish word for the farm.
+? | Vad gör man i en bastu? (Svettas, fryser eller sover) | Svettas | What do you do in a sauna? (Sweat, freeze or sleep) | Sweat
+? | Vad har man på fötterna när man åker i skidspåret? (Skidor, simfötter eller rullskridskor) | Skidor | What do you wear on your feet on a ski track? (Skis, flippers or roller skates) | Skis
+? | Vilket djur bor i skogen och har stora horn? (Älg, säl eller pingvin) | Älg | Which animal lives in the forest and has big antlers? (Moose, seal or penguin) | Moose
+== nackagard
+10 | Vi ska till en gammal gård vid en bäck där vattnet forsar. | We are going to an old farm by a stream where the water rushes.
+8 | För länge sedan bankade smeder här. De gjorde lås och hästskor. | Long ago blacksmiths hammered here. They made locks and horseshoes.
+6 | Vattnet snurrade stora hjul, som malde säd till mjöl. | The water turned big wheels that ground grain into flour.
+4 | På ladugården hänger en klocka. Den ringde när det var dags att äta. | A bell hangs on the barn. It rang when it was time to eat.
+2 | Gården heter som hela kommunen: Nacka, och sedan ordet gård. | The farm has the same name as the whole municipality: Nacka, followed by gård, the Swedish word for farm.
+? | Vem har hästskor på sig? (Hästen, katten eller fisken) | Hästen | Who wears horseshoes? (The horse, the cat or the fish) | The horse
+? | Vad kan man baka av mjöl? (Bröd, glass eller saft) | Bröd | What can you bake with flour? (Bread, ice cream or juice) | Bread
+? | Vad säger en ko? (Mu, bä eller kvack) | Mu | What does a cow say? (Moo, baa or quack) | Moo
+== jaktslottet
+10 | Huset vi söker finns inte längre. I dag går folk och handlar där. | The house we are looking for is gone. Today people go shopping there.
+8 | Det var ett stort vitt hus med en trädgård. | It was a big white house with a garden.
+6 | Senare byggdes fabriker här, där man gjorde motorer. | Later factories were built here, where engines were made.
+4 | Folk brukade säga att huset hörde till en drottning som hette Kristina. | People used to say that the house belonged to a queen called Christina.
+2 | Platsen heter Sickla, och huset kallades drottningens jaktslott. | The place is called Sickla, and the house was called the queen's hunting lodge.
+? | Vad har en drottning på huvudet? (Krona, hjälm eller badmössa) | Krona | What does a queen wear on her head? (Crown, helmet or swimming cap) | Crown
+? | Vad behöver en bil för att kunna köra? (Motor, vingar eller segel) | Motor | What does a car need to drive? (Engine, wings or sails) | Engine
+? | Vilket ord rimmar på Sickla? (Pickla, hoppa eller banan) | Pickla | Which word rhymes with nickel? (Pickle, jump or banana) | Pickle
+== svindersvik
+10 | Vi ska till ett hus där en rik familj bodde bara på sommaren. | We are going to a house where a rich family lived only in summer.
+8 | Det ligger vid vattnet och är nästan 300 år gammalt. | It is by the water and is almost 300 years old.
+6 | Mannen som ägde huset tjänade pengar på skepp som hämtade te i Kina. | The man who owned the house made money from ships that fetched tea from China.
+4 | Inne i huset finns tapeter från Kina och stolar klädda med siden. | Inside the house there is wallpaper from China and chairs covered in silk.
+2 | Namnet börjar på Svinder och slutar på vik. | The name begins with Svinder and ends with vik, the Swedish word for bay.
+? | Vad gör man oftast med te? (Dricker det, kammar det eller målar med det) | Dricker det | What do you usually do with tea? (Drink it, comb it or paint with it) | Drink it
+? | Vilken årstid är varmast? (Sommaren, vintern eller hösten) | Sommaren | Which season is the warmest? (Summer, winter or autumn) | Summer
+? | Vilket djur gör silke? (Silkesmasken, hunden eller hajen) | Silkesmasken | Which animal makes silk? (The silkworm, the dog or the shark) | The silkworm
+== danvikshem
+10 | Vi ska till ett jättestort hus högt uppe på ett berg. | We are going to a huge house high up on a hill.
+8 | Det ser nästan ut som en borg, med torn och tjocka väggar. | It almost looks like a castle, with a tower and thick walls.
+6 | Det är byggt av hundratusentals tegelstenar. | It is built from hundreds of thousands of bricks.
+4 | De stora båtarna till Finland åker förbi nedanför. | The big ships to Finland pass by below.
+2 | Här bor många som är gamla. Namnet börjar på Danvik och slutar på hem. | Many elderly people live here. The name begins with Danvik and ends with hem, the Swedish word for home.
+? | Vad kallar man mammas pappa? (Morfar, kusin eller moster) | Morfar | What do you call your mother's father? (Grandfather, cousin or aunt) | Grandfather
+? | Vilken färg har tegelstenar oftast? (Röd, blå eller lila) | Röd | What colour are bricks most often? (Red, blue or purple) | Red
+? | Vad använder man för att komma upp i ett högt hus utan att gå? (Hiss, cykel eller båt) | Hiss | What takes you up a tall building without walking? (Lift, bicycle or boat) | Lift | elevator
+== nackastrand
+10 | Vi ska till en plats vid vattnet där båtarna lägger till. | We are going to a place by the water where the boats stop.
+8 | Här låg en gång en fabrik. Nu bor och jobbar många här. | There used to be a factory here. Now many people live and work here.
+6 | Ute i vattnet står en hög båge av blankt stål. | Out in the water stands a tall arc of shiny steel.
+4 | Högst upp på bågen står en figur och hänger upp stjärnor på himlen. | At the top of the arc a figure is hanging up stars in the sky.
+2 | Namnet är Nacka och sedan ett ord för platsen där man bygger sandslott. | The name is Nacka followed by strand, the Swedish word for beach.
+? | När ser man stjärnorna bäst? (På natten, på dagen eller vid lunch) | På natten | When do you see the stars best? (At night, in the daytime or at lunch) | At night
+? | Vad heter stjärnan som lyser på dagen? (Solen, månen eller Mars) | Solen | What is the star that shines in the daytime? (The sun, the moon or Mars) | The sun
+? | Vad har en båt för att stanna kvar på samma ställe? (Ankare, handbroms eller hjul) | Ankare | What does a boat use to stay in the same place? (Anchor, handbrake or wheels) | Anchor
+== nyckelviken
+10 | Vi ska till en gul herrgård med en stor trädgård. | We are going to a yellow manor house with a big garden.
+8 | Här finns en gård med får, getter och höns som man får hälsa på. | There is a farm with sheep, goats and hens that you can visit.
+6 | För länge sedan låg här en krog, där sjömän stannade och åt. | Long ago there was an inn here where sailors stopped to eat.
+4 | Namnet börjar med det man låser upp dörren med. | The name begins with the thing you use to unlock a door.
+2 | Säg nyckel och sedan viken. | Say nyckel, the Swedish word for key, and then viken, the bay.
+? | Vad får vi från höns? (Ägg, mjölk eller ull) | Ägg | What do we get from hens? (Eggs, milk or wool) | Eggs
+? | Vad får vi från får? (Ull, honung eller ägg) | Ull | What do we get from sheep? (Wool, honey or eggs) | Wool
+? | Vad passar en nyckel i? (Ett lås, en strumpa eller en soppa) | Ett lås | What does a key fit into? (A lock, a sock or a soup) | A lock
+== baggensstaket
+10 | Vi ska till ett smalt vatten mellan två skogar. | We are going to a narrow strip of water between two forests.
+8 | Små båtar åker här, men stora skepp har svårt att komma fram. | Small boats pass here, but big ships can hardly get through.
+6 | För 300 år sedan kom ryska båtar hit och ville ta sig till Stockholm. | 300 years ago Russian boats came here and wanted to get to Stockholm.
+4 | De svenska soldaterna stoppade dem, och staden klarade sig. | The Swedish soldiers stopped them, and the city was safe.
+2 | Namnet börjar på Baggens och slutar på stäket. | The name begins with Baggens and ends with stäket, an old word for a barrier in the water.
+? | Vad är en bagge? (Ett får, en fågel eller en fisk) | Ett får | What is a ram? (A sheep, a bird or a fish) | A sheep
+? | Vad driver en roddbåt framåt? (Åror, pedaler eller raketer) | Åror | What moves a rowing boat forward? (Oars, pedals or rockets) | Oars
+? | Vad heter Sveriges huvudstad? (Stockholm, Paris eller Oslo) | Stockholm | What is the capital of Sweden? (Stockholm, Paris or Oslo) | Stockholm
+== erstavik
+10 | Vi ska till ett slott på landet, med åkrar och skog omkring. | We are going to a manor in the country, with fields and forest around it.
+8 | Samma släkt har ägt gården i mer än 250 år. | The same family has owned the estate for more than 250 years.
+6 | Vägen dit kantas av kastanjeträd, och på fälten går det hjortar. | Chestnut trees line the road, and deer walk in the fields.
+4 | Vid vattnet i närheten finns en strand där man kan bada. | There is a beach nearby where you can swim.
+2 | Namnet börjar på Ersta och slutar på vik. | The name begins with Ersta and ends with vik, the Swedish word for bay.
+? | Vad heter hjortens barn? (Kid, valp eller kyckling) | Kid | What is a baby deer called? (Fawn, puppy or chick) | Fawn
+? | Vad växer på ett kastanjeträd? (Kastanjer, bananer eller jordgubbar) | Kastanjer | What grows on a chestnut tree? (Chestnuts, bananas or strawberries) | Chestnuts
+? | Vad tar man på sig när man ska bada? (Badkläder, vinterjacka eller skidor) | Badkläder | What do you put on to go swimming? (Swimsuit, winter coat or skis) | Swimsuit
+== saltsjobaden
+10 | Vi ska åka tåg till havet! Tåget börjar vid Slussen. | We are taking the train to the sea! The train starts at Slussen.
+8 | En rik man som hette Wallenberg byggde en badort här. | A rich man called Wallenberg built a seaside resort here.
+6 | Vid vattnet ligger ett stort hotell, som nästan ser ut som ett slott. | By the water stands a big hotel that almost looks like a castle.
+4 | På en kulle finns ett hus med kupoler. Därifrån tittade man på stjärnorna. | On a hill there is a house with domes. People used to watch the stars from there.
+2 | Namnet börjar med det du strör på popcorn, och slutar på baden. | The name begins with salt, just like the salt on your popcorn, and ends with baden, the baths.
+? | Hur smakar havsvatten? (Salt, sött eller surt) | Salt | What does sea water taste like? (Salty, sweet or sour) | Salty
+? | Vad tittar man på stjärnor med? (Kikare, gaffel eller tandborste) | Kikare | What do you look at stars with? (Telescope, fork or toothbrush) | Telescope
+? | Vad åker tåget på? (Räls, vatten eller moln) | Räls | What does a train run on? (Rails, water or clouds) | Rails

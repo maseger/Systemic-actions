@@ -25,7 +25,8 @@ window.SparPass = (function () {
     spara(); return n;
   }
   function idag() { var d = new Date(); return '' + d.getFullYear() + ('0' + (d.getMonth() + 1)).slice(-2) + ('0' + d.getDate()).slice(-2); }
-  function text() { var s = las(); return Object.keys(s).map(function (k) { return k + '.' + s[k].d + '.' + (s[k].p === null ? '' : s[k].p); }).join('~'); }
+  function guld() { var ut = []; try { var g = JSON.parse(localStorage.getItem('sparguld') || '{}') || {}; Object.keys(g).forEach(function (k) { Object.keys(g[k]).forEach(function (i) { ut.push('g.' + k + '.' + i + '.' + g[k][i]); }); }); } catch (e) {} return ut; }   // På plats (guld.js); fyra delar, så tolka() hoppar över dem
+  function text() { var s = las(); return Object.keys(s).map(function (k) { return k + '.' + s[k].d + '.' + (s[k].p === null ? '' : s[k].p); }).concat(guld()).join('~'); }
   function tolka(t) { var o = {}; String(t).split('~').forEach(function (r) { var d = r.split('.'); if (d.length === 3) o[d[0]] = { d: d[1], p: d[2] === '' ? null : Number(d[2]) }; }); return o; }
   function lank() { return HEM + '#pass=' + text(); }
   function stampla(slug, poang) { var o = {}; o[slug] = { d: idag(), p: typeof poang === 'number' ? poang : null }; return lagg(o); }
