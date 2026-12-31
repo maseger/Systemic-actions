@@ -36,7 +36,9 @@ def ordning(s):
     return huvud + skilje + o
 def tiotal(n):   # 1890s -> eighteen nineties, 1900s -> nineteen hundreds
     a, b = divmod(n, 100)
+    if n % 1000 == 0 and n >= 2000: return heltal(n) + 's'
     if b == 0: return under100(a) + ' hundreds'
+    if b == 10: return under100(a) + ' tens'
     return (under100(a) + ' ' if a else '') + TIO[b // 10][:-1] + 'ies'
 
 def tala(s):
