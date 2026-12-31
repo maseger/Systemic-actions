@@ -4,7 +4,7 @@
    Direction, Ideas, text and design by MS, editing and generation by AI. */
 (function () {
   'use strict';
-  var MOTOR = 10;
+  var MOTOR = 11;
   var P = window.SPAR, ur = P.sprak, andra = P.andra && P.andra.sprak;
   /* Språk: varje spår finns på svenska och engelska (P.andra är det andra språkets paket). Adressen går först (?sprak=en), sedan det man
      valt förut. Annars gäller spårets eget språk, utom i USA där engelska är standard. Tidszonen avgör; inget skickas någonstans. */
@@ -22,6 +22,7 @@
   var L = P.mobil
     ? [M + 'sida.js' + m, M + 'las.js' + m, M + 'lag.js' + m, '/assets/julklapp/gemensam.js?v=1', M + 'dela.js' + m, M + 'pass.js' + m, M + 'utmana.js' + m, M + 'mobil.js' + m, M + 'rorelse.js' + m]
     : [M + 'sida.js' + m, M + 'las.js' + m, M + 'lag.js' + m, '/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', A + (P.oversatt ? 'innehall.' + P.sprak + '.js' : 'innehall.js') + v, A + 'sek.js' + v, A + 'karta.js' + v, M + 'dela.js' + m, M + 'pass.js' + m, M + 'utmana.js' + m, M + 'ratt.js' + m, M + 'tv.js' + m, '/assets/spar/stod.js?v=4', M + 'rorelse.js' + m];
+  L.splice(1, 0, M + 'kvall.js' + m); L.splice(L.length - 1, 0, M + 'efterat.js' + m, M + 'ortskamp.js' + m);   // tillägg i egna filer; det sista i listan (rorelse.js) ska ligga sist
   function fel() {
     var p = document.createElement('p'), b = document.createElement('button'); p.setAttribute('role', 'alert');
     p.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99;margin:0;padding:14px 16px;background:#c9966b;color:#16261f;font:600 17px/1.3 system-ui,sans-serif;text-align:center';

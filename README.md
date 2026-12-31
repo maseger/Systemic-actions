@@ -64,6 +64,14 @@ The passport (`assets/spar/motor/pass.js`) stamps a trail when the final standin
 
 `assets/startsidor/tips.js` sends tips to the Supabase table `spartips` (place, tip, optional name). Visitors can only add rows. **Nothing is shown before review:** read `tips`, write the text to show in `visning` and set `status` to `visad` (or `nej`). The final standings of each place trail link to the form with the place already chosen (`?ort=<slug>#tips`).
 
+### Place against place and quiz night
+
+After the final standings a player can add the score to a home place (`assets/spar/motor/ortskamp.js`, only on a press, once per trail and month and browser). Only place, trail and points go to the Supabase table `ortskamp`: visitors can add rows but not read them. A trigger adds them up in `ortskamp_stallning` (count and sum per place and month), which is all the start page reads (`assets/startsidor/ortskamp.js`). Three journeys are needed for the table; `#ortskamp=<slug>.<slug>` opens a duel. To take out a bad row, delete it in `ortskamp` and correct the sum by hand. It is a game without control: anyone can add points.
+
+`assets/startsidor/kvall.js` makes an invitation to a quiz night. Trail, time, game code, name and greeting sit after `#kvall=` in the link and are never sent to a server; the host's own evenings stay in the browser. The guest gets a calendar file and joins with a code that is seven letters long, so that it never meets the four-letter codes the games make themselves. The host's link ends in `#vard=<code>`; `assets/spar/motor/kvall.js` hands that code to the screen before `tv.js` starts.
+
+**After the journey.** `pass.js` fires `sparslut` when the final standings are shown, and `assets/spar/motor/efterat.js` collects what comes after in one place. New things there register with `SparEfterat.del(id, fn)` in a file of their own.
+
 ## Vretaspåret (`/vretasparet`)
 
 The same *På spåret* format as Julspåret, for the area around Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo and Dalby. Swedish only and `noindex`. `/vretasparet` is the screen, `/vretasparet/spela?k=KOD` the phone page behind the QR code.

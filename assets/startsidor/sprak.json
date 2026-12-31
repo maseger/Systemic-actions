@@ -113,6 +113,42 @@
     "diplom": "Diplom",
     "rest": "har rest genom hela {l}",
     "poang": "{p} poäng"
+   },
+   "kvall": {
+    "valj": "Välj ett spår först.",
+    "tid": "Välj en dag och en tid som inte har varit.",
+    "bjuder": "{namn} bjuder in till quizkväll",
+    "bjudna": "Du är bjuden på quizkväll",
+    "kalender": "Lägg i kalendern",
+    "google": "Google Kalender",
+    "gamed": "Gå med i spelet",
+    "sahar": "Öppna länken på mobilen när kvällen börjar och tryck på Gå med i spelet. Sitter du någon annanstans ser du ledtrådarna på din egen skärm.",
+    "dela": "Dela inbjudan",
+    "kopiera": "Kopiera inbjudan",
+    "kopierad": "Inbjudan är kopierad. Klistra in den i ett meddelande.",
+    "starta": "Starta kvällen",
+    "vard": "Kopiera värdlänken",
+    "vardrad": "Du är värd. Tryck på Starta kvällen på den enhet som ska visa spelet, eller öppna värdlänken där.",
+    "dina": "Dina quizkvällar",
+    "bort": "Ta bort",
+    "stang": "Stäng",
+    "forbi": "Den här kvällen har redan varit.",
+    "titel": "Quizkväll: {spar}",
+    "text": "Quizkväll med {spar}, {tid}. Kom med!"
+   },
+   "kamp": {
+    "valj": "Välj ort",
+    "snitt": "{p} i medel",
+    "resor": "{n} resor",
+    "resa": "1 resa",
+    "inga": "Inga resor än",
+    "leder": "{ort} leder",
+    "lika": "Det står lika",
+    "behov": "Tre resor krävs för en plats i tabellen.",
+    "tom": "Ingen ort har tre resor än den här månaden. Bli först!",
+    "fel": "Tabellen gick inte att hämta just nu.",
+    "text": "{a} utmanar {b} i Ort mot ort på Sverigespåret. Spela och lägg dina poäng till din ort!",
+    "kopierad": "Utmaningen är kopierad. Klistra in den i ett meddelande eller en grupp."
    }
   },
   "karta": [
@@ -152,6 +188,25 @@
    "Skriv lite mer, minst tio tecken.",
    "Välj en ort först.",
    "Tipset kom inte fram. Försök igen."
+  ],
+  "kvall": [
+   "Quizkväll",
+   "Bestäm en dag och bjud in. Gästerna får en länk med tiden, en rad till kalendern och vägen in i spelet.",
+   "Spår",
+   "Dag",
+   "Tid",
+   "Ditt namn (frivilligt)",
+   "Hälsning (frivilligt)",
+   "Skapa inbjudan",
+   "Inbjudan ligger i själva länken. Ingenting sparas hos oss."
+  ],
+  "kamp": [
+   "Ort mot ort",
+   "Spela vilket spår du vill och lägg poängen till din hemort. Orten med högst medelpoäng leder månaden. Välj två orter, så ser du hur det står mellan dem.",
+   "Din ort",
+   "Mot",
+   "Utmana orten",
+   "Månadens tabell"
   ]
  },
  "en": {
@@ -268,6 +323,42 @@
     "diplom": "Diploma",
     "rest": "has travelled through all of {l}",
     "poang": "{p} points"
+   },
+   "kvall": {
+    "valj": "Choose a trail first.",
+    "tid": "Choose a day and a time that have not passed.",
+    "bjuder": "{namn} invites you to a quiz night",
+    "bjudna": "You are invited to a quiz night",
+    "kalender": "Add to calendar",
+    "google": "Google Calendar",
+    "gamed": "Join the game",
+    "sahar": "Open the link on your phone when the evening starts and press Join the game. If you are somewhere else, you see the clues on your own screen.",
+    "dela": "Share the invitation",
+    "kopiera": "Copy the invitation",
+    "kopierad": "The invitation is copied. Paste it into a message.",
+    "starta": "Start the evening",
+    "vard": "Copy the host link",
+    "vardrad": "You are the host. Press Start the evening on the device that will show the game, or open the host link there.",
+    "dina": "Your quiz nights",
+    "bort": "Remove",
+    "stang": "Close",
+    "forbi": "This evening has already been.",
+    "titel": "Quiz night: {spar}",
+    "text": "Quiz night with {spar}, {tid}. Come along!"
+   },
+   "kamp": {
+    "valj": "Choose a place",
+    "snitt": "{p} on average",
+    "resor": "{n} journeys",
+    "resa": "1 journey",
+    "inga": "No journeys yet",
+    "leder": "{ort} leads",
+    "lika": "It is a tie",
+    "behov": "Three journeys are needed for a place in the table.",
+    "tom": "No place has three journeys yet this month. Be the first!",
+    "fel": "The table could not be loaded right now.",
+    "text": "{a} challenges {b} on Sverigespåret. Play and add your points to your place!",
+    "kopierad": "The challenge is copied. Paste it into a message or a group."
    }
   },
   "karta": [
@@ -307,6 +398,25 @@
    "Write a little more, at least ten characters.",
    "Choose a place first.",
    "The tip did not get through. Please try again."
+  ],
+  "kvall": [
+   "Quiz night",
+   "Pick a day and send the invitation. Your guests get a link with the time, a calendar entry and the way into the game.",
+   "Trail",
+   "Day",
+   "Time",
+   "Your name (optional)",
+   "Greeting (optional)",
+   "Create the invitation",
+   "The invitation lives in the link itself. We store nothing."
+  ],
+  "kamp": [
+   "Place against place",
+   "Play any trail and add your score to your home place. The highest average leads the month. Choose two places to see how they stand.",
+   "Your place",
+   "Against",
+   "Challenge the place",
+   "This month’s table"
   ]
  },
  "es": {
@@ -423,6 +533,42 @@
     "diplom": "Diploma",
     "rest": "ha recorrido toda la provincia de {l}",
     "poang": "{p} puntos"
+   },
+   "kvall": {
+    "valj": "Elige primero una ruta.",
+    "tid": "Elige un día y una hora que no hayan pasado.",
+    "bjuder": "{namn} te invita a una noche de preguntas",
+    "bjudna": "Te han invitado a una noche de preguntas",
+    "kalender": "Añadir al calendario",
+    "google": "Google Calendar",
+    "gamed": "Entrar en el juego",
+    "sahar": "Abre el enlace en el móvil cuando empiece la noche y pulsa Entrar en el juego. Si estás en otro lugar, verás las pistas en tu propia pantalla.",
+    "dela": "Compartir la invitación",
+    "kopiera": "Copiar la invitación",
+    "kopierad": "La invitación está copiada. Pégala en un mensaje.",
+    "starta": "Empezar la noche",
+    "vard": "Copiar el enlace de anfitrión",
+    "vardrad": "Tú eres el anfitrión. Pulsa Empezar la noche en el dispositivo que mostrará el juego, o abre allí el enlace de anfitrión.",
+    "dina": "Tus noches de preguntas",
+    "bort": "Quitar",
+    "stang": "Cerrar",
+    "forbi": "Esta noche ya ha pasado.",
+    "titel": "Noche de preguntas: {spar}",
+    "text": "Noche de preguntas con {spar}, {tid}. ¡Vente!"
+   },
+   "kamp": {
+    "valj": "Elige un lugar",
+    "snitt": "{p} de media",
+    "resor": "{n} viajes",
+    "resa": "1 viaje",
+    "inga": "Aún no hay viajes",
+    "leder": "{ort} va ganando",
+    "lika": "Hay empate",
+    "behov": "Hacen falta tres viajes para entrar en la tabla.",
+    "tom": "Ningún lugar tiene aún tres viajes este mes. ¡Sé el primero!",
+    "fel": "No se ha podido cargar la tabla.",
+    "text": "{a} desafía a {b} en Sverigespåret. ¡Juega y suma tus puntos a tu lugar!",
+    "kopierad": "El desafío está copiado. Pégalo en un mensaje o en un grupo."
    }
   },
   "karta": [
@@ -462,6 +608,25 @@
    "Escribe un poco más, al menos diez caracteres.",
    "Elige primero un lugar.",
    "El consejo no llegó. Inténtalo de nuevo."
+  ],
+  "kvall": [
+   "Noche de preguntas",
+   "Elige un día e invita. Tus invitados reciben un enlace con la hora, una cita para el calendario y la entrada al juego.",
+   "Ruta",
+   "Día",
+   "Hora",
+   "Tu nombre (opcional)",
+   "Saludo (opcional)",
+   "Crear la invitación",
+   "La invitación va dentro del propio enlace. No guardamos nada."
+  ],
+  "kamp": [
+   "Lugar contra lugar",
+   "Juega la ruta que quieras y suma tus puntos a tu lugar. La media más alta lidera el mes. Elige dos lugares para ver cómo van.",
+   "Tu lugar",
+   "Contra",
+   "Desafiar al lugar",
+   "La tabla del mes"
   ]
  },
  "fr": {
@@ -578,6 +743,42 @@
     "diplom": "Diplôme",
     "rest": "a parcouru toute la province de {l}",
     "poang": "{p} points"
+   },
+   "kvall": {
+    "valj": "Choisissez d’abord un parcours.",
+    "tid": "Choisissez un jour et une heure à venir.",
+    "bjuder": "{namn} vous invite à une soirée quiz",
+    "bjudna": "Vous êtes invité à une soirée quiz",
+    "kalender": "Ajouter à l’agenda",
+    "google": "Google Agenda",
+    "gamed": "Rejoindre le jeu",
+    "sahar": "Ouvrez le lien sur votre téléphone au début de la soirée et appuyez sur Rejoindre le jeu. Si vous êtes ailleurs, vous voyez les indices sur votre propre écran.",
+    "dela": "Partager l’invitation",
+    "kopiera": "Copier l’invitation",
+    "kopierad": "L’invitation est copiée. Collez-la dans un message.",
+    "starta": "Commencer la soirée",
+    "vard": "Copier le lien d’hôte",
+    "vardrad": "C’est vous qui recevez. Appuyez sur Commencer la soirée sur l’appareil qui affichera le jeu, ou ouvrez-y le lien d’hôte.",
+    "dina": "Vos soirées quiz",
+    "bort": "Retirer",
+    "stang": "Fermer",
+    "forbi": "Cette soirée est déjà passée.",
+    "titel": "Soirée quiz : {spar}",
+    "text": "Soirée quiz avec {spar}, {tid}. Venez !"
+   },
+   "kamp": {
+    "valj": "Choisir un lieu",
+    "snitt": "{p} en moyenne",
+    "resor": "{n} voyages",
+    "resa": "1 voyage",
+    "inga": "Pas encore de voyage",
+    "leder": "{ort} est en tête",
+    "lika": "Égalité",
+    "behov": "Il faut trois voyages pour entrer dans le tableau.",
+    "tom": "Aucun lieu n’a encore trois voyages ce mois-ci. Soyez le premier !",
+    "fel": "Le tableau n’a pas pu être chargé.",
+    "text": "{a} défie {b} sur Sverigespåret. Jouez et ajoutez vos points à votre lieu !",
+    "kopierad": "Le défi est copié. Collez-le dans un message ou un groupe."
    }
   },
   "karta": [
@@ -617,6 +818,25 @@
    "Écrivez un peu plus, au moins dix caractères.",
    "Choisissez d’abord un lieu.",
    "Le conseil n’est pas arrivé. Réessayez."
+  ],
+  "kvall": [
+   "Soirée quiz",
+   "Choisissez un jour et invitez vos amis. Ils reçoivent un lien avec l’heure, un rendez-vous pour l’agenda et l’accès au jeu.",
+   "Parcours",
+   "Jour",
+   "Heure",
+   "Votre nom (facultatif)",
+   "Petit mot (facultatif)",
+   "Créer l’invitation",
+   "L’invitation est contenue dans le lien. Nous ne gardons rien."
+  ],
+  "kamp": [
+   "Lieu contre lieu",
+   "Jouez le parcours de votre choix et ajoutez vos points à votre lieu. La meilleure moyenne mène le mois. Choisissez deux lieux pour voir où ils en sont.",
+   "Votre lieu",
+   "Contre",
+   "Défier ce lieu",
+   "Le tableau du mois"
   ]
  },
  "de": {
@@ -733,6 +953,42 @@
     "diplom": "Diplom",
     "rest": "hat die ganze Provinz {l} bereist",
     "poang": "{p} Punkte"
+   },
+   "kvall": {
+    "valj": "Wähl zuerst eine Tour.",
+    "tid": "Wähl einen Tag und eine Uhrzeit, die noch kommen.",
+    "bjuder": "{namn} lädt zum Quizabend ein",
+    "bjudna": "Du bist zum Quizabend eingeladen",
+    "kalender": "In den Kalender",
+    "google": "Google Kalender",
+    "gamed": "Mitspielen",
+    "sahar": "Öffne den Link auf dem Handy, wenn der Abend beginnt, und drück auf Mitspielen. Bist du woanders, siehst du die Hinweise auf deinem eigenen Bildschirm.",
+    "dela": "Einladung teilen",
+    "kopiera": "Einladung kopieren",
+    "kopierad": "Die Einladung ist kopiert. Füg sie in eine Nachricht ein.",
+    "starta": "Abend starten",
+    "vard": "Gastgeberlink kopieren",
+    "vardrad": "Du bist Gastgeber. Drück auf Abend starten auf dem Gerät, das das Spiel zeigen soll, oder öffne dort den Gastgeberlink.",
+    "dina": "Deine Quizabende",
+    "bort": "Entfernen",
+    "stang": "Schließen",
+    "forbi": "Dieser Abend ist schon vorbei.",
+    "titel": "Quizabend: {spar}",
+    "text": "Quizabend mit {spar}, {tid}. Komm mit!"
+   },
+   "kamp": {
+    "valj": "Ort wählen",
+    "snitt": "{p} im Schnitt",
+    "resor": "{n} Reisen",
+    "resa": "1 Reise",
+    "inga": "Noch keine Reisen",
+    "leder": "{ort} führt",
+    "lika": "Es steht unentschieden",
+    "behov": "Für einen Platz in der Tabelle braucht es drei Reisen.",
+    "tom": "Noch hat kein Ort drei Reisen in diesem Monat. Sei der Erste!",
+    "fel": "Die Tabelle konnte gerade nicht geladen werden.",
+    "text": "{a} fordert {b} auf Sverigespåret heraus. Spiel mit und gib deine Punkte deinem Ort!",
+    "kopierad": "Die Herausforderung ist kopiert. Füg sie in eine Nachricht oder Gruppe ein."
    }
   },
   "karta": [
@@ -772,6 +1028,25 @@
    "Schreib etwas mehr, mindestens zehn Zeichen.",
    "Wähl zuerst einen Ort.",
    "Der Tipp kam nicht an. Versuch es noch einmal."
+  ],
+  "kvall": [
+   "Quizabend",
+   "Such einen Tag aus und lade ein. Deine Gäste bekommen einen Link mit der Uhrzeit, einen Kalendereintrag und den Weg ins Spiel.",
+   "Tour",
+   "Tag",
+   "Uhrzeit",
+   "Dein Name (freiwillig)",
+   "Gruß (freiwillig)",
+   "Einladung erstellen",
+   "Die Einladung steckt im Link selbst. Wir speichern nichts."
+  ],
+  "kamp": [
+   "Ort gegen Ort",
+   "Spiel eine beliebige Tour und gib deine Punkte deinem Heimatort. Der höchste Durchschnitt führt den Monat an. Wähl zwei Orte, dann siehst du, wie es zwischen ihnen steht.",
+   "Dein Ort",
+   "Gegen",
+   "Ort herausfordern",
+   "Die Tabelle des Monats"
   ]
  },
  "fi": {
@@ -888,6 +1163,42 @@
     "diplom": "Kunniakirja",
     "rest": "on matkustanut läpi koko maakunnan: {l}",
     "poang": "{p} pistettä"
+   },
+   "kvall": {
+    "valj": "Valitse ensin reitti.",
+    "tid": "Valitse päivä ja aika, jotka eivät ole vielä menneet.",
+    "bjuder": "{namn} kutsuu visailtaan",
+    "bjudna": "Sinut on kutsuttu visailtaan",
+    "kalender": "Lisää kalenteriin",
+    "google": "Google Kalenteri",
+    "gamed": "Liity peliin",
+    "sahar": "Avaa linkki puhelimella, kun ilta alkaa, ja paina Liity peliin. Jos olet muualla, näet vihjeet omalla näytölläsi.",
+    "dela": "Jaa kutsu",
+    "kopiera": "Kopioi kutsu",
+    "kopierad": "Kutsu on kopioitu. Liitä se viestiin.",
+    "starta": "Aloita ilta",
+    "vard": "Kopioi isännän linkki",
+    "vardrad": "Sinä olet isäntä. Paina Aloita ilta sillä laitteella, joka näyttää pelin, tai avaa isännän linkki siellä.",
+    "dina": "Visailtasi",
+    "bort": "Poista",
+    "stang": "Sulje",
+    "forbi": "Tämä ilta on jo ollut.",
+    "titel": "Visailta: {spar}",
+    "text": "Visailta: {spar}, {tid}. Tule mukaan!"
+   },
+   "kamp": {
+    "valj": "Valitse paikka",
+    "snitt": "keskiarvo {p}",
+    "resor": "{n} matkaa",
+    "resa": "1 matka",
+    "inga": "Ei vielä matkoja",
+    "leder": "{ort} johtaa",
+    "lika": "Tilanne on tasan",
+    "behov": "Taulukkoon pääsee kolmella matkalla.",
+    "tom": "Millään paikalla ei ole vielä kolmea matkaa tässä kuussa. Ole ensimmäinen!",
+    "fel": "Taulukkoa ei voitu hakea juuri nyt.",
+    "text": "{a} haastaa: {b}. Pelaa Sverigespåretia ja lisää pisteesi omalle paikallesi!",
+    "kopierad": "Haaste on kopioitu. Liitä se viestiin tai ryhmään."
    }
   },
   "karta": [
@@ -927,6 +1238,25 @@
    "Kirjoita vähän enemmän, vähintään kymmenen merkkiä.",
    "Valitse ensin paikka.",
    "Vinkki ei tullut perille. Yritä uudelleen."
+  ],
+  "kvall": [
+   "Visailta",
+   "Valitse päivä ja kutsu vieraat. He saavat linkin, jossa on aika, kalenterimerkintä ja tie peliin.",
+   "Reitti",
+   "Päivä",
+   "Aika",
+   "Nimesi (vapaaehtoinen)",
+   "Tervehdys (vapaaehtoinen)",
+   "Luo kutsu",
+   "Kutsu on itse linkissä. Emme tallenna mitään."
+  ],
+  "kamp": [
+   "Paikka vastaan paikka",
+   "Pelaa mikä reitti tahansa ja lisää pisteesi kotipaikallesi. Kuukautta johtaa paikka, jolla on paras keskiarvo. Valitse kaksi paikkaa, niin näet tilanteen.",
+   "Sinun paikkasi",
+   "Vastaan",
+   "Haasta paikka",
+   "Kuukauden taulukko"
   ]
  },
  "ar": {
@@ -1043,6 +1373,42 @@
     "diplom": "شهادة",
     "rest": "جاب مقاطعة {l} كاملة",
     "poang": "{p} نقطة"
+   },
+   "kvall": {
+    "valj": "اختر مسارًا أولًا.",
+    "tid": "اختر يومًا ووقتًا لم يمضيا بعد.",
+    "bjuder": "{namn} يدعوك إلى أمسية أسئلة",
+    "bjudna": "أنت مدعو إلى أمسية أسئلة",
+    "kalender": "أضف إلى التقويم",
+    "google": "تقويم Google",
+    "gamed": "انضم إلى اللعبة",
+    "sahar": "افتح الرابط على هاتفك عندما تبدأ الأمسية واضغط «انضم إلى اللعبة». إذا كنت في مكان آخر فسترى التلميحات على شاشتك.",
+    "dela": "شارك الدعوة",
+    "kopiera": "انسخ الدعوة",
+    "kopierad": "تم نسخ الدعوة. الصقها في رسالة.",
+    "starta": "ابدأ الأمسية",
+    "vard": "انسخ رابط المضيف",
+    "vardrad": "أنت المضيف. اضغط «ابدأ الأمسية» على الجهاز الذي سيعرض اللعبة، أو افتح رابط المضيف عليه.",
+    "dina": "أمسياتك",
+    "bort": "إزالة",
+    "stang": "إغلاق",
+    "forbi": "انتهت هذه الأمسية.",
+    "titel": "أمسية أسئلة: {spar}",
+    "text": "أمسية أسئلة مع {spar}، {tid}. تعال معنا!"
+   },
+   "kamp": {
+    "valj": "اختر مكانًا",
+    "snitt": "المعدل {p}",
+    "resor": "عدد الرحلات: {n}",
+    "resa": "رحلة واحدة",
+    "inga": "لا رحلات بعد",
+    "leder": "{ort} في الصدارة",
+    "lika": "تعادل",
+    "behov": "يلزم ثلاث رحلات للظهور في الجدول.",
+    "tom": "لم يبلغ أي مكان ثلاث رحلات هذا الشهر. كن الأول!",
+    "fel": "تعذّر تحميل الجدول الآن.",
+    "text": "{a} يتحدى {b} في Sverigespåret. العب وأضف نقاطك إلى مكانك!",
+    "kopierad": "تم نسخ التحدي. الصقه في رسالة أو مجموعة."
    }
   },
   "karta": [
@@ -1082,6 +1448,25 @@
    "اكتب أكثر قليلًا، عشرة أحرف على الأقل.",
    "اختر مكانًا أولًا.",
    "لم تصل النصيحة. حاول مرة أخرى."
+  ],
+  "kvall": [
+   "أمسية الأسئلة",
+   "اختر يومًا وادعُ ضيوفك. يصلهم رابط فيه الموعد وإضافة إلى التقويم والطريق إلى اللعبة.",
+   "المسار",
+   "اليوم",
+   "الوقت",
+   "اسمك (اختياري)",
+   "تحية (اختياري)",
+   "أنشئ الدعوة",
+   "الدعوة محفوظة في الرابط نفسه. نحن لا نخزّن شيئًا."
+  ],
+  "kamp": [
+   "مكان ضد مكان",
+   "العب أي مسار وأضف نقاطك إلى مكانك. أعلى معدل يتصدر الشهر. اختر مكانين لترى النتيجة بينهما.",
+   "مكانك",
+   "ضد",
+   "تحدَّ المكان",
+   "جدول الشهر"
   ]
  }
 }

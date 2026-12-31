@@ -1,0 +1,12 @@
+/* Efter resan (efterat.js): rutorna under delningen. Laddas av efterat.js, både på skärmen och på mobilen.
+   Direction, Ideas, text and design by MS, editing and generation by AI. */
+.efterat { box-sizing: border-box; width: 100%; max-width: 760px; margin: 0 auto; font-size: clamp(18px, calc(2.4 * var(--vh, 1vh)), 30px); line-height: 1.4; }
+.efterdel { box-sizing: border-box; margin: 1.1em 0; padding: 1em 1.1em 1.1em; border: 1px solid var(--moss); border-radius: 16px; background: rgba(var(--night-rgb,15,33,27),.5); text-align: start; }
+.efterdel h2 { font-weight: 500; font-size: 1.35em; line-height: 1.15; margin: 0 0 .35em; color: var(--copper-light); } .efterdel p { font-size: 1em; line-height: 1.4; margin: 0 0 .7em; color: var(--cream); max-width: none; } .efterdel p:last-child { margin-bottom: 0; }
+.efterdel a { color: var(--copper-light); text-underline-offset: 4px; } .efterdel a:focus-visible, .efterdel select:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; }
+.efterdel label { display: block; font-size: 1em; margin: 0 0 .4em; color: var(--cream); } .efterrad { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 .7em; }
+.efterdel select { flex: 1 1 200px; min-width: 0; min-height: 48px; font: inherit; padding: .45em .7em; border-radius: 14px; border: 2px solid var(--moss); background: var(--night); color: var(--paper); }
+.efterdel .knapp { flex: 0 1 auto; width: auto; margin: 0; font: inherit; font-weight: 500; padding: .5em 1.2em; min-height: 48px; cursor: pointer; }
+@media (orientation: portrait) { .efterat { font-size: 19px; } .efterrad .knapp { flex: 1 1 100%; } }
+:root[data-stor] .efterat { font-size: clamp(22px, calc(3 * var(--vh, 1vh)), 36px); } :root[data-stor] .efterdel label, :root[data-stor] .efterdel p { font-size: 1em; }
+:root[data-kontrast] .efterdel { background: #000; border-color: #C9D6CF; }
