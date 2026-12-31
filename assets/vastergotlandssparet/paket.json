@@ -1,0 +1,34 @@
+{
+ "slug": "vastergotlandssparet",
+ "sprak": "sv",
+ "pfx": "VASTERGOTLANDS",
+ "namn": "Västergötlandsspåret",
+ "tag": "Västergötland, från Göta älv till Vättern",
+ "resa": "frågeresa genom Västergötland, från Göta älv till Vättern",
+ "quiztext": "Västergötlandsspåret: en frågeresa i tio delar genom Västergötland, från Göta älv till Vättern. Hur väl kan du Västergötland?",
+ "beskrivning": "En frågeresa i tio delar genom Västergötland, från Göta älv till Vättern. Spela själv eller tävla i ett sällskap.",
+ "kicker": "VÄSTERGÖTLANDSSPÅRET · TIO PLATSER I TRAKTEN",
+ "bild": "lacko",
+ "tal": {
+  "intro": "Välkomna till Västergötlandsspåret. Tio resor genom Västergötland, från Göta älv i väster till Vättern i öster. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
+  "valkommen": "Välkomna till Västergötlandsspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
+  "slut": "Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Västergötlandsspåret."
+ },
+ "v": 4,
+ "andra": {
+  "sprak": "en",
+  "rubrik": "The Västergötland <em>Trail</em>",
+  "namn": "The Västergötland Trail",
+  "tag": "Västergötland, from the Göta älv to Lake Vättern",
+  "resa": "quiz journey through Västergötland, from the Göta älv to Lake Vättern",
+  "quiztext": "The Västergötland Trail: a quiz journey through Västergötland, from the Göta älv to Lake Vättern, in ten parts. How well do you know Västergötland?",
+  "kicker": "THE VÄSTERGÖTLAND TRAIL · TEN PLACES",
+  "omrade": "around Västergötland",
+  "tal": {
+   "intro": "Welcome to The Västergötland Trail. Ten journeys through Västergötland, from the river Göta älv in the west to Lake Vättern in the east. Every part begins with the question: where are we going? Answer early for high points: ten, eight, six, four or two. Changing your answer costs one point. Then come three questions about the place. You then have sixty seconds, and every correct answer gives one point.",
+   "valkommen": "Welcome to The Västergötland Trail. Show this screen on a TV or a big screen, for example by sharing the screen from your computer or phone. Each player joins on their own phone: scan the code on the screen, or type in the address and the game code. When everyone is in, press start.",
+   "slut": "That was the last journey. Here are the final standings. Thank you for travelling with us on The Västergötland Trail."
+  }
+ },
+ "ogv": 2
+}

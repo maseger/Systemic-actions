@@ -23,5 +23,6 @@
 "adalssparet": {"ort": "Ådalen", "landskap": "Ångermanland", "lat": 62.930, "lon": 17.780},
 "ostermalmssparet": {"ort": "Östermalm", "landskap": "Uppland", "lat": 59.340, "lon": 18.092},
 "skanesparet": {"ort": "Skåne", "landskap": "Skåne", "lat": 55.85, "lon": 13.60},
-"alandssparet": {"ort": "Åland", "lat": 60.2, "lon": 20.0}
+"alandssparet": {"ort": "Åland", "lat": 60.2, "lon": 20.0},
+"vastergotlandssparet": {"ort": "Västergötland", "landskap": "Västergötland", "lat": 58.25, "lon": 13.40}
 }
