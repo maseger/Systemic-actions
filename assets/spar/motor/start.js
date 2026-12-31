@@ -4,14 +4,24 @@
    Direction, Ideas, text and design by MS, editing and generation by AI. */
 (function () {
   'use strict';
-  var MOTOR = 9;
-  var P = window.SPAR, sv = P.sprak === 'sv', A = '/assets/' + P.slug + '/', M = '/assets/spar/motor/', v = '?v=' + P.v, m = '?v=' + MOTOR;
+  var MOTOR = 10;
+  var P = window.SPAR, ur = P.sprak, andra = P.andra && P.andra.sprak;
+  /* Språk: varje spår finns på svenska och engelska (P.andra är det andra språkets paket). Adressen går först (?sprak=en), sedan det man
+     valt förut. Annars gäller spårets eget språk, utom i USA där engelska är standard. Tidszonen avgör; inget skickas någonstans. */
+  function valt() {
+    var q = (/[?&]sprak=(sv|en)\b/.exec(location.search) || [])[1], z = '';
+    try { if (q && !P.mobil) localStorage.setItem('sparsprak', q); q = q || (P.mobil ? '' : localStorage.getItem('sparsprak')); z = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    return q || (/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Detroit|Boise|Anchorage|Juneau|Sitka|Nome|Yakutat|Metlakatla|Adak|Menominee|Indiana|Indianapolis|Kentucky|Louisville|North_Dakota)|^Pacific\/Honolulu|^US\//.test(z) ? 'en' : ur);
+  }
+  if (andra && valt() === andra) { Object.keys(P.andra).forEach(function (k) { P[k] = P.andra[k]; }); P.oversatt = true; P.sprakande = ur; } else P.sprakande = andra;
+  document.documentElement.lang = P.sprak; document.title = P.namn + (P.mobil ? (P.sprak === 'sv' ? ' · spela' : ' · play') : '');
+  var sv = P.sprak === 'sv', A = '/assets/' + P.slug + '/', M = '/assets/spar/motor/', v = '?v=' + P.v, m = '?v=' + MOTOR;
   if (P.tema) document.documentElement.setAttribute('data-tema', P.tema);   // färgerna i tema.css; utan tema gäller ortsspårens skogsgröna
   P.S = function (a, b) { return sv ? a : b; };
   P.rubrik = P.rubrik || (sv ? P.namn.replace(/spåret$/, '<em>spåret</em>') : P.namn.replace(/Trail$/, '<em>Trail</em>'));
   var L = P.mobil
     ? [M + 'sida.js' + m, M + 'las.js' + m, M + 'lag.js' + m, '/assets/julklapp/gemensam.js?v=1', M + 'dela.js' + m, M + 'pass.js' + m, M + 'utmana.js' + m, M + 'mobil.js' + m, M + 'rorelse.js' + m]
-    : [M + 'sida.js' + m, M + 'las.js' + m, M + 'lag.js' + m, '/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', A + 'innehall.js' + v, A + 'sek.js' + v, A + 'karta.js' + v, M + 'dela.js' + m, M + 'pass.js' + m, M + 'utmana.js' + m, M + 'ratt.js' + m, M + 'tv.js' + m, '/assets/spar/stod.js?v=4', M + 'rorelse.js' + m];
+    : [M + 'sida.js' + m, M + 'las.js' + m, M + 'lag.js' + m, '/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', A + (P.oversatt ? 'innehall.' + P.sprak + '.js' : 'innehall.js') + v, A + 'sek.js' + v, A + 'karta.js' + v, M + 'dela.js' + m, M + 'pass.js' + m, M + 'utmana.js' + m, M + 'ratt.js' + m, M + 'tv.js' + m, '/assets/spar/stod.js?v=4', M + 'rorelse.js' + m];
   function fel() {
     var p = document.createElement('p'), b = document.createElement('button'); p.setAttribute('role', 'alert');
     p.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99;margin:0;padding:14px 16px;background:#c9966b;color:#16261f;font:600 17px/1.3 system-ui,sans-serif;text-align:center';

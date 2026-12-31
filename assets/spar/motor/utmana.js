@@ -17,7 +17,7 @@ window.SparUtmana = (function () {
     d.textContent = ''; d.hidden = false;
     if (u) { var svar = document.createElement('p'), diff = poang - u.p; svar.className = 'utmaning';
       svar.textContent = diff > 0 ? S('Du slog ', 'You beat ') + u.namn + S(' med ', ' by ') + diff + S(' poäng!', ' points!') : diff === 0 ? S('Oavgjort mot ', 'A tie with ') + u.namn + '!' : u.namn + S(' vann med ', ' won by ') + -diff + S(' poäng. Ta revansch på en annan ort?', ' points. Rematch on another trail?'); d.appendChild(svar); }
-    var k = document.createElement('button'), b = document.createElement('p'), lank = 'https://systemicactions.com/' + P.slug + '#utmaning=' + encodeURIComponent(poang + '.' + namn);
+    var k = document.createElement('button'), b = document.createElement('p'), lank = 'https://systemicactions.com/' + P.slug + (P.oversatt ? '?sprak=' + P.sprak : '') + '#utmaning=' + encodeURIComponent(poang + '.' + namn);
     var text = S('Jag fick ', 'I scored ') + poang + S(' poäng på ', ' points on ') + P.namn + S('. Kan du slå det?', '. Can you beat it?');
     k.type = 'button'; k.className = 'knapp delaknapp'; k.textContent = S('Utmana en vän', 'Challenge a friend'); b.className = 'delanot'; b.setAttribute('role', 'status');
     function klar() { b.textContent = S('Länken är kopierad. Klistra in den i ett meddelande till din vän.', 'The link is copied. Paste it into a message to your friend.'); }

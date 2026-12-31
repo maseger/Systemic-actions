@@ -10,10 +10,25 @@
  "kicker": "EKERÖSPÅRET · TIO PLATSER I TRAKTEN",
  "bild": "drottningholm",
  "ogv": 2,
- "v": 4,
+ "v": 5,
  "tal": {
   "intro": "Välkomna till Ekeröspåret. Tio resor genom Ekerö kommun, från Drottningholm och Ekebyhov till Birka. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
   "valkommen": "Välkomna till Ekeröspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
   "slut": "Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Ekeröspåret."
+ },
+ "andra": {
+  "sprak": "en",
+  "rubrik": "The Ekerö <em>Trail</em>",
+  "namn": "The Ekerö Trail",
+  "tag": "Ekerö, from Drottningholm to Birka",
+  "resa": "quiz journey through Ekerö, from Drottningholm and Ekebyhov to Birka",
+  "quiztext": "The Ekerö Trail: a quiz journey through Ekerö, from Drottningholm and Ekebyhov to Birka, in ten parts. How well do you know Ekerö?",
+  "kicker": "THE EKERÖ TRAIL · TEN PLACES",
+  "omrade": "around Ekerö",
+  "tal": {
+   "intro": "Welcome to The Ekerö Trail. Ten journeys through the islands of Ekerö, from Drottningholm and Ekebyhov to Birka. Every part begins with the question: where are we going? Answer early for high points: ten, eight, six, four or two. Changing your answer costs one point. Then come three questions about the place. You then have sixty seconds, and every correct answer gives one point.",
+   "valkommen": "Welcome to The Ekerö Trail. Show this screen on a TV or a big screen, for example by sharing the screen from your computer or phone. Each player joins on their own phone: scan the code on the screen, or type in the address and the game code. When everyone is in, press start.",
+   "slut": "That was the last journey. Here are the final standings. Thank you for travelling with us on The Ekerö Trail."
+  }
  }
 }

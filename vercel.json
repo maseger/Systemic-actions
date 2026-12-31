@@ -73,6 +73,22 @@
         {
           "type": "host",
           "value": "sverigesparet.com"
+        },
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "US"
+        }
+      ],
+      "destination": "/sverigesparet/en",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
         }
       ],
       "destination": "/sverigesparet",
@@ -494,6 +510,17 @@
         }
       ],
       "destination": "/trailofplaces",
+      "permanent": false
+    },
+    {
+      "source": "/sv",
+      "has": [
+        {
+          "type": "host",
+          "value": "trailofplaces.com"
+        }
+      ],
+      "destination": "/trailofplaces/sv",
       "permanent": false
     },
     {

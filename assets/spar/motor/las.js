@@ -28,6 +28,10 @@ window.SparLas = (function () {
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !ruta.hidden) { oppna(false); knapp.focus(); } });
   document.addEventListener('click', function (e) { if (!ruta.hidden && !ruta.contains(e.target) && e.target !== knapp) oppna(false); });
   if (P.mobil) topp.insertBefore(knapp, topp.firstChild); else topp.appendChild(knapp);
+  if (P.sprakande && !P.mobil) {   // byt språk innan spelet har börjat; texten står på det språk man byter till
+    var byt = el('a', P.sprakande === 'sv' ? 'På svenska' : 'In English', 'sprakbyte mono'); byt.lang = P.sprakande;
+    byt.href = location.pathname + '?sprak=' + P.sprakande + (/[?&]prov\b/.test(location.search) ? '&prov' : ''); topp.insertBefore(byt, knapp);
+  }
   document.body.appendChild(ruta);
   if (!P.mobil) { rad = el('p', null, 'textrad'); rad.hidden = true; document.body.appendChild(rad); }
   return { sag: sag };

@@ -18,7 +18,7 @@
     "Visa spelet på tv:n, så svarar alla på sin egen mobil."
    ]
   ],
-  "not": "",
+  "not": "Alla spår går att spela på svenska och engelska. Städer i USA:",
   "genvag": [
    "Se kön",
    "Önska en resa",
@@ -173,7 +173,7 @@
     "Show the game on the TV and everyone answers on their own phone."
    ]
   ],
-  "not": "The questions and the narrator are in Swedish. Trails in English:",
+  "not": "Every quiz can be played in English or Swedish. American cities:",
   "genvag": [
    "See the queue",
    "Wish for a trip",
@@ -285,7 +285,7 @@
   ],
   "dagens": [
    "Clue of the day",
-   "A new place every day. Guess early for more points, with one answer per clue. The clues are in Swedish."
+   "A new place every day. Guess early for more points, with one answer per clue. The clues are in English."
   ],
   "diplom": [
    "The whole province",
@@ -328,7 +328,7 @@
     "Muestra el juego en la tele y cada uno responde desde su móvil."
    ]
   ],
-  "not": "Las preguntas y la voz están en sueco. Rutas en inglés:",
+  "not": "Todos los juegos están en inglés y en sueco. Ciudades de EE. UU.:",
   "genvag": [
    "Ver la cola",
    "Pedir un viaje",
@@ -440,7 +440,7 @@
   ],
   "dagens": [
    "La pista del día",
-   "Un lugar nuevo cada día. Cuanto antes aciertes, más puntos; una respuesta por pista. Las pistas están en sueco."
+   "Un lugar nuevo cada día. Cuanto antes aciertes, más puntos; una respuesta por pista. Las pistas están en inglés."
   ],
   "diplom": [
    "La provincia entera",
@@ -483,7 +483,7 @@
     "Affichez le jeu sur la télé, chacun répond sur son téléphone."
    ]
   ],
-  "not": "Les questions et la voix sont en suédois. Parcours en anglais :",
+  "not": "Tous les quiz se jouent en anglais ou en suédois. Villes américaines :",
   "genvag": [
    "Voir la file",
    "Demander un voyage",
@@ -595,7 +595,7 @@
   ],
   "dagens": [
    "L’indice du jour",
-   "Un nouveau lieu chaque jour. Plus vous trouvez tôt, plus vous marquez de points ; une réponse par indice. Les indices sont en suédois."
+   "Un nouveau lieu chaque jour. Plus vous trouvez tôt, plus vous marquez de points ; une réponse par indice. Les indices sont en anglais."
   ],
   "diplom": [
    "La province entière",
@@ -638,7 +638,7 @@
     "Zeig das Spiel auf dem Fernseher, und alle antworten auf dem eigenen Handy."
    ]
   ],
-  "not": "Die Fragen und die Stimme sind auf Schwedisch. Touren auf Englisch:",
+  "not": "Alle Quizze gibt es auf Englisch und Schwedisch. Städte in den USA:",
   "genvag": [
    "Zur Warteliste",
    "Reise wünschen",
@@ -750,7 +750,7 @@
   ],
   "dagens": [
    "Der Hinweis des Tages",
-   "Jeden Tag ein neuer Ort. Wer früh richtig rät, bekommt mehr Punkte; eine Antwort pro Hinweis. Die Hinweise sind auf Schwedisch."
+   "Jeden Tag ein neuer Ort. Wer früh richtig rät, bekommt mehr Punkte; eine Antwort pro Hinweis. Die Hinweise sind auf Englisch."
   ],
   "diplom": [
    "Die ganze Provinz",
@@ -793,7 +793,7 @@
     "Näytä peli televisiossa, niin jokainen vastaa omalla puhelimellaan."
    ]
   ],
-  "not": "Kysymykset ja kertojan ääni ovat ruotsiksi. Reittejä englanniksi:",
+  "not": "Kaikki visat voi pelata englanniksi tai ruotsiksi. Yhdysvaltain kaupunkeja:",
   "genvag": [
    "Katso jono",
    "Toivo matkaa",
@@ -905,7 +905,7 @@
   ],
   "dagens": [
    "Päivän vihje",
-   "Uusi paikka joka päivä. Mitä aiemmin arvaat, sitä enemmän pisteitä; yksi vastaus vihjettä kohti. Vihjeet ovat ruotsiksi."
+   "Uusi paikka joka päivä. Mitä aiemmin arvaat, sitä enemmän pisteitä; yksi vastaus vihjettä kohti. Vihjeet ovat englanniksi."
   ],
   "diplom": [
    "Koko maakunta",
@@ -948,7 +948,7 @@
     "اعرض اللعبة على التلفاز، ويجيب كل شخص من هاتفه."
    ]
   ],
-  "not": "الأسئلة وصوت الراوي باللغة السويدية. مسارات بالإنجليزية:",
+  "not": "يمكن لعب جميع المسابقات بالإنجليزية أو السويدية. مدن أمريكية:",
   "genvag": [
    "قائمة الانتظار",
    "اطلب رحلة",
@@ -1060,7 +1060,7 @@
   ],
   "dagens": [
    "تلميح اليوم",
-   "مكان جديد كل يوم. كلما خمّنت أبكر زادت نقاطك، ولك إجابة واحدة لكل تلميح. التلميحات باللغة السويدية."
+   "مكان جديد كل يوم. كلما خمّنت أبكر زادت نقاطك، ولك إجابة واحدة لكل تلميح. التلميحات باللغة الإنجليزية."
   ],
   "diplom": [
    "المقاطعة كاملة",

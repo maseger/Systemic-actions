@@ -182,5 +182,6 @@
   var html = (P.mobil ? MOBIL : SKARM).join('\n')
     .replace(/\{([^{}|]*)\|([^{}|]*)\}/g, function (_, sv, en) { return P.S(sv, en); })
     .replace(/@NAMN@/g, P.namn).replace(/@RUBRIK@/g, P.rubrik).replace(/@TAG@/g, P.tag).replace(/@OMRADE@/g, P.omrade || 'i trakten');
+  if (P.oversatt && !P.rost) html = html.replace(/ · (berättarröst|narration): [^·<]*(?= ·)/, '');   // här läser webbläsarens egen röst
   document.body.insertAdjacentHTML('afterbegin', html);
 })();

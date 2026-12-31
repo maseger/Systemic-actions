@@ -8,7 +8,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var HUVUD = window[P.pfx + '_DELAR'], BONUS = window[P.pfx + '_BONUS'] || [], DELAR = HUVUD.concat(BONUS), SEK = window[P.pfx + '_SEK'] || {}, ANTAL = HUVUD.length, ALLA = DELAR.length;
   function delnamn(d) { return d > ANTAL ? S('Bonusdel', 'Bonus part') : S('Del ', 'Part ') + d + S(' av ', ' of ') + ANTAL; }   // en bonusdel spelas på begäran efter slutställningen
-  var LJUD = '/assets/' + P.slug + '/ljud/', BILD = '/assets/' + P.slug + '/bild/', OMG = P.omg || BILD, V = '?v=' + P.v;
+  var LJUD = '/assets/' + P.slug + (P.oversatt ? '/ljud-' + P.sprak + '/' : '/ljud/'), BILD = '/assets/' + P.slug + '/bild/', OMG = P.omg || BILD, V = '?v=' + P.v;
   function sokvag(namn) { return (namn.indexOf('omg-') === 0 ? OMG : BILD) + namn + '.jpg' + V; }   // omgivningsbilderna delas av alla engelska spår
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
@@ -208,15 +208,17 @@
   function spela(namn, text) {
     if (window.SparLas) SparLas.sag(namn);   // textning för den som vill
     if (PROV) return vanta(500);
+    var stum = P.oversatt && !P.rost; if (stum && !text) text = (P.tal || {})[namn];   // det andra språket läses av webbläsarens röst tills egna klipp finns
     if (pausad) return vanta(0).then(function () { return spela(namn, text); });
     return new Promise(function (klart) {
       var gjort = false, reserv, sek = SEK[namn] || 8;
       function slut() { if (gjort) return; gjort = true; ljudIgen = null; if (reserv) reserv(); spelarLjud.onended = spelarLjud.onerror = null; klart(); }
       function utan() {   // om filen saknas: webbläsarens röst, annars bara tid
         if (gjort) return; if (pausad) { efter(0, utan); return; } ljudIgen = null;
-        try { if (text && window.speechSynthesis) { var u = new SpeechSynthesisUtterance(text); u.lang = S('sv-SE', 'en-US'); u.onend = slut; speechSynthesis.speak(u); } } catch (e) {}
-        if (reserv) reserv(); reserv = efter(sek * 1000 + 1500, slut);
+        try { if (text && window.speechSynthesis) { var u = new SpeechSynthesisUtterance(text); u.lang = S('sv-SE', 'en-US'); u.onend = slut; speechSynthesis.cancel(); speechSynthesis.speak(u); } } catch (e) {}
+        if (reserv) reserv(); reserv = efter(Math.max(sek * 1000 + 1500, stum && text ? text.length * 85 + 2500 : 0), slut);
       }
+      if (stum) { utan(); return; }
       riktigtLjud = true; spelarLjud.muted = false;
       spelarLjud.onended = slut; spelarLjud.onerror = utan;
       spelarLjud.src = LJUD + namn + '.mp3' + V;
@@ -225,6 +227,7 @@
     });
   }
   function lasUpp() {   // måste ske i själva tryckningen: iPhone och iPad släpper annars inte fram ljud
+    if (P.oversatt && !P.rost) { try { speechSynthesis.speak(new SpeechSynthesisUtterance(' ')); } catch (e) {} } else
     try { spelarLjud.muted = true; spelarLjud.src = LJUD + 'intro.mp3' + V; var p = spelarLjud.play();
       if (p && p.then) p.then(function () { if (!riktigtLjud) { spelarLjud.pause(); spelarLjud.currentTime = 0; spelarLjud.muted = false; } }).catch(function () { spelarLjud.muted = false; });
       else { spelarLjud.pause(); spelarLjud.muted = false; } } catch (e) { spelarLjud.muted = false; }
@@ -428,7 +431,8 @@
   $('bonus').addEventListener('click', korBonus);
 
   /* ---------- Start ---------- */
-  var adress = location.origin + '/' + P.slug + '/spela?k=' + kod;
+  var adress = location.origin + '/' + P.slug + '/spela?k=' + kod + (P.andra ? '&sprak=' + P.sprak : '');   // gästerna får samma språk som skärmen
+  if (P.oversatt && !P.rost) $('lyssna').hidden = true;
   try { var q = qrcode(0, 'M'); q.addData(adress); q.make(); $('qr').innerHTML = q.createSvgTag({ scalable: true, margin: 0 }); } catch (e) { $('qr').textContent = adress; }
   $('adress').textContent = adress.replace(/^https?:\/\//, '');
   $('kodruta').textContent = S('Kod ', 'Code ') + kod;
