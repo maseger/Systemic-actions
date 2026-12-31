@@ -17,7 +17,7 @@
   Jul.rest('spartips?select=id,slug,visning,namn&status=eq.visad&order=id.desc&limit=12').then(function (r) {
     (r || []).forEach(function (x) {
       var o = val.querySelector('option[value="' + x.slug + '"]'); if (!o) return;
-      var li = document.createElement('li'), a = document.createElement('a'), p = document.createElement('p'); a.href = '/' + x.slug; a.textContent = o.textContent; a.lang = p.lang = 'sv'; p.dir = 'auto'; p.textContent = x.visning + (x.namn ? ' – ' + x.namn : '');
+      var li = document.createElement('li'), a = document.createElement('a'), p = document.createElement('p'); a.href = '/' + x.slug + (document.documentElement.lang === 'sv' ? '' : '?sprak=en'); a.textContent = o.textContent; a.lang = p.lang = 'sv'; p.dir = 'auto'; p.textContent = x.visning + (x.namn ? ' – ' + x.namn : '');
       li.appendChild(a); li.appendChild(p); lista.appendChild(li);
     });
     lista.hidden = !lista.children.length;

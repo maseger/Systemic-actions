@@ -27,15 +27,21 @@ T = {
     ingress='How well do you know your city? Each trail visits ten places. Five clues take you there, then come three questions about the place.',
     beskr='Quiz journeys through {n} American cities, with ten places in each. Play on your own or compete in a group.',
     sa=[('Pick a trail', 'Start at home, or somewhere you have never been.'), ('Guess where we are going', 'Five clues, from ten points down to two.'), ('Play solo or together', 'Show the game on the TV and everyone answers on their own phone.')],
-    rubrik='All trails', spela='Play', andra='På svenska: Sverigespåret', lank='https://sverigesparet.com/', karta='Watercolour from '),
+    rubrik='All trails', spela='Play', andra='Trails in Sweden: Sverigespåret', lank='https://sverigesparet.com/en', karta='Watercolour from '),
+ 'ensv': dict(lang='sv', sida='trailofplaces', titel='Trail of Places', h1='Trail of <em>Places</em>', kicker='{n} frågeresor i USA · gratis i webbläsaren',
+    ingress='Hur väl kan du USA:s städer? Varje spår går till tio platser. Fem ledtrådar tar dig dit, och sedan kommer tre frågor om platsen.',
+    beskr='Frågeresor genom {n} amerikanska städer, med tio platser i varje. Spela själv eller tävla i ett sällskap.',
+    sa=[('Välj ett spår', 'Börja i en stad du har besökt, eller någonstans du aldrig har varit.'), ('Gissa vart vi är på väg', 'Fem ledtrådar, från tio poäng ner till två.'), ('Spela själv eller ihop', 'Visa spelet på tv:n, så svarar alla på sin egen mobil.')],
+    rubrik='Alla spår', spela='Spela', andra='Spår i Sverige: Sverigespåret', lank='https://sverigesparet.com/', karta='Akvarell från '),
 }
 VERSION = {'sodersparet': 2, 'detroit-trail': 2}   # höj när ett omslag har bytts: /assets cachas en vecka
 e = html.escape
 # Sverigespåret finns på flera språk: texterna i assets/startsidor/sprak.json, spårens korta beskrivningar i texter.json (saknas en visas den svenska).
 SPRAK = json.loads((UT / 'sprak.json').read_text(encoding='utf-8')); TEXTER = json.loads((UT / 'texter.json').read_text(encoding='utf-8'))
+def namn(x, l): return x['titel'] if (l == 'sv') == x['slug'].endswith('sparet') else x['andra']   # på alla språk utom svenska är spelen på engelska
 def adr(l, del_=''): return '/sverigesparet' + ('' if l == 'sv' else '/' + l) + del_
-def skript(l, spar=()): return '<script type="application/json" id="spartext">%s</script>\n' % json.dumps(dict(SPRAK[l]['js'], spar=[[x['slug'], x['pfx'], x['v'], x['titel']] for x in spar]), ensure_ascii=False).replace('<', '\\u003c') + '\n'.join(
-    '<script src="%s"></script>' % x for x in ('/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', '/assets/spar/motor/pass.js?v=8', '/assets/startsidor/pass.js?v=2', '/assets/startsidor/diplom.js?v=1', '/assets/startsidor/tips.js?v=1', '/assets/startsidor/kvall.js?v=1', '/assets/startsidor/ortskamp.js?v=1', '/assets/spar/motor/ratt.js?v=8', '/assets/startsidor/dagens.js?v=1', '/assets/startsidor/onska.js?v=2', '/assets/startsidor/brev.js?v=1'))
+def skript(l, spar=()): return '<script type="application/json" id="spartext">%s</script>\n' % json.dumps(dict(SPRAK[l]['js'], spar=[[x['slug'], x['pfx'], x['v'], namn(x, l)] for x in spar]), ensure_ascii=False).replace('<', '\\u003c') + '\n'.join(
+    '<script src="%s"></script>' % x for x in ('/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', '/assets/spar/motor/pass.js?v=10', '/assets/startsidor/pass.js?v=2', '/assets/startsidor/diplom.js?v=1', '/assets/startsidor/tips.js?v=2', '/assets/startsidor/kvall.js?v=1', '/assets/startsidor/ortskamp.js?v=1', '/assets/spar/motor/ratt.js?v=8', '/assets/startsidor/dagens.js?v=2', '/assets/startsidor/onska.js?v=3', '/assets/startsidor/brev.js?v=1'))
 def sprakval(l, del_=''): return '    <nav class="sprak" aria-label="Language">' + ' '.join(
     '<a href="%s" lang="%s" hreflang="%s"%s>%s</a>' % (adr(x, del_), x, x, ' aria-current="page"' if x == l else '', SPRAK[x]['namn']) for x in SPRAK) + '</nav>\n'
 ORTER = json.loads((UT / 'orter.json').read_text(encoding='utf-8'))   # ortens namn, landskap och läge; ett nytt spår läggs till här, annars syns det varken på kartan eller i passet
@@ -78,7 +84,7 @@ def karta(spar, l):
 '''
 def resepass(spar, l):
     r, ing, kn = map(e, SPRAK[l]['pass']); n = len(spar)
-    li = '\n'.join('      <li data-spar="%s"%s><a href="/%s"><b lang="sv"><bdi>%s</bdi></b><small></small></a></li>' % (x['slug'], ' data-landskap="%s"' % e(ORTER[x['slug']]['landskap']) if 'landskap' in ORTER[x['slug']] else '', x['slug'], e(ORTER[x['slug']]['ort'])) for x in spar)
+    li = '\n'.join('      <li data-spar="%s"%s><a href="/%s"><b><bdi>%s</bdi></b><small></small></a></li>' % (x['slug'], ' data-landskap="%s"' % e(ORTER[x['slug']]['landskap']) if 'landskap' in ORTER[x['slug']] else '', x['slug'], e(ORTER[x['slug']]['ort'])) for x in spar)
     return f'''  <section class="del" id="pass">
     <h2>{r}</h2>
     <p>{ing}</p>
@@ -121,7 +127,7 @@ def tips(spar, l):
 '''
 def kvall(spar, l):
     r, t, sp, dag, tid, nm, hej, kn, fin = map(e, SPRAK[l]['kvall'])
-    val = ''.join('<option value="%s" lang="sv">%s</option>' % (x['slug'], e(x['titel'])) for x in spar)
+    val = ''.join('<option value="%s" lang="%s">%s</option>' % (x['slug'], 'sv' if l == 'sv' else 'en', e(namn(x, l))) for x in spar)
     return f'''  <section class="del" id="kvall">
     <h2>{r}</h2>
     <p>{t}</p>
@@ -209,7 +215,7 @@ def las(slug):
     kalla = ROT / 'assets' / slug / 'bild' / (b + '-a.jpg'); assert kalla.exists(), kalla
     Image.open(kalla).convert('RGB').resize((640, 360), Image.LANCZOS).save(UT / (slug + '.jpg'), quality=80, progressive=True)
     pk = json.loads((ROT / 'assets' / slug / 'paket.json').read_text(encoding='utf-8'))
-    return dict(slug=slug, pfx=pk['pfx'], v=pk['v'], titel=g(r'<title>([^<]*)'), text=text[0].upper() + text[1:] + '.')
+    return dict(slug=slug, pfx=pk['pfx'], v=pk['v'], titel=g(r'<title>([^<]*)'), text=text[0].upper() + text[1:] + '.', andra=pk['andra']['namn'], andratext=(lambda r: r[0].upper() + r[1:] + '.')(re.sub(r'^(quiz journey|frågeresa) ', '', pk['andra']['resa'])))
 SV = 'abcdefghijklmnopqrstuvwxyzåäö–- '
 def huvud(t, titel, besk, rot, vag, omslag, alt=''):
     return f'''<!doctype html>
@@ -254,11 +260,11 @@ def stodsida(spar, l):
 '''
 def kortlista(spar, l, spela):
     return '\n'.join('    <li%s><a href="/%s"><img src="/assets/startsidor/%s.jpg?v=%d" width="640" height="360" alt="" %s><span><b lang="%s"><bdi>%s</bdi></b><small>%s</small><i>%s</i></span></a></li>'
-        % (' class="sasong"' if x['slug'] in FORST else '', x['slug'], x['slug'], VERSION.get(x['slug'], 1), 'loading="lazy"' if i > 2 else '', 'en' if x['slug'].endswith('-trail') else 'sv', e(x['titel']),
-           e(TEXTER.get(x['slug'], {}).get(l) or x['text']), e(spela)) for i, x in enumerate(spar))
+        % (' class="sasong"' if x['slug'] in FORST else '', x['slug'], x['slug'], VERSION.get(x['slug'], 1), 'loading="lazy"' if i > 2 else '', 'sv' if l == 'sv' else 'en', e(namn(x, l)),
+           e(TEXTER.get(x['slug'], {}).get(l) or (x['text'] if namn(x, l) == x['titel'] else x['andratext'])), e(spela)) for i, x in enumerate(spar))
 def sida_sv(spar, l):
     t = SPRAK[l]; n = len(spar); g = t['genvag']; sa = ''.join('<li><b>%s</b> %s</li>' % (e(a), e(b)) for a, b in t['sa'])
-    not_ = '    <p class="sprakrad">%s <a href="https://trailofplaces.com/" lang="en"><bdi>Trail of Places</bdi></a></p>\n' % e(t['not']) if t['not'] else ''
+    not_ = '    <p class="sprakrad">%s <a href="https://trailofplaces.com/%s" lang="en"><bdi>Trail of Places</bdi></a></p>\n' % (e(t['not']), 'sv' if l == 'sv' else '') if t['not'] else ''
     return huvud(dict(lang=l), 'Sverigespåret', t['beskr'].format(n=n), 'https://sverigesparet.com', '' if l == 'sv' else l, 'vretasparet', alternativ('')) + f'''<main class="start">
   <header>
 {sprakval(l)}    <p class="mono kicker">{e(t['kicker'].format(n=n))}</p>
@@ -281,16 +287,17 @@ def sida_sv(spar, l):
 {kortlista([x for x in spar if x['slug'] not in FORST], l, t['spela'])}
   </ul>
   </section>
-{resepass(spar, l)}{ortskamp(spar, l)}{kvall(spar, l)}{tips(spar, l)}{skola(l)}{brev(l)}{onska(l)}  <footer><a href="{adr(l, '/stod')}">{e(g[3])}</a> · <a href="https://trailofplaces.com/" lang="en">In English: Trail of Places</a></footer>
+{resepass(spar, l)}{ortskamp(spar, l)}{kvall(spar, l)}{tips(spar, l)}{skola(l)}{brev(l)}{onska(l)}  <footer><a href="{adr(l, '/stod')}">{e(g[3])}</a> · <a href="https://trailofplaces.com/{'sv' if l == 'sv' else ''}" lang="en">USA: Trail of Places</a></footer>
 </main>
 {skript(l, [x for x in spar if x['slug'] not in FORST])}
 </body>
 </html>
 '''
-def sida_en(spar):
-    t = T['en']; n = len(spar); sa = ''.join('<li><b>%s</b> %s</li>' % (e(a), e(b)) for a, b in t['sa'])
-    return huvud(t, t['titel'], t['beskr'].format(n=n), 'https://' + SAJT['en'], '', 'chicago-trail') + f'''<main class="start">
+def sida_en(spar, l='en'):
+    t = T['ensv' if l == 'sv' else 'en']; n = len(spar); sa = ''.join('<li><b>%s</b> %s</li>' % (e(a), e(b)) for a, b in t['sa'])
+    return huvud(t, t['titel'], t['beskr'].format(n=n), 'https://' + SAJT['en'], 'sv' if l == 'sv' else '', 'chicago-trail') + f'''<main class="start">
   <header>
+    <nav class="sprak" aria-label="Language"><a href="/trailofplaces" lang="en" hreflang="en"{' aria-current="page"' if l == 'en' else ''}>English</a> <a href="/trailofplaces/sv" lang="sv" hreflang="sv"{' aria-current="page"' if l == 'sv' else ''}>Svenska</a></nav>
     <p class="mono kicker">{t['kicker'].format(n=n)}</p>
     <h1>{t['h1']}</h1>
     <p class="ingress">{e(t['ingress'])}</p>
@@ -298,7 +305,7 @@ def sida_en(spar):
   </header>
   <h2>{t['rubrik']}</h2>
   <ul class="spar">
-{kortlista(spar, 'en', t['spela'])}
+{kortlista(sorted(spar, key=lambda x: namn(x, l)), l, t['spela'])}
   </ul>
   <footer><a href="{t['lank']}">{t['andra']}</a></footer>
 </main>
@@ -310,11 +317,17 @@ def ordna(x): return [0 if x['slug'] in FORST else 1] + [SV.index(c) if c in SV 
 alla = {'sv': sorted((las(pathlib.Path(p).parent.name) for p in glob.glob(str(ROT / '*sparet/innehall*')) + glob.glob(str(ROT / '*sparet/spela.html'))), key=ordna),
         'en': sorted((las(pathlib.Path(p).parent.name) for p in glob.glob(str(ROT / '*-trail/spela.html'))), key=lambda x: x['titel'])}
 red = []
-def skriv(vag, text): (ROT / vag).mkdir(parents=True, exist_ok=True); (ROT / vag / 'index.html').write_text(text, encoding='utf-8')
+def spellankar(text, l):   # spelen öppnas på sidans språk: svenska på svenska sidor, annars engelska
+    return re.sub(r'href="/([a-z-]+(?:sparet|-trail))"', lambda m: m[0] if m[1] == 'sverigesparet' else 'href="/%s?sprak=%s"' % (m[1], 'sv' if l == 'sv' else 'en'), text)
+def skriv(vag, text):
+    text = spellankar(text, re.search(r'<html lang="(\w+)"', text)[1])
+    (ROT / vag).mkdir(parents=True, exist_ok=True); (ROT / vag / 'index.html').write_text(text, encoding='utf-8')
 for sp, spar in alla.items():
     t = T[sp]; har = [{'type': 'host', 'value': SAJT[sp]}]
+    if sp == 'sv': red.append(dict(source='/', has=har + [{'type': 'header', 'key': 'x-vercel-ip-country', 'value': 'US'}], destination=adr('en'), permanent=False))   # i USA är engelska standard
     red.append(dict(source='/', has=har, destination='/' + t['sida'], permanent=False))
-    if sp == 'en': skriv(t['sida'], sida_en(spar))
+    if sp == 'en':
+        skriv(t['sida'], sida_en(spar)); skriv(t['sida'] + '/sv', sida_en(spar, 'sv')); red.append(dict(source='/sv', has=har, destination='/trailofplaces/sv', permanent=False))
     else:
         for l in SPRAK:
             skriv(adr(l)[1:], sida_sv(spar, l)); skriv(adr(l, '/stod')[1:], stodsida(spar, l))

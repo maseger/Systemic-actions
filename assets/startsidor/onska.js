@@ -47,7 +47,7 @@
       r.forEach(function (x) {
         var li = el('li'), lank = x.status === 'klar' && /^[a-z0-9-]+$/.test(x.slug || '');
         li.appendChild(el('b', x.plats));
-        if (lank) { var a = el('a', STATUS.klar); a.href = '/' + x.slug; a.setAttribute('aria-label', T.klar + ': ' + x.plats); li.appendChild(a); } else li.appendChild(el('span', x.status === 'klar' ? T.klart : STATUS[x.status]));
+        if (lank) { var a = el('a', STATUS.klar); a.href = '/' + x.slug + (document.documentElement.lang === 'sv' ? '' : '?sprak=en'); a.setAttribute('aria-label', T.klar + ': ' + x.plats); li.appendChild(a); } else li.appendChild(el('span', x.status === 'klar' ? T.klart : STATUS[x.status]));
         lista.appendChild(li);
       });
     }).catch(function () { lista.textContent = ''; lista.appendChild(el('li', T.kofel, 'tom')); });

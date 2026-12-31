@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Provkör ett spår (engelskt eller svenskt) lokalt med Playwright (?prov = snabbt och tyst).
-    python3 scripts/trail/prov.py <slug> [grupp] [mobil] [intesolo]
+    python3 scripts/trail/prov.py <slug> [grupp] [mobil] [intesolo] [andra]      andra = spårets andra språk
 Kontrollerar att alla ljud- och bildfiler finns, spelar solo på dator (1280×720) och mobil (390×844) genom alla tio delar,
 ser att kartvyn har tio punkter och tio namn, att Dela quizen finns, och (med 'grupp') ett gruppspel med skärm och två mobiler."""
 import asyncio, functools, http.server, json, pathlib, re, sys, threading
 from playwright.async_api import async_playwright
 ROT = pathlib.Path(__file__).resolve().parent.parent.parent
-slug = sys.argv[1]; A = ROT / 'assets' / slug; SV = slug.endswith('sparet'); SLUT = 'Slutställning' if SV else 'Final standings'
+slug = sys.argv[1]; A = ROT / 'assets' / slug; ANDRA = 'andra' in sys.argv; SV = slug.endswith('sparet') != ANDRA; SP = ('sv' if SV else 'en') if ANDRA else ''; SLUT = 'Slutställning' if SV else 'Final standings'
 class H(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
     def translate_path(self, path):
@@ -17,8 +17,8 @@ class H(http.server.SimpleHTTPRequestHandler):
         return str(f)
 srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(H, directory=str(ROT))); port = srv.server_address[1]
 threading.Thread(target=srv.serve_forever, daemon=True).start(); URL = 'http://127.0.0.1:%d/%s' % (port, slug)
-fel = []
-js = (A / 'innehall.js').read_text(); delar = json.JSONDecoder().raw_decode(js[js.index('['):])[0]
+fel = []; Q = '&sprak=' + SP if SP else ''
+js = (A / ('innehall.%s.js' % SP if SP else 'innehall.js')).read_text(); delar = json.JSONDecoder().raw_decode(js[js.index('['):])[0]
 sek = json.loads(re.search(r'= (\{.*\});', (A / 'sek.js').read_text())[1])
 vantade = ['intro', 'valkommen', 'slut'] + ['d%d_%s' % (n, x) for n in range(1, 11) for x in (10, 8, 6, 4, 2, 'plats', 'fragor', 'facit')]
 for k in vantade:
@@ -34,7 +34,7 @@ for f in ['bild/karta.jpg', 'karta.js', 'innehall.js', 'sek.js', 'paket.json']:
 for f in ['tv.js', 'tv.css', 'mobil.js', 'dela.js']:
     if (A / f).exists(): fel.append('spåret har en egen kopia av motorn (%s): kör paket.py' % f)
 for n in range(1, 17):
-    if not (ROT / ('assets/%s/omg-%02d.jpg' % (slug + '/bild' if SV else 'trail/omg', n))).exists(): fel.append('omg saknas: %d' % n)
+    if not (ROT / ('assets/%s/omg-%02d.jpg' % (slug + '/bild' if slug.endswith('sparet') else 'trail/omg', n))).exists(): fel.append('omg saknas: %d' % n)
 for h in (ROT / slug / 'index.html', ROT / slug / 'spela.html'):
     for u in re.findall(r'(?:src|href)="(/[^"?]+)', h.read_text()):
         if not (ROT / u.lstrip('/')).exists(): fel.append('%s pekar på %s som saknas' % (h.name, u))
@@ -47,7 +47,7 @@ async def solo(pw, bredd, hojd, namn):
     b = await pw.chromium.launch(); c = await b.new_context(viewport={'width': bredd, 'height': hojd}); p = await c.new_page()
     skript = []; p.on('pageerror', lambda e: skript.append(str(e))); saknas = []
     p.on('response', lambda r: saknas.append(r.url) if r.status >= 400 and '127.0.0.1' in r.url else None)
-    await p.goto(URL + '?prov#utmaning=87.Eva'); await p.click('#valj-solo'); await p.fill('#solonamn', 'Test'); await p.click('#solostart')
+    await p.goto(URL + '?prov' + Q + '#utmaning=87.Eva'); await p.click('#valj-solo'); await p.fill('#solonamn', 'Test'); await p.click('#solostart')
     karta = None
     for d in range(1, 11):
         await p.wait_for_selector('#v-fraga:not([hidden])', timeout=60000)
@@ -73,23 +73,23 @@ async def solo(pw, bredd, hojd, namn):
     if not dela: fel.append('%s: delningsrutan visas inte' % namn)
     if not await p.evaluate('!!document.querySelector("#utmana button") && document.querySelector("#utmana .utmaning").textContent.indexOf("47") > 0'): fel.append('%s: Utmana en vän' % namn)
     st = await p.evaluate('({s: JSON.parse(localStorage.getItem("sparpass") || "{}")["%s"], r: (document.getElementById("passrad") || {}).textContent || ""})' % slug)
-    if not st['s'] or st['s']['p'] != int(tot) or (SV and 'stämpel' not in st['r']): fel.append('%s: stämpeln i resepasset %s' % (namn, st))
+    if not st['s'] or st['s']['p'] != int(tot) or (slug.endswith('sparet') and ('stämpel' if SV else 'stamp') not in st['r']): fel.append('%s: stämpeln i resepasset %s' % (namn, st))
     if skript: fel.append('%s: skriptfel %s' % (namn, skript[:2]))
     if saknas: fel.append('%s: %d filer svarade inte, t.ex. %s' % (namn, len(saknas), saknas[0]))
     print(namn, 'klar: karta', karta, 'poäng', tot); await b.close()
 
 async def start(pw):
-    b = await pw.chromium.launch(); p = await b.new_page(viewport={'width': 1280, 'height': 720}); await p.goto(URL)
+    b = await pw.chromium.launch(); p = await b.new_page(viewport={'width': 1280, 'height': 720}); await p.goto(URL + '?' + Q[1:])
     q = await p.evaluate('({quiz: !document.getElementById("delaquiz").hidden && document.querySelectorAll("#delaquiz button").length, sv: /[åäö]/i.test(document.body.innerText), titel: document.title})')
     if not q['quiz']: fel.append('Dela quizen saknas på startsidan')
     if q['sv'] and not SV: fel.append('svensk text på startsidan')
     await p.screenshot(path='/tmp/%s-start.png' % slug); print('start', q); await b.close()
 
 async def grupp(pw):
-    b = await pw.chromium.launch(); tv = await b.new_page(viewport={'width': 1280, 'height': 720}); await tv.goto(URL + '?prov'); await tv.click('#valj-sallskap')
+    b = await pw.chromium.launch(); tv = await b.new_page(viewport={'width': 1280, 'height': 720}); await tv.goto(URL + '?prov' + Q); await tv.click('#valj-sallskap')
     kod = (await tv.text_content('#kodruta')).split()[-1]; mob = []
     for namn in ('Ann', 'Bo'):
-        m = await (await b.new_context(viewport={'width': 390, 'height': 844}, reduced_motion='reduce')).new_page(); await m.goto(URL + '/spela?k=' + kod + ('&distans' if namn == 'Ann' else '')); await m.fill('#namn', namn); await m.click('#f-namn button'); mob.append(m)
+        m = await (await b.new_context(viewport={'width': 390, 'height': 844}, reduced_motion='reduce')).new_page(); await m.goto(URL + '/spela?k=' + kod + Q + ('&distans' if namn == 'Ann' else '')); await m.fill('#namn', namn); await m.click('#f-namn button'); mob.append(m)
     await tv.wait_for_function('document.querySelectorAll("#spelare li").length==2', timeout=30000); await tv.click('#starta')
     for d in range(1, 11):
         for i, m in enumerate(mob):
@@ -112,7 +112,7 @@ async def grupp(pw):
         try: await m.wait_for_selector('#dela:not([hidden])', timeout=20000)   # mobilen hämtar slutläget med några sekunders mellanrum
         except Exception: fel.append('grupp: delningsrutan visas inte på mobilen')
         r = await m.evaluate('({s: JSON.parse(localStorage.getItem("sparpass") || "{}")["%s"], r: (document.getElementById("passrad") || {}).textContent || ""})' % slug)
-        if not r['s'] or r['s']['p'] is None or (SV and 'stämpel' not in r['r']): fel.append('grupp: stämpeln på mobilen %s' % r)
+        if not r['s'] or r['s']['p'] is None or (slug.endswith('sparet') and ('stämpel' if SV else 'stamp') not in r['r']): fel.append('grupp: stämpeln på mobilen %s' % r)
     print('grupp', rader)
     if not rader or not rader[0].startswith('1.|Ann|100|10|110'): fel.append('gruppspel: oväntad slutställning %s' % rader)
     await b.close()
@@ -121,7 +121,7 @@ async def mobil(pw):   # sällskap utan tv: värdens telefon läser upp och är 
     b = await pw.chromium.launch(); vy = {'width': 390, 'height': 844}; skript = []
     async def ny():
         p = await (await b.new_context(viewport=vy, reduced_motion='reduce')).new_page(); p.on('pageerror', lambda e: skript.append(str(e))); return p   # hinner med provlägets korta tider, och prövar minskad rörelse
-    v = await ny(); await v.goto(URL + '?prov'); await v.screenshot(path='/tmp/%s-val.png' % slug, full_page=True); await v.click('#valj-mobil'); await v.fill('#solonamn', 'Eva'); await v.click('#solostart')
+    v = await ny(); await v.goto(URL + '?prov' + Q); await v.screenshot(path='/tmp/%s-val.png' % slug, full_page=True); await v.click('#valj-mobil'); await v.fill('#solonamn', 'Eva'); await v.click('#solostart')
     adr = 'http://' + (await v.text_content('#adress')); gaster = []; await v.wait_for_timeout(1500)
     for namn in ('Eva', 'Ann', 'Bo'):   # Eva är upptaget
         m = await ny() if namn != 'Ann' else m
@@ -148,7 +148,7 @@ async def mobil(pw):   # sällskap utan tv: värdens telefon läser upp och är 
     if len(rader) != 3 or not any(re.search(r'\|Eva\|\d+\|20\|', r) for r in rader[:2]) or not any(re.search(r'\|Ann\|\d+\|10\|', r) for r in rader[:2]) or not rader[2].endswith('|Bo|0|0|0'): fel.append('mobilsällskap: oväntad slutställning %s' % rader)   # platspoängen beror på hur snabbt provet hinner skriva
     if skript: fel.append('mobilsällskap: skriptfel %s' % skript[:2])
     # tv-läget är liggande även när telefonen hålls upprätt
-    t = await ny(); await t.goto(URL); await t.click('#valj-sallskap'); await t.wait_for_timeout(400); r = await t.evaluate('(r=>[r.width,r.height])(document.getElementById("scen").getBoundingClientRect())'); await t.screenshot(path='/tmp/%s-tvstaende.png' % slug)
+    t = await ny(); await t.goto(URL + '?' + Q[1:]); await t.click('#valj-sallskap'); await t.wait_for_timeout(400); r = await t.evaluate('(r=>[r.width,r.height])(document.getElementById("scen").getBoundingClientRect())'); await t.screenshot(path='/tmp/%s-tvstaende.png' % slug)
     if abs(r[0] / r[1] - 16 / 9) > .02: fel.append('tv-läget är inte liggande på upprätt telefon: %s' % r)
     await b.close()
 
