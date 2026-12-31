@@ -15,6 +15,7 @@
     });
     alla('[data-punkt]').forEach(function (a) { var m = s[a.dataset.punkt]; a.classList.toggle('har', !!m); a.setAttribute('aria-label', a.dataset.ort + (m ? ', ' + T.spelad : '')); });
     antal.textContent = T.antal.replace('{n}', n).replace('{m}', li.length); document.getElementById('passflytt').hidden = !n;
+    document.dispatchEvent(new CustomEvent('sparpass'));   // diplomen räknas om (diplom.js)
   }
   function hamta() {
     var h = location.hash; if (h.indexOf('#pass=') !== 0) return;

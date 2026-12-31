@@ -4,7 +4,7 @@
    Direction, Ideas, text and design by MS, editing and generation by AI. */
 (function () {
   'use strict';
-  var MOTOR = 7;
+  var MOTOR = 8;
   var P = window.SPAR, sv = P.sprak === 'sv', A = '/assets/' + P.slug + '/', M = '/assets/spar/motor/', v = '?v=' + P.v, m = '?v=' + MOTOR;
   if (P.tema) document.documentElement.setAttribute('data-tema', P.tema);   // färgerna i tema.css; utan tema gäller ortsspårens skogsgröna
   P.S = function (a, b) { return sv ? a : b; };

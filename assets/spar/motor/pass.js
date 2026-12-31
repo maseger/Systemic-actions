@@ -35,6 +35,7 @@ window.SparPass = (function () {
     var n = Object.keys(las()).filter(function (k) { return /sparet$/.test(k); }).length, a = document.createElement('a');
     p.textContent = ny ? 'Ny stämpel i ditt resepass! Du har ' + n + (n === 1 ? ' stämpel. ' : ' stämplar. ') : 'Den här orten finns redan i ditt resepass. ';
     a.href = lank(); a.textContent = 'Visa passet'; p.appendChild(a); p.hidden = false;
+    if (window.SPAR && !window.SPAR.tema) { var t = document.createElement('a'); t.href = HEM + '?ort=' + slug + '#tips'; t.textContent = 'Tipsa om orten'; p.appendChild(document.createTextNode('. Bor du här? ')); p.appendChild(t); }
   }
   return { las: las, lagg: lagg, lank: lank, tolka: tolka, stampla: stampla, visa: visa };
 })();

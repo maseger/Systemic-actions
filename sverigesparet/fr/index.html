@@ -21,7 +21,7 @@
 <link rel="alternate" hreflang="ar" href="https://sverigesparet.com/ar">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=6">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=7">
 </head>
 <body>
 <main class="start">
@@ -32,7 +32,7 @@
     <p class="ingress">Connaissez-vous bien la Suède ? Chaque parcours passe par dix lieux. Cinq indices vous y mènent, puis viennent trois questions sur le lieu.</p>
     <p class="sprakrad">Les questions et la voix sont en suédois. Parcours en anglais : <a href="https://trailofplaces.com/" lang="en"><bdi>Trail of Places</bdi></a></p>
     <ol class="sa"><li><b>Choisissez un parcours</b> Commencez par un endroit connu, ou par un lieu où vous n’êtes jamais allé.</li><li><b>Devinez où nous allons</b> Cinq indices, de dix points à deux.</li><li><b>Jouez seul ou ensemble</b> Affichez le jeu sur la télé, chacun répond sur son téléphone.</li></ol>
-    <p class="genvag"><a href="#dagens">L’indice du jour</a> <a href="#karta">La carte de Suède</a> <a href="#pass">Votre passeport de voyage</a> <a href="#ko">Voir la file</a> <a href="#onska">Demander un voyage</a> <a href="#brev">Lettre d’information</a> <a href="/sverigesparet/fr/stod">Soutenir les parcours</a></p>
+    <p class="genvag"><a href="#dagens">L’indice du jour</a> <a href="#karta">La carte de Suède</a> <a href="#pass">Votre passeport de voyage</a> <a href="#tips">Les conseils des habitants</a> <a href="#ko">Voir la file</a> <a href="#onska">Demander un voyage</a> <a href="#brev">Lettre d’information</a> <a href="/sverigesparet/fr/stod">Soutenir les parcours</a></p>
   </header>
   <ul class="spar">
     <li class="sasong"><a href="/nyarssparet"><img src="/assets/startsidor/nyarssparet.jpg?v=1" width="640" height="360" alt="" ><span><b lang="sv"><bdi>Nyårsspåret</bdi></b><small>À travers la Suède de 2026, de l’espace au nord à la mer au sud.</small><i>Jouer</i></span></a></li>
@@ -115,32 +115,54 @@
     <p class="passantal" id="passantal"></p>
     <ul class="stamplar" id="stamplar">
       <li data-spar="nyarssparet"><a href="/nyarssparet"><b lang="sv"><bdi>Året 2026</bdi></b><small></small></a></li>
-      <li data-spar="danderydssparet"><a href="/danderydssparet"><b lang="sv"><bdi>Danderyd</bdi></b><small></small></a></li>
-      <li data-spar="ekerosparet"><a href="/ekerosparet"><b lang="sv"><bdi>Ekerö</bdi></b><small></small></a></li>
-      <li data-spar="fagerstasparet"><a href="/fagerstasparet"><b lang="sv"><bdi>Fagersta</bdi></b><small></small></a></li>
-      <li data-spar="gotlandssparet"><a href="/gotlandssparet"><b lang="sv"><bdi>Gotland</bdi></b><small></small></a></li>
-      <li data-spar="gavlesparet"><a href="/gavlesparet"><b lang="sv"><bdi>Gävle</bdi></b><small></small></a></li>
-      <li data-spar="lidingosparet"><a href="/lidingosparet"><b lang="sv"><bdi>Lidingö</bdi></b><small></small></a></li>
-      <li data-spar="nackasparet"><a href="/nackasparet"><b lang="sv"><bdi>Nacka</bdi></b><small></small></a></li>
-      <li data-spar="norrmalmssparet"><a href="/norrmalmssparet"><b lang="sv"><bdi>Norrmalm</bdi></b><small></small></a></li>
-      <li data-spar="sigtunasparet"><a href="/sigtunasparet"><b lang="sv"><bdi>Sigtuna</bdi></b><small></small></a></li>
-      <li data-spar="siljanssparet"><a href="/siljanssparet"><b lang="sv"><bdi>Siljan</bdi></b><small></small></a></li>
-      <li data-spar="skanesparet"><a href="/skanesparet"><b lang="sv"><bdi>Skåne</bdi></b><small></small></a></li>
-      <li data-spar="solnasparet"><a href="/solnasparet"><b lang="sv"><bdi>Solna</bdi></b><small></small></a></li>
-      <li data-spar="saterhedemorasparet"><a href="/saterhedemorasparet"><b lang="sv"><bdi>Säter–Hedemora</bdi></b><small></small></a></li>
-      <li data-spar="sodersparet"><a href="/sodersparet"><b lang="sv"><bdi>Söder</bdi></b><small></small></a></li>
-      <li data-spar="tyresosparet"><a href="/tyresosparet"><b lang="sv"><bdi>Tyresö</bdi></b><small></small></a></li>
-      <li data-spar="upplandssparet"><a href="/upplandssparet"><b lang="sv"><bdi>Uppland</bdi></b><small></small></a></li>
-      <li data-spar="uppsalasparet"><a href="/uppsalasparet"><b lang="sv"><bdi>Uppsala</bdi></b><small></small></a></li>
-      <li data-spar="vallentunasparet"><a href="/vallentunasparet"><b lang="sv"><bdi>Vallentuna</bdi></b><small></small></a></li>
-      <li data-spar="vretasparet"><a href="/vretasparet"><b lang="sv"><bdi>Vreta</bdi></b><small></small></a></li>
-      <li data-spar="vaddosparet"><a href="/vaddosparet"><b lang="sv"><bdi>Väddö</bdi></b><small></small></a></li>
-      <li data-spar="varmdosparet"><a href="/varmdosparet"><b lang="sv"><bdi>Värmdö</bdi></b><small></small></a></li>
-      <li data-spar="adalssparet"><a href="/adalssparet"><b lang="sv"><bdi>Ådalen</bdi></b><small></small></a></li>
-      <li data-spar="ostermalmssparet"><a href="/ostermalmssparet"><b lang="sv"><bdi>Östermalm</bdi></b><small></small></a></li>
+      <li data-spar="danderydssparet" data-landskap="Uppland"><a href="/danderydssparet"><b lang="sv"><bdi>Danderyd</bdi></b><small></small></a></li>
+      <li data-spar="ekerosparet" data-landskap="Uppland"><a href="/ekerosparet"><b lang="sv"><bdi>Ekerö</bdi></b><small></small></a></li>
+      <li data-spar="fagerstasparet" data-landskap="Västmanland"><a href="/fagerstasparet"><b lang="sv"><bdi>Fagersta</bdi></b><small></small></a></li>
+      <li data-spar="gotlandssparet" data-landskap="Gotland"><a href="/gotlandssparet"><b lang="sv"><bdi>Gotland</bdi></b><small></small></a></li>
+      <li data-spar="gavlesparet" data-landskap="Gästrikland"><a href="/gavlesparet"><b lang="sv"><bdi>Gävle</bdi></b><small></small></a></li>
+      <li data-spar="lidingosparet" data-landskap="Uppland"><a href="/lidingosparet"><b lang="sv"><bdi>Lidingö</bdi></b><small></small></a></li>
+      <li data-spar="nackasparet" data-landskap="Södermanland"><a href="/nackasparet"><b lang="sv"><bdi>Nacka</bdi></b><small></small></a></li>
+      <li data-spar="norrmalmssparet" data-landskap="Uppland"><a href="/norrmalmssparet"><b lang="sv"><bdi>Norrmalm</bdi></b><small></small></a></li>
+      <li data-spar="sigtunasparet" data-landskap="Uppland"><a href="/sigtunasparet"><b lang="sv"><bdi>Sigtuna</bdi></b><small></small></a></li>
+      <li data-spar="siljanssparet" data-landskap="Dalarna"><a href="/siljanssparet"><b lang="sv"><bdi>Siljan</bdi></b><small></small></a></li>
+      <li data-spar="skanesparet" data-landskap="Skåne"><a href="/skanesparet"><b lang="sv"><bdi>Skåne</bdi></b><small></small></a></li>
+      <li data-spar="solnasparet" data-landskap="Uppland"><a href="/solnasparet"><b lang="sv"><bdi>Solna</bdi></b><small></small></a></li>
+      <li data-spar="saterhedemorasparet" data-landskap="Dalarna"><a href="/saterhedemorasparet"><b lang="sv"><bdi>Säter–Hedemora</bdi></b><small></small></a></li>
+      <li data-spar="sodersparet" data-landskap="Södermanland"><a href="/sodersparet"><b lang="sv"><bdi>Söder</bdi></b><small></small></a></li>
+      <li data-spar="tyresosparet" data-landskap="Södermanland"><a href="/tyresosparet"><b lang="sv"><bdi>Tyresö</bdi></b><small></small></a></li>
+      <li data-spar="upplandssparet" data-landskap="Uppland"><a href="/upplandssparet"><b lang="sv"><bdi>Uppland</bdi></b><small></small></a></li>
+      <li data-spar="uppsalasparet" data-landskap="Uppland"><a href="/uppsalasparet"><b lang="sv"><bdi>Uppsala</bdi></b><small></small></a></li>
+      <li data-spar="vallentunasparet" data-landskap="Uppland"><a href="/vallentunasparet"><b lang="sv"><bdi>Vallentuna</bdi></b><small></small></a></li>
+      <li data-spar="vretasparet" data-landskap="Uppland"><a href="/vretasparet"><b lang="sv"><bdi>Vreta</bdi></b><small></small></a></li>
+      <li data-spar="vaddosparet" data-landskap="Uppland"><a href="/vaddosparet"><b lang="sv"><bdi>Väddö</bdi></b><small></small></a></li>
+      <li data-spar="varmdosparet" data-landskap="Uppland"><a href="/varmdosparet"><b lang="sv"><bdi>Värmdö</bdi></b><small></small></a></li>
+      <li data-spar="adalssparet" data-landskap="Ångermanland"><a href="/adalssparet"><b lang="sv"><bdi>Ådalen</bdi></b><small></small></a></li>
+      <li data-spar="ostermalmssparet" data-landskap="Uppland"><a href="/ostermalmssparet"><b lang="sv"><bdi>Östermalm</bdi></b><small></small></a></li>
     </ul>
     <button class="knapp" id="passflytt" type="button" hidden>Transférer le passeport vers un autre appareil</button>
     <p class="besked" id="passbesked" role="status"></p>
+    <h3 class="under">La province entière</h3>
+    <p class="undertext">Jouez tous les parcours d’une province et vous obtenez un diplôme à imprimer. La province grandit quand de nouveaux lieux s’ajoutent.</p>
+    <ul class="ko landskapen" id="landskapen"></ul>
+    <dialog class="diplom" id="diplom" aria-label="La province entière">
+      <div class="diplomark"></div>
+      <form class="onskan"><label for="diplomnamn">Nom sur le diplôme</label>
+        <div class="onskerad"><input id="diplomnamn" type="text" maxlength="60" autocomplete="name"><button class="knapp" type="submit">Imprimer</button><button class="lankknapp" type="button" data-stang>Fermer</button></div></form>
+    </dialog>
+  </section>
+  <section class="del" id="tips">
+    <h2>Les conseils des habitants</h2>
+    <p>Vous habitez l’un de ces lieux ? Dites-nous ce qui nous a échappé : un coin secret, une histoire, un nom que seuls les gens du coin utilisent.</p>
+    <ul class="tipslista" id="tipslista" hidden></ul>
+    <form class="onskan tipsform" data-tips data-tack="Merci ! Le conseil s’affichera ici quand nous l’aurons lu." data-kort="Écrivez un peu plus, au moins dix caractères." data-valj="Choisissez d’abord un lieu." data-fel="Le conseil n’est pas arrivé. Réessayez." novalidate>
+      <label for="tipsort">Lieu</label><select id="tipsort" name="ort" required><option value="">Choisir un lieu</option><option value="danderydssparet" lang="sv">Danderyd</option><option value="ekerosparet" lang="sv">Ekerö</option><option value="fagerstasparet" lang="sv">Fagersta</option><option value="gotlandssparet" lang="sv">Gotland</option><option value="gavlesparet" lang="sv">Gävle</option><option value="lidingosparet" lang="sv">Lidingö</option><option value="nackasparet" lang="sv">Nacka</option><option value="norrmalmssparet" lang="sv">Norrmalm</option><option value="sigtunasparet" lang="sv">Sigtuna</option><option value="siljanssparet" lang="sv">Siljan</option><option value="skanesparet" lang="sv">Skåne</option><option value="solnasparet" lang="sv">Solna</option><option value="saterhedemorasparet" lang="sv">Säter–Hedemora</option><option value="sodersparet" lang="sv">Söder</option><option value="tyresosparet" lang="sv">Tyresö</option><option value="upplandssparet" lang="sv">Uppland</option><option value="uppsalasparet" lang="sv">Uppsala</option><option value="vallentunasparet" lang="sv">Vallentuna</option><option value="vretasparet" lang="sv">Vreta</option><option value="vaddosparet" lang="sv">Väddö</option><option value="varmdosparet" lang="sv">Värmdö</option><option value="adalssparet" lang="sv">Ådalen</option><option value="ostermalmssparet" lang="sv">Östermalm</option></select>
+      <label for="tipstext">Votre conseil</label><textarea id="tipstext" name="tips" rows="4" maxlength="400" required dir="auto"></textarea>
+      <label for="tipsnamn">Votre nom (facultatif)</label><input id="tipsnamn" name="namn" type="text" maxlength="40" autocomplete="given-name" dir="auto">
+      <input class="falla" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="not">Nous lisons chaque conseil avant de l’afficher ici. Si vous donnez votre nom, il apparaît à côté du conseil.</p>
+      <button class="knapp" type="submit">Envoyer le conseil</button>
+    </form>
+    <p class="besked" role="status"></p>
   </section>
   <section class="del" id="brev">
     <h2>Soyez prévenu quand un nouveau lieu ouvre</h2>
@@ -179,12 +201,14 @@
   </section>
   <footer><a href="/sverigesparet/fr/stod">Soutenir les parcours</a> · <a href="https://trailofplaces.com/" lang="en">In English: Trail of Places</a></footer>
 </main>
-<script type="application/json" id="spartext">{"planerad": "Dans la file", "byggs": "En construction", "klar": "Jouer", "klart": "Prêt", "ben": ["Un tire-fond", "Une traverse", "Un aiguillage entier"], "swishat": "C’est fait, j’ai envoyé", "valj": "Choisissez un montant", "skanna": "Scannez avec votre téléphone : Swish s’ouvre avec {b} déjà indiqué.", "vart": "Merci ! Où doit aller le prochain voyage ?", "skicka": "Envoyer le souhait", "plats": "Un lieu ou une ville de Suède", "skriv": "Écrivez d’abord un lieu ou une ville.", "tack": "Merci ! Votre souhait est bien arrivé : {o}. Il apparaîtra dans la file une fois lu, en général sous un jour.", "fel": "Votre souhait n’est pas arrivé. Réessayez.", "not": "Swish (une application de paiement suédoise) à Mattias Seger, +46 73 531 01 31. Entièrement volontaire. Tous les parcours sont gratuits.", "tom": "Aucun souhait pour le moment.", "kofel": "La file n’a pas pu être chargée.", "pass": {"p": "pts", "spelad": "déjà joué", "antal": "{n} tampons sur {m}", "inne": "Nouveaux tampons dans votre passeport : {n}.", "kopierad": "Lien copié. Ouvrez-le sur l’autre appareil et vos tampons suivront.", "sjalv": "Copiez le lien et ouvrez-le sur l’autre appareil :"}, "dagens": {"fraga": "Où allons-nous ?", "svara": "Répondre", "nasta": "Indice suivant", "visa": "Voir la réponse", "fel": "Ce n’est pas {s}. Voici l’indice suivant.", "ratt": "Exact ! Vous marquez {p} points.", "miss": "C’était difficile. Pas de points aujourd’hui.", "svit": "{n} jours de suite !", "imorgon": "Un nouveau lieu arrive demain.", "resa": "Continuer avec {spar}", "dela": "Partager le résultat", "delatext": "J’ai marqué {p} points sur 10 à l’indice du jour. Et vous ?", "kopierad": "Le texte est copié."}, "spar": [["danderydssparet", "DANDERYD", 14, "Danderydsspåret"], ["ekerosparet", "EKERO", 4, "Ekeröspåret"], ["fagerstasparet", "FAGERSTA", 10, "Fagerstaspåret"], ["gotlandssparet", "GOTLAND", 4, "Gotlandsspåret"], ["gavlesparet", "GAVLE", 6, "Gävlespåret"], ["lidingosparet", "LIDINGO", 10, "Lidingöspåret"], ["nackasparet", "NACKA", 10, "Nackaspåret"], ["norrmalmssparet", "NORRMALM", 4, "Norrmalmsspåret"], ["sigtunasparet", "SIGTUNA", 10, "Sigtunaspåret"], ["siljanssparet", "SILJAN", 6, "Siljansspåret"], ["skanesparet", "SKANE", 3, "Skånespåret"], ["solnasparet", "SOLNA", 4, "Solnaspåret"], ["saterhedemorasparet", "SATERHEDEMORA", 6, "Säter–Hedemoraspåret"], ["sodersparet", "SODER", 21, "Söderspåret"], ["tyresosparet", "TYRESO", 11, "Tyresöspåret"], ["upplandssparet", "UPPLANDS", 3, "Upplandsspåret"], ["uppsalasparet", "UPPSALA", 10, "Uppsalaspåret"], ["vallentunasparet", "VALLENTUNA", 4, "Vallentunaspåret"], ["vretasparet", "VRETA", 10, "Vretaspåret"], ["vaddosparet", "VADDO", 10, "Väddöspåret"], ["varmdosparet", "VARMDO", 4, "Värmdöspåret"], ["adalssparet", "ADALEN", 12, "Ådalsspåret"], ["ostermalmssparet", "OSTERMALM", 4, "Östermalmsspåret"]]}</script>
+<script type="application/json" id="spartext">{"planerad": "Dans la file", "byggs": "En construction", "klar": "Jouer", "klart": "Prêt", "ben": ["Un tire-fond", "Une traverse", "Un aiguillage entier"], "swishat": "C’est fait, j’ai envoyé", "valj": "Choisissez un montant", "skanna": "Scannez avec votre téléphone : Swish s’ouvre avec {b} déjà indiqué.", "vart": "Merci ! Où doit aller le prochain voyage ?", "skicka": "Envoyer le souhait", "plats": "Un lieu ou une ville de Suède", "skriv": "Écrivez d’abord un lieu ou une ville.", "tack": "Merci ! Votre souhait est bien arrivé : {o}. Il apparaîtra dans la file une fois lu, en général sous un jour.", "fel": "Votre souhait n’est pas arrivé. Réessayez.", "not": "Swish (une application de paiement suédoise) à Mattias Seger, +46 73 531 01 31. Entièrement volontaire. Tous les parcours sont gratuits.", "tom": "Aucun souhait pour le moment.", "kofel": "La file n’a pas pu être chargée.", "pass": {"p": "pts", "spelad": "déjà joué", "antal": "{n} tampons sur {m}", "inne": "Nouveaux tampons dans votre passeport : {n}.", "kopierad": "Lien copié. Ouvrez-le sur l’autre appareil et vos tampons suivront.", "sjalv": "Copiez le lien et ouvrez-le sur l’autre appareil :"}, "dagens": {"fraga": "Où allons-nous ?", "svara": "Répondre", "nasta": "Indice suivant", "visa": "Voir la réponse", "fel": "Ce n’est pas {s}. Voici l’indice suivant.", "ratt": "Exact ! Vous marquez {p} points.", "miss": "C’était difficile. Pas de points aujourd’hui.", "svit": "{n} jours de suite !", "imorgon": "Un nouveau lieu arrive demain.", "resa": "Continuer avec {spar}", "dela": "Partager le résultat", "delatext": "J’ai marqué {p} points sur 10 à l’indice du jour. Et vous ?", "kopierad": "Le texte est copié."}, "diplom": {"antal": "{n} sur {m}", "visa": "Voir le diplôme", "diplom": "Diplôme", "rest": "a parcouru toute la province de {l}", "poang": "{p} points"}, "spar": [["danderydssparet", "DANDERYD", 14, "Danderydsspåret"], ["ekerosparet", "EKERO", 4, "Ekeröspåret"], ["fagerstasparet", "FAGERSTA", 10, "Fagerstaspåret"], ["gotlandssparet", "GOTLAND", 4, "Gotlandsspåret"], ["gavlesparet", "GAVLE", 6, "Gävlespåret"], ["lidingosparet", "LIDINGO", 10, "Lidingöspåret"], ["nackasparet", "NACKA", 10, "Nackaspåret"], ["norrmalmssparet", "NORRMALM", 4, "Norrmalmsspåret"], ["sigtunasparet", "SIGTUNA", 10, "Sigtunaspåret"], ["siljanssparet", "SILJAN", 6, "Siljansspåret"], ["skanesparet", "SKANE", 3, "Skånespåret"], ["solnasparet", "SOLNA", 4, "Solnaspåret"], ["saterhedemorasparet", "SATERHEDEMORA", 6, "Säter–Hedemoraspåret"], ["sodersparet", "SODER", 21, "Söderspåret"], ["tyresosparet", "TYRESO", 11, "Tyresöspåret"], ["upplandssparet", "UPPLANDS", 3, "Upplandsspåret"], ["uppsalasparet", "UPPSALA", 10, "Uppsalaspåret"], ["vallentunasparet", "VALLENTUNA", 4, "Vallentunaspåret"], ["vretasparet", "VRETA", 10, "Vretaspåret"], ["vaddosparet", "VADDO", 10, "Väddöspåret"], ["varmdosparet", "VARMDO", 4, "Värmdöspåret"], ["adalssparet", "ADALEN", 12, "Ådalsspåret"], ["ostermalmssparet", "OSTERMALM", 4, "Östermalmsspåret"]]}</script>
 <script src="/assets/julklapp/qr.js?v=1"></script>
 <script src="/assets/julklapp/gemensam.js?v=1"></script>
-<script src="/assets/spar/motor/pass.js?v=7"></script>
-<script src="/assets/startsidor/pass.js?v=1"></script>
-<script src="/assets/spar/motor/ratt.js?v=7"></script>
+<script src="/assets/spar/motor/pass.js?v=8"></script>
+<script src="/assets/startsidor/pass.js?v=2"></script>
+<script src="/assets/startsidor/diplom.js?v=1"></script>
+<script src="/assets/startsidor/tips.js?v=1"></script>
+<script src="/assets/spar/motor/ratt.js?v=8"></script>
 <script src="/assets/startsidor/dagens.js?v=1"></script>
 <script src="/assets/startsidor/onska.js?v=2"></script>
 <script src="/assets/startsidor/brev.js?v=1"></script>
