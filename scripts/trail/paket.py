@@ -8,7 +8,7 @@ Själva spelet är en enda motor för alla spår, assets/spar/motor/. Det här s
 
 Direction, Ideas, text and design by MS, editing and generation by AI.
 """
-import html, json, pathlib, sys
+import html, json, pathlib, re, sys
 ROT = pathlib.Path(__file__).resolve().parent.parent.parent
 TEMAN = {None: '#183229', 'nyar': '#12264A'}   # sidans bakgrund innan spelet har laddats; färgerna i övrigt i assets/spar/motor/tema.css
 GAMLA = ('tv.js', 'tv.css', 'mobil.js', 'dela.js')   # före den gemensamma motorn hade varje spår egna kopior
@@ -26,6 +26,7 @@ def sidor(P):
         nycklar = ['slug', 'sprak', 'pfx', 'namn', 'tag', 'resa', 'quiztext', 'kicker', 'bild', 'omg', 'bonus', 'tema', 'omrade', 'v']
         d = {k: P[k] for k in nycklar if k in P}
         if mobil: d['mobil'] = 1
+        elif P.get('tal'): d['tal'] = P['tal']   # textning av inledning och avslut (las.js)
         return json.dumps(d, ensure_ascii=False).replace('<', '\\u003c')
     slut = lambda mobil: '''</head>
 <body>
@@ -62,6 +63,11 @@ window.SPAR = %s;
     (ROT / slug / 'spela.html').write_text(topp + '''<title>%s · %s</title>
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 ''' % (e(P['namn']), 'spela' if sv else 'play') + slut(True))
+
+def textning(tal):
+    """Det rösten säger men som annars inte står på skärmen: inledning, lobbyns introduktion och avslut. Visas av motorns las.js."""
+    ut = {k: re.sub(r'\bteve\b', 'tv', re.sub(r'\bteven\b', 'tv:n', tal[k])) for k in ('intro', 'valkommen', 'slut') if tal.get(k)}
+    return ut
 
 def bygg_paket(P, innehall):
     """Anropas av bygg.py och bygg_sv.py: skriver innehall.js och paketet, och höjer versionen om något har ändrats."""

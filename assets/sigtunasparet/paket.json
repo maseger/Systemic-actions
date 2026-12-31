@@ -9,5 +9,10 @@
  "beskrivning": "En frågeresa i tio delar genom Sigtuna, från Stora gatan och slotten till Arlanda. Spela själv eller tävla i ett sällskap.",
  "kicker": "SIGTUNASPÅRET · TIO PLATSER I TRAKTEN",
  "bild": "storagatan",
- "v": 10
+ "v": 10,
+ "tal": {
+  "intro": "Välkomna till Sigtunaspåret. Tio resor genom Sigtuna, från Stora gatan och slotten vid Mälaren till Arlanda. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
+  "valkommen": "Välkomna till Sigtunaspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
+  "slut": "Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Sigtunaspåret."
+ }
 }

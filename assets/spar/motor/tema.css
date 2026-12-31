@@ -10,3 +10,41 @@
   --night-rgb: 8,18,48; --forest-rgb: 18,38,74; --ljus-rgb: 156,203,245; --mjuk-rgb: 170,187,211;
   --streck: #0B1A3A; --dela-kant: #17305C; --glimt: #F4D58D;
 }
+
+/* Läsbarhet (las.js): knappen, rutan och de två lägena. Selektorerna är dubblade för att gå före tv.css och mobil.css. */
+.lasknapp { font: 500 max(16px, calc(2 * var(--vh, 1vh)))/1 var(--serif); min-width: 40px; min-height: 40px; padding: 0 10px; margin-inline-start: 14px; border-radius: 999px; border: 1px solid var(--copper-light); background: rgba(var(--night-rgb,15,33,27),.6); color: var(--copper-light); cursor: pointer; flex: none; }
+.lasknapp:focus-visible, .lasruta input:focus-visible, .knapp:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; }
+main > .lasknapp { position: absolute; right: 1.1rem; top: 1rem; margin: 0; z-index: 3; }
+.lasruta { position: fixed; z-index: 7; right: 16px; top: 72px; width: min(320px, calc(100vw - 32px)); box-sizing: border-box; padding: 14px 18px; border-radius: 16px; border: 1px solid var(--copper-light); background: var(--night); color: var(--cream); box-shadow: 0 10px 40px rgba(0,0,0,.5); text-align: left; }
+.lasruta label { display: flex; align-items: center; gap: 12px; margin: 0; padding: 10px 0; font-size: 19px; line-height: 1.25; cursor: pointer; } .lasruta input { width: 24px; height: 24px; margin: 0; padding: 0; flex: none; accent-color: var(--copper-light); } .lasruta p { font-size: 16px; line-height: 1.4; margin: 8px 0 0; color: var(--cream-soft); }
+.textrad { position: fixed; z-index: 4; left: 50%; bottom: 5vh; transform: translateX(-50%); width: min(1100px, 88vw); box-sizing: border-box; margin: 0; padding: .6em .9em; border-radius: 12px; background: rgba(0,0,0,.88); color: #fff; font-size: clamp(18px, 3.2vh, 40px); line-height: 1.35; text-align: center; }
+@media (orientation: portrait) { .textrad { bottom: 22vw; font-size: 4.6vw; } body.l-tv .textrad { bottom: 6vh; } }
+
+:root[data-kontrast][data-kontrast] { --forest: #000; --forest-2: #000; --moss: #C9D6CF; --night: #000; --copper: #FFD27A; --copper-light: #FFD27A; --cream: #fff; --cream-soft: #fff; --paper: #fff; --night-rgb: 0,0,0; --forest-rgb: 0,0,0; --mjuk-rgb: 255,255,255; --ljus-rgb: 255,210,122; }
+:root[data-kontrast] .knapp { color: #000 !important; } :root[data-kontrast] .knapp:disabled { opacity: .6; } :root[data-kontrast] .klocka.vantar, :root[data-kontrast] .niva.vantar, :root[data-kontrast] .dom.nej { opacity: 1; } :root[data-kontrast] .ledtrad, :root[data-kontrast] .gledtrad { font-style: normal; } :root[data-kontrast] .kartkalla { opacity: 1; }
+:root[data-kontrast] .bjud .knapp, :root[data-kontrast] .delaknapp { background: #FFD27A; }
+
+@media (orientation: landscape) {
+  :root[data-stor] body .ledtrad { font-size: calc(4.6 * var(--vh)); } :root[data-stor] body #bilder { height: calc(38 * var(--vh)); } :root[data-stor] body.solo #bilder { height: calc(30 * var(--vh)); }
+  :root[data-stor] body .trefragor li { font-size: calc(4.1 * var(--vh)); padding: calc(1 * var(--vh)) 0; } :root[data-stor] body .tre-h h1 { font-size: calc(5.4 * var(--vh)); } :root[data-stor] body .trefragor input, :root[data-stor] body .soloform input { font-size: calc(3.4 * var(--vh)); }
+  :root[data-stor] body .ingress { font-size: calc(4.2 * var(--vh)); } :root[data-stor] body .ingress.liten, :root[data-stor] body .valkort span { font-size: calc(2.9 * var(--vh)); } :root[data-stor] body .tips, :root[data-stor] body #tre-status, :root[data-stor] body .topp, :root[data-stor] body .kicker, :root[data-stor] body .airplay, :root[data-stor] body .poangknapp { font-size: calc(2.3 * var(--vh)); }
+  :root[data-stor] body table { font-size: calc(3.4 * var(--vh)); } :root[data-stor] body table.tre { font-size: calc(2.9 * var(--vh)); } :root[data-stor] body .facitrad { font-size: calc(4.4 * var(--vh)); } :root[data-stor] body .kartlista { font-size: calc(3.2 * var(--vh)); } :root[data-stor] body #v-lobby h1 { font-size: calc(6 * var(--vh)); }
+  :root[data-stor] body .airplay { display: none; }
+}
+@media (orientation: portrait) {
+  :root[data-stor] body.staende .ledtrad, :root[data-stor] body.staende .trefragor li { font-size: 6vw; } :root[data-stor] body.staende .soloform input, :root[data-stor] body.staende .trefragor input { font-size: 5.6vw; } :root[data-stor] body.staende .ingress, :root[data-stor] body.staende .ingress.liten, :root[data-stor] body.staende .valkort span { font-size: 5.4vw; }
+  :root[data-stor] body.staende .tips, :root[data-stor] body.staende .kicker { font-size: 4.2vw; letter-spacing: .04em; } :root[data-stor] body.staende table { font-size: 4.8vw; } :root[data-stor] body.staende table.tre { font-size: 4.2vw; } :root[data-stor] body.staende .facitrad { font-size: 6vw; } :root[data-stor] body.staende .kartlista { font-size: 5.2vw; } :root[data-stor] body.staende .passrad { font-size: 5.6vw; }
+}
+:root[data-stor] main p { font-size: 1.4rem; } :root[data-stor] main .liten { font-size: 1.15rem; letter-spacing: .02em; } :root[data-stor] main label { font-size: 1.35rem; } :root[data-stor] main input { font-size: 1.5rem; } :root[data-stor] main .gledtrad { font-size: 1.6rem; } :root[data-stor] main .kort, :root[data-stor] main details li { font-size: 1.35rem; } :root[data-stor] main summary { font-size: 1.05rem; } :root[data-stor] main .knapp { font-size: 1.4rem; }
+
+/* Lagspel (lag.js) */
+.lagbox { width: 100%; } .lagbox label { display: block; margin: .8em 0 .5em; } .soloform.start .lagbox { text-align: center; } .soloform.start .lagval { margin: 6px 0 0; } main .lagval { background: none; border: 0; color: var(--copper-light); font: inherit; font-size: 1.05rem; text-decoration: underline; text-underline-offset: 4px; padding: 14px 8px; cursor: pointer; } main .lagval:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; }
+.trefragor input::placeholder, .soloform input::placeholder, main input::placeholder { color: var(--cream-soft); opacity: 1; } .lagrad { color: var(--copper-light); }
+@media (orientation: landscape) { .lagrad { font-size: calc(2.6 * var(--vh, 1vh)); margin: 0 0 calc(1 * var(--vh, 1vh)); } } @media (orientation: portrait) { .lagrad { font-size: 1.2rem; } }
+@media (orientation: landscape) {
+  .topp > #resa { margin-inline: auto; }   /* knapparna till höger håller ihop */
+  /* Större text och egna svarsrutor: rubriken står redan i sidhuvudet, så frågorna får hela höjden, och kolumnen rullar om de ändå inte ryms */
+  :root[data-stor] body.solo .tre-h > .kicker, :root[data-stor] body.solo .tre-h > h1, :root[data-stor] body.l-mobil .tre-h > .kicker, :root[data-stor] body.l-mobil .tre-h > h1 { display: none; }
+  :root[data-stor] body .tre-h { max-height: calc(86 * var(--vh)); overflow-y: auto; } :root[data-stor] body .trefragor { margin-bottom: calc(1.2 * var(--vh)); } :root[data-stor] body .tre-h p { margin: calc(1 * var(--vh)) 0 0; }
+}
+:root[data-kontrast] .mark { color: #fff; opacity: 1; }

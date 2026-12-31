@@ -10,5 +10,9 @@
  "kicker": "VRETASPÅRET · TIO PLATSER I TRAKTEN",
  "bild": "vreta",
  "ogbild": "hammarskog",
- "v": 10
+ "v": 10,
+ "tal": {
+  "intro": "Välkomna till Vretaspåret. Tio resor i trakten kring Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo och Dalby. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
+  "slut": "Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Vretaspåret."
+ }
 }

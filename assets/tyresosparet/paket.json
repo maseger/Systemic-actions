@@ -9,5 +9,10 @@
  "beskrivning": "En frågeresa i tio delar genom Tyresö, från Kumla herrgård och slottet till Telegrafberget. Spela själv eller tävla i ett sällskap.",
  "kicker": "TYRESÖSPÅRET · TIO PLATSER I TRAKTEN",
  "bild": "slottet",
- "v": 11
+ "v": 11,
+ "tal": {
+  "intro": "Välkomna till Tyresöspåret. Tio resor genom Tyresö, från Kumla herrgård och slottet vid Kalvfjärden till Telegrafberget. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
+  "valkommen": "Välkomna till Tyresöspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
+  "slut": "Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Tyresöspåret."
+ }
 }
