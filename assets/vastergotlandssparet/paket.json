@@ -1,0 +1,18 @@
+{
+ "slug": "vastergotlandssparet",
+ "sprak": "sv",
+ "pfx": "VASTERGOTLANDS",
+ "namn": "Västergötlandsspåret",
+ "tag": "Västergötland, från Göta älv till Vättern",
+ "resa": "frågeresa genom Västergötland, från Göta älv till Vättern",
+ "quiztext": "Västergötlandsspåret: en frågeresa i tio delar genom Västergötland, från Göta älv till Vättern. Hur väl kan du Västergötland?",
+ "beskrivning": "En frågeresa i tio delar genom Västergötland, från Göta älv till Vättern. Spela själv eller tävla i ett sällskap.",
+ "kicker": "VÄSTERGÖTLANDSSPÅRET · TIO PLATSER I TRAKTEN",
+ "bild": "lacko",
+ "tal": {
+  "intro": "Välkomna till Västergötlandsspåret. Tio resor genom Västergötland, från Göta älv i väster till Vättern i öster. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
+  "valkommen": "Välkomna till Västergötlandsspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
+  "slut": "Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Västergötlandsspåret."
+ },
+ "v": 1
+}
