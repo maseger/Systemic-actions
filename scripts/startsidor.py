@@ -330,7 +330,7 @@ def sida_en(spar, l='en'):
 </body>
 </html>
 '''
-FORST = ['nyarssparet']   # säsongens quiz ligger överst; töm listan när säsongen är över
+FORST = []   # säsongens quiz ligger överst; töm listan när säsongen är över
 def ordna(x): return [0 if x['slug'] in FORST else 1] + [SV.index(c) if c in SV else 99 for c in x['titel'].lower()]
 alla = {'sv': sorted((las(pathlib.Path(p).parent.name) for p in glob.glob(str(ROT / '*sparet/innehall*')) + glob.glob(str(ROT / '*sparet/spela.html'))), key=ordna),
         'en': sorted((las(pathlib.Path(p).parent.name) for p in glob.glob(str(ROT / '*-trail/spela.html'))), key=lambda x: x['titel'])}
