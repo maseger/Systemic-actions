@@ -90,6 +90,149 @@
       "permanent": false
     },
     {
+      "source": "/en",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/en",
+      "permanent": false
+    },
+    {
+      "source": "/en/stod",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/en/stod",
+      "permanent": false
+    },
+    {
+      "source": "/es",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/es",
+      "permanent": false
+    },
+    {
+      "source": "/es/stod",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/es/stod",
+      "permanent": false
+    },
+    {
+      "source": "/fr",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/fr",
+      "permanent": false
+    },
+    {
+      "source": "/fr/stod",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/fr/stod",
+      "permanent": false
+    },
+    {
+      "source": "/de",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/de",
+      "permanent": false
+    },
+    {
+      "source": "/de/stod",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/de/stod",
+      "permanent": false
+    },
+    {
+      "source": "/fi",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/fi",
+      "permanent": false
+    },
+    {
+      "source": "/fi/stod",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/fi/stod",
+      "permanent": false
+    },
+    {
+      "source": "/ar",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/ar",
+      "permanent": false
+    },
+    {
+      "source": "/ar/stod",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/ar/stod",
+      "permanent": false
+    },
+    {
+      "source": "/nyar",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/nyarssparet",
+      "permanent": false
+    },
+    {
       "source": "/danderyd",
       "has": [
         {

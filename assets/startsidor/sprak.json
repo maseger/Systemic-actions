@@ -1,0 +1,891 @@
+{
+ "sv": {
+  "namn": "Svenska",
+  "kicker": "{n} frågeresor · gratis i webbläsaren",
+  "ingress": "Hur väl kan du din trakt? Varje spår går till tio platser. Fem ledtrådar tar dig dit, och sedan kommer tre frågor om platsen.",
+  "beskr": "Frågeresor genom {n} trakter i Sverige, med tio platser i varje. Spela själv eller tävla i ett sällskap.",
+  "sa": [
+   [
+    "Välj ett spår",
+    "Börja hemma eller någonstans du aldrig har varit."
+   ],
+   [
+    "Gissa vart vi är på väg",
+    "Fem ledtrådar, från tio poäng ner till två."
+   ],
+   [
+    "Spela själv eller ihop",
+    "Visa spelet på tv:n, så svarar alla på sin egen mobil."
+   ]
+  ],
+  "not": "",
+  "genvag": [
+   "Se kön",
+   "Önska en resa",
+   "Nyhetsbrev",
+   "Stöd spåren"
+  ],
+  "rubrik": "Alla spår",
+  "spela": "Spela",
+  "ko": [
+   "Kön",
+   "Två nya spår om dagen är målet. Önskningar går före. Däremellan reser vi genom landskapen, sedan huvudorterna och till sist kommunerna, störst först.",
+   "Önskat",
+   "Hämtar kön …",
+   "Står på tur"
+  ],
+  "typ": [
+   "Landskap",
+   "Huvudort",
+   "Kommun"
+  ],
+  "onska": [
+   "Önska en resa",
+   "Saknar du en ort? Swisha en slant till spåren, så får du önska vart nästa resa ska gå.",
+   "Vad pengarna går till"
+  ],
+  "stod": [
+   "Stöd spåren",
+   "Konduktörens mössa",
+   "Biljetten är gratis och det förblir den. Vill du ändå lägga en slant i konduktörens mössa hjälper du spåren att bli fler. Pengarna går också till andra goda gärningar för bildning, kultur och miljö runt om i hela Sverige.",
+   "Välj belopp",
+   "Som tack får du önska vart nästa resa ska gå.",
+   "Alla {n} spår"
+  ],
+  "brev": [
+   "Få veta när en ny ort öppnar",
+   "Ett kort brev när det finns en ny ort att spela. Högst ett om dagen, och bara när det finns något nytt.",
+   "Din e-postadress",
+   "Anmäl mig",
+   "Adressen används bara till brevet. Du avslutar med ett klick i varje brev.",
+   "Snart klart! Öppna mejlet vi just skickade och tryck på knappen för att bekräfta.",
+   "Kontrollera e-postadressen och försök igen.",
+   "Det gick inte just nu. Försök igen om en stund."
+  ],
+  "js": {
+   "planerad": "I kö",
+   "byggs": "Byggs nu",
+   "klar": "Spela",
+   "klart": "Klar",
+   "ben": [
+    "En rälsspik",
+    "En sliper",
+    "En hel växel"
+   ],
+   "swishat": "Klart, jag har swishat",
+   "valj": "Välj belopp",
+   "skanna": "Skanna med mobilen, så öppnas Swish med {b} ifyllt.",
+   "vart": "Tack! Vart ska nästa resa gå?",
+   "skicka": "Skicka önskan",
+   "plats": "En plats eller ort i Sverige",
+   "skriv": "Skriv en plats eller ort först.",
+   "tack": "Tack! Önskan om {o} är mottagen. Den syns i kön när den har lästs, oftast inom ett dygn.",
+   "fel": "Önskan kom inte fram. Försök igen.",
+   "not": "Swish till Mattias Seger, 073-531 01 31. Helt frivilligt. Alla spår är gratis att spela.",
+   "tom": "Inga önskningar just nu.",
+   "kofel": "Kön gick inte att hämta just nu.",
+   "pass": {
+    "p": "p",
+    "spelad": "spelad",
+    "antal": "{n} av {m} stämplar",
+    "inne": "Nya stämplar i passet: {n}.",
+    "kopierad": "Länken är kopierad. Öppna den på den andra enheten, så följer stämplarna med.",
+    "sjalv": "Kopiera länken och öppna den på den andra enheten:"
+   },
+   "dagens": {
+    "fraga": "Vart är vi på väg?",
+    "svara": "Svara",
+    "nasta": "Nästa ledtråd",
+    "visa": "Visa svaret",
+    "fel": "{s} är det inte. Här är nästa ledtråd.",
+    "ratt": "Rätt! Du fick {p} poäng.",
+    "miss": "Den var svår. Inga poäng i dag.",
+    "svit": "{n} dagar i rad!",
+    "imorgon": "I morgon kommer en ny plats.",
+    "resa": "Res vidare med {spar}",
+    "dela": "Dela resultatet",
+    "delatext": "Jag fick {p} av 10 poäng på Dagens ledtråd. Vad får du?",
+    "kopierad": "Texten är kopierad."
+   }
+  },
+  "karta": [
+   "Sverigekartan",
+   "Tryck på en punkt, så ser du spåret. Fyllda punkter har du redan spelat.",
+   "Hela landet",
+   "Mälardalen och Roslagen",
+   "Stockholm",
+   "{n} spår"
+  ],
+  "pass": [
+   "Resepasset",
+   "Varje ort du spelar ger en stämpel. Passet finns i den här webbläsaren, utan konto.",
+   "Flytta passet till en annan enhet"
+  ],
+  "dagens": [
+   "Dagens ledtråd",
+   "En ny plats varje dag. Gissa tidigt för höga poäng, du får ett svar per ledtråd."
+  ]
+ },
+ "en": {
+  "namn": "English",
+  "kicker": "{n} quiz journeys · free online",
+  "ingress": "How well do you know Sweden? Every trail visits ten places. Five clues take you there, then come three questions about the place.",
+  "beskr": "Quiz journeys through {n} parts of Sweden, with ten places in each. Play on your own or compete in a group.",
+  "sa": [
+   [
+    "Pick a trail",
+    "Start somewhere you know, or somewhere you have never been."
+   ],
+   [
+    "Guess where we are going",
+    "Five clues, from ten points down to two."
+   ],
+   [
+    "Play solo or together",
+    "Show the game on the TV and everyone answers on their own phone."
+   ]
+  ],
+  "not": "The questions and the narrator are in Swedish. Trails in English:",
+  "genvag": [
+   "See the queue",
+   "Wish for a trip",
+   "Newsletter",
+   "Support the trails"
+  ],
+  "rubrik": "All trails",
+  "spela": "Play",
+  "ko": [
+   "The queue",
+   "The goal is two new trails a day. Wishes go first. In between we travel through the Swedish provinces, then the main towns and finally the municipalities, largest first.",
+   "Wished for",
+   "Loading the queue …",
+   "Coming up"
+  ],
+  "typ": [
+   "Province",
+   "Main town",
+   "Municipality"
+  ],
+  "onska": [
+   "Wish for a trip",
+   "Is a place missing? Send the trails a small sum with Swish and you can choose where the next trip goes.",
+   "Where the money goes"
+  ],
+  "stod": [
+   "Support the trails",
+   "The conductor’s cap",
+   "The ticket is free and will stay free. If you still want to drop a coin in the conductor’s cap, you help the trails multiply. The money also goes to other good causes for education, culture and the environment across Sweden.",
+   "Choose an amount",
+   "As a thank-you you may choose where the next trip goes.",
+   "All {n} trails"
+  ],
+  "brev": [
+   "Know when a new place opens",
+   "A short letter when there is a new place to play. At most one a day, and only when there is something new. The letter is in Swedish with a few lines in English.",
+   "Your email address",
+   "Sign up",
+   "The address is only used for the letter. You can unsubscribe with one click in every letter.",
+   "Almost there! Open the email we just sent and press the button to confirm.",
+   "Check the email address and try again.",
+   "It did not work just now. Please try again in a while."
+  ],
+  "js": {
+   "planerad": "In the queue",
+   "byggs": "Being built",
+   "klar": "Play",
+   "klart": "Done",
+   "ben": [
+    "A rail spike",
+    "A sleeper",
+    "A whole railway switch"
+   ],
+   "swishat": "Done, I have sent it",
+   "valj": "Choose an amount",
+   "skanna": "Scan with your phone and Swish opens with {b} filled in.",
+   "vart": "Thank you! Where should the next trip go?",
+   "skicka": "Send wish",
+   "plats": "A place or town in Sweden",
+   "skriv": "Write a place or town first.",
+   "tack": "Thank you! Your wish for {o} has arrived. It shows in the queue once it has been read, usually within a day.",
+   "fel": "Your wish did not arrive. Please try again.",
+   "not": "Swish (a Swedish payment app) to Mattias Seger, +46 73 531 01 31. Entirely voluntary. All trails are free to play.",
+   "tom": "No wishes right now.",
+   "kofel": "The queue could not be loaded right now.",
+   "pass": {
+    "p": "pts",
+    "spelad": "played",
+    "antal": "{n} of {m} stamps",
+    "inne": "New stamps added to your passport: {n}.",
+    "kopierad": "Link copied. Open it on the other device and your stamps come along.",
+    "sjalv": "Copy the link and open it on the other device:"
+   },
+   "dagens": {
+    "fraga": "Where are we going?",
+    "svara": "Answer",
+    "nasta": "Next clue",
+    "visa": "Show the answer",
+    "fel": "It is not {s}. Here is the next clue.",
+    "ratt": "Correct! You scored {p} points.",
+    "miss": "A hard one. No points today.",
+    "svit": "{n} days in a row!",
+    "imorgon": "A new place comes tomorrow.",
+    "resa": "Travel on with {spar}",
+    "dela": "Share your result",
+    "delatext": "I scored {p} out of 10 on today’s clue. How about you?",
+    "kopierad": "The text is copied."
+   }
+  },
+  "karta": [
+   "The map of Sweden",
+   "Tap a dot to see the trail. Filled dots are places you have already played.",
+   "The whole country",
+   "Mälaren valley and Roslagen",
+   "Stockholm",
+   "{n} trails"
+  ],
+  "pass": [
+   "Your travel passport",
+   "Every place you play earns a stamp. The passport is kept in this browser, with no account.",
+   "Move the passport to another device"
+  ],
+  "dagens": [
+   "Clue of the day",
+   "A new place every day. Guess early for more points, with one answer per clue. The clues are in Swedish."
+  ]
+ },
+ "es": {
+  "namn": "Español",
+  "kicker": "{n} viajes de preguntas · gratis en el navegador",
+  "ingress": "¿Cuánto sabes de Suecia? Cada ruta visita diez lugares. Cinco pistas te llevan hasta allí y luego vienen tres preguntas sobre el lugar.",
+  "beskr": "Viajes de preguntas por {n} zonas de Suecia, con diez lugares en cada una. Juega a solas o compite en grupo.",
+  "sa": [
+   [
+    "Elige una ruta",
+    "Empieza por un sitio que conozcas o por uno en el que nunca hayas estado."
+   ],
+   [
+    "Adivina adónde vamos",
+    "Cinco pistas, de diez puntos a dos."
+   ],
+   [
+    "Juega a solas o en grupo",
+    "Muestra el juego en la tele y cada uno responde desde su móvil."
+   ]
+  ],
+  "not": "Las preguntas y la voz están en sueco. Rutas en inglés:",
+  "genvag": [
+   "Ver la cola",
+   "Pedir un viaje",
+   "Boletín",
+   "Apoyar las rutas"
+  ],
+  "rubrik": "Todas las rutas",
+  "spela": "Jugar",
+  "ko": [
+   "La cola",
+   "El objetivo son dos rutas nuevas al día. Los deseos van primero. Entre medias recorremos las provincias históricas, después las ciudades principales y por último los municipios, de mayor a menor.",
+   "Pedidas",
+   "Cargando la cola …",
+   "Próximamente"
+  ],
+  "typ": [
+   "Provincia",
+   "Ciudad principal",
+   "Municipio"
+  ],
+  "onska": [
+   "Pide un viaje",
+   "¿Falta algún lugar? Envía una pequeña cantidad con Swish y podrás elegir adónde va el próximo viaje.",
+   "A qué se destina el dinero"
+  ],
+  "stod": [
+   "Apoya las rutas",
+   "La gorra del revisor",
+   "El billete es gratis y lo seguirá siendo. Si aun así quieres echar una moneda en la gorra del revisor, ayudas a que haya más rutas. El dinero también se destina a otras buenas causas de educación, cultura y medio ambiente en toda Suecia.",
+   "Elige una cantidad",
+   "Como agradecimiento puedes elegir adónde va el próximo viaje.",
+   "Las {n} rutas"
+  ],
+  "brev": [
+   "Entérate cuando se abra un lugar nuevo",
+   "Una carta breve cuando haya un lugar nuevo para jugar. Como mucho una al día, y solo si hay novedades. La carta está en sueco, con unas líneas en inglés.",
+   "Tu correo electrónico",
+   "Suscribirme",
+   "La dirección solo se usa para la carta. Puedes darte de baja con un clic en cada una.",
+   "¡Ya casi está! Abre el correo que acabamos de enviarte y pulsa el botón para confirmar.",
+   "Revisa la dirección de correo e inténtalo de nuevo.",
+   "Ahora mismo no ha funcionado. Inténtalo de nuevo dentro de un rato."
+  ],
+  "js": {
+   "planerad": "En la cola",
+   "byggs": "En construcción",
+   "klar": "Jugar",
+   "klart": "Lista",
+   "ben": [
+    "Un clavo de vía",
+    "Una traviesa",
+    "Un cambio de vía entero"
+   ],
+   "swishat": "Listo, ya lo he enviado",
+   "valj": "Elige una cantidad",
+   "skanna": "Escanea con el móvil y Swish se abre con {b} ya indicado.",
+   "vart": "¡Gracias! ¿Adónde debe ir el próximo viaje?",
+   "skicka": "Enviar deseo",
+   "plats": "Un lugar o una ciudad de Suecia",
+   "skriv": "Escribe primero un lugar o una ciudad.",
+   "tack": "¡Gracias! Hemos recibido tu deseo: {o}. Aparecerá en la cola cuando se haya leído, normalmente en un día.",
+   "fel": "Tu deseo no ha llegado. Inténtalo de nuevo.",
+   "not": "Swish (una aplicación de pago sueca) a Mattias Seger, +46 73 531 01 31. Totalmente voluntario. Todas las rutas son gratis.",
+   "tom": "Ahora mismo no hay deseos.",
+   "kofel": "No se ha podido cargar la cola.",
+   "pass": {
+    "p": "ptos.",
+    "spelad": "jugada",
+    "antal": "{n} de {m} sellos",
+    "inne": "Sellos nuevos en tu pasaporte: {n}.",
+    "kopierad": "Enlace copiado. Ábrelo en el otro dispositivo y tus sellos irán con él.",
+    "sjalv": "Copia el enlace y ábrelo en el otro dispositivo:"
+   },
+   "dagens": {
+    "fraga": "¿Adónde vamos?",
+    "svara": "Responder",
+    "nasta": "Siguiente pista",
+    "visa": "Ver la respuesta",
+    "fel": "No es {s}. Aquí tienes la siguiente pista.",
+    "ratt": "¡Correcto! Has conseguido {p} puntos.",
+    "miss": "Era difícil. Hoy no hay puntos.",
+    "svit": "¡{n} días seguidos!",
+    "imorgon": "Mañana habrá un lugar nuevo.",
+    "resa": "Sigue el viaje con {spar}",
+    "dela": "Compartir el resultado",
+    "delatext": "He conseguido {p} de 10 puntos en la pista del día. ¿Y tú?",
+    "kopierad": "Texto copiado."
+   }
+  },
+  "karta": [
+   "El mapa de Suecia",
+   "Toca un punto para ver la ruta. Los puntos rellenos son lugares que ya has jugado.",
+   "Todo el país",
+   "Valle de Mälaren y Roslagen",
+   "Estocolmo",
+   "{n} rutas"
+  ],
+  "pass": [
+   "Tu pasaporte de viaje",
+   "Cada lugar que juegas te da un sello. El pasaporte se guarda en este navegador, sin cuenta.",
+   "Llevar el pasaporte a otro dispositivo"
+  ],
+  "dagens": [
+   "La pista del día",
+   "Un lugar nuevo cada día. Cuanto antes aciertes, más puntos; una respuesta por pista. Las pistas están en sueco."
+  ]
+ },
+ "fr": {
+  "namn": "Français",
+  "kicker": "{n} voyages-quiz · gratuits en ligne",
+  "ingress": "Connaissez-vous bien la Suède ? Chaque parcours passe par dix lieux. Cinq indices vous y mènent, puis viennent trois questions sur le lieu.",
+  "beskr": "Des voyages-quiz à travers {n} coins de Suède, avec dix lieux dans chacun. Jouez seul ou en groupe.",
+  "sa": [
+   [
+    "Choisissez un parcours",
+    "Commencez par un endroit connu, ou par un lieu où vous n’êtes jamais allé."
+   ],
+   [
+    "Devinez où nous allons",
+    "Cinq indices, de dix points à deux."
+   ],
+   [
+    "Jouez seul ou ensemble",
+    "Affichez le jeu sur la télé, chacun répond sur son téléphone."
+   ]
+  ],
+  "not": "Les questions et la voix sont en suédois. Parcours en anglais :",
+  "genvag": [
+   "Voir la file",
+   "Demander un voyage",
+   "Lettre d’information",
+   "Soutenir les parcours"
+  ],
+  "rubrik": "Tous les parcours",
+  "spela": "Jouer",
+  "ko": [
+   "La file d’attente",
+   "L’objectif est de deux nouveaux parcours par jour. Les souhaits passent en premier. Entre-temps, nous traversons les provinces historiques, puis les villes principales et enfin les communes, de la plus grande à la plus petite.",
+   "Souhaités",
+   "Chargement de la file …",
+   "À venir"
+  ],
+  "typ": [
+   "Province",
+   "Ville principale",
+   "Commune"
+  ],
+  "onska": [
+   "Demandez un voyage",
+   "Il manque un lieu ? Envoyez une petite somme avec Swish et choisissez la prochaine destination.",
+   "À quoi sert l’argent"
+  ],
+  "stod": [
+   "Soutenez les parcours",
+   "La casquette du contrôleur",
+   "Le billet est gratuit et le restera. Si vous souhaitez tout de même glisser une pièce dans la casquette du contrôleur, vous aidez les parcours à se multiplier. L’argent va aussi à d’autres bonnes causes pour l’éducation, la culture et l’environnement partout en Suède.",
+   "Choisissez un montant",
+   "En remerciement, vous choisissez la prochaine destination.",
+   "Les {n} parcours"
+  ],
+  "brev": [
+   "Soyez prévenu quand un nouveau lieu ouvre",
+   "Une courte lettre quand il y a un nouveau lieu à jouer. Une par jour au maximum, et seulement s’il y a du nouveau. La lettre est en suédois, avec quelques lignes en anglais.",
+   "Votre adresse e-mail",
+   "S’inscrire",
+   "L’adresse ne sert qu’à la lettre. Vous pouvez vous désinscrire en un clic dans chaque envoi.",
+   "C’est presque fait ! Ouvrez l’e-mail que nous venons d’envoyer et appuyez sur le bouton pour confirmer.",
+   "Vérifiez l’adresse e-mail et réessayez.",
+   "Cela n’a pas fonctionné. Réessayez dans un moment."
+  ],
+  "js": {
+   "planerad": "Dans la file",
+   "byggs": "En construction",
+   "klar": "Jouer",
+   "klart": "Prêt",
+   "ben": [
+    "Un tire-fond",
+    "Une traverse",
+    "Un aiguillage entier"
+   ],
+   "swishat": "C’est fait, j’ai envoyé",
+   "valj": "Choisissez un montant",
+   "skanna": "Scannez avec votre téléphone : Swish s’ouvre avec {b} déjà indiqué.",
+   "vart": "Merci ! Où doit aller le prochain voyage ?",
+   "skicka": "Envoyer le souhait",
+   "plats": "Un lieu ou une ville de Suède",
+   "skriv": "Écrivez d’abord un lieu ou une ville.",
+   "tack": "Merci ! Votre souhait est bien arrivé : {o}. Il apparaîtra dans la file une fois lu, en général sous un jour.",
+   "fel": "Votre souhait n’est pas arrivé. Réessayez.",
+   "not": "Swish (une application de paiement suédoise) à Mattias Seger, +46 73 531 01 31. Entièrement volontaire. Tous les parcours sont gratuits.",
+   "tom": "Aucun souhait pour le moment.",
+   "kofel": "La file n’a pas pu être chargée.",
+   "pass": {
+    "p": "pts",
+    "spelad": "déjà joué",
+    "antal": "{n} tampons sur {m}",
+    "inne": "Nouveaux tampons dans votre passeport : {n}.",
+    "kopierad": "Lien copié. Ouvrez-le sur l’autre appareil et vos tampons suivront.",
+    "sjalv": "Copiez le lien et ouvrez-le sur l’autre appareil :"
+   },
+   "dagens": {
+    "fraga": "Où allons-nous ?",
+    "svara": "Répondre",
+    "nasta": "Indice suivant",
+    "visa": "Voir la réponse",
+    "fel": "Ce n’est pas {s}. Voici l’indice suivant.",
+    "ratt": "Exact ! Vous marquez {p} points.",
+    "miss": "C’était difficile. Pas de points aujourd’hui.",
+    "svit": "{n} jours de suite !",
+    "imorgon": "Un nouveau lieu arrive demain.",
+    "resa": "Continuer avec {spar}",
+    "dela": "Partager le résultat",
+    "delatext": "J’ai marqué {p} points sur 10 à l’indice du jour. Et vous ?",
+    "kopierad": "Le texte est copié."
+   }
+  },
+  "karta": [
+   "La carte de Suède",
+   "Touchez un point pour voir le parcours. Les points pleins sont les lieux déjà joués.",
+   "Tout le pays",
+   "Vallée du Mälaren et Roslagen",
+   "Stockholm",
+   "{n} parcours"
+  ],
+  "pass": [
+   "Votre passeport de voyage",
+   "Chaque lieu joué vous donne un tampon. Le passeport est gardé dans ce navigateur, sans compte.",
+   "Transférer le passeport vers un autre appareil"
+  ],
+  "dagens": [
+   "L’indice du jour",
+   "Un nouveau lieu chaque jour. Plus vous trouvez tôt, plus vous marquez de points ; une réponse par indice. Les indices sont en suédois."
+  ]
+ },
+ "de": {
+  "namn": "Deutsch",
+  "kicker": "{n} Quizreisen · kostenlos im Browser",
+  "ingress": "Wie gut kennst du Schweden? Jede Tour führt zu zehn Orten. Fünf Hinweise bringen dich hin, dann folgen drei Fragen zum Ort.",
+  "beskr": "Quizreisen durch {n} Gegenden in Schweden mit je zehn Orten. Spiel allein oder tritt in einer Runde an.",
+  "sa": [
+   [
+    "Wähl eine Tour",
+    "Beginne dort, wo du dich auskennst, oder an einem Ort, an dem du noch nie warst."
+   ],
+   [
+    "Rate, wohin wir fahren",
+    "Fünf Hinweise, von zehn Punkten bis zwei."
+   ],
+   [
+    "Spiel allein oder zusammen",
+    "Zeig das Spiel auf dem Fernseher, und alle antworten auf dem eigenen Handy."
+   ]
+  ],
+  "not": "Die Fragen und die Stimme sind auf Schwedisch. Touren auf Englisch:",
+  "genvag": [
+   "Zur Warteliste",
+   "Reise wünschen",
+   "Newsletter",
+   "Touren unterstützen"
+  ],
+  "rubrik": "Alle Touren",
+  "spela": "Spielen",
+  "ko": [
+   "Die Warteliste",
+   "Das Ziel sind zwei neue Touren am Tag. Wünsche gehen vor. Dazwischen reisen wir durch die historischen Provinzen, dann durch die Hauptorte und zuletzt durch die Gemeinden, die größten zuerst.",
+   "Gewünscht",
+   "Warteliste wird geladen …",
+   "Als Nächstes"
+  ],
+  "typ": [
+   "Provinz",
+   "Hauptort",
+   "Gemeinde"
+  ],
+  "onska": [
+   "Wünsch dir eine Reise",
+   "Fehlt ein Ort? Schick den Touren mit Swish einen kleinen Betrag, dann darfst du das nächste Ziel wünschen.",
+   "Wofür das Geld verwendet wird"
+  ],
+  "stod": [
+   "Unterstütze die Touren",
+   "Die Schaffnermütze",
+   "Die Fahrkarte ist kostenlos und bleibt es. Wenn du trotzdem etwas in die Schaffnermütze legen möchtest, hilfst du, dass es mehr Touren gibt. Das Geld geht auch an andere gute Zwecke für Bildung, Kultur und Umwelt in ganz Schweden.",
+   "Betrag wählen",
+   "Als Dank darfst du das nächste Reiseziel wünschen.",
+   "Alle {n} Touren"
+  ],
+  "brev": [
+   "Erfahre, wenn ein neuer Ort öffnet",
+   "Ein kurzer Brief, wenn es einen neuen Ort zu spielen gibt. Höchstens einer am Tag und nur, wenn es etwas Neues gibt. Der Brief ist auf Schwedisch mit ein paar Zeilen auf Englisch.",
+   "Deine E-Mail-Adresse",
+   "Anmelden",
+   "Die Adresse wird nur für den Brief verwendet. Abmelden kannst du dich mit einem Klick in jedem Brief.",
+   "Fast geschafft! Öffne die E-Mail, die wir gerade geschickt haben, und bestätige mit dem Knopf.",
+   "Prüf die E-Mail-Adresse und versuch es noch einmal.",
+   "Das hat gerade nicht geklappt. Versuch es bitte später noch einmal."
+  ],
+  "js": {
+   "planerad": "Auf der Liste",
+   "byggs": "Wird gebaut",
+   "klar": "Spielen",
+   "klart": "Fertig",
+   "ben": [
+    "Ein Schienennagel",
+    "Eine Schwelle",
+    "Eine ganze Weiche"
+   ],
+   "swishat": "Fertig, ich habe gezahlt",
+   "valj": "Betrag wählen",
+   "skanna": "Scann den Code mit dem Handy, dann öffnet sich Swish mit {b}.",
+   "vart": "Danke! Wohin soll die nächste Reise gehen?",
+   "skicka": "Wunsch senden",
+   "plats": "Ein Ort in Schweden",
+   "skriv": "Schreib zuerst einen Ort.",
+   "tack": "Danke! Dein Wunsch ist angekommen: {o}. Er steht auf der Liste, sobald er gelesen wurde, meist innerhalb eines Tages.",
+   "fel": "Dein Wunsch ist nicht angekommen. Versuch es noch einmal.",
+   "not": "Swish (eine schwedische Bezahl-App) an Mattias Seger, +46 73 531 01 31. Ganz freiwillig. Alle Touren sind kostenlos.",
+   "tom": "Im Moment keine Wünsche.",
+   "kofel": "Die Liste konnte gerade nicht geladen werden.",
+   "pass": {
+    "p": "Pkt.",
+    "spelad": "gespielt",
+    "antal": "{n} von {m} Stempeln",
+    "inne": "Neue Stempel in deinem Pass: {n}.",
+    "kopierad": "Link kopiert. Öffne ihn auf dem anderen Gerät, dann kommen deine Stempel mit.",
+    "sjalv": "Kopier den Link und öffne ihn auf dem anderen Gerät:"
+   },
+   "dagens": {
+    "fraga": "Wohin fahren wir?",
+    "svara": "Antworten",
+    "nasta": "Nächster Hinweis",
+    "visa": "Antwort zeigen",
+    "fel": "{s} ist es nicht. Hier kommt der nächste Hinweis.",
+    "ratt": "Richtig! Du bekommst {p} Punkte.",
+    "miss": "Das war schwer. Heute keine Punkte.",
+    "svit": "{n} Tage in Folge!",
+    "imorgon": "Morgen kommt ein neuer Ort.",
+    "resa": "Weiter mit {spar}",
+    "dela": "Ergebnis teilen",
+    "delatext": "Ich habe {p} von 10 Punkten beim Hinweis des Tages. Und du?",
+    "kopierad": "Der Text ist kopiert."
+   }
+  },
+  "karta": [
+   "Die Schwedenkarte",
+   "Tipp auf einen Punkt, um die Tour zu sehen. Gefüllte Punkte hast du schon gespielt.",
+   "Das ganze Land",
+   "Mälartal und Roslagen",
+   "Stockholm",
+   "{n} Touren"
+  ],
+  "pass": [
+   "Dein Reisepass",
+   "Für jeden gespielten Ort gibt es einen Stempel. Der Pass liegt in diesem Browser, ganz ohne Konto.",
+   "Pass auf ein anderes Gerät mitnehmen"
+  ],
+  "dagens": [
+   "Der Hinweis des Tages",
+   "Jeden Tag ein neuer Ort. Wer früh richtig rät, bekommt mehr Punkte; eine Antwort pro Hinweis. Die Hinweise sind auf Schwedisch."
+  ]
+ },
+ "fi": {
+  "namn": "Suomi",
+  "kicker": "{n} visamatkaa · ilmaiseksi selaimessa",
+  "ingress": "Kuinka hyvin tunnet Ruotsin? Jokainen reitti käy kymmenessä paikassa. Viisi vihjettä vie perille, ja sitten seuraa kolme kysymystä paikasta.",
+  "beskr": "Visamatkoja {n} seudulla Ruotsissa, kymmenen paikkaa jokaisessa. Pelaa yksin tai kilpaile porukalla.",
+  "sa": [
+   [
+    "Valitse reitti",
+    "Aloita tutusta paikasta tai sieltä, missä et ole koskaan käynyt."
+   ],
+   [
+    "Arvaa, minne olemme matkalla",
+    "Viisi vihjettä, kymmenestä pisteestä kahteen."
+   ],
+   [
+    "Pelaa yksin tai yhdessä",
+    "Näytä peli televisiossa, niin jokainen vastaa omalla puhelimellaan."
+   ]
+  ],
+  "not": "Kysymykset ja kertojan ääni ovat ruotsiksi. Reittejä englanniksi:",
+  "genvag": [
+   "Katso jono",
+   "Toivo matkaa",
+   "Uutiskirje",
+   "Tue reittejä"
+  ],
+  "rubrik": "Kaikki reitit",
+  "spela": "Pelaa",
+  "ko": [
+   "Jono",
+   "Tavoitteena on kaksi uutta reittiä päivässä. Toiveet menevät edelle. Välillä matkustamme maakuntien, sitten pääpaikkojen ja lopuksi kuntien läpi, suurimmat ensin.",
+   "Toivotut",
+   "Haetaan jonoa …",
+   "Vuorossa seuraavaksi"
+  ],
+  "typ": [
+   "Maakunta",
+   "Pääpaikka",
+   "Kunta"
+  ],
+  "onska": [
+   "Toivo matkaa",
+   "Puuttuuko jokin paikka? Lähetä pieni summa Swishillä, niin saat toivoa, minne seuraava matka vie.",
+   "Mihin rahat menevät"
+  ],
+  "stod": [
+   "Tue reittejä",
+   "Konduktöörin lakki",
+   "Lippu on ilmainen ja pysyy ilmaisena. Jos silti haluat pudottaa kolikon konduktöörin lakkiin, autat reittejä lisääntymään. Rahaa menee myös muihin hyviin tarkoituksiin sivistyksen, kulttuurin ja ympäristön hyväksi eri puolilla Ruotsia.",
+   "Valitse summa",
+   "Kiitokseksi saat toivoa, minne seuraava matka vie.",
+   "Kaikki {n} reittiä"
+  ],
+  "brev": [
+   "Saat tiedon, kun uusi paikka avautuu",
+   "Lyhyt kirje, kun pelattavana on uusi paikka. Enintään yksi päivässä ja vain silloin, kun on uutta kerrottavaa. Kirje on ruotsiksi, ja siinä on muutama rivi englanniksi.",
+   "Sähköpostiosoitteesi",
+   "Tilaa",
+   "Osoitetta käytetään vain kirjeeseen. Voit perua tilauksen yhdellä napsautuksella jokaisessa kirjeessä.",
+   "Melkein valmista! Avaa juuri lähettämämme viesti ja vahvista painikkeesta.",
+   "Tarkista sähköpostiosoite ja yritä uudelleen.",
+   "Tilaus ei nyt onnistunut. Yritä hetken päästä uudelleen."
+  ],
+  "js": {
+   "planerad": "Jonossa",
+   "byggs": "Rakenteilla",
+   "klar": "Pelaa",
+   "klart": "Valmis",
+   "ben": [
+    "Ratanaula",
+    "Ratapölkky",
+    "Kokonainen vaihde"
+   ],
+   "swishat": "Valmis, olen maksanut",
+   "valj": "Valitse summa",
+   "skanna": "Skannaa puhelimella, niin Swish avautuu ja {b} on valmiina.",
+   "vart": "Kiitos! Minne seuraavan matkan pitäisi viedä?",
+   "skicka": "Lähetä toive",
+   "plats": "Paikka tai paikkakunta Ruotsissa",
+   "skriv": "Kirjoita ensin paikka.",
+   "tack": "Kiitos! Toiveesi on saapunut: {o}. Se näkyy jonossa, kun se on luettu, yleensä vuorokauden kuluessa.",
+   "fel": "Toive ei mennyt perille. Yritä uudelleen.",
+   "not": "Swish (ruotsalainen maksusovellus) saajalle Mattias Seger, +46 73 531 01 31. Täysin vapaaehtoista. Kaikki reitit ovat ilmaisia.",
+   "tom": "Ei toiveita juuri nyt.",
+   "kofel": "Jonoa ei voitu hakea juuri nyt.",
+   "pass": {
+    "p": "p.",
+    "spelad": "pelattu",
+    "antal": "{n}/{m} leimaa",
+    "inne": "Uusia leimoja passissasi: {n}.",
+    "kopierad": "Linkki on kopioitu. Avaa se toisessa laitteessa, niin leimat tulevat mukana.",
+    "sjalv": "Kopioi linkki ja avaa se toisessa laitteessa:"
+   },
+   "dagens": {
+    "fraga": "Minne olemme matkalla?",
+    "svara": "Vastaa",
+    "nasta": "Seuraava vihje",
+    "visa": "Näytä vastaus",
+    "fel": "Ei ole {s}. Tässä seuraava vihje.",
+    "ratt": "Oikein! Sait {p} pistettä.",
+    "miss": "Vaikea paikka. Tänään ei pisteitä.",
+    "svit": "{n} päivää peräkkäin!",
+    "imorgon": "Huomenna tulee uusi paikka.",
+    "resa": "Jatka matkaa: {spar}",
+    "dela": "Jaa tulos",
+    "delatext": "Sain päivän vihjeestä {p}/10 pistettä. Entä sinä?",
+    "kopierad": "Teksti on kopioitu."
+   }
+  },
+  "karta": [
+   "Ruotsin kartta",
+   "Napauta pistettä, niin näet reitin. Täytetyt pisteet olet jo pelannut.",
+   "Koko maa",
+   "Mälarinlaakso ja Roslagen",
+   "Tukholma",
+   "{n} reittiä"
+  ],
+  "pass": [
+   "Matkapassi",
+   "Jokaisesta pelatusta paikasta saat leiman. Passi säilyy tässä selaimessa ilman tiliä.",
+   "Siirrä passi toiseen laitteeseen"
+  ],
+  "dagens": [
+   "Päivän vihje",
+   "Uusi paikka joka päivä. Mitä aiemmin arvaat, sitä enemmän pisteitä; yksi vastaus vihjettä kohti. Vihjeet ovat ruotsiksi."
+  ]
+ },
+ "ar": {
+  "namn": "العربية",
+  "kicker": "{n} رحلة أسئلة · مجانًا في المتصفح",
+  "ingress": "إلى أي حد تعرف السويد؟ كل مسار يزور عشرة أماكن. خمسة تلميحات تقودك إلى المكان، ثم تأتي ثلاثة أسئلة عنه.",
+  "beskr": "رحلات أسئلة عبر {n} منطقة في السويد، وفي كل منها عشرة أماكن. العب وحدك أو تنافس مع مجموعة.",
+  "sa": [
+   [
+    "اختر مسارًا",
+    "ابدأ من مكان تعرفه، أو من مكان لم تزره من قبل."
+   ],
+   [
+    "خمّن إلى أين نحن ذاهبون",
+    "خمسة تلميحات، من عشر نقاط إلى نقطتين."
+   ],
+   [
+    "العب وحدك أو مع الآخرين",
+    "اعرض اللعبة على التلفاز، ويجيب كل شخص من هاتفه."
+   ]
+  ],
+  "not": "الأسئلة وصوت الراوي باللغة السويدية. مسارات بالإنجليزية:",
+  "genvag": [
+   "قائمة الانتظار",
+   "اطلب رحلة",
+   "النشرة البريدية",
+   "ادعم المسارات"
+  ],
+  "rubrik": "كل المسارات",
+  "spela": "العب",
+  "ko": [
+   "قائمة الانتظار",
+   "هدفنا مساران جديدان كل يوم. الطلبات أولًا. وبينها نسافر عبر المقاطعات التاريخية، ثم المدن الرئيسية، وأخيرًا البلديات، من الأكبر إلى الأصغر.",
+   "الطلبات",
+   "جارٍ تحميل القائمة …",
+   "القادم"
+  ],
+  "typ": [
+   "مقاطعة",
+   "مدينة رئيسية",
+   "بلدية"
+  ],
+  "onska": [
+   "اطلب رحلة",
+   "هل ينقص مكان ما؟ أرسل مبلغًا صغيرًا عبر Swish، ويمكنك أن تختار وجهة الرحلة القادمة.",
+   "أين تذهب الأموال"
+  ],
+  "stod": [
+   "ادعم المسارات",
+   "قبعة المحصّل",
+   "التذكرة مجانية وستبقى كذلك. وإن أردت مع ذلك أن تضع قطعة نقدية في قبعة المحصّل، فأنت تساعد على زيادة عدد المسارات. وتذهب الأموال أيضًا إلى أعمال خيرية أخرى في التعليم والثقافة والبيئة في أنحاء السويد.",
+   "اختر المبلغ",
+   "وشكرًا لك، يمكنك أن تختار وجهة الرحلة القادمة.",
+   "كل المسارات ({n})"
+  ],
+  "brev": [
+   "اعرف متى يُفتح مكان جديد",
+   "رسالة قصيرة عندما يتوفر مكان جديد للعب. رسالة واحدة في اليوم على الأكثر، وفقط عندما يكون هناك جديد. الرسالة بالسويدية مع بضعة أسطر بالإنجليزية.",
+   "بريدك الإلكتروني",
+   "اشترك",
+   "يُستخدم العنوان للرسالة فقط. يمكنك إلغاء الاشتراك بنقرة واحدة في كل رسالة.",
+   "بقيت خطوة واحدة! افتح الرسالة التي أرسلناها الآن واضغط الزر للتأكيد.",
+   "تحقق من عنوان البريد الإلكتروني وحاول مرة أخرى.",
+   "لم ينجح الأمر الآن. حاول مرة أخرى بعد قليل."
+  ],
+  "js": {
+   "planerad": "في القائمة",
+   "byggs": "قيد الإنشاء",
+   "klar": "العب",
+   "klart": "جاهز",
+   "ben": [
+    "مسمار سكة",
+    "عارضة خشبية",
+    "محوّل سكة كامل"
+   ],
+   "swishat": "تم، لقد أرسلت المبلغ",
+   "valj": "اختر المبلغ",
+   "skanna": "امسح الرمز بهاتفك ليفتح Swish بالمبلغ {b}.",
+   "vart": "شكرًا! إلى أين تذهب الرحلة القادمة؟",
+   "skicka": "أرسل الطلب",
+   "plats": "مكان أو مدينة في السويد",
+   "skriv": "اكتب مكانًا أو مدينة أولًا.",
+   "tack": "شكرًا! وصل طلبك: {o}. سيظهر في القائمة بعد قراءته، عادة خلال يوم.",
+   "fel": "لم يصل طلبك. حاول مرة أخرى.",
+   "not": "عبر Swish (تطبيق دفع سويدي) إلى Mattias Seger، ‎+46 73 531 01 31. الدعم اختياري تمامًا، وكل المسارات مجانية.",
+   "tom": "لا توجد طلبات الآن.",
+   "kofel": "تعذّر تحميل القائمة الآن.",
+   "pass": {
+    "p": "نقطة",
+    "spelad": "تم اللعب",
+    "antal": "الأختام: {n} من {m}",
+    "inne": "أختام جديدة في جوازك: {n}.",
+    "kopierad": "تم نسخ الرابط. افتحه على الجهاز الآخر لتنتقل أختامك معه.",
+    "sjalv": "انسخ الرابط وافتحه على الجهاز الآخر:"
+   },
+   "dagens": {
+    "fraga": "إلى أين نحن ذاهبون؟",
+    "svara": "أجب",
+    "nasta": "التلميح التالي",
+    "visa": "أظهر الإجابة",
+    "fel": "ليست {s}. إليك التلميح التالي.",
+    "ratt": "صحيح! النقاط: {p}.",
+    "miss": "كان صعبًا. لا نقاط اليوم.",
+    "svit": "أيام متتالية: {n}!",
+    "imorgon": "غدًا مكان جديد.",
+    "resa": "تابع الرحلة مع {spar}",
+    "dela": "شارك النتيجة",
+    "delatext": "حصلت على {p} من 10 في تلميح اليوم. وأنت؟",
+    "kopierad": "تم نسخ النص."
+   }
+  },
+  "karta": [
+   "خريطة السويد",
+   "اضغط على نقطة لترى المسار. النقاط الممتلئة هي الأماكن التي لعبتها.",
+   "البلد كله",
+   "وادي Mälaren وRoslagen",
+   "ستوكهولم",
+   "المسارات: {n}"
+  ],
+  "pass": [
+   "جواز سفرك",
+   "كل مكان تلعبه يمنحك ختمًا. يُحفظ الجواز في هذا المتصفح من دون حساب.",
+   "انقل الجواز إلى جهاز آخر"
+  ],
+  "dagens": [
+   "تلميح اليوم",
+   "مكان جديد كل يوم. كلما خمّنت أبكر زادت نقاطك، ولك إجابة واحدة لكل تلميح. التلميحات باللغة السويدية."
+  ]
+ }
+}

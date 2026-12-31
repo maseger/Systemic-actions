@@ -32,7 +32,7 @@ F = 16 / 9
 for z in range(15, 5, -1):
     P = [xy(a, b, z) for a, b, _ in punkter]
     x0, x1, y0, y1 = min(p[0] for p in P), max(p[0] for p in P), min(p[1] for p in P), max(p[1] for p in P)
-    w, h = (x1 - x0) / 0.76, (y1 - y0) / 0.72            # luft runt punkterna
+    w, h = (x1 - x0) / 0.76, (y1 - y0) / (0.84 if z == 6 else 0.72)   # luft runt punkterna; mindre när kartan är ett helt land
     w, h = max(w, h * F, 900), max(h, w / F, 900 / F)
     if w <= 2600: break
 cx, cy = (x0 + x1) / 2, (y0 + y1) / 2; vx, vy = cx - w / 2, cy - h / 2

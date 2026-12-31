@@ -40,6 +40,24 @@ A family Christmas quiz in the style of *På spåret*, Swedish only and `noindex
 - Apple TV has no browser, so the screen page is shown by AirPlay screen mirroring from a Mac, iPad or iPhone in landscape. The start button unlocks audio for iOS, keeps the screen awake and asks for full screen; the page can also be added to the Home Screen to run without Safari's bars.
 - `/julklapp?prov` runs a fast silent rehearsal. `assets/julklapp/qr.js` is qrcode-generator 1.4.4 (MIT).
 
+## Sverigespåret in seven languages, and the newsletter
+
+`scripts/startsidor.py` writes `/sverigesparet` (Swedish) and `/sverigesparet/{en,es,fr,de,fi,ar}` plus a support page each; on sverigesparet.com they are `/`, `/en`, `/ar` … Texts: `assets/startsidor/sprak.json`; each trail's one-line description: `texter.json` (add the new trail there, otherwise the Swedish line is shown). Arabic is right-to-left. The quizzes themselves stay in Swedish. Season quizzes listed in `FORST` sit on top.
+
+The sign-up form posts to `/api/sparbrev` (double opt-in, nothing stored before the link is opened). Confirmed addresses go to Resend with the topic *Sverigespåret · Nya orter* and `spar_sprak`; letters are sent as a broadcast to the General segment with that topic, so unsubscribing is handled by Resend.
+
+### The map of Sweden and the travel passport
+
+`assets/startsidor/orter.json` holds each trail's place name, province and position. **Add a new trail there**, or `startsidor.py` stops with a KeyError. The three watercolour maps come from `scripts/sverigekarta.py` (run again only when a crop changes); each dot lands on the most detailed map that has room for it.
+
+The passport (`assets/spar/motor/pass.js`) stamps a trail when the final standings are shown. Stamps live in the browser's own storage: no account, nothing sent to a server. The games also run on systemicactions.com, a different origin from sverigesparet.com, so the link to the passport carries the stamps after `#pass=` and the start page merges them. The same link moves a passport to another device.
+
+### Clue of the day and Challenge a friend
+
+`assets/startsidor/dagens.js` picks one place a day from the date, so everyone gets the same one; season quizzes are left out and a place does not return within 30 days. The result and the streak stay in the browser. `?dag=20270101` shows another day when testing. Answers are judged by `assets/spar/motor/ratt.js`, the same code as in the games.
+
+`assets/spar/motor/utmana.js` adds *Utmana en vän* after the final standings: a link with the name and score after `#utmaning=`, never sent to a server. The receiver sees what to beat, and afterwards who won.
+
 ## Vretaspåret (`/vretasparet`)
 
 The same *På spåret* format as Julspåret, for the area around Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo and Dalby. Swedish only and `noindex`. `/vretasparet` is the screen, `/vretasparet/spela?k=KOD` the phone page behind the QR code.
