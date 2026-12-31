@@ -10,10 +10,25 @@
  "kicker": "THE DETROIT TRAIL · TEN PLACES",
  "bild": "guardian",
  "omg": "/assets/trail/omg/",
- "v": 5,
+ "v": 6,
  "tal": {
   "intro": "Welcome to The Detroit Trail. Ten journeys through Detroit, from Belle Isle and Eastern Market to Corktown and the bridge to Canada. Every part begins with the question: where are we going? Answer early for high points: ten, eight, six, four or two. Changing your answer costs one point. Then come three questions about the place. You then have sixty seconds, and every correct answer gives one point.",
   "valkommen": "Welcome to The Detroit Trail. Show this screen on a TV or a big screen, for example by sharing the screen from your computer or phone. Each player joins on their own phone: scan the code on the screen, or type in the address and the game code. When everyone is in, press start.",
   "slut": "That was the last journey. Here are the final standings. Thank you for travelling with us on The Detroit Trail."
+ },
+ "andra": {
+  "sprak": "sv",
+  "rubrik": "Detroit<em>spåret</em>",
+  "namn": "Detroitspåret",
+  "tag": "Detroit, från Belle Isle till Ambassador Bridge",
+  "resa": "frågeresa genom Detroit, från Belle Isle och Eastern Market till Corktown och bron till Kanada",
+  "quiztext": "Detroitspåret: en frågeresa i tio delar genom Detroit, från Belle Isle och Eastern Market till Corktown och bron till Kanada. Hur väl kan du Detroit?",
+  "kicker": "DETROITSPÅRET · TIO PLATSER",
+  "omrade": "genom Detroit",
+  "tal": {
+   "intro": "Välkomna till Detroitspåret. Tio resor genom Detroit, från Belle Isle och Eastern Market till Corktown och bron till Kanada. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
+   "valkommen": "Välkomna till Detroitspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
+   "slut": "Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Detroitspåret."
+  }
  }
 }
