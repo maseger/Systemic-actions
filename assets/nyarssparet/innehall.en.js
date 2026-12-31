@@ -14,17 +14,17 @@ window.NYARS_DELAR = [
   "fragor": [
    {
     "q": "What is the influencer called who sent his red hairs into space?",
-    "facit": "Mustiga Mauri |",
+    "facit": "Mustiga Mauri",
     "ratt": "mauri|mustig"
    },
    {
     "q": "In 2026 people flew around the Moon for the first time since 1972. What was the mission called?",
-    "facit": "Artemis II |",
+    "facit": "Artemis II",
     "ratt": "artemis"
    },
    {
     "q": "Wordplay with a long jump: red hair is called ginger. Which Christmas biscuit has the same word in its name?",
-    "facit": "Gingerbread (ginger snap) |",
+    "facit": "Gingerbread (ginger snap)",
     "ratt": "peppar ?kak|ginger ?bread|ginger ?snap"
    }
   ]
@@ -53,7 +53,7 @@ window.NYARS_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: moose. Which airy dessert sounds just the same?",
-    "facit": "Mousse, for example chocolate mousse |",
+    "facit": "Mousse, for example chocolate mousse",
     "ratt": "mous+e|mos+e|mus+e?\\b"
    }
   ]
@@ -72,17 +72,17 @@ window.NYARS_DELAR = [
   "fragor": [
    {
     "q": "Who won the men's Vasaloppet in 2026?",
-    "facit": "Oskar Kardin |",
+    "facit": "Oskar Kardin",
     "ratt": "kardin"
    },
    {
     "q": "Emilie Fleten won the women's class for the third time. Which country does she come from?",
-    "facit": "Norway |",
+    "facit": "Norway",
     "ratt": "norge|norway|norsk"
    },
    {
     "q": "Wordplay with a long jump: a famous grandfather clock comes from the town. What is the rock song from the 1950s called, where you dance all day and night by the clock?",
-    "facit": "Rock Around the Clock |",
+    "facit": "Rock Around the Clock",
     "ratt": "around the clock|rock around|rock a?round"
    }
   ]
@@ -111,7 +111,7 @@ window.NYARS_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: goat is also used of the greatest of all time. Which Argentine footballer, world champion in 2022, is often called that?",
-    "facit": "Lionel Messi |",
+    "facit": "Lionel Messi",
     "ratt": "mes+i"
    }
   ]
@@ -130,17 +130,17 @@ window.NYARS_DELAR = [
   "fragor": [
    {
     "q": "What is the coach who led Sirius to the title called?",
-    "facit": "Andreas Engelmark |",
+    "facit": "Andreas Engelmark",
     "ratt": "engelmark|engel mark"
    },
    {
     "q": "Which Stockholm team could have won the title, but lost in Västerås?",
-    "facit": "Hammarby |",
+    "facit": "Hammarby",
     "ratt": "hammarby|bajen"
    },
    {
     "q": "Wordplay with a long jump: Sirius is also called the Dog Star. In which series of books is there a Sirius who can turn himself into a dog?",
-    "facit": "Harry Potter |",
+    "facit": "Harry Potter",
     "ratt": "pot+er|hogwarts"
    }
   ]
@@ -159,12 +159,12 @@ window.NYARS_DELAR = [
   "fragor": [
    {
     "q": "What is the royal barge called?",
-    "facit": "Vasaorden |",
+    "facit": "Vasaorden",
     "ratt": "vasaord|vasa ord"
    },
    {
     "q": "Which song did ABBA perform at the Opera the night before the wedding in 1976?",
-    "facit": "Dancing Queen |",
+    "facit": "Dancing Queen",
     "ratt": "dancing ?que+n|dansing que+n"
    },
    {
@@ -217,12 +217,12 @@ window.NYARS_DELAR = [
   "fragor": [
    {
     "q": "Two more stations are to open in the tunnel. One is Korsvägen. What is the other called?",
-    "facit": "Haga |",
+    "facit": "Haga",
     "ratt": "\\bhaga"
    },
    {
     "q": "One of the new station buildings has borrowed its name from a famous station in New York. Which one?",
-    "facit": "Grand Central |",
+    "facit": "Grand Central",
     "ratt": "grand ?central"
    },
    {
@@ -251,12 +251,12 @@ window.NYARS_DELAR = [
    },
    {
     "q": "What is the farm where Emil lives called?",
-    "facit": "Katthult |",
+    "facit": "Katthult",
     "ratt": "kat+hult"
    },
    {
     "q": "Wordplay with a long jump: read Emil backwards. Which fruit do you get?",
-    "facit": "Lime |",
+    "facit": "Lime",
     "ratt": "\\blime"
    }
   ]
@@ -275,17 +275,17 @@ window.NYARS_DELAR = [
   "fragor": [
    {
     "q": "What is the club that plays here called?",
-    "facit": "Mjällby AIF |",
+    "facit": "Mjällby AIF",
     "ratt": "mjal+by|\\bmaif\\b"
    },
    {
     "q": "The dream of the Europa League ended against an Austrian team. Which city does it come from, known for Mozart?",
-    "facit": "Salzburg |",
+    "facit": "Salzburg",
     "ratt": "sal[tz]+s?burg"
    },
    {
     "q": "Wordplay with a long jump: the team from Gibraltar is called Lincoln Red Imps. What was the first name of the American president Lincoln?",
-    "facit": "Abraham |",
+    "facit": "Abraham",
     "ratt": "abraham|\\babe\\b"
    }
   ]

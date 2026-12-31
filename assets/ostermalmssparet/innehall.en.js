@@ -14,7 +14,7 @@ window.OSTERMALM_DELAR = [
   "fragor": [
    {
     "q": "Who wrote the play Master Olof?",
-    "facit": "August Strindberg |",
+    "facit": "August Strindberg",
     "ratt": "strindberg"
    },
    {
@@ -24,7 +24,7 @@ window.OSTERMALM_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: someone who makes a scene of everything is called a drama queen. Who was the singer in the band Queen?",
-    "facit": "Freddie Mercury |",
+    "facit": "Freddie Mercury",
     "ratt": "mercury|freddie"
    }
   ]
@@ -53,7 +53,7 @@ window.OSTERMALM_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: Halle is a German city. Which composer, whose name sounds almost like handling goods, was born there in 1685?",
-    "facit": "Handel |",
+    "facit": "Handel",
     "ratt": "handel|haendel"
    }
   ]
@@ -77,12 +77,12 @@ window.OSTERMALM_DELAR = [
    },
    {
     "q": "Which palace on Lovön did she have built?",
-    "facit": "Drottningholm |",
+    "facit": "Drottningholm",
     "ratt": "drottningholm"
    },
    {
     "q": "Wordplay with a long jump: another Eleanor has the last name Rigby. Which band sang about her in 1966?",
-    "facit": "The Beatles |",
+    "facit": "The Beatles",
     "ratt": "beatles|beetles"
    }
   ]
@@ -111,7 +111,7 @@ window.OSTERMALM_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: humla is a bumblebee. Which Russian composer wrote Flight of the Bumblebee?",
-    "facit": "Rimsky-Korsakov |",
+    "facit": "Rimsky-Korsakov",
     "ratt": "rimsk|korsak"
    }
   ]
@@ -135,12 +135,12 @@ window.OSTERMALM_DELAR = [
    },
    {
     "q": "Which American won both the pentathlon and the decathlon here in 1912, but was stripped of his medals the following year?",
-    "facit": "Jim Thorpe |",
+    "facit": "Jim Thorpe",
     "ratt": "thorpe"
    },
    {
     "q": "Wordplay with a long jump: the name was originally a Greek measure of length. Which running distance, named after a Greek place, is just over forty-two kilometres?",
-    "facit": "Marathon |",
+    "facit": "Marathon",
     "ratt": "marat"
    }
   ]
@@ -164,7 +164,7 @@ window.OSTERMALM_DELAR = [
    },
    {
     "q": "What is the tallest building in the Nordic countries today called, which stands in Gothenburg?",
-    "facit": "Karlatornet |",
+    "facit": "Karlatornet",
     "ratt": "karlatorn|karla torn"
    },
    {
@@ -188,12 +188,12 @@ window.OSTERMALM_DELAR = [
   "fragor": [
    {
     "q": "What was Charles XIV John called before he became heir to the Swedish throne?",
-    "facit": "Jean Baptiste Bernadotte |",
+    "facit": "Jean Baptiste Bernadotte",
     "ratt": "bernadot"
    },
    {
     "q": "In which province is Älvdalen, known also for its painted wooden horses?",
-    "facit": "Dalarna |",
+    "facit": "Dalarna",
     "ratt": "dalarna"
    },
    {
@@ -217,7 +217,7 @@ window.OSTERMALM_DELAR = [
   "fragor": [
    {
     "q": "What was its founder called?",
-    "facit": "Artur Hazelius |",
+    "facit": "Artur Hazelius",
     "ratt": "hazelius|haselius"
    },
    {
@@ -227,7 +227,7 @@ window.OSTERMALM_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: two old forts with the same first name, Kronan and Lejonet, are in another city. Which one?",
-    "facit": "Gothenburg |",
+    "facit": "Gothenburg",
     "ratt": "goteborg|gothenburg"
    }
   ]
@@ -246,17 +246,17 @@ window.OSTERMALM_DELAR = [
   "fragor": [
    {
     "q": "Which country did Bob Marley come from?",
-    "facit": "Jamaica |",
+    "facit": "Jamaica",
     "ratt": "jamaica|jamaika"
    },
    {
     "q": "What is the great amusement park in Gothenburg called?",
-    "facit": "Liseberg |",
+    "facit": "Liseberg",
     "ratt": "liseberg"
    },
    {
     "q": "Wordplay with a long jump: which frog in the Muppets sang that it is not easy being green?",
-    "facit": "Kermit |",
+    "facit": "Kermit",
     "ratt": "kermit"
    }
   ]
@@ -285,7 +285,7 @@ window.OSTERMALM_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: from the ship to the ski race with the same name. In which town does the ninety-kilometre race finish?",
-    "facit": "Mora |",
+    "facit": "Mora",
     "ratt": "\\bmora\\b"
    }
   ]

@@ -14,17 +14,17 @@ window.SATERHEDEMORA_DELAR = [
   "fragor": [
    {
     "q": "What is the chemical symbol for silver?",
-    "facit": "Ag |",
+    "facit": "Ag",
     "ratt": "\\bag\\b|argentum"
    },
    {
     "q": "Saint Nicholas is the model for a figure who comes with presents. What is he called in the USA?",
-    "facit": "Santa Claus |",
+    "facit": "Santa Claus",
     "ratt": "santa"
    },
    {
     "q": "Wordplay with a long jump: Silv, almost Silvia. In which country was Sweden's Queen Silvia born?",
-    "facit": "Germany |",
+    "facit": "Germany",
     "ratt": "tyskland|germany|deutschland"
    }
   ]
@@ -43,17 +43,17 @@ window.SATERHEDEMORA_DELAR = [
   "fragor": [
    {
     "q": "The iron ore from here became steel. Which element is iron alloyed with in steel?",
-    "facit": "Carbon |",
+    "facit": "Carbon",
     "ratt": "\\bkol\\b|carbon"
    },
    {
     "q": "The headframe bears the name of a royal family. In which year was Gustav Vasa elected king: 1423, 1523 or 1623?",
-    "facit": "1523 |",
+    "facit": "1523",
     "ratt": "1523"
    },
    {
     "q": "Wordplay with a long jump: heels belong to shoes. Which fairy-tale figure lost a glass slipper at the ball?",
-    "facit": "Cinderella |",
+    "facit": "Cinderella",
     "ratt": "askungen|cinderella"
    }
   ]
@@ -72,17 +72,17 @@ window.SATERHEDEMORA_DELAR = [
   "fragor": [
    {
     "q": "The town got its charter in 1642. Which queen was then on the throne of Sweden?",
-    "facit": "Christina |",
+    "facit": "Christina",
     "ratt": "kristina|christina"
    },
    {
     "q": "What is it called, in one word, when running water wears away land and digs out ravines?",
-    "facit": "Erosion |",
+    "facit": "Erosion",
     "ratt": "erosion|erodera"
    },
    {
     "q": "Wordplay with a long jump: from this valley to Death Valley. In which American state does that mostly lie?",
-    "facit": "California |",
+    "facit": "California",
     "ratt": "kaliforni|californi"
    }
   ]
@@ -106,12 +106,12 @@ window.SATERHEDEMORA_DELAR = [
    },
    {
     "q": "The red paint on Swedish timber houses comes from a mine in Dalarna. In which town is it?",
-    "facit": "Falun |",
+    "facit": "Falun",
     "ratt": "falun|falu"
    },
    {
     "q": "Wordplay with a long jump: Asgard. What is the hammer of the god Thor called?",
-    "facit": "Mjölnir |",
+    "facit": "Mjölnir",
     "ratt": "mjoln|mjolln"
    }
   ]
@@ -130,17 +130,17 @@ window.SATERHEDEMORA_DELAR = [
   "fragor": [
    {
     "q": "Which doctor in Vienna founded psychoanalysis?",
-    "facit": "Sigmund Freud |",
+    "facit": "Sigmund Freud",
     "ratt": "freud"
    },
    {
     "q": "The same year that it opened the Summer Olympics were held in Sweden. In which city?",
-    "facit": "Stockholm |",
+    "facit": "Stockholm",
     "ratt": "stockholm"
    },
    {
     "q": "Wordplay with a long jump: Skönvik begins with skön, beautiful. Whom does Beauty fall in love with, in the fairy tale?",
-    "facit": "The Beast |",
+    "facit": "The Beast",
     "ratt": "odjur|beast|besten"
    }
   ]
@@ -164,12 +164,12 @@ window.SATERHEDEMORA_DELAR = [
    },
    {
     "q": "Wetlands of international importance are protected by a convention named after a town in Iran. Which one?",
-    "facit": "Ramsar |",
+    "facit": "Ramsar",
     "ratt": "ramsar"
    },
    {
     "q": "Wordplay with a long jump: a hovmästare is a head waiter or butler. What is the butler who serves Miss Sophie in Dinner for One called?",
-    "facit": "James |",
+    "facit": "James",
     "ratt": "james"
    }
   ]
@@ -193,12 +193,12 @@ window.SATERHEDEMORA_DELAR = [
    },
    {
     "q": "The Salvation Army was founded in 1865 in a European capital. Which one?",
-    "facit": "London |",
+    "facit": "London",
     "ratt": "london"
    },
    {
     "q": "Wordplay with a long jump: barn means child in Swedish. Which German word for the children's garden has English borrowed straight off?",
-    "facit": "Kindergarten |",
+    "facit": "Kindergarten",
     "ratt": "kindergar"
    }
   ]
@@ -217,17 +217,17 @@ window.SATERHEDEMORA_DELAR = [
   "fragor": [
    {
     "q": "Which company runs the mine here today? It shares its name with a mining town in the north.",
-    "facit": "Boliden |",
+    "facit": "Boliden",
     "ratt": "boliden"
    },
    {
     "q": "Zinc is among the metals mined here. What is the chemical symbol for zinc?",
-    "facit": "Zn |",
+    "facit": "Zn",
     "ratt": "\\bzn\\b"
    },
    {
     "q": "Wordplay with a long jump: from the chapel to the choir. Which Italian expression, meaning in chapel style, is used of singing entirely without instruments?",
-    "facit": "A cappella |",
+    "facit": "A cappella",
     "ratt": "a ?capp?ell?a"
    }
   ]
@@ -246,17 +246,17 @@ window.SATERHEDEMORA_DELAR = [
   "fragor": [
    {
     "q": "What was the engineer who designed the separator called?",
-    "facit": "Gustaf de Laval |",
+    "facit": "Gustaf de Laval",
     "ratt": "laval"
    },
    {
     "q": "The Cistercian order is named after the mother house Cîteaux. In which country is it?",
-    "facit": "France |",
+    "facit": "France",
     "ratt": "frankrike|france"
    },
    {
     "q": "Wordplay with a long jump: from monks to bubbles. Which monk has given his name to one of the world's most famous champagnes?",
-    "facit": "Dom Pérignon |",
+    "facit": "Dom Pérignon",
     "ratt": "perignon"
    }
   ]
@@ -275,7 +275,7 @@ window.SATERHEDEMORA_DELAR = [
   "fragor": [
    {
     "q": "What was the inventor who founded the works called? He has been named the father of Swedish mechanics.",
-    "facit": "Christopher Polhem |",
+    "facit": "Christopher Polhem",
     "ratt": "polhem|polhammar"
    },
    {

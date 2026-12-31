@@ -14,17 +14,17 @@ window.DANDERYD_DELAR = [
   "fragor": [
    {
     "q": "Which European road crosses the motorway bridge?",
-    "facit": "E18 |",
+    "facit": "E18",
     "ratt": "e ?18|\\b18\\b"
    },
    {
     "q": "How wide is the gauge of the narrow-gauge railway Roslagsbanan: 891, 1,067 or 1,435 millimetres?",
-    "facit": "891 millimetres |",
+    "facit": "891 millimetres",
     "ratt": "891"
    },
    {
     "q": "Wordplay with a long jump: from stock to the stock exchange. On which street in New York is it?",
-    "facit": "Wall Street |",
+    "facit": "Wall Street",
     "ratt": "wall ?st"
    }
   ]
@@ -43,17 +43,17 @@ window.DANDERYD_DELAR = [
   "fragor": [
    {
     "q": "What is a planted collection of trees from different countries called, with a word from the Latin for tree?",
-    "facit": "Arboretum |",
+    "facit": "Arboretum",
     "ratt": "arboret"
    },
    {
     "q": "The builder's brother was the telephone king of Stockholm. Who was granted a patent for the telephone in 1876?",
-    "facit": "Alexander Graham Bell |",
+    "facit": "Alexander Graham Bell",
     "ratt": "\\bbell\\b"
    },
    {
     "q": "Wordplay with a long jump: cedar. Which country has a cedar in the middle of its flag?",
-    "facit": "Lebanon |",
+    "facit": "Lebanon",
     "ratt": "libanon|lebanon"
    }
   ]
@@ -72,7 +72,7 @@ window.DANDERYD_DELAR = [
   "fragor": [
    {
     "q": "At which lake in Västergötland do thousands of cranes dance every spring?",
-    "facit": "Hornborgasjön (Lake Hornborga) |",
+    "facit": "Hornborgasjön (Lake Hornborga)",
     "ratt": "hornborga"
    },
    {
@@ -101,17 +101,17 @@ window.DANDERYD_DELAR = [
   "fragor": [
    {
     "q": "Which British nurse, known as the Lady with the Lamp, laid the foundations of modern nursing?",
-    "facit": "Florence Nightingale |",
+    "facit": "Florence Nightingale",
     "ratt": "nightingale|naktergal"
    },
    {
     "q": "By which bay does it lie?",
-    "facit": "Edsviken |",
+    "facit": "Edsviken",
     "ratt": "edsvik|eds vik"
    },
    {
     "q": "Wordplay with a long jump: from the ward to House. Which British actor played Doctor House in the TV series?",
-    "facit": "Hugh Laurie |",
+    "facit": "Hugh Laurie",
     "ratt": "laurie|lawrie|lourie"
    }
   ]
@@ -130,17 +130,17 @@ window.DANDERYD_DELAR = [
   "fragor": [
    {
     "q": "The same noble family paid for a church in 1623 on an island that then belonged to the estate. Which island?",
-    "facit": "Lidingö |",
+    "facit": "Lidingö",
     "ratt": "lidingo"
    },
    {
     "q": "In which runic alphabet, with sixteen characters, were the runestones of the Viking Age carved? The name is formed from the first runes.",
-    "facit": "The futhark (the Younger Futhark) |",
+    "facit": "The futhark (the Younger Futhark)",
     "ratt": "futhark|futark|fuþark"
    },
    {
     "q": "Wordplay with a long jump: cut the end off Danderyd and get a dandy. Which Irish author and dandy wrote The Picture of Dorian Gray?",
-    "facit": "Oscar Wilde |",
+    "facit": "Oscar Wilde",
     "ratt": "wilde"
    }
   ]
@@ -169,7 +169,7 @@ window.DANDERYD_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: at another Ekeby, in Värmland, live the cavaliers in a novel from 1891. Which Nobel laureate wrote it?",
-    "facit": "Selma Lagerlöf |",
+    "facit": "Selma Lagerlöf",
     "ratt": "lagerlof"
    }
   ]
@@ -188,12 +188,12 @@ window.DANDERYD_DELAR = [
   "fragor": [
    {
     "q": "The master of the house helped a Russian mathematician become a professor in Stockholm, as one of the first women in the world. What was her name?",
-    "facit": "Sofia Kovalevskaya |",
+    "facit": "Sofia Kovalevskaya",
     "ratt": "kovalev|kowalew|kovalew"
    },
    {
     "q": "There is no Nobel Prize in mathematics. Which prize, named after a Norwegian mathematician, has been awarded in Oslo since 2003?",
-    "facit": "The Abel Prize |",
+    "facit": "The Abel Prize",
     "ratt": "\\babel"
    },
    {
@@ -217,17 +217,17 @@ window.DANDERYD_DELAR = [
   "fragor": [
    {
     "q": "Which noble family owned the estate from 1508 to 1813?",
-    "facit": "Banér |",
+    "facit": "Banér",
     "ratt": "baner"
    },
    {
     "q": "What was the bank director who led the company and founded the garden suburb called? The last name is enough, and a prime minister had it too.",
-    "facit": "Henrik Palme |",
+    "facit": "Henrik Palme",
     "ratt": "palme"
    },
    {
     "q": "Wordplay with a long jump: animals on an islet. Who wrote the novel Animal Farm?",
-    "facit": "George Orwell |",
+    "facit": "George Orwell",
     "ratt": "orwell"
    }
   ]
@@ -246,7 +246,7 @@ window.DANDERYD_DELAR = [
   "fragor": [
    {
     "q": "What was the preacher's wife called, who wrote and drew Children of the Forest?",
-    "facit": "Elsa Beskow |",
+    "facit": "Elsa Beskow",
     "ratt": "beskow|beskov"
    },
    {
@@ -256,7 +256,7 @@ window.DANDERYD_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: from one chapel to another. Who painted the ceiling of the Sistine Chapel?",
-    "facit": "Michelangelo |",
+    "facit": "Michelangelo",
     "ratt": "michelangelo|mikelangelo|michel angelo"
    }
   ]
@@ -275,7 +275,7 @@ window.DANDERYD_DELAR = [
   "fragor": [
    {
     "q": "Which spirit is flavoured with juniper berries?",
-    "facit": "Gin (also genever) |",
+    "facit": "Gin (also genever)",
     "ratt": "\\bgin\\b|genever|jenever"
    },
    {
@@ -285,7 +285,7 @@ window.DANDERYD_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: a village and a mountain. Which mountain is the highest in the world?",
-    "facit": "Mount Everest |",
+    "facit": "Mount Everest",
     "ratt": "everest"
    }
   ]
@@ -306,7 +306,7 @@ window.DANDERYD_BONUS = [
   "fragor": [
    {
     "q": "The runic inscription on the rock face has been named after the estate. What is it called?",
-    "facit": "Norahällen |",
+    "facit": "Norahällen",
     "ratt": "norahall|nora hall"
    },
    {

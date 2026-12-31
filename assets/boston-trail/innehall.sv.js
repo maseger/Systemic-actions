@@ -24,7 +24,7 @@ window.BOSTON_DELAR = [
    },
    {
     "q": "Ordlek med långt hopp: rapparen Common vann en Oscar för låten Glory. Från vilken film?",
-    "facit": "Selma |",
+    "facit": "Selma",
     "ratt": "selma"
    }
   ]
@@ -53,7 +53,7 @@ window.BOSTON_DELAR = [
    },
    {
     "q": "Ordlek med långt hopp: från kupol, dome, till Astrodome. I vilken stad i Texas spelade Astros under en sådan?",
-    "facit": "Houston |",
+    "facit": "Houston",
     "ratt": "houston"
    }
   ]
@@ -72,12 +72,12 @@ window.BOSTON_DELAR = [
   "fragor": [
    {
     "q": "Utanför står en staty av en patriot som hette Samuel. En öl bär också hans namn. Vilken Samuel?",
-    "facit": "Samuel Adams |",
+    "facit": "Samuel Adams",
     "ratt": "adams"
    },
    {
     "q": "Den långa saluhallen intill är uppkallad efter en borgmästare. Vad heter den?",
-    "facit": "Quincy Market |",
+    "facit": "Quincy Market",
     "ratt": "quincy"
    },
    {
@@ -101,17 +101,17 @@ window.BOSTON_DELAR = [
   "fragor": [
    {
     "q": "Vem red ut den natten för att slå larm, och fick all ära?",
-    "facit": "Paul Revere |",
+    "facit": "Paul Revere",
     "ratt": "revere"
    },
    {
     "q": "Vilken poet gjorde ritten till en berömd dikt 1860?",
-    "facit": "Henry Wadsworth Longfellow |",
+    "facit": "Henry Wadsworth Longfellow",
     "ratt": "longfellow"
    },
    {
     "q": "Ordlek med långt hopp: från North till North by Northwest, på svenska I sista minuten. Vem regisserade filmen?",
-    "facit": "Alfred Hitchcock |",
+    "facit": "Alfred Hitchcock",
     "ratt": "hitchcock"
    }
   ]
@@ -135,7 +135,7 @@ window.BOSTON_DELAR = [
    },
    {
     "q": "Vem var USA:s president när hon sjösattes?",
-    "facit": "John Adams |",
+    "facit": "John Adams",
     "ratt": "adams"
    },
    {
@@ -193,7 +193,7 @@ window.BOSTON_DELAR = [
    },
    {
     "q": "Boston Marathon går i mål alldeles intill. På vilken gata?",
-    "facit": "Boylston Street |",
+    "facit": "Boylston Street",
     "ratt": "boylston"
    },
    {
@@ -217,7 +217,7 @@ window.BOSTON_DELAR = [
   "fragor": [
    {
     "q": "Vilket lag spelar sina hemmamatcher här?",
-    "facit": "Boston Red Sox |",
+    "facit": "Boston Red Sox",
     "ratt": "sox"
    },
    {
@@ -246,17 +246,17 @@ window.BOSTON_DELAR = [
   "fragor": [
    {
     "q": "En av de stulna målningarna är Konserten. Vilken holländsk mästare målade den?",
-    "facit": "Johannes Vermeer |",
+    "facit": "Johannes Vermeer",
     "ratt": "vermeer"
    },
    {
     "q": "En annan är Stormen på Genesarets sjö, det enda havsmotivet av en annan holländsk mästare. Vem?",
-    "facit": "Rembrandt |",
+    "facit": "Rembrandt",
     "ratt": "rembrandt"
    },
    {
     "q": "Ordlek med långt hopp: från Stewart till James Stewart. Vem spelade mot honom i Fönstret åt gården, innan hon blev furstinna?",
-    "facit": "Grace Kelly |",
+    "facit": "Grace Kelly",
     "ratt": "kelly"
    }
   ]

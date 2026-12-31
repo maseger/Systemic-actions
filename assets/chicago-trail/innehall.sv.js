@@ -44,7 +44,7 @@ window.CHICAGO_DELAR = [
   "fragor": [
    {
     "q": "Vilket år bröt den stora branden i Chicago ut?",
-    "facit": "1871 |",
+    "facit": "1871",
     "ratt": "1871"
    },
    {
@@ -54,7 +54,7 @@ window.CHICAGO_DELAR = [
    },
    {
     "q": "Ordlek med långt hopp: byt tornet mot en grind, gate, och få en politisk skandal. Vilken president avgick på grund av den?",
-    "facit": "Richard Nixon |",
+    "facit": "Richard Nixon",
     "ratt": "nixon"
    }
   ]
@@ -78,7 +78,7 @@ window.CHICAGO_DELAR = [
    },
    {
     "q": "Book of Kells finns på Trinity College. I vilken stad?",
-    "facit": "Dublin |",
+    "facit": "Dublin",
     "ratt": "dublin"
    },
    {
@@ -136,7 +136,7 @@ window.CHICAGO_DELAR = [
    },
    {
     "q": "Vilken poet, son till svenska invandrare, skrev dikten om Chicago som svinslaktare?",
-    "facit": "Carl Sandburg |",
+    "facit": "Carl Sandburg",
     "ratt": "sandburg"
    },
    {
@@ -165,7 +165,7 @@ window.CHICAGO_DELAR = [
    },
    {
     "q": "Vem ledde järnvägsfacket under strejken, och ställde senare upp i presidentvalet fem gånger?",
-    "facit": "Eugene V. Debs |",
+    "facit": "Eugene V. Debs",
     "ratt": "debs"
    },
    {
@@ -218,7 +218,7 @@ window.CHICAGO_DELAR = [
   "fragor": [
    {
     "q": "Vilken fransk målare gjorde En söndagseftermiddag på ön La Grande Jatte, uppbyggd av små färgprickar?",
-    "facit": "Georges Seurat |",
+    "facit": "Georges Seurat",
     "ratt": "seurat"
    },
    {
@@ -228,7 +228,7 @@ window.CHICAGO_DELAR = [
    },
    {
     "q": "Ordlek med långt hopp: Art är också ett förnamn. Med vem sjöng Art Garfunkel The Sound of Silence?",
-    "facit": "Paul Simon |",
+    "facit": "Paul Simon",
     "ratt": "simon"
    }
   ]
@@ -276,7 +276,7 @@ window.CHICAGO_DELAR = [
   "fragor": [
    {
     "q": "Vilka tvillingtorn i Kuala Lumpur tog över som världens högsta byggnad 1998?",
-    "facit": "Petronas Towers |",
+    "facit": "Petronas Towers",
     "ratt": "petronas"
    },
    {
@@ -286,7 +286,7 @@ window.CHICAGO_DELAR = [
    },
    {
     "q": "Ordlek med långt hopp: från namnet till Bruce Willis. I Die Hard slåss han sig igenom en skyskrapa i Los Angeles. Vad heter den?",
-    "facit": "Nakatomi Plaza |",
+    "facit": "Nakatomi Plaza",
     "ratt": "nakatomi"
    }
   ]
