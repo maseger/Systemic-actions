@@ -8,7 +8,9 @@ de två sidorna, stödsidan (/sverigesparet/stod) samt domänernas omdirigeringa
 Det som står på tur läses ur assets/startsidor/plan.json (landskap, huvudorter, kommuner; störst först). Önskningarna i kön hämtas av onska.js.
 Direction, Ideas, text and design by MS, editing and generation by AI.
 """
-import glob, html, json, pathlib, re
+import glob, html, json, math, pathlib, re, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from sverigekarta import KARTOR, hojd, proc
 from PIL import Image
 ROT = pathlib.Path(__file__).resolve().parent.parent
 UT = ROT / 'assets/startsidor'; UT.mkdir(parents=True, exist_ok=True)
@@ -32,10 +34,62 @@ e = html.escape
 # Sverigespåret finns på flera språk: texterna i assets/startsidor/sprak.json, spårens korta beskrivningar i texter.json (saknas en visas den svenska).
 SPRAK = json.loads((UT / 'sprak.json').read_text(encoding='utf-8')); TEXTER = json.loads((UT / 'texter.json').read_text(encoding='utf-8'))
 def adr(l, del_=''): return '/sverigesparet' + ('' if l == 'sv' else '/' + l) + del_
-def skript(l): return '<script type="application/json" id="spartext">%s</script>\n' % json.dumps(SPRAK[l]['js'], ensure_ascii=False).replace('<', '\\u003c') + '\n'.join(
-    '<script src="%s"></script>' % x for x in ('/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', '/assets/startsidor/onska.js?v=2', '/assets/startsidor/brev.js?v=1'))
+def skript(l, spar=()): return '<script type="application/json" id="spartext">%s</script>\n' % json.dumps(dict(SPRAK[l]['js'], spar=[[x['slug'], x['pfx'], x['v'], x['titel']] for x in spar]), ensure_ascii=False).replace('<', '\\u003c') + '\n'.join(
+    '<script src="%s"></script>' % x for x in ('/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', '/assets/spar/motor/pass.js?v=7', '/assets/startsidor/pass.js?v=1', '/assets/spar/motor/ratt.js?v=7', '/assets/startsidor/dagens.js?v=1', '/assets/startsidor/onska.js?v=2', '/assets/startsidor/brev.js?v=1'))
 def sprakval(l, del_=''): return '    <nav class="sprak" aria-label="Language">' + ' '.join(
     '<a href="%s" lang="%s" hreflang="%s"%s>%s</a>' % (adr(x, del_), x, x, ' aria-current="page"' if x == l else '', SPRAK[x]['namn']) for x in SPRAK) + '</nav>\n'
+ORTER = json.loads((UT / 'orter.json').read_text(encoding='utf-8'))   # ortens namn, landskap och läge; ett nytt spår läggs till här, annars syns det varken på kartan eller i passet
+def punkter(spar):   # varje ort hamnar på den mest detaljerade kartan som rymmer den; ortklungan blir en bubbla på kartan ovanför
+    ut = {k: [] for k in KARTOR}; n = list(KARTOR); inne = lambda k, o: 3 < proc(k, o['lat'], o['lon'])[0] < 97 and 3 < proc(k, o['lat'], o['lon'])[1] < 97
+    for x in spar:
+        o = ORTER[x['slug']]
+        if 'lat' in o: k = [k for k in n if inne(k, o)][-1]; ut[k].append(dict(slug=x['slug'], ort=o['ort'], xy=list(proc(k, o['lat'], o['lon']))))
+    for i in range(len(n) - 1, 0, -1):
+        v, sy, os, no = KARTOR[n[i]][:4]; antal = sum(len(ut[k]) for k in n[i:]); ut[n[i - 1]].append(dict(till=n[i], antal=antal, xy=list(proc(n[i - 1], (sy + no) / 2, (v + os) / 2))))
+    for k, p in ut.items():   # punkter som ligger tätt skjuts isär så att de går att trycka på i mobilen
+        H = hojd(k)
+        for _ in range(400):
+            rort = False
+            for i in range(len(p)):
+                for j in range(i + 1, len(p)):
+                    a, b = p[i]['xy'], p[j]['xy']; mal = 14 if 'till' in p[i] or 'till' in p[j] else 10.5; dx, dy = b[0] - a[0], (b[1] - a[1]) * H; d = math.hypot(dx, dy) or .01
+                    if d < mal:
+                        q = (mal - d) / 2 / d + .005; rort = True
+                        a[0] -= dx * q; a[1] -= dy * q / H; b[0] += dx * q; b[1] += dy * q / H
+            if not rort: break
+    return ut
+def karta(spar, l):
+    r, ing, *namn, nn = SPRAK[l]['karta']; ut = ''; P = punkter(spar)
+    for k, titel in zip(KARTOR, namn):
+        ut += '      <figure class="karta k-%s" id="karta-%s"><figcaption>%s</figcaption><div dir="ltr"><img src="/assets/startsidor/karta-%s.jpg?v=1" width="%d" height="%d" alt="" loading="lazy">\n' % (k, k, e(titel), k, KARTOR[k][5], round(KARTOR[k][5] * hojd(k)))
+        for p in P[k]:
+            st = 'left:%.2f%%;top:%.2f%%' % tuple(p['xy'])
+            if 'till' in p: ut += '        <a class="klunga" href="#karta-%s" style="%s"><bdi>%s</bdi></a>\n' % (p['till'], st, e(nn.format(n=p['antal'])))
+            else: ut += '        <a class="punkt" href="/%s" data-punkt="%s" data-ort="%s" aria-label="%s" style="%s"><span lang="sv">%s</span></a>\n' % (p['slug'], p['slug'], e(p['ort']), e(p['ort']), st, e(p['ort']))
+        ut += '      </div></figure>\n'
+    return f'''  <section class="del" id="karta">
+    <h2>{e(r)}</h2>
+    <p>{e(ing)}</p>
+    <div class="kartor">
+{ut}      <div id="kartkort" class="spar" aria-live="polite"></div>
+    </div>
+    <p class="not" dir="ltr">Stamen Design, CC BY 4.0 · data © OpenStreetMap</p>
+  </section>
+'''
+def resepass(spar, l):
+    r, ing, kn = map(e, SPRAK[l]['pass']); n = len(spar)
+    li = '\n'.join('      <li data-spar="%s"><a href="/%s"><b lang="sv"><bdi>%s</bdi></b><small></small></a></li>' % (x['slug'], x['slug'], e(ORTER[x['slug']]['ort'])) for x in spar)
+    return f'''  <section class="del" id="pass">
+    <h2>{r}</h2>
+    <p>{ing}</p>
+    <p class="passantal" id="passantal"></p>
+    <ul class="stamplar" id="stamplar">
+{li}
+    </ul>
+    <button class="knapp" id="passflytt" type="button" hidden>{kn}</button>
+    <p class="besked" id="passbesked" role="status"></p>
+  </section>
+'''
 def pa_tur(l, n=8):
     plan = [x for x in json.loads((UT / 'plan.json').read_text(encoding='utf-8')) if not (ROT / x['slug'] / 'index.html').exists()]
     return '\n'.join('        <li><b lang="sv"><bdi>%s</bdi></b><span>%s</span></li>' % (e(x['plats']), e(SPRAK[l]['typ'][('landskap', 'huvudort', 'kommun').index(x['typ'])])) for x in plan[:n])
@@ -83,7 +137,8 @@ def las(slug):
     else: text = re.sub(r'^En frågeresa i tio delar ', '', d.split('. Spela')[0])
     kalla = ROT / 'assets' / slug / 'bild' / (b + '-a.jpg'); assert kalla.exists(), kalla
     Image.open(kalla).convert('RGB').resize((640, 360), Image.LANCZOS).save(UT / (slug + '.jpg'), quality=80, progressive=True)
-    return dict(slug=slug, titel=g(r'<title>([^<]*)'), text=text[0].upper() + text[1:] + '.')
+    pk = json.loads((ROT / 'assets' / slug / 'paket.json').read_text(encoding='utf-8'))
+    return dict(slug=slug, pfx=pk['pfx'], v=pk['v'], titel=g(r'<title>([^<]*)'), text=text[0].upper() + text[1:] + '.')
 SV = 'abcdefghijklmnopqrstuvwxyzåäö–- '
 def huvud(t, titel, besk, rot, vag, omslag, alt=''):
     return f'''<!doctype html>
@@ -102,7 +157,7 @@ def huvud(t, titel, besk, rot, vag, omslag, alt=''):
 <meta property="og:type" content="website">
 {alt}<link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=4">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=6">
 </head>
 <body>
 '''
@@ -139,15 +194,25 @@ def sida_sv(spar, l):
     <h1 lang="sv"><bdi>Sverige<em>spåret</em></bdi></h1>
     <p class="ingress">{e(t['ingress'])}</p>
 {not_}    <ol class="sa">{sa}</ol>
-    <p class="genvag"><a href="#ko">{e(g[0])}</a> <a href="#onska">{e(g[1])}</a> <a href="#brev">{e(g[2])}</a> <a href="{adr(l, '/stod')}">{e(g[3])}</a></p>
+    <p class="genvag"><a href="#dagens">{e(t['dagens'][0])}</a> <a href="#karta">{e(t['karta'][0])}</a> <a href="#pass">{e(t['pass'][0])}</a> <a href="#ko">{e(g[0])}</a> <a href="#onska">{e(g[1])}</a> <a href="#brev">{e(g[2])}</a> <a href="{adr(l, '/stod')}">{e(g[3])}</a></p>
   </header>
+  <ul class="spar">
+{kortlista([x for x in spar if x['slug'] in FORST], l, t['spela'])}
+  </ul>
+  <section class="del" id="dagens" hidden>
+    <h2>{e(t['dagens'][0])}</h2>
+    <p>{e(t['dagens'][1])}</p>
+    <div id="dagensruta"></div>
+  </section>
+{karta(spar, l)}  <section class="del" id="alla">
   <h2>{e(t['rubrik'])}</h2>
   <ul class="spar">
-{kortlista(spar, l, t['spela'])}
+{kortlista([x for x in spar if x['slug'] not in FORST], l, t['spela'])}
   </ul>
-{brev(l)}{onska(l)}  <footer><a href="{adr(l, '/stod')}">{e(g[3])}</a> · <a href="https://trailofplaces.com/" lang="en">In English: Trail of Places</a></footer>
+  </section>
+{resepass(spar, l)}{brev(l)}{onska(l)}  <footer><a href="{adr(l, '/stod')}">{e(g[3])}</a> · <a href="https://trailofplaces.com/" lang="en">In English: Trail of Places</a></footer>
 </main>
-{skript(l)}
+{skript(l, [x for x in spar if x['slug'] not in FORST])}
 </body>
 </html>
 '''

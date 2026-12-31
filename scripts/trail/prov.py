@@ -47,7 +47,7 @@ async def solo(pw, bredd, hojd, namn):
     b = await pw.chromium.launch(); c = await b.new_context(viewport={'width': bredd, 'height': hojd}); p = await c.new_page()
     skript = []; p.on('pageerror', lambda e: skript.append(str(e))); saknas = []
     p.on('response', lambda r: saknas.append(r.url) if r.status >= 400 and '127.0.0.1' in r.url else None)
-    await p.goto(URL + '?prov'); await p.click('#valj-solo'); await p.fill('#solonamn', 'Test'); await p.click('#solostart')
+    await p.goto(URL + '?prov#utmaning=87.Eva'); await p.click('#valj-solo'); await p.fill('#solonamn', 'Test'); await p.click('#solostart')
     karta = None
     for d in range(1, 11):
         await p.wait_for_selector('#v-fraga:not([hidden])', timeout=60000)
@@ -71,6 +71,9 @@ async def solo(pw, bredd, hojd, namn):
     if karta['p'] != 10 or karta['n'] != 10 or karta['bild'] < 1200: fel.append('%s: kartvyn %s' % (namn, karta))
     if tot != '40': fel.append('%s: slutpoäng %s, väntade 40 (fem rätta platser på 6 poäng + tio rätta a-svar)' % (namn, tot))
     if not dela: fel.append('%s: delningsrutan visas inte' % namn)
+    if not await p.evaluate('!!document.querySelector("#utmana button") && document.querySelector("#utmana .utmaning").textContent.indexOf("47") > 0'): fel.append('%s: Utmana en vän' % namn)
+    st = await p.evaluate('({s: JSON.parse(localStorage.getItem("sparpass") || "{}")["%s"], r: (document.getElementById("passrad") || {}).textContent || ""})' % slug)
+    if not st['s'] or st['s']['p'] != int(tot) or (SV and 'stämpel' not in st['r']): fel.append('%s: stämpeln i resepasset %s' % (namn, st))
     if skript: fel.append('%s: skriptfel %s' % (namn, skript[:2]))
     if saknas: fel.append('%s: %d filer svarade inte, t.ex. %s' % (namn, len(saknas), saknas[0]))
     print(namn, 'klar: karta', karta, 'poäng', tot); await b.close()
@@ -105,6 +108,11 @@ async def grupp(pw):
             await m.fill('#ta', delar[d - 1]['fragor'][0]['facit'] if i == 0 else 'x'); await m.click('#skicka3')
     await tv.wait_for_function('document.getElementById("f-rubrik").textContent=="%s"' % SLUT, timeout=180000)
     rader = await tv.evaluate('[...document.querySelectorAll("#tavla tr")].slice(1).map(r=>[...r.children].map(c=>c.textContent).join("|"))')
+    for m in mob:
+        try: await m.wait_for_selector('#dela:not([hidden])', timeout=20000)   # mobilen hämtar slutläget med några sekunders mellanrum
+        except Exception: fel.append('grupp: delningsrutan visas inte på mobilen')
+        r = await m.evaluate('({s: JSON.parse(localStorage.getItem("sparpass") || "{}")["%s"], r: (document.getElementById("passrad") || {}).textContent || ""})' % slug)
+        if not r['s'] or r['s']['p'] is None or (SV and 'stämpel' not in r['r']): fel.append('grupp: stämpeln på mobilen %s' % r)
     print('grupp', rader)
     if not rader or not rader[0].startswith('1.|Ann|100|10|110'): fel.append('gruppspel: oväntad slutställning %s' % rader)
     await b.close()

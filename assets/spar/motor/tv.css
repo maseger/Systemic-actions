@@ -256,3 +256,11 @@ body.l-tv #v-lobby h1 { font-size: calc(8 * var(--vh)); } body.l-tv .sahar { mar
 }
 
 @media (orientation: portrait) { body.staende .bjud .tips { font-size: 3.9vw; } body.staende .bjud .knapp { font-size: 4.2vw; margin: 0; } body.staende .bjud { margin-top: 4vw; } body.staende .bjudrad { gap: 2.5vw; } body.staende .pausruta .bjud { margin-top: 14vw; } }
+
+/* Resepasset (pass.js) */
+.passrad { font-size: calc(2.4 * var(--vh)); line-height: 1.4; color: var(--cream); margin: .9em auto; } .passrad a { color: var(--copper-light); text-underline-offset: 4px; white-space: nowrap; } .passrad a:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; }
+@media (orientation: portrait) { body.staende .passrad { font-size: calc(4.6 * var(--vw)); } }
+
+/* Utmana en vän (utmana.js) */
+.utmaning { font-size: calc(3 * var(--vh)); line-height: 1.35; color: var(--copper-light); margin: 0 auto calc(2 * var(--vh)); } .utmana { margin: calc(1.6 * var(--vh)) auto; } .utmana .delanot { margin: calc(1 * var(--vh)) auto 0; overflow-wrap: anywhere; }
+@media (orientation: portrait) { body.staende .utmaning { font-size: calc(5.4 * var(--vw)); margin-bottom: calc(4 * var(--vw)); } body.staende .utmana { margin: calc(4 * var(--vw)) auto; } }

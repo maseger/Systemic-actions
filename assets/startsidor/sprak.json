@@ -83,8 +83,48 @@
    "fel": "Önskan kom inte fram. Försök igen.",
    "not": "Swish till Mattias Seger, 073-531 01 31. Helt frivilligt. Alla spår är gratis att spela.",
    "tom": "Inga önskningar just nu.",
-   "kofel": "Kön gick inte att hämta just nu."
-  }
+   "kofel": "Kön gick inte att hämta just nu.",
+   "pass": {
+    "p": "p",
+    "spelad": "spelad",
+    "antal": "{n} av {m} stämplar",
+    "inne": "Nya stämplar i passet: {n}.",
+    "kopierad": "Länken är kopierad. Öppna den på den andra enheten, så följer stämplarna med.",
+    "sjalv": "Kopiera länken och öppna den på den andra enheten:"
+   },
+   "dagens": {
+    "fraga": "Vart är vi på väg?",
+    "svara": "Svara",
+    "nasta": "Nästa ledtråd",
+    "visa": "Visa svaret",
+    "fel": "{s} är det inte. Här är nästa ledtråd.",
+    "ratt": "Rätt! Du fick {p} poäng.",
+    "miss": "Den var svår. Inga poäng i dag.",
+    "svit": "{n} dagar i rad!",
+    "imorgon": "I morgon kommer en ny plats.",
+    "resa": "Res vidare med {spar}",
+    "dela": "Dela resultatet",
+    "delatext": "Jag fick {p} av 10 poäng på Dagens ledtråd. Vad får du?",
+    "kopierad": "Texten är kopierad."
+   }
+  },
+  "karta": [
+   "Sverigekartan",
+   "Tryck på en punkt, så ser du spåret. Fyllda punkter har du redan spelat.",
+   "Hela landet",
+   "Mälardalen och Roslagen",
+   "Stockholm",
+   "{n} spår"
+  ],
+  "pass": [
+   "Resepasset",
+   "Varje ort du spelar ger en stämpel. Passet finns i den här webbläsaren, utan konto.",
+   "Flytta passet till en annan enhet"
+  ],
+  "dagens": [
+   "Dagens ledtråd",
+   "En ny plats varje dag. Gissa tidigt för höga poäng, du får ett svar per ledtråd."
+  ]
  },
  "en": {
   "namn": "English",
@@ -170,8 +210,48 @@
    "fel": "Your wish did not arrive. Please try again.",
    "not": "Swish (a Swedish payment app) to Mattias Seger, +46 73 531 01 31. Entirely voluntary. All trails are free to play.",
    "tom": "No wishes right now.",
-   "kofel": "The queue could not be loaded right now."
-  }
+   "kofel": "The queue could not be loaded right now.",
+   "pass": {
+    "p": "pts",
+    "spelad": "played",
+    "antal": "{n} of {m} stamps",
+    "inne": "New stamps added to your passport: {n}.",
+    "kopierad": "Link copied. Open it on the other device and your stamps come along.",
+    "sjalv": "Copy the link and open it on the other device:"
+   },
+   "dagens": {
+    "fraga": "Where are we going?",
+    "svara": "Answer",
+    "nasta": "Next clue",
+    "visa": "Show the answer",
+    "fel": "It is not {s}. Here is the next clue.",
+    "ratt": "Correct! You scored {p} points.",
+    "miss": "A hard one. No points today.",
+    "svit": "{n} days in a row!",
+    "imorgon": "A new place comes tomorrow.",
+    "resa": "Travel on with {spar}",
+    "dela": "Share your result",
+    "delatext": "I scored {p} out of 10 on today’s clue. How about you?",
+    "kopierad": "The text is copied."
+   }
+  },
+  "karta": [
+   "The map of Sweden",
+   "Tap a dot to see the trail. Filled dots are places you have already played.",
+   "The whole country",
+   "Mälaren valley and Roslagen",
+   "Stockholm",
+   "{n} trails"
+  ],
+  "pass": [
+   "Your travel passport",
+   "Every place you play earns a stamp. The passport is kept in this browser, with no account.",
+   "Move the passport to another device"
+  ],
+  "dagens": [
+   "Clue of the day",
+   "A new place every day. Guess early for more points, with one answer per clue. The clues are in Swedish."
+  ]
  },
  "es": {
   "namn": "Español",
@@ -257,8 +337,48 @@
    "fel": "Tu deseo no ha llegado. Inténtalo de nuevo.",
    "not": "Swish (una aplicación de pago sueca) a Mattias Seger, +46 73 531 01 31. Totalmente voluntario. Todas las rutas son gratis.",
    "tom": "Ahora mismo no hay deseos.",
-   "kofel": "No se ha podido cargar la cola."
-  }
+   "kofel": "No se ha podido cargar la cola.",
+   "pass": {
+    "p": "ptos.",
+    "spelad": "jugada",
+    "antal": "{n} de {m} sellos",
+    "inne": "Sellos nuevos en tu pasaporte: {n}.",
+    "kopierad": "Enlace copiado. Ábrelo en el otro dispositivo y tus sellos irán con él.",
+    "sjalv": "Copia el enlace y ábrelo en el otro dispositivo:"
+   },
+   "dagens": {
+    "fraga": "¿Adónde vamos?",
+    "svara": "Responder",
+    "nasta": "Siguiente pista",
+    "visa": "Ver la respuesta",
+    "fel": "No es {s}. Aquí tienes la siguiente pista.",
+    "ratt": "¡Correcto! Has conseguido {p} puntos.",
+    "miss": "Era difícil. Hoy no hay puntos.",
+    "svit": "¡{n} días seguidos!",
+    "imorgon": "Mañana habrá un lugar nuevo.",
+    "resa": "Sigue el viaje con {spar}",
+    "dela": "Compartir el resultado",
+    "delatext": "He conseguido {p} de 10 puntos en la pista del día. ¿Y tú?",
+    "kopierad": "Texto copiado."
+   }
+  },
+  "karta": [
+   "El mapa de Suecia",
+   "Toca un punto para ver la ruta. Los puntos rellenos son lugares que ya has jugado.",
+   "Todo el país",
+   "Valle de Mälaren y Roslagen",
+   "Estocolmo",
+   "{n} rutas"
+  ],
+  "pass": [
+   "Tu pasaporte de viaje",
+   "Cada lugar que juegas te da un sello. El pasaporte se guarda en este navegador, sin cuenta.",
+   "Llevar el pasaporte a otro dispositivo"
+  ],
+  "dagens": [
+   "La pista del día",
+   "Un lugar nuevo cada día. Cuanto antes aciertes, más puntos; una respuesta por pista. Las pistas están en sueco."
+  ]
  },
  "fr": {
   "namn": "Français",
@@ -344,8 +464,48 @@
    "fel": "Votre souhait n’est pas arrivé. Réessayez.",
    "not": "Swish (une application de paiement suédoise) à Mattias Seger, +46 73 531 01 31. Entièrement volontaire. Tous les parcours sont gratuits.",
    "tom": "Aucun souhait pour le moment.",
-   "kofel": "La file n’a pas pu être chargée."
-  }
+   "kofel": "La file n’a pas pu être chargée.",
+   "pass": {
+    "p": "pts",
+    "spelad": "déjà joué",
+    "antal": "{n} tampons sur {m}",
+    "inne": "Nouveaux tampons dans votre passeport : {n}.",
+    "kopierad": "Lien copié. Ouvrez-le sur l’autre appareil et vos tampons suivront.",
+    "sjalv": "Copiez le lien et ouvrez-le sur l’autre appareil :"
+   },
+   "dagens": {
+    "fraga": "Où allons-nous ?",
+    "svara": "Répondre",
+    "nasta": "Indice suivant",
+    "visa": "Voir la réponse",
+    "fel": "Ce n’est pas {s}. Voici l’indice suivant.",
+    "ratt": "Exact ! Vous marquez {p} points.",
+    "miss": "C’était difficile. Pas de points aujourd’hui.",
+    "svit": "{n} jours de suite !",
+    "imorgon": "Un nouveau lieu arrive demain.",
+    "resa": "Continuer avec {spar}",
+    "dela": "Partager le résultat",
+    "delatext": "J’ai marqué {p} points sur 10 à l’indice du jour. Et vous ?",
+    "kopierad": "Le texte est copié."
+   }
+  },
+  "karta": [
+   "La carte de Suède",
+   "Touchez un point pour voir le parcours. Les points pleins sont les lieux déjà joués.",
+   "Tout le pays",
+   "Vallée du Mälaren et Roslagen",
+   "Stockholm",
+   "{n} parcours"
+  ],
+  "pass": [
+   "Votre passeport de voyage",
+   "Chaque lieu joué vous donne un tampon. Le passeport est gardé dans ce navigateur, sans compte.",
+   "Transférer le passeport vers un autre appareil"
+  ],
+  "dagens": [
+   "L’indice du jour",
+   "Un nouveau lieu chaque jour. Plus vous trouvez tôt, plus vous marquez de points ; une réponse par indice. Les indices sont en suédois."
+  ]
  },
  "de": {
   "namn": "Deutsch",
@@ -431,8 +591,48 @@
    "fel": "Dein Wunsch ist nicht angekommen. Versuch es noch einmal.",
    "not": "Swish (eine schwedische Bezahl-App) an Mattias Seger, +46 73 531 01 31. Ganz freiwillig. Alle Touren sind kostenlos.",
    "tom": "Im Moment keine Wünsche.",
-   "kofel": "Die Liste konnte gerade nicht geladen werden."
-  }
+   "kofel": "Die Liste konnte gerade nicht geladen werden.",
+   "pass": {
+    "p": "Pkt.",
+    "spelad": "gespielt",
+    "antal": "{n} von {m} Stempeln",
+    "inne": "Neue Stempel in deinem Pass: {n}.",
+    "kopierad": "Link kopiert. Öffne ihn auf dem anderen Gerät, dann kommen deine Stempel mit.",
+    "sjalv": "Kopier den Link und öffne ihn auf dem anderen Gerät:"
+   },
+   "dagens": {
+    "fraga": "Wohin fahren wir?",
+    "svara": "Antworten",
+    "nasta": "Nächster Hinweis",
+    "visa": "Antwort zeigen",
+    "fel": "{s} ist es nicht. Hier kommt der nächste Hinweis.",
+    "ratt": "Richtig! Du bekommst {p} Punkte.",
+    "miss": "Das war schwer. Heute keine Punkte.",
+    "svit": "{n} Tage in Folge!",
+    "imorgon": "Morgen kommt ein neuer Ort.",
+    "resa": "Weiter mit {spar}",
+    "dela": "Ergebnis teilen",
+    "delatext": "Ich habe {p} von 10 Punkten beim Hinweis des Tages. Und du?",
+    "kopierad": "Der Text ist kopiert."
+   }
+  },
+  "karta": [
+   "Die Schwedenkarte",
+   "Tipp auf einen Punkt, um die Tour zu sehen. Gefüllte Punkte hast du schon gespielt.",
+   "Das ganze Land",
+   "Mälartal und Roslagen",
+   "Stockholm",
+   "{n} Touren"
+  ],
+  "pass": [
+   "Dein Reisepass",
+   "Für jeden gespielten Ort gibt es einen Stempel. Der Pass liegt in diesem Browser, ganz ohne Konto.",
+   "Pass auf ein anderes Gerät mitnehmen"
+  ],
+  "dagens": [
+   "Der Hinweis des Tages",
+   "Jeden Tag ein neuer Ort. Wer früh richtig rät, bekommt mehr Punkte; eine Antwort pro Hinweis. Die Hinweise sind auf Schwedisch."
+  ]
  },
  "fi": {
   "namn": "Suomi",
@@ -518,8 +718,48 @@
    "fel": "Toive ei mennyt perille. Yritä uudelleen.",
    "not": "Swish (ruotsalainen maksusovellus) saajalle Mattias Seger, +46 73 531 01 31. Täysin vapaaehtoista. Kaikki reitit ovat ilmaisia.",
    "tom": "Ei toiveita juuri nyt.",
-   "kofel": "Jonoa ei voitu hakea juuri nyt."
-  }
+   "kofel": "Jonoa ei voitu hakea juuri nyt.",
+   "pass": {
+    "p": "p.",
+    "spelad": "pelattu",
+    "antal": "{n}/{m} leimaa",
+    "inne": "Uusia leimoja passissasi: {n}.",
+    "kopierad": "Linkki on kopioitu. Avaa se toisessa laitteessa, niin leimat tulevat mukana.",
+    "sjalv": "Kopioi linkki ja avaa se toisessa laitteessa:"
+   },
+   "dagens": {
+    "fraga": "Minne olemme matkalla?",
+    "svara": "Vastaa",
+    "nasta": "Seuraava vihje",
+    "visa": "Näytä vastaus",
+    "fel": "Ei ole {s}. Tässä seuraava vihje.",
+    "ratt": "Oikein! Sait {p} pistettä.",
+    "miss": "Vaikea paikka. Tänään ei pisteitä.",
+    "svit": "{n} päivää peräkkäin!",
+    "imorgon": "Huomenna tulee uusi paikka.",
+    "resa": "Jatka matkaa: {spar}",
+    "dela": "Jaa tulos",
+    "delatext": "Sain päivän vihjeestä {p}/10 pistettä. Entä sinä?",
+    "kopierad": "Teksti on kopioitu."
+   }
+  },
+  "karta": [
+   "Ruotsin kartta",
+   "Napauta pistettä, niin näet reitin. Täytetyt pisteet olet jo pelannut.",
+   "Koko maa",
+   "Mälarinlaakso ja Roslagen",
+   "Tukholma",
+   "{n} reittiä"
+  ],
+  "pass": [
+   "Matkapassi",
+   "Jokaisesta pelatusta paikasta saat leiman. Passi säilyy tässä selaimessa ilman tiliä.",
+   "Siirrä passi toiseen laitteeseen"
+  ],
+  "dagens": [
+   "Päivän vihje",
+   "Uusi paikka joka päivä. Mitä aiemmin arvaat, sitä enemmän pisteitä; yksi vastaus vihjettä kohti. Vihjeet ovat ruotsiksi."
+  ]
  },
  "ar": {
   "namn": "العربية",
@@ -605,7 +845,47 @@
    "fel": "لم يصل طلبك. حاول مرة أخرى.",
    "not": "عبر Swish (تطبيق دفع سويدي) إلى Mattias Seger، ‎+46 73 531 01 31. الدعم اختياري تمامًا، وكل المسارات مجانية.",
    "tom": "لا توجد طلبات الآن.",
-   "kofel": "تعذّر تحميل القائمة الآن."
-  }
+   "kofel": "تعذّر تحميل القائمة الآن.",
+   "pass": {
+    "p": "نقطة",
+    "spelad": "تم اللعب",
+    "antal": "الأختام: {n} من {m}",
+    "inne": "أختام جديدة في جوازك: {n}.",
+    "kopierad": "تم نسخ الرابط. افتحه على الجهاز الآخر لتنتقل أختامك معه.",
+    "sjalv": "انسخ الرابط وافتحه على الجهاز الآخر:"
+   },
+   "dagens": {
+    "fraga": "إلى أين نحن ذاهبون؟",
+    "svara": "أجب",
+    "nasta": "التلميح التالي",
+    "visa": "أظهر الإجابة",
+    "fel": "ليست {s}. إليك التلميح التالي.",
+    "ratt": "صحيح! النقاط: {p}.",
+    "miss": "كان صعبًا. لا نقاط اليوم.",
+    "svit": "أيام متتالية: {n}!",
+    "imorgon": "غدًا مكان جديد.",
+    "resa": "تابع الرحلة مع {spar}",
+    "dela": "شارك النتيجة",
+    "delatext": "حصلت على {p} من 10 في تلميح اليوم. وأنت؟",
+    "kopierad": "تم نسخ النص."
+   }
+  },
+  "karta": [
+   "خريطة السويد",
+   "اضغط على نقطة لترى المسار. النقاط الممتلئة هي الأماكن التي لعبتها.",
+   "البلد كله",
+   "وادي Mälaren وRoslagen",
+   "ستوكهولم",
+   "المسارات: {n}"
+  ],
+  "pass": [
+   "جواز سفرك",
+   "كل مكان تلعبه يمنحك ختمًا. يُحفظ الجواز في هذا المتصفح من دون حساب.",
+   "انقل الجواز إلى جهاز آخر"
+  ],
+  "dagens": [
+   "تلميح اليوم",
+   "مكان جديد كل يوم. كلما خمّنت أبكر زادت نقاطك، ولك إجابة واحدة لكل تلميح. التلميحات باللغة السويدية."
+  ]
  }
 }

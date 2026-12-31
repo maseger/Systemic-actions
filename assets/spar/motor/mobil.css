@@ -30,3 +30,9 @@ details li.jag span { color: var(--copper-light); }
 .gbild { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 1px solid var(--moss); background: var(--night); margin: .8rem 0; }
 .gledtrad { font-style: italic; font-size: 1.25rem; text-align: left; } .medbild .niva { font-size: 3.4rem; } .medbild { padding-top: 2.5vh; }
 #vantetext { white-space: pre-line; } .medfacit #vantetext { font-size: 1.5rem; color: var(--copper-light); }
+
+/* Resepasset (pass.js) */
+.passrad { font-size: 18px; line-height: 1.4; color: var(--cream); margin: .9em auto; } .passrad a { color: var(--copper-light); text-underline-offset: 4px; white-space: nowrap; } .passrad a:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; }
+
+/* Utmana en vän (utmana.js) */
+.utmaning { font-size: 20px; line-height: 1.35; color: var(--copper-light); margin: 0 0 .8rem; } .utmana { margin: 1.2rem 0; } .utmana .delanot { overflow-wrap: anywhere; }
