@@ -1,0 +1,34 @@
+{
+ "slug": "forntidsresan",
+ "sprak": "sv",
+ "pfx": "TEMAFORN",
+ "namn": "Forntidsresan",
+ "tag": "högar, ting, borgar och vikingastäder",
+ "resa": "frågeresa genom tio fornminnen, från Ales stenar till Dunshammar",
+ "omrade": "genom Sveriges forntid",
+ "quiztext": "Forntidsresan: en frågeresa genom tio fornminnen, från Ales stenar till Dunshammar. Hur många platser känner du igen?",
+ "kicker": "FORNTIDSRESAN · TIO PLATSER I SVERIGE",
+ "tal": {
+  "intro": "Välkomna till Forntidsresan. En frågeresa genom tio fornminnen, från Ales stenar till Dunshammar. Varje del börjar med frågan: vart är vi på väg?",
+  "slut": "Det var den sista resan. Här är slutställningen."
+ },
+ "beskrivning": "En frågeresa genom tio fornminnen, från Ales stenar till Dunshammar. Spela själv eller tävla i ett sällskap.",
+ "bild": "../../uppsalasparet/bild/gamlauppsala",
+ "omg": "/assets/vretasparet/bild/",
+ "andra": {
+  "sprak": "en",
+  "rubrik": "The Ancient <em>Trail</em>",
+  "namn": "The Ancient Trail",
+  "tag": "mounds, assemblies, forts and Viking towns",
+  "resa": "quiz journey through ten ancient sites in Sweden, from Ale's Stones to Dunshammar",
+  "omrade": "through ancient Sweden",
+  "quiztext": "The Ancient Trail: a quiz journey through ten ancient sites in Sweden, from Ale's Stones to Dunshammar. How many of the places do you recognise?",
+  "kicker": "THE ANCIENT TRAIL · TEN PLACES IN SWEDEN",
+  "tal": {
+   "intro": "Welcome to The Ancient Trail. A quiz journey through ten ancient sites in Sweden, from Ale's Stones to Dunshammar. Every part begins with the question: where are we going?",
+   "slut": "That was the last journey. Here are the final standings."
+  }
+ },
+ "v": 2,
+ "summa": "8dcd79395b88"
+}

@@ -1,0 +1,18 @@
+# När ett nytt spår har kommit in på main: vänta tills Vercel har byggt klart och be sedan sajten att göra brevet (api/sparutskick.js).
+# Brevet blir ett utkast i Resend tills SPARBREV_SKICKA är "ja" i Vercel. Direction, Ideas, text and design by MS, editing and generation by AI.
+name: Brev om nya spår
+on:
+  push:
+    branches: [main]
+    paths: ['assets/startsidor/orter.json']
+permissions: {}
+concurrency: { group: sparbrev, cancel-in-progress: true }
+jobs:
+  brev:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Vänta på bygget och anropa
+        run: |
+          sleep 300
+          curl -sS --fail-with-body --retry 3 --retry-delay 60 -X POST https://systemicactions.com/api/sparutskick

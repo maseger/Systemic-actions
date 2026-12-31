@@ -4,7 +4,7 @@
    Direction, Ideas, text and design by MS, editing and generation by AI. */
 (function () {
   'use strict';
-  var MOTOR = 13;
+  var MOTOR = 14;
   var P = window.SPAR, ur = P.sprak, andra = P.andra && P.andra.sprak;
   /* Språk: varje spår finns på svenska och engelska (P.andra är det andra språkets paket). Adressen går först (?sprak=en), sedan det man
      valt förut. Annars gäller spårets eget språk, utom i USA där engelska är standard. Tidszonen avgör; inget skickas någonstans. */

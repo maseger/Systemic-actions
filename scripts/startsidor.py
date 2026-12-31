@@ -162,6 +162,19 @@ def ortskamp(spar, l):
     <p class="not">{e(SPRAK[l]['js']['kamp']['behov'])}</p>
   </section>
 '''
+def tema(l):   # temaresorna (scripts/tema.py); kort på sidans språk, spelet på svenska eller engelska
+    r, t = map(e, SPRAK[l]['tema']); li = ''
+    for slug, x in json.loads((ROT / 'assets/tema/teman.json').read_text(encoding='utf-8')).items():
+        if slug == 'om': continue
+        n, b = (x[l][0], x[l][1][0].upper() + x[l][1][1:] + '.') if l in ('sv', 'en') else x['kort'][l]
+        li += '    <li><a href="/%s?sprak=%s"><img src="/assets/startsidor/%s.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>%s</b><small>%s</small><i>%s</i></span></a></li>\n' % (slug, 'sv' if l == 'sv' else 'en', slug, e(n), e(b), e(SPRAK[l]['spela']))
+    return f'''  <section class="del" id="tema">
+    <h2>{r}</h2>
+    <p>{t}</p>
+    <ul class="spar">
+{li}    </ul>
+  </section>
+'''
 def skola(l):
     r, t, kn = map(e, SPRAK[l]['skola'])
     return f'''  <section class="del" id="skola">
@@ -274,7 +287,7 @@ def sida_sv(spar, l):
     <h1 lang="sv"><bdi>Sverige<em>spåret</em></bdi></h1>
     <p class="ingress">{e(t['ingress'])}</p>
 {not_}    <ol class="sa">{sa}</ol>
-    <p class="genvag"><a href="#dagens">{e(t['dagens'][0])}</a> <a href="#karta">{e(t['karta'][0])}</a> <a href="#pass">{e(t['pass'][0])}</a> <a href="#kvall">{e(t['kvall'][0])}</a> <a href="#ortskamp">{e(t['kamp'][0])}</a> <a href="#skola">{e(t['skola'][0])}</a> <a href="#tips">{e(t['tips'][0])}</a> <a href="#ko">{e(g[0])}</a> <a href="#onska">{e(g[1])}</a> <a href="#brev">{e(g[2])}</a> <a href="{adr(l, '/stod')}">{e(g[3])}</a></p>
+    <p class="genvag"><a href="#dagens">{e(t['dagens'][0])}</a> <a href="#karta">{e(t['karta'][0])}</a> <a href="#tema">{e(t['tema'][0])}</a> <a href="#pass">{e(t['pass'][0])}</a> <a href="#kvall">{e(t['kvall'][0])}</a> <a href="#ortskamp">{e(t['kamp'][0])}</a> <a href="#skola">{e(t['skola'][0])}</a> <a href="#tips">{e(t['tips'][0])}</a> <a href="#ko">{e(g[0])}</a> <a href="#onska">{e(g[1])}</a> <a href="#brev">{e(g[2])}</a> <a href="{adr(l, '/stod')}">{e(g[3])}</a></p>
   </header>
   <ul class="spar">
 {kortlista([x for x in spar if x['slug'] in FORST], l, t['spela'])}
@@ -290,7 +303,7 @@ def sida_sv(spar, l):
 {kortlista([x for x in spar if x['slug'] not in FORST], l, t['spela'])}
   </ul>
   </section>
-{resepass(spar, l)}{ortskamp(spar, l)}{kvall(spar, l)}{tips(spar, l)}{skola(l)}{brev(l)}{onska(l)}  <footer><a href="{adr(l, '/stod')}">{e(g[3])}</a> · <a href="https://trailofplaces.com/{'sv' if l == 'sv' else ''}" lang="en">USA: Trail of Places</a></footer>
+{tema(l)}{resepass(spar, l)}{ortskamp(spar, l)}{kvall(spar, l)}{tips(spar, l)}{skola(l)}{brev(l)}{onska(l)}  <footer><a href="{adr(l, '/stod')}">{e(g[3])}</a> · <a href="https://trailofplaces.com/{'sv' if l == 'sv' else ''}" lang="en">USA: Trail of Places</a></footer>
 </main>
 {skript(l, [x for x in spar if x['slug'] not in FORST])}
 </body>

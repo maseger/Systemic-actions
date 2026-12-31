@@ -1,0 +1,266 @@
+{
+ "om": "Temaresor: tio platser ur spåren, i ny ordning. Varje plats: [spår, del, lat, lon]. ratt ersätter spårets mönster där flera svar annars skulle passa. Körs med scripts/tema.py. Direction, Ideas, text and design by MS, editing and generation by AI",
+ "slottsresan": {
+  "pfx": "TEMASLOTT",
+  "omslag": 3,
+  "sv": [
+   "Slottsresan",
+   "tio slott, från Skåne till Gävle",
+   "frågeresa genom tio svenska slott, från Sofiero till Gävle",
+   "genom svenska slott"
+  ],
+  "en": [
+   "The Castle Trail",
+   "ten castles, from Skåne to Gävle",
+   "quiz journey through ten Swedish castles, from Sofiero to Gävle",
+   "through Swedish castles"
+  ],
+  "kort": {
+   "es": [
+    "El viaje de los castillos",
+    "Diez castillos y palacios, de Escania a Gävle."
+   ],
+   "fr": [
+    "Le voyage des châteaux",
+    "Dix châteaux, de la Scanie à Gävle."
+   ],
+   "de": [
+    "Die Schlösserreise",
+    "Zehn Schlösser, von Schonen bis Gävle."
+   ],
+   "fi": [
+    "Linnamatka",
+    "Kymmenen linnaa Skånesta Gävleen."
+   ],
+   "ar": [
+    "رحلة القصور",
+    "عشرة قصور من سكونه إلى يافله."
+   ]
+  },
+  "ratt": {
+   "sodersparet 1": "kungliga slott|stockholms slott|slottet i stockholm|royal palace|stockholm palace",
+   "uppsalasparet 5": "uppsala|vasaborg",
+   "gavlesparet 5": "gavle"
+  },
+  "platser": [
+   ["skanesparet", 2, 56.083, 12.66],
+   ["skanesparet", 6, 55.605, 12.988],
+   ["sodersparet", 1, 59.327, 18.072],
+   ["ekerosparet", 1, 59.322, 17.886],
+   ["solnasparet", 6, 59.389, 18.014],
+   ["sigtunasparet", 6, 59.66, 17.74],
+   ["upplandssparet", 2, 59.703, 17.621],
+   ["uppsalasparet", 5, 59.853, 17.635],
+   ["upplandssparet", 3, 60.204, 17.698],
+   ["gavlesparet", 5, 60.673, 17.139]
+  ]
+ },
+ "kyrkoresan": {
+  "pfx": "TEMAKYRKA",
+  "omslag": 0,
+  "sv": [
+   "Kyrkoresan",
+   "tio kyrkor, från Lund till Ådalen",
+   "frågeresa genom tio svenska kyrkor, från Lund till Ådalen",
+   "genom svenska kyrkor"
+  ],
+  "en": [
+   "The Church Trail",
+   "ten churches, from Lund to Ådalen",
+   "quiz journey through ten Swedish churches, from Lund to Ådalen",
+   "through Swedish churches"
+  ],
+  "kort": {
+   "es": [
+    "El viaje de las iglesias",
+    "Diez iglesias, de Lund a Ådalen."
+   ],
+   "fr": [
+    "Le voyage des églises",
+    "Dix églises, de Lund à l’Ådalen."
+   ],
+   "de": [
+    "Die Kirchenreise",
+    "Zehn Kirchen, von Lund bis Ådalen."
+   ],
+   "fi": [
+    "Kirkkomatka",
+    "Kymmenen kirkkoa Lundista Ådaleniin."
+   ],
+   "ar": [
+    "رحلة الكنائس",
+    "عشر كنائس من لوند إلى أودالن."
+   ]
+  },
+  "ratt": {
+   "sodersparet 2": "storkyrka|stor kyrka|nikolai|great church",
+   "uppsalasparet 2": "uppsala",
+   "siljanssparet 2": "leksand"
+  },
+  "platser": [
+   ["skanesparet", 5, 55.704, 13.193],
+   ["skanesparet", 10, 56.031, 14.157],
+   ["gotlandssparet", 7, 57.51, 18.45],
+   ["sodersparet", 5, 59.325, 18.064],
+   ["sodersparet", 2, 59.326, 18.071],
+   ["sigtunasparet", 2, 59.617, 17.722],
+   ["upplandssparet", 1, 59.7, 17.18],
+   ["uppsalasparet", 2, 59.858, 17.633],
+   ["siljanssparet", 2, 60.735, 14.99],
+   ["adalssparet", 8, 63.0, 17.7]
+  ]
+ },
+ "bruksresan": {
+  "pfx": "TEMABRUK",
+  "omslag": 3,
+  "sv": [
+   "Bruksresan",
+   "järn, olja, lera och ånga",
+   "frågeresa genom tio bruk och fabriker, från Gustavsberg till Ådalen",
+   "genom bruk och fabriker"
+  ],
+  "en": [
+   "The Ironworks Trail",
+   "iron, oil, clay and steam",
+   "quiz journey through ten Swedish ironworks and factories, from Gustavsberg to Ådalen",
+   "through ironworks and factories"
+  ],
+  "kort": {
+   "es": [
+    "El viaje de las fábricas",
+    "Hierro, petróleo, arcilla y vapor: diez fábricas antiguas."
+   ],
+   "fr": [
+    "Le voyage des usines",
+    "Fer, pétrole, argile et vapeur : dix sites industriels."
+   ],
+   "de": [
+    "Die Hüttenreise",
+    "Eisen, Öl, Ton und Dampf: zehn alte Werke."
+   ],
+   "fi": [
+    "Ruukkimatka",
+    "Rautaa, öljyä, savea ja höyryä: kymmenen vanhaa tehdasta."
+   ],
+   "ar": [
+    "رحلة المصانع القديمة",
+    "حديد ونفط وطين وبخار: عشرة مواقع صناعية."
+   ]
+  },
+  "ratt": {},
+  "platser": [
+   ["varmdosparet", 1, 59.328, 18.385],
+   ["upplandssparet", 9, 59.76, 18.7],
+   ["uppsalasparet", 7, 59.849, 17.612],
+   ["fagerstasparet", 7, 59.968, 16.009],
+   ["fagerstasparet", 8, 59.98, 16.02],
+   ["upplandssparet", 6, 60.2, 17.86],
+   ["upplandssparet", 5, 60.407, 17.882],
+   ["saterhedemorasparet", 10, 60.43, 16.21],
+   ["gavlesparet", 1, 60.61, 16.88],
+   ["adalssparet", 7, 63.03, 17.75]
+  ]
+ },
+ "naturresan": {
+  "pfx": "TEMANATUR",
+  "omslag": 0,
+  "sv": [
+   "Naturresan",
+   "raviner, raukar, urskog och skärgård",
+   "frågeresa genom tio naturplatser, från Söderåsen till Ådalen",
+   "genom svensk natur"
+  ],
+  "en": [
+   "The Nature Trail",
+   "ravines, sea stacks, old forest and islands",
+   "quiz journey through ten places in Swedish nature, from Söderåsen to Ådalen",
+   "through Swedish nature"
+  ],
+  "kort": {
+   "es": [
+    "El viaje de la naturaleza",
+    "Barrancos, farallones, bosque antiguo e islas."
+   ],
+   "fr": [
+    "Le voyage nature",
+    "Ravins, rochers marins, forêt ancienne et archipel."
+   ],
+   "de": [
+    "Die Naturreise",
+    "Schluchten, Raukar, Urwald und Schären."
+   ],
+   "fi": [
+    "Luontomatka",
+    "Rotkoja, raukkeja, aarniometsää ja saaristoa."
+   ],
+   "ar": [
+    "رحلة الطبيعة",
+    "وديان وصخور بحرية وغابة قديمة وجزر."
+   ]
+  },
+  "ratt": {},
+  "platser": [
+   ["skanesparet", 4, 56.03, 13.23],
+   ["gotlandssparet", 10, 56.92, 18.13],
+   ["gotlandssparet", 9, 57.285, 17.97],
+   ["gotlandssparet", 6, 57.97, 19.19],
+   ["tyresosparet", 10, 59.18, 18.28],
+   ["varmdosparet", 10, 59.19, 18.85],
+   ["uppsalasparet", 9, 59.837, 17.664],
+   ["saterhedemorasparet", 3, 60.345, 15.75],
+   ["siljanssparet", 10, 60.98, 15.13],
+   ["adalssparet", 9, 62.98, 17.7]
+  ]
+ },
+ "forntidsresan": {
+  "pfx": "TEMAFORN",
+  "omslag": 8,
+  "sv": [
+   "Forntidsresan",
+   "högar, ting, borgar och vikingastäder",
+   "frågeresa genom tio fornminnen, från Ales stenar till Dunshammar",
+   "genom Sveriges forntid"
+  ],
+  "en": [
+   "The Ancient Trail",
+   "mounds, assemblies, forts and Viking towns",
+   "quiz journey through ten ancient sites in Sweden, from Ale's Stones to Dunshammar",
+   "through ancient Sweden"
+  ],
+  "kort": {
+   "es": [
+    "El viaje a la antigüedad",
+    "Túmulos, asambleas, fortalezas y ciudades vikingas."
+   ],
+   "fr": [
+    "Le voyage dans le temps",
+    "Tertres, assemblées, forteresses et villes vikings."
+   ],
+   "de": [
+    "Die Vorzeitreise",
+    "Grabhügel, Thingplätze, Burgen und Wikingerstädte."
+   ],
+   "fi": [
+    "Matka muinaisuuteen",
+    "Kumpuja, käräjiä, linnoituksia ja viikinkikaupunkeja."
+   ],
+   "ar": [
+    "رحلة العصور القديمة",
+    "تلال ومجالس وحصون ومدن الفايكنغ."
+   ]
+  },
+  "ratt": {},
+  "platser": [
+   ["skanesparet", 8, 55.383, 14.054],
+   ["gotlandssparet", 8, 57.41, 18.72],
+   ["ekerosparet", 3, 59.27, 17.68],
+   ["ekerosparet", 9, 59.36, 17.53],
+   ["ekerosparet", 10, 59.335, 17.545],
+   ["vallentunasparet", 1, 59.516, 18.054],
+   ["vallentunasparet", 5, 59.595, 18.099],
+   ["vretasparet", 6, 59.794, 17.576],
+   ["uppsalasparet", 1, 59.898, 17.633],
+   ["fagerstasparet", 9, 60.0, 16.0]
+  ]
+ }
+}

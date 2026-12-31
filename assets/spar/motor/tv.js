@@ -221,14 +221,14 @@
       if (stum) { utan(); return; }
       riktigtLjud = true; spelarLjud.muted = false;
       spelarLjud.onended = slut; spelarLjud.onerror = utan;
-      spelarLjud.src = LJUD + namn + '.mp3' + V;
+      spelarLjud.src = (window.SparTema ? SparTema.ljud(namn) : LJUD + namn + '.mp3') + V;   // temaresorna lånar klippen av spåren (scripts/tema.py)
       ljudIgen = function () { var p = spelarLjud.play(); if (p && p.catch) p.catch(function (e) { if (!pausad && !(e && e.name === 'AbortError')) utan(); }); };   // pause() mitt i en start avbryter den: det är inget fel
       ljudIgen(); reserv = efter((sek + 10) * 1000, slut);
     });
   }
   function lasUpp() {   // måste ske i själva tryckningen: iPhone och iPad släpper annars inte fram ljud
     if (P.oversatt && !P.rost) { try { speechSynthesis.speak(new SpeechSynthesisUtterance(' ')); } catch (e) {} } else
-    try { spelarLjud.muted = true; spelarLjud.src = LJUD + 'intro.mp3' + V; var p = spelarLjud.play();
+    try { spelarLjud.muted = true; spelarLjud.src = (window.SparTema ? SparTema.las : LJUD + 'intro.mp3') + V; var p = spelarLjud.play();
       if (p && p.then) p.then(function () { if (!riktigtLjud) { spelarLjud.pause(); spelarLjud.currentTime = 0; spelarLjud.muted = false; } }).catch(function () { spelarLjud.muted = false; });
       else { spelarLjud.pause(); spelarLjud.muted = false; } } catch (e) { spelarLjud.muted = false; }
     try { if (navigator.wakeLock) { navigator.wakeLock.request('screen').catch(function () {}); document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').catch(function () {}); }); } } catch (e) {}
