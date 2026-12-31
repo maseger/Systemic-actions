@@ -122,7 +122,7 @@ window.SODER_DELAR = [
   "ratt": "riddarholm",
   "steg": {
    "10": "Byggnaden vi söker började som klosterkyrka åt gråbröderna, grundad omkring 1270.",
-   "8": "Kung Magnus Ladulås ligger begravd i koret.",
+   "8": "Kung Magnus Ladulås ville bli begravd här. Men när graven i koret öppnades 2011 låg andra i den.",
    "6": "En julidag 1835 slog blixten ned i tornet. Den nya spiran göts i järn.",
    "4": "På väggarna hänger vapensköldar för döda riddare av Serafimerorden, och här vilar regenterna från Gustav II Adolf till Gustaf V, alla utom en.",
    "2": "Vi är på holmen strax väster om Gamla stan. Det vi söker är en kyrka, och holmen heter som den som bär rustning och rider."
@@ -151,7 +151,7 @@ window.SODER_DELAR = [
   "ratt": "sluss",
   "steg": {
    "10": "På platsen vi söker invigdes 1642 en anläggning som fick namn efter landets unga drottning.",
-   "8": "Den har byggts om gång på gång. Christopher Polhems version stod klar 1755, och Nils Ericsons 1850.",
+   "8": "Den har byggts om gång på gång. Christopher Polhems version stod klar 1755, och Nils Ericsons invigdes 1852.",
    "6": "I oktober 1935 invigdes här en trafikplats formad som ett fyrklöver, byggd för bilismen.",
    "4": "Den är nu ersatt, och i oktober 2020 öppnades en guldfärgad bro här, som kom med fartyg från Kina.",
    "2": "Vi är mellan Gamla stan och Södermalm, där Mälaren möter Saltsjön. Platsen heter som den anordning som lyfter och sänker båtar."

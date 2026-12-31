@@ -93,7 +93,7 @@ window.TEMAKYRKA_DELAR = [
   "ratt": "riddarholm",
   "steg": {
    "10": "The building we are looking for began as a friary church for the Greyfriars, founded around 1270.",
-   "8": "King Magnus Ladulås is buried in the chancel.",
+   "8": "King Magnus Ladulås wished to be buried here. But when the tomb in the chancel was opened in 2011, others lay in it.",
    "6": "One day in July 1835 lightning struck the tower. The new spire was cast in iron.",
    "4": "On the walls hang the coats of arms of dead knights of the Order of the Seraphim, and here rest the monarchs from Gustav II Adolf to Gustaf V, all but one.",
    "2": "We are on the islet just west of the Old Town. What we are looking for is a church, and the islet is named after riddare, those who wear armour and ride."

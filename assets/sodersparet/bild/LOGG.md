@@ -40,3 +40,7 @@ Inte AI-genererad. Stamen Designs akvarellkartblad (CC BY 4.0, data © OpenStree
 ## Rösten (`ljud/`), 2026-12-26
 
 ElevenLabs, modell `eleven_v4`, 21 tagningar klippta till 83 klipp i verkliga pauser (ffmpeg silencedetect) före nästa repliks första ord.
+
+### Rättat 2026-12-31
+
+Klippen d5_8 (Riddarholmskyrkan) och d6_8 (Slussen) lästes in på nytt sedan ledtrådarna rättats mot källorna i Läs mer. ElevenLabs, röst `wQAxcy6Lt3471wIcuqzG`, modell `eleven_v4`.
