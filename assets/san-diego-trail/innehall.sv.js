@@ -19,7 +19,7 @@ window.SANDIEGO_DELAR = [
    },
    {
     "q": "Statyn av upptäckaren var en gåva från ett land i Europa som räknar honom som sin. Vilket land?",
-    "facit": "Portugal |",
+    "facit": "Portugal",
     "ratt": "portug"
    },
    {
@@ -48,7 +48,7 @@ window.SANDIEGO_DELAR = [
    },
    {
     "q": "Helgonet slutade sina dagar i Alcalá de Henares, nära Madrid. Vem, författare till Don Quijote, föddes i den staden?",
-    "facit": "Miguel de Cervantes |",
+    "facit": "Miguel de Cervantes",
     "ratt": "cervantes"
    },
    {
@@ -77,7 +77,7 @@ window.SANDIEGO_DELAR = [
    },
    {
     "q": "I samma museum finns en kopia av en brittisk fregatt som spelade HMS Surprise i en film från 2003, med Russell Crowe. Vilken film?",
-    "facit": "Master and Commander |",
+    "facit": "Master and Commander",
     "ratt": "master|commander"
    },
    {
@@ -101,12 +101,12 @@ window.SANDIEGO_DELAR = [
   "fragor": [
    {
     "q": "Vilken stad höll på att evakueras när majoren landade?",
-    "facit": "Saigon |",
+    "facit": "Saigon",
     "ratt": "saigon|ho chi"
    },
    {
     "q": "I Top Gun, som utspelar sig i San Diego, vad har piloten som spelas av Tom Cruise för smeknamn?",
-    "facit": "Maverick |",
+    "facit": "Maverick",
     "ratt": "maverick"
    },
    {
@@ -159,12 +159,12 @@ window.SANDIEGO_DELAR = [
   "fragor": [
    {
     "q": "Stadsdelen under bron, vars invånare tog över marken till Chicano Park 1970, heter Barrio … vad?",
-    "facit": "Logan |",
+    "facit": "Logan",
     "ratt": "logan"
    },
    {
     "q": "Vilken kafékedja har sitt namn från förste styrmannen i Moby Dick, en bok om skepp och valar?",
-    "facit": "Starbucks |",
+    "facit": "Starbucks",
     "ratt": "starb"
    },
    {
@@ -193,12 +193,12 @@ window.SANDIEGO_DELAR = [
    },
    {
     "q": "Delstatens motto står på kupolen. Det är grekiska, och Arkimedes ska ha ropat det. Vad är det?",
-    "facit": "Eureka (heureka) |",
+    "facit": "Eureka (heureka)",
     "ratt": "eureka|heureka"
    },
    {
     "q": "Ordlek med långt hopp: Balboa Park delar namn med en boxare på film. Vad heter han i förnamn?",
-    "facit": "Rocky |",
+    "facit": "Rocky",
     "ratt": "rocky|robert"
    }
   ]
@@ -217,7 +217,7 @@ window.SANDIEGO_DELAR = [
   "fragor": [
    {
     "q": "Vilken tonsättare skrev Toccata och fuga i d-moll, stycket som alla känner igen från skräckfilmer?",
-    "facit": "Johann Sebastian Bach |",
+    "facit": "Johann Sebastian Bach",
     "ratt": "\\bbach\\b"
    },
    {
@@ -280,12 +280,12 @@ window.SANDIEGO_DELAR = [
    },
    {
     "q": "Biologen som tog fram poliovaccinet byggde ett berömt institut intill. Vad hette han?",
-    "facit": "Jonas Salk |",
+    "facit": "Jonas Salk",
     "ratt": "salk"
    },
    {
     "q": "Ordlek med långt hopp: från pine till pineapple, ananas, som inte har med tallar att göra. På vilken varm maträtt grälar folk om ifall den hör hemma?",
-    "facit": "Pizza |",
+    "facit": "Pizza",
     "ratt": "pizza"
    }
   ]

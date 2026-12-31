@@ -14,17 +14,17 @@ window.GAVLE_DELAR = [
   "fragor": [
    {
     "q": "Which neighbouring town by Storsjön grew up around the ironworks that Göran Fredrik Göransson founded in 1862?",
-    "facit": "Sandviken |",
+    "facit": "Sandviken",
     "ratt": "sandviken"
    },
    {
     "q": "Christian Lundeberg, who took over the manor in 1872, became prime minister in 1905. Which country's union with Sweden was dissolved that year?",
-    "facit": "Norway |",
+    "facit": "Norway",
     "ratt": "norge|norsk|norway"
    },
    {
     "q": "Wordplay with a long jump: fors sounds almost like force. In which film series do they wish that the Force will be with you?",
-    "facit": "Star Wars |",
+    "facit": "Star Wars",
     "ratt": "star ?wars|stjarnornas krig"
    }
   ]
@@ -43,17 +43,17 @@ window.GAVLE_DELAR = [
   "fragor": [
    {
     "q": "Which sculptor made the group Five Music-making Geniuses, which stands in the garden next door?",
-    "facit": "Carl Milles |",
+    "facit": "Carl Milles",
     "ratt": "milles"
    },
    {
     "q": "In the model in Paris is the tennis stadium where the French Open is played. What is it called?",
-    "facit": "Roland Garros |",
+    "facit": "Roland Garros",
     "ratt": "roland|garros"
    },
    {
     "q": "Wordplay with a long jump: keep the wood. In which forest did Robin Hood live?",
-    "facit": "Sherwood Forest |",
+    "facit": "Sherwood Forest",
     "ratt": "sherwood|sherwod"
    }
   ]
@@ -77,12 +77,12 @@ window.GAVLE_DELAR = [
    },
    {
     "q": "The church was consecrated in 1654. Which Swedish queen abdicated the same year?",
-    "facit": "Christina |",
+    "facit": "Christina",
     "ratt": "[kc]h?ristina"
    },
    {
     "q": "Wordplay with a long jump: the heroine of the film The Matrix has the same name as the church. What is the hero called, played by Keanu Reeves?",
-    "facit": "Neo |",
+    "facit": "Neo",
     "ratt": "\\bneo\\b"
    }
   ]
@@ -106,12 +106,12 @@ window.GAVLE_DELAR = [
    },
    {
     "q": "The Yule animal has roots in Norse mythology. Which god rode in a chariot pulled by two of them?",
-    "facit": "Thor |",
+    "facit": "Thor",
     "ratt": "\\btor\\b|\\bthor\\b"
    },
    {
     "q": "Wordplay with a long jump: bock is a buck, and a buck is also a dollar. Which president is on the one-dollar bill?",
-    "facit": "George Washington |",
+    "facit": "George Washington",
     "ratt": "washington"
    }
   ]
@@ -159,17 +159,17 @@ window.GAVLE_DELAR = [
   "fragor": [
    {
     "q": "Joel Hägglund, born at Nedre Bergsgatan 28 in 1879, became a union agitator and songwriter in the USA. Under what name is he known?",
-    "facit": "Joe Hill |",
+    "facit": "Joe Hill",
     "ratt": "joe ?hill"
    },
    {
     "q": "In which American state was he executed in 1915?",
-    "facit": "Utah |",
+    "facit": "Utah",
     "ratt": "utah"
    },
    {
     "q": "Wordplay with a long jump: old, and near the sea. Who wrote the novel The Old Man and the Sea?",
-    "facit": "Ernest Hemingway |",
+    "facit": "Ernest Hemingway",
     "ratt": "hemm?ingway"
    }
   ]
@@ -188,17 +188,17 @@ window.GAVLE_DELAR = [
   "fragor": [
    {
     "q": "From which continent does the coffee plant originally come?",
-    "facit": "Africa |",
+    "facit": "Africa",
     "ratt": "afrika|africa|etiopien"
    },
    {
     "q": "Which country grows the most coffee in the world?",
-    "facit": "Brazil |",
+    "facit": "Brazil",
     "ratt": "brasil|brazil"
    },
    {
     "q": "Wordplay with a long jump: in the middle of the name hides val, Swedish for whale. What was the white whale that Captain Ahab hunted called?",
-    "facit": "Moby Dick |",
+    "facit": "Moby Dick",
     "ratt": "moby"
    }
   ]
@@ -222,7 +222,7 @@ window.GAVLE_DELAR = [
    },
    {
     "q": "The museum has the locomotive from Sweden's worst train accident, in 1918. Where did it happen?",
-    "facit": "Getå |",
+    "facit": "Getå",
     "ratt": "\\bgeta\\b"
    },
    {
@@ -251,12 +251,12 @@ window.GAVLE_DELAR = [
    },
    {
     "q": "Since 2010 the park has been owned by a group that also owns an amusement park on Djurgården in Stockholm. Which one?",
-    "facit": "Gröna Lund |",
+    "facit": "Gröna Lund",
     "ratt": "grona ?lund|gronan"
    },
    {
     "q": "Wordplay with a long jump: vika is Swedish for folding. What is the Japanese art of folding paper called?",
-    "facit": "Origami |",
+    "facit": "Origami",
     "ratt": "origami"
    }
   ]
@@ -280,12 +280,12 @@ window.GAVLE_DELAR = [
    },
    {
     "q": "Limestone consists mostly of calcium carbonate. What is the chemical symbol for calcium?",
-    "facit": "Ca |",
+    "facit": "Ca",
     "ratt": "^ca$"
    },
    {
     "q": "Wordplay with a long jump: begin with lim and go to Ireland. What is the humorous verse in five lines called, named after an Irish city?",
-    "facit": "Limerick |",
+    "facit": "Limerick",
     "ratt": "limeri[ck]"
    }
   ]

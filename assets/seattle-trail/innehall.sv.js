@@ -14,12 +14,12 @@ window.SEATTLE_DELAR = [
   "fragor": [
    {
     "q": "Arkitekterna arbetade också med den mest kända järnvägsstationen i New York. Vad heter den?",
-    "facit": "Grand Central |",
+    "facit": "Grand Central",
     "ratt": "grand central"
    },
    {
     "q": "Järnvägsmannen James J. Hill lät bygga den här. Tåget till Chicago bär hans smeknamn, Imperiebyggaren. Vad heter det på engelska?",
-    "facit": "The Empire Builder |",
+    "facit": "The Empire Builder",
     "ratt": "empire"
    },
    {
@@ -48,12 +48,12 @@ window.SEATTLE_DELAR = [
    },
    {
     "q": "Ett litet museum här handlar om en guldrush som började 1897. Vart var guldgrävarna på väg?",
-    "facit": "Klondike |",
+    "facit": "Klondike",
     "ratt": "klondike|yukon"
    },
    {
     "q": "Ordlek med långt hopp: en rymdsond med samma förnamn sköts upp 1972. Vilken planet, störst av alla, var den först att passera?",
-    "facit": "Jupiter |",
+    "facit": "Jupiter",
     "ratt": "jupiter"
    }
   ]
@@ -130,17 +130,17 @@ window.SEATTLE_DELAR = [
   "fragor": [
    {
     "q": "Vilken sångare kom till utställningen 1962 för att göra film om den?",
-    "facit": "Elvis Presley |",
+    "facit": "Elvis Presley",
     "ratt": "elvis|presley"
    },
    {
     "q": "Vilken radiopsykiater på tv, spelad av Kelsey Grammer, hade utsikt över det från sin lägenhet?",
-    "facit": "Frasier Crane |",
+    "facit": "Frasier Crane",
     "ratt": "fra[sz]ier|crane"
    },
    {
     "q": "Ordlek med långt hopp: en sådan är svår att hitta i en höstack. Vilken fransk målare gjorde en berömd serie höstackar?",
-    "facit": "Claude Monet |",
+    "facit": "Claude Monet",
     "ratt": "\\bmonet\\b"
    }
   ]
@@ -159,12 +159,12 @@ window.SEATTLE_DELAR = [
   "fragor": [
    {
     "q": "Intill parken ligger en kyrkogård med graven efter en filmstjärna som var mästare i kampsport. Vem är han?",
-    "facit": "Bruce Lee |",
+    "facit": "Bruce Lee",
     "ratt": "\\blee\\b"
    },
    {
     "q": "Parken ritades av bröderna Olmsted. Vilken jättepark på Manhattan var deras far med och skapade?",
-    "facit": "Central Park |",
+    "facit": "Central Park",
     "ratt": "central"
    },
    {
@@ -193,12 +193,12 @@ window.SEATTLE_DELAR = [
    },
    {
     "q": "I ett fönster i ett av tornen finns en Rapunzel i neon. Vilka tyska bröder skrev ner sagan?",
-    "facit": "Bröderna Grimm |",
+    "facit": "Bröderna Grimm",
     "ratt": "grimm?\\b"
    },
    {
     "q": "Ordlek med långt hopp: från free till free solo. Vilken klippvägg i Yosemite klättrade Alex Honnold utan rep 2017?",
-    "facit": "El Capitan |",
+    "facit": "El Capitan",
     "ratt": "capitan"
    }
   ]
@@ -222,12 +222,12 @@ window.SEATTLE_DELAR = [
    },
    {
     "q": "På samma sjö ligger husbåten från Sömnlös i Seattle. Vem spelade pappan som bodde där?",
-    "facit": "Tom Hanks |",
+    "facit": "Tom Hanks",
     "ratt": "hanks"
    },
    {
     "q": "Ordlek med långt hopp: från gas till ädelgaserna. Vilken av dem heter som planeten där Stålmannen föddes?",
-    "facit": "Krypton |",
+    "facit": "Krypton",
     "ratt": "krypton"
    }
   ]
@@ -251,7 +251,7 @@ window.SEATTLE_DELAR = [
    },
    {
     "q": "Universitetets lag är uppkallade efter en hund som drar släde. Vilken hund?",
-    "facit": "Husky |",
+    "facit": "Husky",
     "ratt": "husk(y|ies)"
    },
    {

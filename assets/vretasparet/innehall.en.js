@@ -14,17 +14,17 @@ window.VRETA_DELAR = [
   "fragor": [
    {
     "q": "What was the estate called before it got its present name?",
-    "facit": "Hammarby |",
+    "facit": "Hammarby",
     "ratt": "hammarby"
    },
    {
     "q": "The main building went up in 1655. Which Swedish queen had left the throne the year before?",
-    "facit": "Christina |",
+    "facit": "Christina",
     "ratt": "kristina|christina"
    },
    {
     "q": "Wordplay with a long jump: which rapper in baggy trousers, with a hammer in his stage name, broke through in 1990?",
-    "facit": "MC Hammer |",
+    "facit": "MC Hammer",
     "ratt": "hammer"
    }
   ]
@@ -48,12 +48,12 @@ window.VRETA_DELAR = [
    },
    {
     "q": "The river runs through a nature reserve with a double name. It begins with Hågadalen. How does it end?",
-    "facit": "Nåsten |",
+    "facit": "Nåsten",
     "ratt": "nasten"
    },
    {
     "q": "Wordplay with a long jump: two Bronze Age horns, lurs, decorate a Danish packet of butter. What is the butter called?",
-    "facit": "Lurpak |",
+    "facit": "Lurpak",
     "ratt": "lurpa|lur pa"
    }
   ]
@@ -72,7 +72,7 @@ window.VRETA_DELAR = [
   "fragor": [
    {
     "q": "Which noble family from Hammarskog has its burial chapel in Dalby Church?",
-    "facit": "Posse |",
+    "facit": "Posse",
     "ratt": "posse"
    },
    {
@@ -130,17 +130,17 @@ window.VRETA_DELAR = [
   "fragor": [
    {
     "q": "Which Nobel laureate bought a plot here?",
-    "facit": "The Svedberg |",
+    "facit": "The Svedberg",
     "ratt": "svedberg"
    },
    {
     "q": "He is best known for a machine that spins very fast. What is it called?",
-    "facit": "The ultracentrifuge |",
+    "facit": "The ultracentrifuge",
     "ratt": "centrifug"
    },
    {
     "q": "Wordplay with a long jump: which cape near the southern tip of Africa sounds like a greeting to an optimist?",
-    "facit": "The Cape of Good Hope |",
+    "facit": "The Cape of Good Hope",
     "ratt": "goda ?hopp|good hope"
    }
   ]
@@ -169,7 +169,7 @@ window.VRETA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: a stab in the shower. In which Hitchcock film is the shower at its most dangerous?",
-    "facit": "Psycho |",
+    "facit": "Psycho",
     "ratt": "psycho|psyko"
    }
   ]
@@ -217,17 +217,17 @@ window.VRETA_DELAR = [
   "fragor": [
    {
     "q": "Gustav Vasa took over the church's land. At the parliament in which town in 1527 was he given the right to it?",
-    "facit": "Västerås |",
+    "facit": "Västerås",
     "ratt": "vasteras"
    },
    {
     "q": "The old estate Näs was divided into Bodarna, Prästgården, Ytternäs and a fourth part. Which one?",
-    "facit": "Övernäs |",
+    "facit": "Övernäs",
     "ratt": "overnas|over nas"
    },
    {
     "q": "Wordplay with a long jump: remove ytter. Which author, the mother of Pippi Longstocking, grew up on the farm Näs outside Vimmerby?",
-    "facit": "Astrid Lindgren |",
+    "facit": "Astrid Lindgren",
     "ratt": "lindgren|astrid"
    }
   ]
@@ -251,12 +251,12 @@ window.VRETA_DELAR = [
    },
    {
     "q": "Some winters a long-distance skating race crosses the ice here, starting from Uppsala. In which city is the finish?",
-    "facit": "Stockholm (Vikingarännet) |",
+    "facit": "Stockholm (Vikingarännet)",
     "ratt": "stockholm"
    },
    {
     "q": "Wordplay with a long jump: a bay. Which TV series about lifeguards in red swimsuits made David Hasselhoff world famous?",
-    "facit": "Baywatch |",
+    "facit": "Baywatch",
     "ratt": "bay ?watch"
    }
   ]
@@ -275,7 +275,7 @@ window.VRETA_DELAR = [
   "fragor": [
    {
     "q": "What was the last soldier at the village croft called? His name sounds like the Swedish word for anger, and a little like wrath.",
-    "facit": "Wred |",
+    "facit": "Wred",
     "ratt": "\\bwred|\\bvred"
    },
    {
@@ -285,7 +285,7 @@ window.VRETA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: change the first letter of Vreta and get the first name of a film star who wanted to be alone. What was her last name?",
-    "facit": "Garbo |",
+    "facit": "Garbo",
     "ratt": "garbo"
    }
   ]

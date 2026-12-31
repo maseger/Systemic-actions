@@ -14,17 +14,17 @@ window.SILJAN_DELAR = [
   "fragor": [
    {
     "q": "Which chain of department stores began as a mail-order firm in the same place?",
-    "facit": "Åhléns |",
+    "facit": "Åhléns",
     "ratt": "ahlen"
    },
    {
     "q": "Clas Ohlson has shops in three countries. Sweden and Norway are two. Which is the third?",
-    "facit": "Finland |",
+    "facit": "Finland",
     "ratt": "finland"
    },
    {
     "q": "Wordplay with a long jump: a lake is called loch in Scots. In which loch is a monster said to live?",
-    "facit": "Loch Ness |",
+    "facit": "Loch Ness",
     "ratt": "\\bness"
    }
   ]
@@ -43,17 +43,17 @@ window.SILJAN_DELAR = [
   "fragor": [
    {
     "q": "Which composer, known for Midsummer Vigil, is buried in the churchyard?",
-    "facit": "Hugo Alfvén |",
+    "facit": "Hugo Alfvén",
     "ratt": "alfv?en|hugo"
    },
    {
     "q": "Which diocese does it belong to?",
-    "facit": "Västerås |",
+    "facit": "Västerås",
     "ratt": "vasteras"
    },
    {
     "q": "Wordplay with a long jump: from the onion dome to onions. Which green ogre says that ogres are like onions, they have layers?",
-    "facit": "Shrek |",
+    "facit": "Shrek",
     "ratt": "shre[ck]"
    }
   ]
@@ -72,17 +72,17 @@ window.SILJAN_DELAR = [
   "fragor": [
    {
     "q": "What is Axel Munthe's famous book from 1929 called?",
-    "facit": "The Story of San Michele |",
+    "facit": "The Story of San Michele",
     "ratt": "san mi[ck]h?ele"
    },
    {
     "q": "Which Swedish queen was Axel Munthe the physician of?",
-    "facit": "Victoria |",
+    "facit": "Victoria",
     "ratt": "vi[ck]toria"
    },
    {
     "q": "Wordplay with a long jump: add es after holm. What is the doctor called who is Sherlock Holmes' friend and helper?",
-    "facit": "Doctor Watson |",
+    "facit": "Doctor Watson",
     "ratt": "watson"
    }
   ]
@@ -130,17 +130,17 @@ window.SILJAN_DELAR = [
   "fragor": [
    {
     "q": "What was the founder of Skansen called, who also moved old houses to preserve them?",
-    "facit": "Artur Hazelius |",
+    "facit": "Artur Hazelius",
     "ratt": "hazelius|hasselius|haselius"
    },
    {
     "q": "Which mathematician, with an institute in Djursholm, had a summer house in Tällberg?",
-    "facit": "Gösta Mittag-Leffler |",
+    "facit": "Gösta Mittag-Leffler",
     "ratt": "mittag|leffler"
    },
    {
     "q": "Wordplay with a long jump: hole in one. In which sport can you do it?",
-    "facit": "Golf |",
+    "facit": "Golf",
     "ratt": "golf"
    }
   ]
@@ -159,17 +159,17 @@ window.SILJAN_DELAR = [
   "fragor": [
    {
     "q": "Which is Sweden's largest lake?",
-    "facit": "Vänern |",
+    "facit": "Vänern",
     "ratt": "vanern"
    },
    {
     "q": "Which tower in Paris opened nine years earlier, in 1889?",
-    "facit": "The Eiffel Tower |",
+    "facit": "The Eiffel Tower",
     "ratt": "eiffel|eifel"
    },
    {
     "q": "Wordplay with a long jump: vida means life in Spanish. Which artist sang Livin' la Vida Loca?",
-    "facit": "Ricky Martin |",
+    "facit": "Ricky Martin",
     "ratt": "ricky|martin"
    }
   ]
@@ -188,12 +188,12 @@ window.SILJAN_DELAR = [
   "fragor": [
    {
     "q": "Which sport with a stick and a ball on ice is Rättvik known for?",
-    "facit": "Bandy |",
+    "facit": "Bandy",
     "ratt": "bandy"
    },
    {
     "q": "Every summer Rättvik fills with old cars. What is the week called?",
-    "facit": "Classic Car Week |",
+    "facit": "Classic Car Week",
     "ratt": "classic car"
    },
    {
@@ -227,7 +227,7 @@ window.SILJAN_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: clay is lera, almost Leia. In which film series is she a princess?",
-    "facit": "Star Wars |",
+    "facit": "Star Wars",
     "ratt": "star ?wars|stjarnornas krig"
    }
   ]
@@ -246,12 +246,12 @@ window.SILJAN_DELAR = [
   "fragor": [
    {
     "q": "Which world-famous Swedish soprano fired the starting shot for the first concert?",
-    "facit": "Birgit Nilsson |",
+    "facit": "Birgit Nilsson",
     "ratt": "nilsson"
    },
    {
     "q": "Which German composer wrote the opera The Valkyrie?",
-    "facit": "Richard Wagner |",
+    "facit": "Richard Wagner",
     "ratt": "wagner|vagner"
    },
    {
@@ -280,12 +280,12 @@ window.SILJAN_DELAR = [
    },
    {
     "q": "What is Sweden's tallest waterfall called, which is also in Dalarna?",
-    "facit": "Njupeskär |",
+    "facit": "Njupeskär",
     "ratt": "njupesk"
    },
    {
     "q": "Wordplay with a long jump: fors sounds like force. Which physicist has given his name to the unit of force?",
-    "facit": "Isaac Newton |",
+    "facit": "Isaac Newton",
     "ratt": "newton"
    }
   ]
