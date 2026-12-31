@@ -9,7 +9,7 @@
  "beskrivning": "En frågeresa i tio delar genom Uppland, från Mälaren till Dalälven. Spela själv eller tävla i ett sällskap.",
  "kicker": "UPPLANDSSPÅRET · TIO PLATSER I TRAKTEN",
  "bild": "skokloster",
- "v": 4,
+ "v": 5,
  "tal": {
   "intro": "Välkomna till Upplandsspåret. Tio resor genom Uppland, från Mälaren i söder till Dalälven i norr. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
   "valkommen": "Välkomna till Upplandsspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
@@ -28,6 +28,7 @@
    "intro": "Welcome to The Uppland Trail. Ten journeys through Uppland, from Lake Mälaren in the south to the river Dalälven in the north. Every part begins with the question: where are we going? Answer early for high points: ten, eight, six, four or two. Changing your answer costs one point. Then come three questions about the place. You then have sixty seconds, and every correct answer gives one point.",
    "valkommen": "Welcome to The Uppland Trail. Show this screen on a TV or a big screen, for example by sharing the screen from your computer or phone. Each player joins on their own phone: scan the code on the screen, or type in the address and the game code. When everyone is in, press start.",
    "slut": "That was the last journey. Here are the final standings. Thank you for travelling with us on The Uppland Trail."
-  }
+  },
+  "rost": 1
  }
 }

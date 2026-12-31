@@ -9,7 +9,7 @@
  "beskrivning": "En frågeresa i tio delar genom Sverige 2026, från rymden i norr till havet i söder. Spela själv eller tävla i ett sällskap.",
  "kicker": "NYÅRSSPÅRET · TIO ORTER, ETT ÅR",
  "bild": "slottet",
- "v": 5,
+ "v": 6,
  "tema": "nyar",
  "omrade": "genom året som gick",
  "tal": {
@@ -30,6 +30,7 @@
    "intro": "Welcome to The New Year Trail. Ten journeys through the year that was, from space in the north to the sea in the south. Every part begins with the question: where are we going? Answer early for high points: ten, eight, six, four or two. Changing your answer costs one point. Then come three questions about the place. You then have sixty seconds, and every correct answer gives one point.",
    "valkommen": "Welcome to The New Year Trail. Show this screen on a TV or a big screen, for example by sharing the screen from your computer or phone. Each player joins on their own phone: scan the code on the screen, or type in the address and the game code. When everyone is in, press start.",
    "slut": "That was the last journey. Here are the final standings. Thank you for travelling with us on The New Year Trail."
-  }
+  },
+  "rost": 1
  }
 }

@@ -9,7 +9,7 @@
  "beskrivning": "En frågeresa i tio delar genom Gamla stan och Södermalm, från Stadsholmens gränder till Mälarens stränder. Spela själv eller tävla i ett sällskap.",
  "kicker": "SÖDERSPÅRET · TIO PLATSER I TRAKTEN",
  "bild": "riddarholmskyrkan",
- "v": 22,
+ "v": 23,
  "tal": {
   "intro": "Välkomna till Söderspåret. Tio resor genom Gamla stan och Södermalm, från Stadsholmens gränder till Söders höjder och Mälarens stränder. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
   "valkommen": "Välkomna till Söderspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
@@ -28,6 +28,7 @@
    "intro": "Welcome to The Söder Trail. Ten journeys through Gamla stan and Södermalm, from the alleys of Stadsholmen to the heights of Söder and the shores of Lake Mälaren. Every part begins with the question: where are we going? Answer early for high points: ten, eight, six, four or two. Changing your answer costs one point. Then come three questions about the place. You then have sixty seconds, and every correct answer gives one point.",
    "valkommen": "Welcome to The Söder Trail. Show this screen on a TV or a big screen, for example by sharing the screen from your computer or phone. Each player joins on their own phone: scan the code on the screen, or type in the address and the game code. When everyone is in, press start.",
    "slut": "That was the last journey. Here are the final standings. Thank you for travelling with us on The Söder Trail."
-  }
+  },
+  "rost": 1
  }
 }
