@@ -343,6 +343,17 @@
       "permanent": false
     },
     {
+      "source": "/skane",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/skanesparet",
+      "permanent": false
+    },
+    {
       "source": "/solna",
       "has": [
         {
