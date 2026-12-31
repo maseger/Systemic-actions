@@ -1,0 +1,108 @@
+# Läs mer efteråt: Vretaspåret. Direction, Ideas, text and design by MS, editing and generation by AI.
+
+== hammarskog
+SV: Herrgården uppfördes 1655 och byggdes om på 1800-talet. Härifrån kom baron Knut Jöransson Posse, som fyra år senare byggde om Dalby kyrka och gjorde ett gravkor åt sin släkt.
+SV: 1963 köpte Uppsala stad Hammarskog. Sedan 2018 är det naturreservat, 541 hektar stort, och fyra fågeltorn står vid vatten och våtmarker.
+EN: The manor was built in 1655 and altered in the 1800s. This was the home of Baron Knut Jöransson Posse, who four years later rebuilt Dalby church and made a burial chapel for his family.
+EN: In 1963 the city of Uppsala bought Hammarskog. It has been a nature reserve since 2018, covering 541 hectares, with bird towers at four places by the water and wetlands.
+BSV: I herrgården finns kafé, och du kan hyra skridskor, skidor och roddbåt. De flesta stigarna börjar vid parkeringen. Busshållplatsen heter Hammarskogs herrgård.
+BEN: The manor has a café, and you can hire skates, skis and rowing boats. Most of the paths start at the car park. The bus stop is called Hammarskogs herrgård.
+OSM: Hammarskogs herrgård, Uppsala
+K: Uppsala kommun: Hammarskog, folder 2025 | https://www.uppsala.se/globalassets/dokument/friluftsomraden/hammarskog_folder_2025.pdf
+K: Naturskyddsföreningen Uppsala län: Friluftsområdet Hammarskog | https://uppsala-lan.naturskyddsforeningen.se/wp-content/uploads/sites/141/2017/02/friluftsomradet-hammarskog-folder2014.pdf
+K: Länsstyrelsen i Uppsala län: Hammarskog | https://www.lansstyrelsen.se/uppsala/besoksmal/naturreservat/hammarskog.html
+K: Svenska kyrkan: Dalby kyrka, historia | https://www.svenskakyrkan.se/balingsta/dalby-forsamlingsrad
+
+== lurbo
+SV: Under bron rinner Hågaån, som slingrar sig genom Hågadalen på vägen hit. Längre upp, vid Kvarnbo, har ån skurit en djup och grönskande ravin. Där står en kvarn från 1800-talet som inte har malt sedan 1940-talet.
+SV: Uppströms ligger också Hågahögen, som även kallas Kung Björns hög. I bronsåldersgraven fanns ett av landets rikaste gravfynd från den tiden, bland annat ett förgyllt svärd av brons, ett spänne och en rakkniv.
+EN: Under the bridge runs Hågaån, a small river that winds through the Hågadalen valley on its way here. Further up, at Kvarnbo, it has cut a deep green ravine. A mill from the 1800s stands there, idle since the 1940s.
+EN: Upstream is also Hågahögen, known as King Björn's mound. The Bronze Age grave held one of the richest finds of its time in Sweden, including a gilded bronze sword, a buckle and a razor.
+BSV: Vid Lurbo bro finns en parkering som är en av vägarna in i naturreservatet Hågadalen-Nåsten. Titta efter fladdermöss på sommarkvällar och strömstare på vintern längs ån.
+BEN: The car park at Lurbo bridge is one of the ways into the nature reserve Hågadalen-Nåsten. Look for bats on summer evenings and dippers in winter along the river.
+OSM: Lurbo, Uppsala
+K: Uppsala kommun: Hågadalen-Nåsten | https://www.uppsala.se/contentassets/41448938ac2b4b0eb0d8e9f135c87ee8/hagadalen_nasten_eng_2013webb.pdf
+
+== dalbykyrka
+SV: De äldsta delarna är från 1200-talet. Under folkungatiden byggdes kyrkan ut, och i sakristians vägg murades en runsten in. Mot slutet av 1400-talet målades valven, troligen av Albertus Pictor och hans verkstad.
+SV: 1659 byggde baron Knut Jöransson Posse på Hammarskog om kyrkan. Han lät göra det stjärnvälvda koret, med en gravkammare för släkten Posse under golvet. Samtidigt täcktes alla målningar med puts. Några av dem kom fram igen 1958.
+EN: The oldest parts are from the 1200s. The church was enlarged in the following century, and a rune stone was built into the wall of the sacristy. Towards the end of the 1400s the vaults were painted, probably by Albertus Pictor and his workshop.
+EN: In 1659 Baron Knut Jöransson Posse of Hammarskog rebuilt the church. He made the star-vaulted chancel, with a burial chamber for the Posse family under the floor. At the same time all the paintings were covered with plaster. Some of them came to light again in 1958.
+BSV: Kyrkan sköts av Svenska kyrkan i Balingsta. Hör av dig dit om du vill se den inifrån.
+BEN: The church is looked after by the Church of Sweden in Balingsta. Contact them if you would like to see it from the inside.
+OSM: Dalby kyrka, Uppsala
+K: Svenska kyrkan: Dalby kyrka, historia | https://www.svenskakyrkan.se/balingsta/dalby-forsamlingsrad
+
+== bodarna
+SV: Förr sköttes vägarna av bönderna själva, även på vintern. Gruset hämtades över isen från Kungshamn.
+SV: Vägen från kyrkan till Bodarna kom först 1917. Gården ville slippa ta sig över Övernäsbäcken. När trafiken ökade bildades en vägförening, 1963.
+EN: In the old days the farmers looked after the roads themselves, even in winter. The gravel was fetched across the ice from Kungshamn.
+EN: The road from the church to Bodarna was not built until 1917. The farm wanted to avoid crossing the stream Övernäsbäcken. As traffic grew, a road association was formed in 1963.
+BSV: Bodarna är ett bostadsområde. Gå eller cykla förbi, och visa hänsyn till dem som bor där.
+BEN: Bodarna is a residential area. Walk or cycle past, and be considerate to those who live there.
+OSM: Bodarna, Uppsala-Näs
+K: Vreta-Ytternäs Villaägareförening: Om Vreta-Ytternäs | https://www.vretaytternas.se/att-bo-haer/18-om-vreta-ytternaes?showall=1
+
+== vretaudd
+SV: Kanotister från Sirius upptäckte udden 1916 till 1917. De bröt sig ur föreningen och bildade kanotklubben Ägir. 1933 till 1934 köpte professor The Svedberg Vreta udde.
+SV: På hans initiativ blev udden naturreservat 1943. Tanken är att forskare ska kunna följa hur en skog av ek och hassel utvecklas när människan låter den vara. På våren lyser marken av vitsippor.
+EN: Canoeists from the sports club Sirius discovered the headland in 1916 to 1917. They broke away and formed their own canoe club, Ägir. In 1933 to 1934 Professor The Svedberg bought Vreta udde.
+EN: On his initiative it became a nature reserve in 1943. The idea is that scientists can follow how a forest of oak and hazel develops when people leave it alone. In spring the ground is white with wood anemones.
+BSV: Följ den markerade stigen med orangea stolpar. Det är förbjudet att gå utanför den, att plocka växter, även ramslök, att cykla och att ta med hund.
+BEN: Follow the marked path with orange posts. You may not leave it, pick plants, not even wild garlic, cycle or bring a dog.
+OSM: Vreta udd naturreservat
+K: Länsstyrelsen i Uppsala län: Vreta udd | https://www.lansstyrelsen.se/uppsala/besoksmal/naturreservat/vreta-udd.html
+K: Vreta-Ytternäs Villaägareförening: Om Vreta-Ytternäs | https://www.vretaytternas.se/att-bo-haer/18-om-vreta-ytternaes?showall=1
+
+== stabby
+SV: Vid Stabby ligger en storhög, en av de stora gravhögarna i Uppsalatrakten. Hela socknen är rik på spår från forntiden: ungefär 850 fornlämningar är kända, och 19 av dem är gravfält från järnåldern.
+SV: Stabby vägskäl var länge en viktig plats i vardagen. När ångbåtarna slutade gå kördes mjölken från Vreta hit med häst, och här tog mjölkbilen över.
+EN: At Stabby there is a great burial mound, one of the large ones around Uppsala. The whole parish is rich in traces of the distant past: about 850 ancient remains are known, and 19 of them are Iron Age burial grounds.
+EN: The crossroads at Stabby was important in everyday life. When the steamboats stopped running, the milk from Vreta was brought here by horse, and the milk lorry took over.
+BSV: Fornlämningar är skyddade enligt lag. Titta gärna, men gräv inte och flytta inga stenar.
+BEN: Ancient remains are protected by law. You are welcome to look, but do not dig or move any stones.
+OSM: Stabby, Uppsala-Näs
+K: Upplandsmuseet, rapport 2006:20 | https://www.upplandsmuseet.se/globalassets/publikationer/rapportserien/rapporter-2006/rapport-2006_20.pdf
+K: Riksarkivet: Det medeltida Sverige 1:2 | https://filer.riksarkivet.se/dms/dms_1_2.pdf
+K: Vreta-Ytternäs Villaägareförening: Om Vreta-Ytternäs | https://www.vretaytternas.se/att-bo-haer/18-om-vreta-ytternaes?showall=1
+
+== dalkarlskarret
+SV: Dalkarlskärret är en våtmark med skog runt omkring, inne i Hammarskogs naturreservat. På våren är det liv och rörelse här: skrattmåsar och sothöns trivs i kärret.
+SV: När kylan kommer byter platsen skepnad. Isen brukar vara den första naturis som plogas i hela kommunen.
+EN: Dalkarlskärret is a wetland surrounded by forest, inside the Hammarskog nature reserve. In spring it is full of life: black-headed gulls and coots like it here.
+EN: When the cold comes, the place changes. The ice is usually the first natural ice in the whole municipality to be cleared for skating.
+BSV: En stig går runt våtmarken till fågeltornet på andra sidan. Här finns rast- och grillplatser. Gå bara ut på isen när kommunen säger att den håller.
+BEN: A path leads around the wetland to the bird tower on the other side. There are places to rest and grill. Only go out on the ice when the municipality says it is safe.
+OSM: Dalkarlskärret, Uppsala
+K: Uppsala kommun: Hammarskog, folder 2025 | https://www.uppsala.se/globalassets/dokument/friluftsomraden/hammarskog_folder_2025.pdf
+K: Naturskyddsföreningen Uppsala län: Friluftsområdet Hammarskog | https://uppsala-lan.naturskyddsforeningen.se/wp-content/uploads/sites/141/2017/02/friluftsomradet-hammarskog-folder2014.pdf
+
+== ytternas
+SV: För ungefär 3 000 år sedan stod vattnet 15 meter högre än nu, och därför ligger gravfälten och boplatserna högt upp i landskapet. På 1850-talet slogs Ytternäs ihop med Hammarskog.
+SV: Ångbåtarna lade till vid Grönviken. Bönder och torpare reste med dem till Uppsala med höns, ägg och grönsaker. Huset Grönviken byggdes 1929.
+EN: About 3,000 years ago the water stood 15 metres higher than now, which is why the burial grounds and settlements lie high up in the landscape. In the 1850s Ytternäs was joined with Hammarskog.
+EN: The steamboats stopped at Grönviken. Farmers and crofters took them to Uppsala with hens, eggs and vegetables. The house Grönviken was built in 1929.
+BSV: Ytternäs är ett bostadsområde nära Hammarskogs naturreservat, där stigarna är öppna för alla.
+BEN: Ytternäs is a residential area close to the Hammarskog nature reserve, where the paths are open to everyone.
+OSM: Ytternäs, Uppsala
+K: Vreta-Ytternäs Villaägareförening: Om Vreta-Ytternäs | https://www.vretaytternas.se/att-bo-haer/18-om-vreta-ytternaes?showall=1
+
+== dalbyviken
+SV: Dalbyviken är en del av Mälaren. I vassen kan man höra rördrommen, och från fågeltornet syns svanar, knipa och brun kärrhök. Under ytan simmar gös och gädda.
+SV: När isen bär plogas en skridskoslinga mellan Skarholmen och Hammarskog.
+EN: Dalbyviken is a bay of lake Mälaren. In the reeds you may hear the bittern, and from the bird tower you can see swans, goldeneye and marsh harrier. Zander and pike swim below the surface.
+EN: When the ice is thick enough, a skating route is cleared between Skarholmen and Hammarskog.
+BSV: En tillgänglig träspång leder längs viken till badplatsen. Fågelstigen är 5,6 kilometer och går vidare till Dalkarlskärret. Skridskor går att hyra i herrgården.
+BEN: An accessible boardwalk leads along the bay to the bathing place. The bird path is 5.6 kilometres long and goes on to Dalkarlskärret. Skates can be hired at the manor.
+OSM: Dalbyviken, Uppsala
+K: Uppsala kommun: Hammarskog, folder 2025 | https://www.uppsala.se/globalassets/dokument/friluftsomraden/hammarskog_folder_2025.pdf
+
+== vreta
+SV: På 1300-talet var Vreta en sätesgård, och där bodde häradshövdingen Laurens Pettersson. Han nämns mellan 1369 och 1381. Vreta torp var senare soldattorp, och på ängen firas midsommar än i dag.
+SV: Ångbåtarna lade till vid Vasstigen, och mjölken åkte med till stan. The Svedberg försökte bilda en förening för villaägarna. Det gick inte den gången, men 1945 antogs stadgarna, och föreningen finns kvar.
+EN: In the 1300s Vreta was a manor farm, home to the district judge Laurens Pettersson, who is mentioned between 1369 and 1381. The cottage Vreta torp was later a soldier's croft, and midsummer is still celebrated in its meadow.
+EN: The steamboats stopped at Vasstigen, and the milk went with them to town. The Svedberg tried to form an association for the house owners. It did not work that time, but in 1945 the rules were adopted, and the association is still there.
+BSV: Midsommarfesten hålls på ängen vid Vreta torp varje år. Vad som är på gång står på föreningens sida.
+BEN: The midsummer party is held in the meadow at Vreta torp every year. The association's website tells you what is on.
+OSM: Vreta, Uppsala
+K: Vreta-Ytternäs Villaägareförening: Om Vreta-Ytternäs | https://www.vretaytternas.se/att-bo-haer/18-om-vreta-ytternaes?showall=1

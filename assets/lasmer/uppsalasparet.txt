@@ -1,0 +1,110 @@
+# Läs mer efteråt: Uppsalaspåret. Direction, Ideas, text and design by MS, editing and generation by AI.
+
+== gamlauppsala
+SV: De tre kungshögarna byggdes på 500-talet, när Gamla Uppsala stod på sin höjdpunkt. 1846 grävde Bror Emil Hildebrand ut den östra högen och fann brända ben, delar av en hjälm och guld. I den västra låg resterna av en duvhök, troligen en tränad jaktfågel. Vilka som vilar där vet ingen.
+SV: 1164 fick Sverige sin första ärkebiskop, munken Stefan från Alvastra, och hans domkyrka låg här. Den var ungefär tre gånger så stor som dagens kyrka. 1273 flyttade ärkesätet till det som nu är Uppsala.
+EN: The three royal mounds were built in the 500s, when Old Uppsala was at its height. In 1846 Bror Emil Hildebrand excavated the eastern mound and found burnt bones, parts of a helmet and gold. The western mound held the remains of a goshawk, probably a trained hunting bird. Nobody knows who is buried there.
+EN: In 1164 Sweden got its first archbishop, the monk Stefan from Alvastra, and his cathedral stood here. It was about three times the size of today's church. In 1273 the archbishop's seat moved to what is now Uppsala.
+BSV: Här finns kungshögarna med stigar runt omkring, kyrkan, Gamla Uppsala museum och friluftsmuseet Disagården. Museet rekommenderar en heldag.
+BEN: You will find the royal mounds with paths around them, the church, the Gamla Uppsala museum and the open-air museum Disagården. The museum suggests a full day.
+OSM: Gamla Uppsala museum
+K: Upplandsmuseet: Visit the Gamla Uppsala archaeological site | https://www.upplandsmuseet.se/en/gamla-uppsala-museum/visit-the-gamla-uppsala-archaeological-site/
+K: Svenska kyrkan: Gamla Uppsala kyrkas historia | https://www.svenskakyrkan.se/uppsala/gamla-uppsala-kyrkas-historia
+
+== domkyrkan
+SV: Bygget började omkring 1270, och redan 1273 flyttades Erik den heliges reliker hit från Gamla Uppsala. Sedan gick det långsamt. Pengarna tog slut, klimatet var kallt och pesten kom. 1331 vädjade kung Magnus Eriksson om bidrag till byggkassan. Först 1435 invigdes kyrkan.
+SV: Stadsbranden 1702 gjorde stor skada. De höga spirorna kom till 1885 till 1893, när Helgo Zettervall byggde om. Kyrkan är lika hög som den är lång, 118,7 meter. Här vilar Gustav Vasa, Olof Rudbeck och Carl von Linné.
+EN: Building began around 1270, and as early as 1273 the relics of Saint Erik were moved here from Old Uppsala. After that it went slowly. The money ran out, the climate was cold and the plague came. In 1331 King Magnus Eriksson appealed for money for the building. Not until 1435 was the church consecrated.
+EN: The great fire of 1702 did much damage. The tall spires came in 1885 to 1893, when Helgo Zettervall rebuilt the church. It is as tall as it is long, 118.7 metres. King Gustav Vasa, Olof Rudbeck and Carl Linnaeus are buried here.
+BSV: Domkyrkan ligger mitt i staden. Öppettider och visningar finns på Svenska kyrkans sida.
+BEN: The cathedral stands in the middle of the city. Opening hours and tours are on the Church of Sweden's website.
+OSM: Uppsala domkyrka
+K: Svenska kyrkan: Uppsala domkyrkas historia | https://www.svenskakyrkan.se/uppsala/uppsala-domkyrkas-historia
+
+== gustavianum
+SV: Gustavianum stod färdigt 1625 och är Uppsala universitets äldsta bevarade byggnad. 1662 till 1663 lät Olof Rudbeck den äldre bygga en anatomisk teater högst upp. Där fick 200 åskådare plats, och ljuset kom bara in genom kupolens fönster.
+SV: Huset har varit huvudbyggnad, bibliotek och zoologiskt museum. Sedan 1997 är det universitetsmuseum. Efter nästan fem års renovering, med ny kopparkupol, öppnade det igen sommaren 2024.
+EN: Gustavianum was finished in 1625 and is the oldest surviving building of Uppsala University. In 1662 to 1663 Olof Rudbeck the Elder had an anatomical theatre built at the top. It held 200 spectators, and the only light came through the windows of the dome.
+EN: The house has been the main university building, a library and a zoological museum. Since 1997 it has been the university museum. After nearly five years of renovation, with a new copper dome, it reopened in the summer of 2024.
+BSV: Museet ligger mitt emot domkyrkan. Öppettider finns på universitetets sida.
+BEN: The museum is just opposite the cathedral. Opening hours are on the university's website.
+OSM: Gustavianum, Uppsala
+K: Uppsala universitet: Gustavianums historia | https://www.uu.se/om-uu/historia/historiska-kulturmiljoer/gustavianums-historia
+
+== carolina
+SV: Namnet betyder ungefär det återupplivade Carolina, efter universitetets äldre hus Academia Carolina som revs på 1700-talet. Biblioteket flyttade hit från Gustavianum 1841.
+SV: Bibliotekets skatt, Silverbibeln, har rest långt. På 1500-talet fanns den i ett kloster i Werden i Tyskland, senare hos kejsar Rudolf II i Prag. 1648 tog svenska soldater den som krigsbyte. Drottning Kristinas bibliotekarie förde den till Nederländerna, Magnus Gabriel De la Gardie köpte tillbaka den och gav den till universitetet 1669.
+EN: The name means roughly Carolina revived, after the university's older building Academia Carolina, which was pulled down in the 1700s. The library moved here from Gustavianum in 1841.
+EN: The library's treasure, the Silver Bible, has travelled far. In the 1500s it was kept in a monastery in Werden, Germany, later by Emperor Rudolf II in Prague. In 1648 Swedish soldiers took it as war booty. Queen Christina's librarian brought it to the Netherlands, Magnus Gabriel De la Gardie bought it back and gave it to the university in 1669.
+BSV: Biblioteket har en utställningssal. Kontrollera på universitetets sida vad som visas och när det är öppet. Den 30 april samlas studenterna i Carolinabacken och tar på sig mössorna klockan 15.
+BEN: The library has an exhibition hall. Check the university's website for what is on show and when it is open. On 30 April the students gather on the slope outside and put on their caps at 3 pm.
+OSM: Carolina Rediviva, Uppsala
+K: Uppsala universitet: Carolina Redivivas historia | https://www.uu.se/om-uu/historia/historiska-kulturmiljoer/carolina-redivivas-historia
+K: Uppsala universitetsbibliotek: Silverbibelns historia | https://www.uu.se/bibliotek/besoka-och-kontakta/utstallningar/silverbibeln/silverbibelns-historia-
+K: Uppsala universitet: Studenttraditioner | https://www.uu.se/om-uu/akademiska-traditioner/studenttraditioner
+
+== slottet
+SV: 1549 beordrade Gustav Vasa att en försvarsborg skulle byggas här, med den tidens italienska befästningskonst som förebild. Efter en förödande brand 1572 lät Johan III göra om borgen till ett palats.
+SV: Det var på slottet som drottning Kristina lade ned sin krona. I början av 1700-talet brann det igen. Återuppbyggnaden började 1744 och gav slottet det utseende det har i dag.
+EN: In 1549 King Gustav Vasa ordered a fortress to be built here, using the Italian fortification technology of the time. After a devastating fire in 1572 Johan III turned it into a palace.
+EN: It was at the castle that Queen Christina gave up her crown. In the early 1700s it burned again. Rebuilding began in 1744 and gave the castle the look it has today.
+BSV: Slottet förvaltas av Statens fastighetsverk. Här finns utställningar och konserter, och det går att följa med på visningar på taket.
+BEN: The castle is managed by the National Property Board. There are exhibitions and concerts, and you can join a rooftop tour.
+OSM: Uppsala slott
+K: Uppsala slottshistoriska: A brief history of the castle | https://slottshistoriska.uppsala.se/en/exhibitions/Life-at-the-castle/a-brief-history-of-the-castle/
+
+== fyrisan
+SV: Ån är ungefär åtta mil lång och hette tidigare Sala. På 1600-talet döptes den om efter slaget vid Fyrisvallarna, som nämns i de isländska sagorna. 1841 byggdes Islandsfallet, och då stängdes vägen för fisk som ville simma uppströms. I dag finns fiskvägar vid fallen, så att den stora rovfisken asp kan ta sig förbi.
+SV: På valborg 1975 prövade två studenter i teknisk fysik, Anders Ahnesjö och Carl-Johan Hansson, om ån gick att forsränna. Till den första tävlingen väntades hundra åskådare. Det kom fyra till fem tusen.
+EN: The river is about 80 kilometres long and used to be called Sala. In the 1600s it was renamed after the battle of Fyrisvellir, mentioned in the Icelandic sagas. In 1841 the weir Islandsfallet was built, closing the way for fish swimming upstream. Today there are fish passages at the weirs, so that the asp, a large predatory fish, can get past.
+EN: On the last of April 1975 two students of engineering physics, Anders Ahnesjö and Carl-Johan Hansson, tested whether the river could be rafted. A hundred spectators were expected at the first race. Four to five thousand came.
+BSV: Fisken vandrar mest på våren. Forsränningen går den 30 april, i fallen mitt i staden.
+BEN: The fish migrate mostly in spring. The raft race is held on 30 April, over the weirs in the city centre.
+OSM: Islandsfallet, Uppsala
+K: Uppsala universitet: Forsränningen firar 40 år | https://www.uu.se/nyheter/2015/2015-04-10-forsranningen-firar-40-ar-med-pionjarer-i-forsta-baten
+K: Naturskyddsföreningen: Infoblad om aspen | https://cdn.naturskyddsforeningen.se/uploads/2025/01/infoblad-asp-utkast-vers-4.pdf
+K: Wikipedia: Fyris | https://en.wikipedia.org/wiki/Fyris
+
+== ekebybruk
+SV: Upsala-Ekeby bildades i januari 1886 och gjorde först tegel och kakel. Mellan 1910 och 1945 kom kakelugnarna. Från 1910-talet anställdes konstnärer, och det är deras vaser och fat som samlare letar efter: Anna-Lisa Thomson, Vicke Lindstrand och Mari Simmulson.
+SV: Företaget växte och köpte Gefle porslin 1936 och Rörstrand 1964. Men 1977 stängde kakelfabriken i Ekeby, och på 1980-talet delades koncernen upp.
+EN: Upsala-Ekeby was founded in January 1886 and first made bricks and tiles. Tiled stoves followed between 1910 and 1945. From the 1910s artists were hired, and it is their vases and dishes that collectors look for: Anna-Lisa Thomson, Vicke Lindstrand and Mari Simmulson.
+EN: The company grew and bought the Gefle porcelain works in 1936 and Rörstrand in 1964. But in 1977 the tile factory in Ekeby closed, and in the 1980s the group was broken up.
+BSV: De gamla fabrikshusen används i dag av småföretag och skolor. Uppsala konstmuseum har en samling keramik.
+BEN: The old factory buildings are now used by small businesses and schools. Uppsala Art Museum has a collection of ceramics.
+OSM: Ekeby bruk, Uppsala
+K: Wikipedia: Upsala-Ekeby | https://en.wikipedia.org/wiki/Upsala-Ekeby
+K: Uppsala konstmuseum: Ceramics | https://konstmuseum.uppsala.se/en/collections/ceramics/
+
+== flogsta
+SV: Under tidig medeltid hette platsen Flogstoghum. Långt in på 1800-talet var det en liten by utanför staden. Stadsgränsen nådde hit 1912, och på 1960-talet byggdes höghusen för studenter.
+SV: Klockan tio varje kväll öppnas fönstren och studenterna skriker rakt ut. När Flogstavrålet började är inte helt klart. Enligt universitetet säger några 1970-talet och andra tentaperioderna på 1980-talet. Alla är överens om vad det är bra för: att bli av med stress.
+EN: In the early Middle Ages the place was called Flogstoghum. Well into the 1800s it was a small village outside the city. The city limits reached it in 1912, and in the 1960s the high-rises for students were built.
+EN: At ten every evening the windows open and the students scream. It is not quite clear when the Flogsta scream began. According to the university some say the 1970s, others the exam periods of the 1980s. Everyone agrees on what it is good for: getting rid of stress.
+BSV: Vrålet hörs bäst nedanför höghusen klockan 22. Husen är människors hem, så stanna utanför.
+BEN: The scream is best heard below the high-rises at 10 pm. These are people's homes, so stay outside.
+OSM: Flogsta, Uppsala
+K: Uppsala universitet: Studenttraditioner | https://www.uu.se/om-uu/akademiska-traditioner/studenttraditioner
+K: Wikipedia: Flogsta | https://en.wikipedia.org/wiki/Flogsta
+
+== kungsangen
+SV: Kungsängsliljan kommer från flodstränder i södra Ryssland. På 1600-talet odlade Olof Rudbeck den äldre den i sin trädgård i Uppsala. Den spred sig, och 1742 hittades den på ängen. Linné tog med sina studenter hit på utflykt.
+SV: I hundratals år har ängen slagits och betats, och översvämningarna vår och höst har gjort jorden näringsrik. Den är skyddad sedan 1951 och har norra Europas största bestånd av liljan.
+EN: The snake's head fritillary comes from river banks in southern Russia. In the 1600s Olof Rudbeck the Elder grew it in his garden in Uppsala. It spread, and in 1742 it was found in the meadow. Linnaeus brought his students here on excursions.
+EN: For hundreds of years the meadow has been mown and grazed, and floods in spring and autumn have made the soil rich. It has been protected since 1951 and has the largest population of the flower in northern Europe.
+BSV: Kom i maj, när liljorna blommar. Det är förbjudet att gå in i själva reservatet, men från stigarna bredvid ser man blommorna bra. I ängsladan finns en utställning.
+BEN: Come in May, when the flowers bloom. You may not enter the reserve itself, but you can see the flowers well from the paths beside it. There is an exhibition in the hay barn.
+OSM: Kungsängen naturreservat, Uppsala
+K: Länsstyrelsen i Uppsala län: Uppsala kungsäng | https://www.lansstyrelsen.se/uppsala/besoksmal/naturreservat/uppsala-kungsang.html
+
+== hammarby
+SV: 1758 köpte Carl von Linné två små egendomar, Sävja och Hammarby. Han var 51 år och professor i Uppsala. De första åren bodde familjen i västra flygeln, och 1762 var huvudbyggnaden klar. För sina samlingar lät han bygga ett litet museum som skulle klara eld.
+SV: När Linné dog 1778 bodde hans hustru Sara Lisa kvar i många år, med två av döttrarna. 1879 köpte staten hus och park av släkten. Sedan 2007 är trakten kulturreservat.
+EN: In 1758 Carl Linnaeus bought two small estates, Sävja and Hammarby. He was 51 and a professor in Uppsala. For the first years the family lived in the west wing, and in 1762 the main building was ready. For his collections he had a small museum built, designed to withstand fire.
+EN: When Linnaeus died in 1778 his wife Sara Lisa stayed for many years, with two of their daughters. In 1879 the state bought the houses and park from the family. Since 2007 the surroundings have been a cultural reserve.
+BSV: Museet, kaféet och butiken har öppet maj till september. Kulturreservatet är öppet hela året. Hammarby ligger ungefär 15 kilometer sydost om Uppsala.
+BEN: The museum, café and shop are open from May to September. The cultural reserve is open all year. Hammarby is about 15 kilometres south-east of Uppsala.
+OSM: Linnés Hammarby
+K: Uppsala universitet: Linnaeus' Hammarby, History | https://www.uu.se/en/linnaeus-hammarby/about-the-museum-and-garden/history
+K: Uppsala universitet: Besök Linnés Hammarby | https://www.uu.se/linnes-hammarby/besok-oss
+K: Länsstyrelsen i Uppsala län: Linnés Hammarby | https://www.lansstyrelsen.se/uppsala/besoksmal/kulturmiljoer/linnes-hammarby.html
