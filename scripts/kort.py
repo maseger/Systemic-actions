@@ -66,7 +66,7 @@ body{{margin:0;width:1080px;height:1350px;background:{C['grund']};color:{C['text
 .ton{{position:absolute;top:440px;left:0;right:0;height:160px;background:linear-gradient(rgba({C['rgb']},0),{C['grund']})}}
 .text{{padding:0 80px}}
 .kicker{{font-family:M;font-size:25px;letter-spacing:.14em;color:{C['ljus']};text-transform:uppercase;margin:14px 0 0;white-space:nowrap}}
-h1{{font-weight:500;font-size:{h1}px;line-height:1;margin:6px 0 0;letter-spacing:-.01em;white-space:nowrap}} h1 em{{font-style:italic;font-weight:400;color:{C['ljus']}}}
+h1{{font-weight:500;font-size:{h1}px;line-height:1;margin:{34 if u['titel'][0] in 'ÅÄÖ' else 6}px 0 0;letter-spacing:-.01em;white-space:nowrap}} h1 em{{font-style:italic;font-weight:400;color:{C['ljus']}}}
 .ingress{{font-size:42px;line-height:1.32;margin:30px 0 0}}
 .rader{{font-size:32px;line-height:1.5;margin:34px 0 0;max-width:700px}} .rader b{{font-weight:400;color:{C['ljus']}}}
 .adress{{position:absolute;left:80px;bottom:84px;font-family:M;font-size:{apx}px;color:{C['text']}}}
