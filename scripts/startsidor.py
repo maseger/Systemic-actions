@@ -41,7 +41,19 @@ SPRAK = json.loads((UT / 'sprak.json').read_text(encoding='utf-8')); TEXTER = js
 def namn(x, l): return x['titel'] if (l == 'sv') == x['slug'].endswith('sparet') else x['andra']   # på alla språk utom svenska är spelen på engelska
 def adr(l, del_=''): return '/sverigesparet' + ('' if l == 'sv' else '/' + l) + del_
 def skript(l, spar=()): return '<script type="application/json" id="spartext">%s</script>\n' % json.dumps(dict(SPRAK[l]['js'], spar=[[x['slug'], x['pfx'], x['v'], namn(x, l)] for x in spar]), ensure_ascii=False).replace('<', '\\u003c') + '\n'.join(
-    '<script src="%s"></script>' % x for x in ('/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', '/assets/spar/motor/pass.js?v=13', '/assets/startsidor/guld.js?v=1', '/assets/startsidor/pass.js?v=4', '/assets/startsidor/diplom.js?v=1', '/assets/startsidor/tips.js?v=2', '/assets/startsidor/kvall.js?v=1', '/assets/startsidor/ortskamp.js?v=1', '/assets/spar/motor/ratt.js?v=8', '/assets/startsidor/dagens.js?v=2', '/assets/startsidor/onska.js?v=3', '/assets/startsidor/brev.js?v=1', '/assets/startsidor/liv.js?v=1')) + '\n<script src="/assets/spar/motor/bakgrund.js?v=17" data-bakgrund="start"></script>'
+    '<script src="%s"></script>' % x for x in ('/assets/startsidor/flikar.js?v=1', '/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', '/assets/spar/motor/pass.js?v=13', '/assets/startsidor/guld.js?v=1', '/assets/startsidor/pass.js?v=4', '/assets/startsidor/diplom.js?v=1', '/assets/startsidor/tips.js?v=2', '/assets/startsidor/kvall.js?v=1', '/assets/startsidor/ortskamp.js?v=1', '/assets/spar/motor/ratt.js?v=8', '/assets/startsidor/dagens.js?v=2', '/assets/startsidor/onska.js?v=3', '/assets/startsidor/brev.js?v=1', '/assets/startsidor/liv.js?v=1')) + '\n<script src="/assets/spar/motor/bakgrund.js?v=17" data-bakgrund="start"></script>'
+PRICKAR = '<span class="prickar" aria-hidden="true">' + '<i></i>' * 9 + '</span>'
+def topp(l, del_='', hemma=True):   # fast rad överst: namnet, de fyra flikarna och språken i en liten meny
+    t = SPRAK[l]; hem = '' if hemma else adr(l)
+    flikar = ''.join('<a href="%s#%s"%s>%s</a>' % (hem, mal, ' data-flik="%s"' % vy if hemma else '', e(txt)) for (vy, mal), txt in zip((('spela', 'spela'), ('karta', 'karta'), ('pass', 'pass'), ('sallskap', 'kvall')), t['flikar']))
+    sprak = ''.join('<a href="%s" lang="%s" hreflang="%s"%s>%s</a>' % (adr(x, del_), x, x, ' aria-current="page"' if x == l else '', SPRAK[x]['namn']) for x in SPRAK)
+    return f'''<div class="topp">
+  <a class="namn" href="{hem or '#spela'}" lang="sv">{PRICKAR}<bdi>Sverige<em>spåret</em></bdi></a>
+  <nav class="flikar">{flikar}</nav>
+  <details class="sprakmeny"><summary aria-label="Language: {e(t['namn'])}"><span class="hel" lang="{l}">{e(t['namn'])}</span><span class="kod" aria-hidden="true">{l.upper()}</span></summary><nav class="sprak" aria-label="Language">{sprak}</nav></details>
+</div>
+'''
+def grupp(text, g): return text.replace('<section class="del', '<section data-grupp="%s" class="del' % g)   # vilken flik delen hör till (flikar.js)
 def sprakval(l, del_=''): return '    <nav class="sprak" aria-label="Language">' + ' '.join(
     '<a href="%s" lang="%s" hreflang="%s"%s>%s</a>' % (adr(x, del_), x, x, ' aria-current="page"' if x == l else '', SPRAK[x]['namn']) for x in SPRAK) + '</nav>\n'
 ORTER = json.loads((UT / 'orter.json').read_text(encoding='utf-8'))   # ortens namn, landskap och läge; ett nytt spår läggs till här, annars syns det varken på kartan eller i passet
@@ -86,7 +98,7 @@ def kartor(spar, l):   # (kartan i sidhuvudet, delen med närkartorna, spåren p
     for k in P:
         for p in P[k]: p['nn'] = nn
     forsta, *ovriga = KARTOR
-    hjalte = f'''    <div class="h-karta kartgrupp" id="karta">
+    hjalte = f'''    <div class="h-karta kartgrupp" id="karta" data-grupp="karta spela">
 {kartfigur(forsta, titlar[forsta], P, True)}      <div class="kartkort" aria-live="polite"></div>
       <p class="not" dir="ltr">Stamen Design, CC BY 4.0 · data © OpenStreetMap</p>
     </div>
@@ -276,16 +288,16 @@ def huvud(t, titel, besk, rot, vag, omslag, alt=''):
 <meta property="og:type" content="website">
 {alt}<link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=11">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=12">
 </head>
 <body>
 '''
 def alternativ(del_): return ''.join('<link rel="alternate" hreflang="%s" href="https://sverigesparet.com%s">\n' % (l, ('' if l == 'sv' else '/' + l) + del_ or '/') for l in SPRAK)
 def stodsida(spar, l):
     a, k, ing, v, tack, alla_ = map(e, SPRAK[l]['stod']); n = len(spar)
-    return huvud(dict(lang=l), a, SPRAK[l]['stod'][4], 'https://sverigesparet.com', ('' if l == 'sv' else l + '/') + 'stod', 'vretasparet', alternativ('/stod')) + f'''<main class="start vc">
+    return huvud(dict(lang=l), a, SPRAK[l]['stod'][4], 'https://sverigesparet.com', ('' if l == 'sv' else l + '/') + 'stod', 'vretasparet', alternativ('/stod')) + topp(l, '/stod', False) + f'''<main class="start vc">
   <header>
-{sprakval(l, '/stod')}    <p class="mono kicker">{k}</p>
+    <p class="mono kicker">{k}</p>
     <h1>{a}</h1>
     <p class="ingress">{ing}</p>
   </header>
@@ -304,16 +316,15 @@ def kortlista(spar, l, spela):
     return '\n'.join('    <li%s><a href="/%s"><img src="/assets/startsidor/%s.jpg?v=%d" width="640" height="360" alt="" %s><span><b lang="%s"><bdi>%s</bdi></b><small>%s</small><i>%s</i></span></a></li>'
         % (' class="sasong"' if x['slug'] in FORST else '', x['slug'], x['slug'], VERSION.get(x['slug'], 1), 'loading="lazy"' if i > 2 else '', 'sv' if l == 'sv' else 'en', e(namn(x, l)),
            e(TEXTER.get(x['slug'], {}).get(l) or (x['text'] if namn(x, l) == x['titel'] else x['andratext'])), e(spela)) for i, x in enumerate(spar))
-PRICKAR = '<span class="prickar" aria-hidden="true">' + '<i></i>' * 9 + '</span>'
 def fot(l): return '<a class="avs" href="https://vretacollective.com/">%s<span>%s <em lang="sv">Vreta Collective</em></span></a><p class="mono kred" lang="en" dir="ltr">Direction, Ideas, text and design by MS, editing and generation by AI</p>' % (PRICKAR, e(SPRAK[l]['fran']))
 def sida_sv(spar, l):
     t = SPRAK[l]; n = len(spar); g = t['genvag']; sa = ''.join('<li><b>%s</b> %s</li>' % (e(a), e(b)) for a, b in t['sa'])
     not_ = '      <p class="sprakrad">%s <a href="https://trailofplaces.com/%s" lang="en"><bdi>Trail of Places</bdi></a></p>\n' % (e(t['not']), 'sv' if l == 'sv' else '') if t['not'] else ''
     hjaltekarta, narkartor, trakter = kartor(spar, l)
     rader = ''.join('  <h3 class="trakt t-%s"><i aria-hidden="true"></i>%s <small>%s</small></h3>\n%s' % (k, e(titel), e(nn.format(n=len(xs))), affischer(xs, l, t['spela'], 't-' + k)) for k, titel, nn, xs in trakter)
-    return huvud(dict(lang=l), 'Sverigespåret', t['beskr'].format(n=n), 'https://sverigesparet.com', '' if l == 'sv' else l, 'vretasparet', alternativ('')) + f'''<main class="start vc">
-  <header class="hjalte">
-{sprakval(l)}    <div class="h-text">
+    return huvud(dict(lang=l), 'Sverigespåret', t['beskr'].format(n=n), 'https://sverigesparet.com', '' if l == 'sv' else l, 'vretasparet', alternativ('')) + topp(l) + f'''<main class="start vc" data-vy="spela">
+  <header class="hjalte" id="spela" data-grupp="spela karta">
+    <div class="h-text">
       <p class="mono kicker">{e(t['kicker'].format(n=n))}</p>
       <h1 lang="sv"><bdi>Sverige<em>spåret</em></bdi></h1>
       {BAND}
@@ -322,20 +333,18 @@ def sida_sv(spar, l):
       <ol class="sa">{sa}</ol>
     </div>
 {hjaltekarta}  </header>
-  <nav class="genvag"><a href="#alla">{e(t['spela'])}</a> <a href="#karta">{e(t['karta'][0])}</a> <a href="#pass">{e(t['pass'][0])}</a> <a href="#kvall">{e(t['kvall'][0])}</a></nav>
-  <p class="genvag mer"><a href="#dagens">{e(t['dagens'][0])}</a> <a href="#tema">{e(t['tema'][0])}</a> <a href="#ortskamp">{e(t['kamp'][0])}</a> <a href="#skola">{e(t['skola'][0])}</a> <a href="#tips">{e(t['tips'][0])}</a> <a href="#ko">{e(g[0])}</a> <a href="#onska">{e(g[1])}</a> <a href="#brev">{e(g[2])}</a> <a href="{adr(l, '/stod')}">{e(g[3])}</a></p>
-  <ul class="spar">
+  <ul class="spar" data-grupp="spela">
 {kortlista([x for x in spar if x['slug'] in FORST], l, t['spela'])}
   </ul>
-  <section class="del" id="dagens" hidden>
+  <section data-grupp="spela" class="del" id="dagens" hidden>
     <h2>{e(t['dagens'][0])}</h2>
     <p>{e(t['dagens'][1])}</p>
     <div id="dagensruta"></div>
   </section>
-  <section class="del" id="alla">
+  <section data-grupp="spela" class="del" id="alla">
   <h2>{e(t['rubrik'])}</h2>
 {rader}  </section>
-{narkartor}{tema(l)}{resepass(spar, l)}{ortskamp(spar, l)}{kvall(spar, l)}{tips(spar, l)}{skola(l)}{brev(l)}{onska(l)}  <footer class="fot"><p class="fotlankar"><a href="{adr(l, '/stod')}">{e(g[3])}</a> · <a href="https://trailofplaces.com/{'sv' if l == 'sv' else ''}" lang="en">USA: Trail of Places</a></p>{fot(l)}</footer>
+{grupp(tema(l), 'spela')}{grupp(narkartor, 'karta')}{grupp(resepass(spar, l), 'pass')}{grupp(kvall(spar, l) + ortskamp(spar, l) + skola(l) + tips(spar, l), 'sallskap')}{grupp(brev(l) + onska(l), 'mer')}  <footer class="fot"><p class="fotlankar"><a href="#onska">{e(g[1])}</a> · <a href="#ko">{e(g[0])}</a> · <a href="#brev">{e(g[2])}</a> · <a href="{adr(l, '/stod')}">{e(g[3])}</a> · <a href="https://trailofplaces.com/{'sv' if l == 'sv' else ''}" lang="en">USA: Trail of Places</a></p>{fot(l)}</footer>
 </main>
 {skript(l, [x for x in spar if x['slug'] not in FORST])}
 </body>
