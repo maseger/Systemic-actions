@@ -27,6 +27,7 @@
       var grupp = a.closest('.kartgrupp'), kort = grupp && grupp.querySelector('.kartkort'), mall = document.querySelector('[data-kort="' + a.dataset.punkt + '"]');
       if (e.ctrlKey || e.metaKey || e.shiftKey || !kort || !mall) return; e.preventDefault();
       alla('[data-punkt][aria-current]').forEach(function (x) { x.removeAttribute('aria-current'); }); a.setAttribute('aria-current', 'true');
+      if (window.SparBakgrund) window.SparBakgrund.visa(a.dataset.punkt);   // bakgrunden blir ortens akvarell (bakgrund.js)
       alla('.rals path').forEach(function (x) { x.classList.toggle('vald', x.getAttribute('data-till') === a.dataset.punkt); });
       var u = mall.cloneNode(true); u.removeAttribute('data-kort'); u.querySelector('img').loading = 'eager';
       alla('.kartkort').forEach(function (x) { x.textContent = ''; }); kort.appendChild(u); u.focus({ preventScroll: true });
