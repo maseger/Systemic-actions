@@ -24,7 +24,7 @@
   function fot(b) { b.appendChild(el('p', 'sverigesparet.com · Direction, Ideas, text and design by MS, editing and generation by AI', 'fot')); }
   function laget() { return in_(el('p', null, 'lagrad'), el('span', S('Lag:', 'Team:')), el('span', S('Datum:', 'Date:'))); }
   function rita(P, D, K) {
-    var n = P.namn, b, t; blad.textContent = '';
+    var n = l === 'en' && P.andra && P.andra.sprak === 'en' ? P.andra.namn : P.namn, b, t; blad.textContent = '';
     b = nytt('ledare', S('Så leder du ', 'How to lead ') + n, S('Ledarblad', 'Leader’s sheet'));
     in_(b, el('p', S('Resan går till tio platser. Till varje plats hör fem ledtrådar, från svår till lätt, och tre frågor. Räkna med ungefär en timme. Har ni kortare tid tar ni fem platser.', 'The journey visits ten places. Each place has five clues, from hard to easy, and three questions. Allow about an hour. If you have less time, use five places.')),
       el('h3', S('Före', 'Before')), lista('ul', [S('Dela in gruppen i lag med tre till fem i varje.', 'Divide the group into teams of three to five.'), S('Ge varje lag ett svarsblad och en penna. Spara frågebladen tills vidare.', 'Give each team an answer sheet and a pen. Keep the question sheets for now.')]),
