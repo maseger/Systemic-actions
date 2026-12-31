@@ -68,6 +68,21 @@ function readToken(token) {
   return { email: data.e, key: data.k };
 }
 
+// Signed, expiring token for other sign-ups than the freebies. `purpose` keeps them apart.
+function sign(purpose, data) {
+  const payload = b64u(JSON.stringify(Object.assign({ t: Date.now() }, data)));
+  return payload + '.' + b64u(crypto.createHmac('sha256', secret()).update(purpose + '.' + payload).digest());
+}
+function unsign(purpose, token) {
+  if (typeof token !== 'string' || token.length > 2000 || token.split('.').length !== 2) return null;
+  const [payload, sig] = token.split('.');
+  const a = Buffer.from(sig), b = Buffer.from(b64u(crypto.createHmac('sha256', secret()).update(purpose + '.' + payload).digest()));
+  if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return null;
+  let data; try { data = JSON.parse(Buffer.from(payload, 'base64url').toString('utf8')); } catch (e) { return null; }
+  if (Date.now() - data.t > TOKEN_DAYS * 864e5) data.expired = true;
+  return data;
+}
+
 async function resend(method, path, body) {
   const res = await fetch(API + path, {
     method,
@@ -81,4 +96,4 @@ async function resend(method, path, body) {
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-module.exports = { FROM, SITE, SEGMENTS, FREEBIES, EMAIL_RE, makeToken, readToken, resend, esc };
+module.exports = { FROM, SITE, SEGMENTS, FREEBIES, EMAIL_RE, makeToken, readToken, sign, unsign, resend, esc };
