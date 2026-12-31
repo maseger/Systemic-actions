@@ -30,7 +30,8 @@ window.SparPass = (function () {
   function lank() { return HEM + '#pass=' + text(); }
   function stampla(slug, poang) { var o = {}; o[slug] = { d: idag(), p: typeof poang === 'number' ? poang : null }; return lagg(o); }
   function visa(ruta, slug, poang) {   // stämplar och skriver en rad vid slutställningen; bara de svenska spåren har en sida för passet
-    var ny = stampla(slug, poang); if (!/sparet$/.test(slug)) return;
+    var ny = stampla(slug, poang); setTimeout(function () { document.dispatchEvent(new CustomEvent('sparslut', { detail: { slug: slug, p: typeof poang === 'number' ? poang : null } })); }, 0);   // efterat.js
+    if (!/sparet$/.test(slug)) return;
     var sv = document.documentElement.lang === 'sv', hem = HEM + (sv ? '' : 'en');
     var p = document.getElementById('passrad'); if (!p) { p = document.createElement('p'); p.id = 'passrad'; p.className = 'passrad'; ruta.parentNode.insertBefore(p, ruta.nextSibling); }
     var n = Object.keys(las()).filter(function (k) { return /sparet$/.test(k); }).length, a = document.createElement('a');
