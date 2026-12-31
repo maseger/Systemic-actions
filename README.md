@@ -40,6 +40,10 @@ A family Christmas quiz in the style of *På spåret*, Swedish only and `noindex
 - Apple TV has no browser, so the screen page is shown by AirPlay screen mirroring from a Mac, iPad or iPhone in landscape. The start button unlocks audio for iOS, keeps the screen awake and asks for full screen; the page can also be added to the Home Screen to run without Safari's bars.
 - `/julklapp?prov` runs a fast silent rehearsal. `assets/julklapp/qr.js` is qrcode-generator 1.4.4 (MIT).
 
+## Nyårsspåret (`/nyarssparet`) and themes
+
+The year 2026 in ten Swedish places, from Esrange to Hällevik, made with the shared engine (`assets/spar/motor/`) and `assets/nyarssparet/innehall.py`. It is blue instead of green: `"tema": "nyar"` in `paket.json` puts `data-tema` on `<html>`, and `assets/spar/motor/tema.css` holds the colours (the backdrop before load is `TEMAN` in `scripts/trail/paket.py`, the card's colours `FARG` in `scripts/kort.py`). Without a theme a quiz keeps the forest green. `omrade` replaces "i trakten" on the opening view.
+
 ## Vretaspåret (`/vretasparet`)
 
 The same *På spåret* format as Julspåret, for the area around Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo and Dalby. Swedish only and `noindex`. `/vretasparet` is the screen, `/vretasparet/spela?k=KOD` the phone page behind the QR code.

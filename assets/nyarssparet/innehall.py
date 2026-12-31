@@ -6,7 +6,7 @@ from bygg_sv import bygg
 META = dict(slug='nyarssparet', namn='Nyårsspåret', trakt='året som gick', kort='året 2026',
             franTill='från rymden i norr till havet i söder',
             blurb='genom Sverige 2026, från rymden i norr till havet i söder',
-            tagline='Sverige 2026, från norr till söder', delningsbild='slottet', slut=' Gott nytt år!', kicker='NYÅRSSPÅRET · TIO ORTER, ETT ÅR', tema='nyar')
+            tagline='Sverige 2026, från norr till söder', delningsbild='slottet', slut=' Gott nytt år!', kicker='NYÅRSSPÅRET · TIO ORTER, ETT ÅR', tema='nyar', omrade='genom året som gick')
 
 DELAR = [
  dict(id='esrange', plats='Esrange utanför Kiruna', ratt=r'esrange|kiruna',
@@ -20,8 +20,8 @@ DELAR = [
    ('Vad kallas influencern som skickade sina röda hårstrån till rymden?', 'Mustiga Mauri', r'mauri|mustig', None),
    ('Under 2026 flög människor runt månen för första gången sedan 1972. Vad hette uppdraget?', 'Artemis II', r'artemis', 'Artemis två'),
    ('Ordlek med långt hopp: rött hår kallas ”ginger” på engelska. Vilken julkaka har samma ord i sitt engelska namn?', 'Pepparkakan (gingerbread)', r'peppar ?kak|ginger ?bread|ginger ?snap', 'Pepparkakan. På engelska heter den gingerbread')],
-  bild=('the space launch base in the wide forest and bog landscape outside Kiruna in winter dusk, a slim white sounding rocket on its launch ramp beside low buildings', 'the rocket range outside Kiruna in blue winter dusk: launch tower and low buildings in a snowy forest landscape'),
-  kallor='https://overkalixdirekt.se/samhalle/esrange-firar-60-ar-vaxande-roll-i-europas-rymdsatsningar-135739 ; https://kirunanytt.se/samhalle/roda-harstran-och-tolv-experiment-skickades-till-rymden-fran-esrange-62634 ; https://www.svt.se/nyheter/lokalt/norrbotten/se-mauris-roda-harstran-skickas-till-rymden-fran-kiruna ; https://en.wikipedia.org/wiki/Esrange'),
+  bild=('painted from photographs: the Esrange rocket range outside Kiruna in blue winter dusk, pyramid-shaped launch buildings and launch tower, a slim white sounding rocket climbing',
+        'made from photographs: the Esrange launch area with its pyramid-shaped launch buildings and red lattice tower in a snowy forest at blue dusk'), kallor='https://overkalixdirekt.se/samhalle/esrange-firar-60-ar-vaxande-roll-i-europas-rymdsatsningar-135739 ; https://kirunanytt.se/samhalle/roda-harstran-och-tolv-experiment-skickades-till-rymden-fran-esrange-62634 ; https://www.svt.se/nyheter/lokalt/norrbotten/se-mauris-roda-harstran-skickas-till-rymden-fran-kiruna ; https://en.wikipedia.org/wiki/Esrange'),
 
  dict(id='kullberg', plats='Kullberg vid Junsele', ratt=r'kullberg|junsele',
   steg=[
@@ -34,8 +34,8 @@ DELAR = [
    ('Vad heter tv-programmet?', 'Den stora älgvandringen', r'algvandring|alg vandring', None),
    ('Rekordet är från 2024. Hur många älgar simmade över då? Tre för mycket eller för lite räknas som rätt.', '87', r'\b(8[4-9]|90)\b|attio ?(fyra|fem|sex|sju|atta|nio)|nittio\b', 'Åttiosju'),
    ('Ordlek med långt hopp: älg heter ”moose” i USA. Vilken luftig efterrätt låter likadant?', 'Mousse, till exempel chokladmousse', r'mous+e|mos+e|mus+e?\b', 'Mousse, till exempel chokladmousse')],
-  bild=('two moose swimming across the wide calm Ångermanälven river in early spring, forested ridge and patches of snow on the bank', 'a wide calm northern river in early spring with forested banks, last snow on the shore, two moose at the water edge'),
-  kallor='https://sv.wikipedia.org/wiki/Den_stora_%C3%A4lgvandringen ; https://www.svt.se/nyheter/lokalt/vasterbotten/nu-slutar-den-stora-algvandringen-sandas-tidigare-an-planerat ; https://www.svt.se/nyheter/lokalt/vasterbotten/nu-drar-algvandringen-igang-tidigare-an-utlovat'),
+  bild=('two moose swimming across the wide calm Ångermanälven in early spring, forested ridge and patches of snow',
+        'two moose at the edge of the wide calm river in early spring, forested ridge, last snow'), kallor='https://sv.wikipedia.org/wiki/Den_stora_%C3%A4lgvandringen ; https://www.svt.se/nyheter/lokalt/vasterbotten/nu-slutar-den-stora-algvandringen-sandas-tidigare-an-planerat ; https://www.svt.se/nyheter/lokalt/vasterbotten/nu-drar-algvandringen-igang-tidigare-an-utlovat'),
 
  dict(id='mora', plats='Mora', ratt=r'\bmora\b',
   steg=[
@@ -48,8 +48,8 @@ DELAR = [
    ('Vem vann herrarnas Vasalopp 2026?', 'Oskar Kardin', r'kardin', None),
    ('Emilie Fleten vann damklassen för tredje gången. Vilket land kommer hon från?', 'Norge', r'norge|norway|norsk', None),
    ('Ordlek med långt hopp: från orten kommer en berömd golvklocka. Vad heter rocklåten från 1950-talet där man dansar klockan runt?', 'Rock Around the Clock', r'around the clock|rock around|rock a?round', None)],
-  bild=('the wooden finish arch area of a ski race on a snowy small-town street in Mora, with the white church and its tall separate-looking spire behind, ski tracks in falling snow', 'a snowy street in Mora in falling snow with prepared ski tracks leading towards the church tower'),
-  kallor='https://vasaloppet.se/en/news/oskar-kardin-and-emilie-fleten-won-vasaloppet-2026/ ; https://www.mynewsdesk.com/se/vasaloppet/pressreleases/fantastic-achievements-from-vasaloppets-winter-week-2026-3436588 ; https://www.worldloppet.com/?p=34248'),
+  bild=('painted from photographs: Mora church with its tall slender spire on a red brick upper tower, ski tracks in falling snow',
+        'made from photographs: Mora church and its separate red bell tower in snow, ski tracks in front'), kallor='https://vasaloppet.se/en/news/oskar-kardin-and-emilie-fleten-won-vasaloppet-2026/ ; https://www.mynewsdesk.com/se/vasaloppet/pressreleases/fantastic-achievements-from-vasaloppets-winter-week-2026-3436588 ; https://www.worldloppet.com/?p=34248'),
 
  dict(id='gavle', plats='Gävle', ratt=r'\bgavle|gefle',
   steg=[
@@ -62,8 +62,8 @@ DELAR = [
    ('Halmen var också ny för året. Vilket sädesslag kommer den från?', 'Vete', r'\bvete', None),
    ('Ungefär hur många gånger har bocken brunnit sedan 1966: tio, tjugo eller trettio?', 'Trettio', r'trettio|\b30\b', None),
    ('Ordlek med långt hopp: bock heter ”goat” på engelska, och det ordet används också om den bäste genom tiderna. Vilken argentinsk fotbollsspelare, världsmästare 2022, brukar kallas så?', 'Lionel Messi', r'mes+i', None)],
-  bild=('the giant straw Christmas goat with red ribbons standing on a snowy town square in Gävle at blue dusk, old stone town buildings and warm lights behind', 'a giant straw Christmas goat with red ribbons on a snowy square in Gävle at blue hour, warm lights'),
-  kallor='https://yle.fi/a/7-10109637 ; https://www.visitgavle.se/sv/gavlebocken ; https://sv.wikipedia.org/wiki/G%C3%A4vlebocken ; https://gavlegoat.se/'),
+  bild=('painted from photographs: the giant straw goat with red ribbons and large curved horns on Slottstorget in Gävle, snow, blue dusk',
+        'made from photographs: the same straw goat on Slottstorget at blue hour'), kallor='https://yle.fi/a/7-10109637 ; https://www.visitgavle.se/sv/gavlebocken ; https://sv.wikipedia.org/wiki/G%C3%A4vlebocken ; https://gavlegoat.se/'),
 
  dict(id='uppsala', plats='Uppsala', ratt=r'up+sala',
   steg=[
@@ -76,8 +76,8 @@ DELAR = [
    ('Vad heter tränaren som ledde Sirius till guldet?', 'Andreas Engelmark', r'engelmark|engel mark', None),
    ('Vilket stockholmslag kunde ha tagit guldet, men förlorade i Västerås?', 'Hammarby', r'hammarby|bajen', None),
    ('Ordlek med långt hopp: Sirius kallas också Hundstjärnan. I vilken bokserie finns en Sirius som kan förvandla sig till en hund?', 'Harry Potter', r'pot+er|hogwarts', None)],
-  bild=('Uppsala seen over the river Fyrisån on a dark blue winter evening, the twin spires of the red-brick cathedral, stars in the sky and one brighter star', 'Uppsala cathedral with its twin spires above the river Fyrisån on a clear blue winter evening'),
-  kallor='https://allsvenskan.se/nyheter/ik-sirius-svenska-mastare-2026/ ; https://www.fotbollskanalen.se/artiklar/allsvenskan/sirius-firade-guldet-pa-studenternas-inget-sm-guld-for-hammarby ; https://hurbra.se/sirius-sm-guld-2026-vagen-till-guldet/'),
+  bild=('painted from photographs: Uppsala cathedral with its twin spires over the river Fyrisån on a deep blue winter evening, one star brighter than the rest',
+        'made from photographs: Uppsala cathedral above the river Fyrisån at blue hour in winter'), kallor='https://allsvenskan.se/nyheter/ik-sirius-svenska-mastare-2026/ ; https://www.fotbollskanalen.se/artiklar/allsvenskan/sirius-firade-guldet-pa-studenternas-inget-sm-guld-for-hammarby ; https://hurbra.se/sirius-sm-guld-2026-vagen-till-guldet/'),
 
  dict(id='slottet', plats='Stockholms slott', ratt=r'slott',
   steg=[
@@ -90,8 +90,8 @@ DELAR = [
    ('Vad heter den kungliga slupen?', 'Vasaorden', r'vasaord|vasa ord', None),
    ('Vilken låt framförde Abba på Operan kvällen före bröllopet 1976?', 'Dancing Queen', r'dancing ?que+n|dansing que+n', None),
    ('Ordlek med långt hopp: efter guldbröllopet väntar ett bröllop uppkallat efter en ädelsten. Vilken amerikansk sport spelas på en plan med samma namn?', 'Baseboll, på en diamant', r'base ?bol+|base ?bal+|softbol+|softbal+', 'Baseboll. Planen kallas diamant')],
-  bild=('Stockholm Palace seen from the water at Skeppsbron on a light blue June day, a small ornate blue and gold royal rowing barge with its canopy at the quay', 'Stockholm Palace seen across the water in soft blue June light'),
-  kallor='https://www.svt.se/nyheter/inrikes/kungaparets-guldbrollop-2026-har-ar-halltiderna ; https://www.svt.se/nyheter/inrikes/kungaparet-firar-guldbrollop-folj-firandet ; https://alxmedia.se/kungligt/kungaparets-guldbrollop-2026/'),
+  bild=('painted from photographs: Stockholm Palace seen from the water by Skeppsbron, with a long royal rowing barge in dark blue, white and gold',
+        'made from photographs: Stockholm Palace seen across the water from Skeppsholmen in blue June evening light'), kallor='https://www.svt.se/nyheter/inrikes/kungaparets-guldbrollop-2026-har-ar-halltiderna ; https://www.svt.se/nyheter/inrikes/kungaparet-firar-guldbrollop-folj-firandet ; https://alxmedia.se/kungligt/kungaparets-guldbrollop-2026/'),
 
  dict(id='morko', plats='Mörkö', ratt=r'morko|hornings',
   steg=[
@@ -104,8 +104,8 @@ DELAR = [
    ('Ungefär hur länge hade skatten legat gömd: 200, 800 eller 2 000 år?', '800 år', r'\b800\b|atta ?hundra', 'Omkring åttahundra år'),
    ('Vilken myndighet bestämde hur stor belöningen skulle bli?', 'Riksantikvarieämbetet', r'antikvar|\braa\b', None),
    ('Ordlek med långt hopp: vad kallas det när bedragare fiskar efter lösenord på nätet?', 'Nätfiske (phishing)', r'natfisk|nat fisk|phish|\bfishing|\bfisching', 'Nätfiske')],
-  bild=('a small copper cauldron full of old silver coins half dug out of dark forest soil beside a spade, archipelago water glimpsed between pines', 'a wooded archipelago shore south of Stockholm in soft blue light, pines and calm water'),
-  kallor='https://www.vk.se/2026-05-21/hittade-silverskatt-far-miljoner-a7075 ; https://www.svt.se/nyheter/lokalt/sodertalje/ ; https://en.wikipedia.org/wiki/H%C3%B6rningsholm_Hoard ; https://nu.se/skulle-grava-metmask-hittade-silverskatt-for-4-miljoner/'),
+  bild=('a small copper cauldron full of old silver coins half dug out of dark soil beside a spade, archipelago water between pines',
+        'a wooded archipelago shore south of Södertälje in soft blue light, pines and calm water'), kallor='https://www.vk.se/2026-05-21/hittade-silverskatt-far-miljoner-a7075 ; https://www.svt.se/nyheter/lokalt/sodertalje/ ; https://en.wikipedia.org/wiki/H%C3%B6rningsholm_Hoard ; https://nu.se/skulle-grava-metmask-hittade-silverskatt-for-4-miljoner/'),
 
  dict(id='goteborg', plats='Göteborgs centralstation', ratt=r'goteborg|\bgbg\b',
   steg=[
@@ -118,8 +118,8 @@ DELAR = [
    ('Två stationer till ska öppna i tunneln. Den ena är Korsvägen. Vad heter den andra?', 'Haga', r'\bhaga', None),
    ('En av de nya stationsbyggnaderna har lånat namn av en berömd station i New York. Vilken?', 'Grand Central', r'grand ?central', None),
    ('Ordlek med långt hopp: i stadens ordvitsar möter man ofta samma par. Den ena heter Kal. Vad heter den andra?', 'Ada', r'\bada\b', None)],
-  bild=('a bright new underground railway platform with tall ceiling, blue light and a commuter train waiting, in Gothenburg', 'the old brick front of Gothenburg central station at blue dusk with wet cobblestones and tram rails'),
-  kallor='https://via.tt.se/pressmeddelande/4675885/nu-rullar-tagen-genom-forsta-delen-av-vastlanken ; https://www.lokalpressen.se/forsta-taget-rullade-in--har-borjar-ett-nytt-goteborg-6.2.10332.239ec1d72b ; https://en.wikipedia.org/wiki/West_Link'),
+  bild=('painted from photographs: the new underground platforms of Gothenburg Central Station in Västlänken, bright platform hall and a waiting commuter train',
+        'made from photographs: Gothenburg Central Station seen obliquely from Drottningtorget at blue dusk, steep metal roofs, tram rails'), kallor='https://via.tt.se/pressmeddelande/4675885/nu-rullar-tagen-genom-forsta-delen-av-vastlanken ; https://www.lokalpressen.se/forsta-taget-rullade-in--har-borjar-ett-nytt-goteborg-6.2.10332.239ec1d72b ; https://en.wikipedia.org/wiki/West_Link'),
 
  dict(id='vimmerby', plats='Astrid Lindgrens Värld i Vimmerby', ratt=r'vimmerby|lindgren|astrid',
   steg=[
@@ -132,8 +132,8 @@ DELAR = [
    ('I september 2026 släpptes nya sånger om världens starkaste flicka. Vad heter hon?', 'Pippi Långstrump', r'pip+i|langstrump', None),
    ('Vad heter gården där Emil bor?', 'Katthult', r'kat+hult', None),
    ('Ordlek med långt hopp: läs Emil baklänges. Vilken frukt får du?', 'Lime', r'\blime', None)],
-  bild=('a tiny red Småland farm in miniature scale with a carpenter shed, white corners, flag pole and wooden fence, early blue summer morning', 'small red wooden houses with white corners in a Småland village setting, blue morning light'),
-  kallor='https://www.dagensvimmerby.se/nyheter/e/329100/rekord-pa-rekord-2026-ett-galet-ar-for-astrid-lindgrens-varld/ ; https://www.vimmerbytidning.se/tagg/plats/astrid-lindgrens-varld ; https://www.mynewsdesk.com/se/astrid-lindgren-aktiebolag/tag/pippi-laangstrump'),
+  bild=('a small red Småland farm with white corners, a carpenter shed, flag pole and wooden fence, early blue summer morning',
+        'small red wooden houses with white corners along a cobbled lane in blue morning light'), kallor='https://www.dagensvimmerby.se/nyheter/e/329100/rekord-pa-rekord-2026-ett-galet-ar-for-astrid-lindgrens-varld/ ; https://www.vimmerbytidning.se/tagg/plats/astrid-lindgrens-varld ; https://www.mynewsdesk.com/se/astrid-lindgren-aktiebolag/tag/pippi-laangstrump'),
 
  dict(id='hallevik', plats='Strandvallen i Hällevik', ratt=r'hal+evik|strandval+en|mjal+by',
   steg=[
@@ -146,7 +146,7 @@ DELAR = [
    ('Vad heter klubben som spelar här?', 'Mjällby AIF', r'mjal+by|\bmaif\b', 'Mjällby'),
    ('Drömmen om Europa League tog slut mot ett österrikiskt lag. Vilken stad kommer det ifrån, känd för Mozart?', 'Salzburg', r'sal[tz]+s?burg', None),
    ('Ordlek med långt hopp: laget från Gibraltar heter Lincoln Red Imps. Vad hette den amerikanska presidenten Lincoln i förnamn?', 'Abraham', r'abraham|\babe\b', None)],
-  bild=('a small football ground right by the sea in the fishing village of Hällevik, low stands, floodlights, boathouses and a blue Baltic horizon', 'the fishing harbour of Hällevik in Blekinge with boats and small houses in blue evening light'),
-  kallor='https://www.fotbollskanalen.se/artiklar/champions-league-kval/mjallby-mot-lincoln-red-imps-champions-league-kval ; https://hurbra.se/mjallby-slovan-bratislava-cl-kval-2026-2/ ; https://uppdragsport.se/nyheter/2026-10-15-mjallby-inter-escaldes-2-0-forsta-europasegern ; https://www.svt.se/sport/fotboll/konates-dubbel-sankte-mjallby-i-europa-league-kvalet'),
+  bild=('painted from photographs: the football ground Strandvallen in Hällevik on flat sandy land, low stands, lattice floodlight masts, pine belt, beach and the Baltic behind',
+        'the fishing harbour of Hällevik with small boats, red boathouses and a small white lighthouse in blue evening light'), kallor='https://www.fotbollskanalen.se/artiklar/champions-league-kval/mjallby-mot-lincoln-red-imps-champions-league-kval ; https://hurbra.se/mjallby-slovan-bratislava-cl-kval-2026-2/ ; https://uppdragsport.se/nyheter/2026-10-15-mjallby-inter-escaldes-2-0-forsta-europasegern ; https://www.svt.se/sport/fotboll/konates-dubbel-sankte-mjallby-i-europa-league-kvalet'),
 ]
 bygg(META, DELAR, sys.argv[1:])

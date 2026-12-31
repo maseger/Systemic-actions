@@ -16,7 +16,7 @@
     '    <div class="mitten bred">',
     '      <p class="mono kicker">{Tio delar · tio platser · @TAG@|Ten parts · ten places · @TAG@}</p>',
     '      <h1>@RUBRIK@</h1>',
-    '      <p class="ingress">{En frågeresa i trakten: först gissar du vart vi är på väg, sedan kommer tre frågor om platsen. Hur vill du spela?|A quiz journey: first you guess where we are going, then come three questions about the place. How would you like to play?}</p>',
+    '      <p class="ingress">{En frågeresa @OMRADE@: först gissar du vart vi är på väg, sedan kommer tre frågor om platsen. Hur vill du spela?|A quiz journey: first you guess where we are going, then come three questions about the place. How would you like to play?}</p>',
     '      <div class="val">',
     '        <button class="valkort" id="valj-solo"><b>{Spela själv|Play on your own}</b><span>{Allt sker på den här skärmen, på dator, surfplatta eller telefon. Du skriver dina svar direkt här.|Everything happens on this screen, on a computer, tablet or phone. You type your answers right here.}</span></button>',
     '        <button class="valkort" id="valj-mobil"><b>{Sällskap på mobilen|A group on your phones}</b><span>{Ingen tv behövs. Din mobil visar en QR-kod som de andra läser in. Alla ser ledtrådarna på sin egen mobil, och du är själv med.|No TV needed. Your phone shows a QR code for the others to scan. Everyone sees the clues on their own phone, and you play too.}</span></button>',
@@ -181,6 +181,6 @@
   ];
   var html = (P.mobil ? MOBIL : SKARM).join('\n')
     .replace(/\{([^{}|]*)\|([^{}|]*)\}/g, function (_, sv, en) { return P.S(sv, en); })
-    .replace(/@NAMN@/g, P.namn).replace(/@RUBRIK@/g, P.rubrik).replace(/@TAG@/g, P.tag);
+    .replace(/@NAMN@/g, P.namn).replace(/@RUBRIK@/g, P.rubrik).replace(/@TAG@/g, P.tag).replace(/@OMRADE@/g, P.omrade || 'i trakten');
   document.body.insertAdjacentHTML('afterbegin', html);
 })();

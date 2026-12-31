@@ -23,7 +23,7 @@ SV = dict(kicker='En frågeresa i tio delar · gratis i webbläsaren', fraga='Hu
 EN = dict(kicker='A quiz journey in ten parts · free online', fraga='How well do you know {}? Ten stops ',
           rader=[('Where are we going?', 'Five clues, 10 to 2 points'), ('Three questions', 'about the place, 60 seconds'),
                  ('Play solo', 'or compete in a group around the TV')])
-VAD = {'sodersparet': 'stan', 'ostermalmssparet': 'stan', 'norrmalmssparet': 'stan', 'gotlandssparet': 'ön', 'lidingosparet': 'ön'}
+VAD = {'nyarssparet': 'året som gick', 'sodersparet': 'stan', 'ostermalmssparet': 'stan', 'norrmalmssparet': 'stan', 'gotlandssparet': 'ön', 'lidingosparet': 'ön'}
 
 # Kortets färger följer spårets tema ("tema" i paket.json, färgerna i assets/spar/motor/tema.css). Grönt om inget sägs.
 FARG = {None: dict(grund='#183229', rgb='24,50,41', ljus='#E0A57A', text='#ECE7DC', papper='#F1EDE4'),

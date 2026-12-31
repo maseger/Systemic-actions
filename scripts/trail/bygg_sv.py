@@ -10,7 +10,7 @@ Ortens fil börjar så här:
     META = dict(slug='skanesparet', namn='Skånespåret', trakt='Skåne',            # "Tio resor genom <trakt>", "Hur väl kan du <kort>?"
                 franTill='från Kullaberg i väster till Stenshuvud i öster',       # läses upp i introt
                 blurb='genom Skåne, från Kullaberg till Stenshuvud',              # "En frågeresa i tio delar <blurb>."
-                tagline='Skåne, från Kullaberg till Stenshuvud', delningsbild='<id>')   # valfritt: kort, prep, pfx, kicker, slut, tema (motor/tema.css)
+                tagline='Skåne, från Kullaberg till Stenshuvud', delningsbild='<id>')   # valfritt: kort, prep, pfx, kicker, slut, tema (motor/tema.css), omrade ("i trakten" på startvyn)
     DELAR = [dict(id=..., plats=..., ratt=r'mönster', steg=[(10, skärm, uppläst eller None), 8, 6, 4, 2],
                   fragor=[(fråga, facit, mönster, uppläst facit eller None)] * 3,
                   bild=(akvarellmotiv, fotomotiv), kallor='...'), ...]            # valfritt: platstal, fragetal, aven, forbjudna, punkt
@@ -99,7 +99,7 @@ def bygg(META, DELAR, argv=()):
     bygg_paket(dict(slug=slug, sprak='sv', pfx=pfx, namn=namn, tag=META['tagline'], resa='frågeresa ' + META['blurb'],
                     quiztext='%s: en frågeresa i tio delar %s. Hur väl kan du %s?' % (namn, META['blurb'], kort),
                     beskrivning='En frågeresa i tio delar %s. Spela själv eller tävla i ett sällskap.' % META['blurb'],
-                    kicker=META.get('kicker') or namn.upper() + ' · TIO PLATSER I TRAKTEN', bild=META['delningsbild'], **({'tema': META['tema']} if META.get('tema') else {})), innehall)
+                    kicker=META.get('kicker') or namn.upper() + ' · TIO PLATSER I TRAKTEN', bild=META['delningsbild'], **{k: META[k] for k in ('tema', 'omrade') if META.get(k)}), innehall)
     for f in (ROT / 'assets/vretasparet/bild').glob('omg-*.jpg'):
         if not (A / 'bild' / f.name).exists(): shutil.copy(f, A / 'bild' / f.name)
     logg = ['# Bildlogg, %s' % namn, '', 'Platsbilder gjorda i ChatGPT, beskurna till 1600 × 900 JPEG. `-a` är akvarell, `-f` fotografisk bild. Motiv som säger "painted from photographs" eller "made from photographs" är skrivna efter foton av den verkliga platsen, och den färdiga bilden är jämförd med dem; övriga är illustrationer som inte har jämförts.', ''] + [x.replace(*STIL_TEMA[META['tema']]) if META.get('tema') else x for x in STIL] + ['', '| Fil | Motiv i prompten |', '|---|---|']

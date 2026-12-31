@@ -8,26 +8,26 @@ Stilblock `-f`: Photorealistic photograph, natural light, documentary style. Mot
 
 | Fil | Motiv i prompten |
 |---|---|
-| esrange-a | the space launch base in the wide forest and bog landscape outside Kiruna in winter dusk, a slim white sounding rocket on its launch ramp beside low buildings |
-| esrange-f | the rocket range outside Kiruna in blue winter dusk: launch tower and low buildings in a snowy forest landscape |
-| kullberg-a | two moose swimming across the wide calm Ångermanälven river in early spring, forested ridge and patches of snow on the bank |
-| kullberg-f | a wide calm northern river in early spring with forested banks, last snow on the shore, two moose at the water edge |
-| mora-a | the wooden finish arch area of a ski race on a snowy small-town street in Mora, with the white church and its tall separate-looking spire behind, ski tracks in falling snow |
-| mora-f | a snowy street in Mora in falling snow with prepared ski tracks leading towards the church tower |
-| gavle-a | the giant straw Christmas goat with red ribbons standing on a snowy town square in Gävle at blue dusk, old stone town buildings and warm lights behind |
-| gavle-f | a giant straw Christmas goat with red ribbons on a snowy square in Gävle at blue hour, warm lights |
-| uppsala-a | Uppsala seen over the river Fyrisån on a dark blue winter evening, the twin spires of the red-brick cathedral, stars in the sky and one brighter star |
-| uppsala-f | Uppsala cathedral with its twin spires above the river Fyrisån on a clear blue winter evening |
-| slottet-a | Stockholm Palace seen from the water at Skeppsbron on a light blue June day, a small ornate blue and gold royal rowing barge with its canopy at the quay |
-| slottet-f | Stockholm Palace seen across the water in soft blue June light |
-| morko-a | a small copper cauldron full of old silver coins half dug out of dark forest soil beside a spade, archipelago water glimpsed between pines |
-| morko-f | a wooded archipelago shore south of Stockholm in soft blue light, pines and calm water |
-| goteborg-a | a bright new underground railway platform with tall ceiling, blue light and a commuter train waiting, in Gothenburg |
-| goteborg-f | the old brick front of Gothenburg central station at blue dusk with wet cobblestones and tram rails |
-| vimmerby-a | a tiny red Småland farm in miniature scale with a carpenter shed, white corners, flag pole and wooden fence, early blue summer morning |
-| vimmerby-f | small red wooden houses with white corners in a Småland village setting, blue morning light |
-| hallevik-a | a small football ground right by the sea in the fishing village of Hällevik, low stands, floodlights, boathouses and a blue Baltic horizon |
-| hallevik-f | the fishing harbour of Hällevik in Blekinge with boats and small houses in blue evening light |
+| esrange-a | painted from photographs: the Esrange rocket range outside Kiruna in blue winter dusk, pyramid-shaped launch buildings and launch tower, a slim white sounding rocket climbing |
+| esrange-f | made from photographs: the Esrange launch area with its pyramid-shaped launch buildings and red lattice tower in a snowy forest at blue dusk |
+| kullberg-a | two moose swimming across the wide calm Ångermanälven in early spring, forested ridge and patches of snow |
+| kullberg-f | two moose at the edge of the wide calm river in early spring, forested ridge, last snow |
+| mora-a | painted from photographs: Mora church with its tall slender spire on a red brick upper tower, ski tracks in falling snow |
+| mora-f | made from photographs: Mora church and its separate red bell tower in snow, ski tracks in front |
+| gavle-a | painted from photographs: the giant straw goat with red ribbons and large curved horns on Slottstorget in Gävle, snow, blue dusk |
+| gavle-f | made from photographs: the same straw goat on Slottstorget at blue hour |
+| uppsala-a | painted from photographs: Uppsala cathedral with its twin spires over the river Fyrisån on a deep blue winter evening, one star brighter than the rest |
+| uppsala-f | made from photographs: Uppsala cathedral above the river Fyrisån at blue hour in winter |
+| slottet-a | painted from photographs: Stockholm Palace seen from the water by Skeppsbron, with a long royal rowing barge in dark blue, white and gold |
+| slottet-f | made from photographs: Stockholm Palace seen across the water from Skeppsholmen in blue June evening light |
+| morko-a | a small copper cauldron full of old silver coins half dug out of dark soil beside a spade, archipelago water between pines |
+| morko-f | a wooded archipelago shore south of Södertälje in soft blue light, pines and calm water |
+| goteborg-a | painted from photographs: the new underground platforms of Gothenburg Central Station in Västlänken, bright platform hall and a waiting commuter train |
+| goteborg-f | made from photographs: Gothenburg Central Station seen obliquely from Drottningtorget at blue dusk, steep metal roofs, tram rails |
+| vimmerby-a | a small red Småland farm with white corners, a carpenter shed, flag pole and wooden fence, early blue summer morning |
+| vimmerby-f | small red wooden houses with white corners along a cobbled lane in blue morning light |
+| hallevik-a | painted from photographs: the football ground Strandvallen in Hällevik on flat sandy land, low stands, lattice floodlight masts, pine belt, beach and the Baltic behind |
+| hallevik-f | the fishing harbour of Hällevik with small boats, red boathouses and a small white lighthouse in blue evening light |
 
 ## Källor
 

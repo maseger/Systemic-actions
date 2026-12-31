@@ -23,7 +23,7 @@ def sidor(P):
     sv = P['sprak'] == 'sv'; e = html.escape; slug = P['slug']; A = ROT / 'assets' / slug; (ROT / slug).mkdir(exist_ok=True)
     for f in GAMLA: (A / f).unlink(missing_ok=True)
     def paket(mobil):
-        nycklar = ['slug', 'sprak', 'pfx', 'namn', 'tag', 'resa', 'quiztext', 'kicker', 'bild', 'omg', 'bonus', 'tema', 'v']
+        nycklar = ['slug', 'sprak', 'pfx', 'namn', 'tag', 'resa', 'quiztext', 'kicker', 'bild', 'omg', 'bonus', 'tema', 'omrade', 'v']
         d = {k: P[k] for k in nycklar if k in P}
         if mobil: d['mobil'] = 1
         return json.dumps(d, ensure_ascii=False).replace('<', '\\u003c')
