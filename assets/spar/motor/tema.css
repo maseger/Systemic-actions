@@ -1,0 +1,12 @@
+/* Spelmotorn: teman. Ett paket med "tema": "<namn>" får färgerna härifrån; utan tema gäller ortsspårens skogsgröna i julklapp.css.
+   Lägg till ett tema: samma namn som i julklapp.css, plus rgb-värdena som genomskinliga ytor räknas ur. Bakgrunden före laddning står i TEMAN i scripts/trail/paket.py.
+   Direction, Ideas, text and design by MS, editing and generation by AI. */
+
+/* Midnatt: årets quiz. Nattblått, isblått och en glimt av guld. */
+:root[data-tema="nyar"] {
+  --forest: #12264A; --forest-2: #1E3E70; --moss: #3A5F96; --night: #081230;
+  --copper: #2A66AE; --copper-light: #9CCBF5; --cream: #EAF1FA; --cream-soft: #AABBD3;
+  --paper: #F0F5FB; --ink: #131D33;
+  --night-rgb: 8,18,48; --forest-rgb: 18,38,74; --ljus-rgb: 156,203,245; --mjuk-rgb: 170,187,211;
+  --streck: #0B1A3A; --dela-kant: #17305C; --glimt: #F4D58D;
+}

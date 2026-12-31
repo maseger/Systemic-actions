@@ -1,48 +1,48 @@
 /* Slutstationen (stod.js). Måtten följer tv.css: vh på liggande skärm, vw på stående. */
-#v-stod h1 { font-size: 9vh; outline: none; }
-#v-stod .ingress { font-size: 2.9vh; margin-bottom: 3vh; }
-.stodval { display: flex; justify-content: center; gap: 2vh; flex-wrap: wrap; }
-.stodkort { display: flex; flex-direction: column; align-items: center; gap: .3vh; min-width: 22vh; padding: 1.8vh 3vh; border-radius: 2.2vh; border: 1px solid var(--copper-light); background: rgba(15,33,27,.55); color: var(--cream); font-family: var(--serif); text-decoration: none; cursor: pointer; }
-.stodkort b { font-weight: 500; font-size: 4vh; line-height: 1.1; color: var(--copper-light); }
-.stodkort span { font-size: 2.1vh; color: var(--cream-soft); }
+#v-stod h1 { font-size: calc(9 * var(--vh)); outline: none; }
+#v-stod .ingress { font-size: calc(2.9 * var(--vh)); margin-bottom: calc(3 * var(--vh)); }
+.stodval { display: flex; justify-content: center; gap: calc(2 * var(--vh)); flex-wrap: wrap; }
+.stodkort { display: flex; flex-direction: column; align-items: center; gap: calc(.3 * var(--vh)); min-width: calc(22 * var(--vh)); padding: calc(1.8 * var(--vh)) calc(3 * var(--vh)); border-radius: calc(2.2 * var(--vh)); border: 1px solid var(--copper-light); background: rgba(var(--night-rgb,15,33,27),.55); color: var(--cream); font-family: var(--serif); text-decoration: none; cursor: pointer; }
+.stodkort b { font-weight: 500; font-size: calc(4 * var(--vh)); line-height: 1.1; color: var(--copper-light); }
+.stodkort span { font-size: calc(2.1 * var(--vh)); color: var(--cream-soft); }
 .stodkort[aria-pressed="true"] { background: var(--moss); }
 .stodkort:focus-visible, .stodslut a:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; }
-.stodkod { display: flex; align-items: center; justify-content: center; gap: 2.5vh; margin-top: 2.5vh; font-size: 2.3vh; text-align: left; }
+.stodkod { display: flex; align-items: center; justify-content: center; gap: calc(2.5 * var(--vh)); margin-top: calc(2.5 * var(--vh)); font-size: calc(2.3 * var(--vh)); text-align: left; }
 .stodkod p { max-width: 15em; line-height: 1.35; margin: 0; }
-.stodqr { background: var(--paper); border-radius: 1.6vh; padding: 1.4vh; width: 21vh; height: 21vh; flex: none; }
+.stodqr { background: var(--paper); border-radius: calc(1.6 * var(--vh)); padding: calc(1.4 * var(--vh)); width: calc(21 * var(--vh)); height: calc(21 * var(--vh)); flex: none; }
 .stodqr svg { width: 100%; height: 100%; display: block; }
-.stodnot { font-size: 1.9vh; color: var(--cream-soft); margin: 2.5vh auto 1vh; }
-.stodslut { margin: 0; } .stodslut .lank { margin: 0 1.2vh; }
+.stodnot { font-size: calc(1.9 * var(--vh)); color: var(--cream-soft); margin: calc(2.5 * var(--vh)) auto calc(1 * var(--vh)); }
+.stodslut { margin: 0; } .stodslut .lank { margin: 0 calc(1.2 * var(--vh)); }
 @media (orientation: portrait) {
-  body.staende #v-stod h1 { font-size: 12vw; }
-  body.staende #v-stod .ingress { font-size: 5vw; margin-bottom: 6vw; }
-  body.staende .stodval { flex-direction: column; gap: 3vw; }
-  body.staende .stodkort { flex-direction: row; justify-content: space-between; padding: 4vw 5vw; border-radius: 4vw; }
-  body.staende .stodkort b { font-size: 7vw; } body.staende .stodkort span { font-size: 4.6vw; }
-  body.staende .stodkod { font-size: 4.4vw; gap: 4vw; margin-top: 5vw; } body.staende .stodqr { width: 36vw; height: 36vw; border-radius: 3vw; padding: 2.5vw; }
-  body.staende .stodnot { font-size: 4vw; line-height: 1.45; margin: 6vw auto 3vw; }
-  body.staende .stodslut { display: flex; flex-direction: column; gap: 4vw; } body.staende .stodslut .lank { font-size: 4.4vw; margin: 0; }
+  body.staende #v-stod h1 { font-size: calc(12 * var(--vw)); }
+  body.staende #v-stod .ingress { font-size: calc(5 * var(--vw)); margin-bottom: calc(6 * var(--vw)); }
+  body.staende .stodval { flex-direction: column; gap: calc(3 * var(--vw)); }
+  body.staende .stodkort { flex-direction: row; justify-content: space-between; padding: calc(4 * var(--vw)) calc(5 * var(--vw)); border-radius: calc(4 * var(--vw)); }
+  body.staende .stodkort b { font-size: calc(7 * var(--vw)); } body.staende .stodkort span { font-size: calc(4.6 * var(--vw)); }
+  body.staende .stodkod { font-size: calc(4.4 * var(--vw)); gap: calc(4 * var(--vw)); margin-top: calc(5 * var(--vw)); } body.staende .stodqr { width: calc(36 * var(--vw)); height: calc(36 * var(--vw)); border-radius: calc(3 * var(--vw)); padding: calc(2.5 * var(--vw)); }
+  body.staende .stodnot { font-size: calc(4 * var(--vw)); line-height: 1.45; margin: calc(6 * var(--vw)) auto calc(3 * var(--vw)); }
+  body.staende .stodslut { display: flex; flex-direction: column; gap: calc(4 * var(--vw)); } body.staende .stodslut .lank { font-size: calc(4.4 * var(--vw)); margin: 0; }
 }
 
 /* Tackskärmen */
-.stodklar { margin-top: 2.4vh; font-size: 2.5vh; } .stodklar[hidden] { display: none; }
-#v-tack h1 { font-size: 9vh; outline: none; } #v-tack .ingress { font-size: 2.9vh; margin-bottom: 2.5vh; }
-.tackhjarta { position: relative; width: 15vh; margin: 0 auto 1.5vh; }
+.stodklar { margin-top: calc(2.4 * var(--vh)); font-size: calc(2.5 * var(--vh)); } .stodklar[hidden] { display: none; }
+#v-tack h1 { font-size: calc(9 * var(--vh)); outline: none; } #v-tack .ingress { font-size: calc(2.9 * var(--vh)); margin-bottom: calc(2.5 * var(--vh)); }
+.tackhjarta { position: relative; width: calc(15 * var(--vh)); margin: 0 auto calc(1.5 * var(--vh)); }
 .tackhjarta svg { display: block; width: 100%; fill: #d9694f; animation: tackslag 1.1s ease-in-out 4; }
 .tackhjarta i { position: absolute; left: 50%; top: 45%; opacity: 0; pointer-events: none; animation: tackbubbla 2.6s cubic-bezier(.15,.7,.4,1) both; }
 @keyframes tackslag { 0%, 60%, 100% { transform: scale(1); } 20% { transform: scale(1.14); } 40% { transform: scale(.97); } }
 @keyframes tackbubbla { 0% { opacity: 0; transform: translate(-50%,-50%) scale(.3); } 12% { opacity: 1; } 55% { opacity: 1; transform: translate(var(--x),var(--y)) rotate(calc(var(--r) / 2)); } 100% { opacity: 0; transform: translate(calc(var(--x) * 1.15),calc(var(--y) + 45vmin)) rotate(var(--r)); } }
 @media (prefers-reduced-motion: reduce) { .tackhjarta svg { animation: none; } }
-.onskefraga { font-family: var(--serif); font-weight: 500; font-size: 3.8vh; color: var(--copper-light); margin: 0 0 1vh; }
-.onska label { display: block; font-size: 2.2vh; color: var(--cream-soft); margin-bottom: 1.2vh; }
-.onskerad { display: flex; justify-content: center; gap: 1.5vh; } .onska[hidden] { display: none; }
-.onska input { font: inherit; font-size: 2.8vh; width: 44vh; min-width: 0; padding: .5em .8em; border-radius: 14px; border: 2px solid var(--moss); background: var(--night); color: var(--paper); }
-.onska input:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 2px; } .onska .knapp { font-size: 2.5vh; }
-.onskebesked { min-height: 1.4em; font-size: 2.5vh; margin: 1.5vh auto; color: var(--cream); overflow-wrap: anywhere; }
+.onskefraga { font-family: var(--serif); font-weight: 500; font-size: calc(3.8 * var(--vh)); color: var(--copper-light); margin: 0 0 calc(1 * var(--vh)); }
+.onska label { display: block; font-size: calc(2.2 * var(--vh)); color: var(--cream-soft); margin-bottom: calc(1.2 * var(--vh)); }
+.onskerad { display: flex; justify-content: center; gap: calc(1.5 * var(--vh)); } .onska[hidden] { display: none; }
+.onska input { font: inherit; font-size: calc(2.8 * var(--vh)); width: calc(44 * var(--vh)); min-width: 0; padding: .5em .8em; border-radius: 14px; border: 2px solid var(--moss); background: var(--night); color: var(--paper); }
+.onska input:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 2px; } .onska .knapp { font-size: calc(2.5 * var(--vh)); }
+.onskebesked { min-height: 1.4em; font-size: calc(2.5 * var(--vh)); margin: calc(1.5 * var(--vh)) auto; color: var(--cream); overflow-wrap: anywhere; }
 @media (orientation: portrait) {
-  body.staende .stodklar { font-size: 5vw; margin-top: 6vw; width: 100%; }
-  body.staende #v-tack h1 { font-size: 13vw; } body.staende #v-tack .ingress { font-size: 5vw; margin-bottom: 6vw; }
-  body.staende .tackhjarta { width: 26vw; margin: 16vw auto 6vw; } body.staende .onskefraga { font-size: 6.6vw; }
-  body.staende .onska label { font-size: 4.4vw; margin-bottom: 3vw; } body.staende .onskerad { flex-direction: column; gap: 3vw; }
-  body.staende .onska input { font-size: 5vw; width: 100%; } body.staende .onska .knapp { font-size: 5vw; } body.staende .onskebesked { font-size: 4.8vw; }
+  body.staende .stodklar { font-size: calc(5 * var(--vw)); margin-top: calc(6 * var(--vw)); width: 100%; }
+  body.staende #v-tack h1 { font-size: calc(13 * var(--vw)); } body.staende #v-tack .ingress { font-size: calc(5 * var(--vw)); margin-bottom: calc(6 * var(--vw)); }
+  body.staende .tackhjarta { width: calc(26 * var(--vw)); margin: calc(16 * var(--vw)) auto calc(6 * var(--vw)); } body.staende .onskefraga { font-size: calc(6.6 * var(--vw)); }
+  body.staende .onska label { font-size: calc(4.4 * var(--vw)); margin-bottom: calc(3 * var(--vw)); } body.staende .onskerad { flex-direction: column; gap: calc(3 * var(--vw)); }
+  body.staende .onska input { font-size: calc(5 * var(--vw)); width: 100%; } body.staende .onska .knapp { font-size: calc(5 * var(--vw)); } body.staende .onskebesked { font-size: calc(4.8 * var(--vw)); }
 }

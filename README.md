@@ -40,6 +40,24 @@ A family Christmas quiz in the style of *På spåret*, Swedish only and `noindex
 - Apple TV has no browser, so the screen page is shown by AirPlay screen mirroring from a Mac, iPad or iPhone in landscape. The start button unlocks audio for iOS, keeps the screen awake and asks for full screen; the page can also be added to the Home Screen to run without Safari's bars.
 - `/julklapp?prov` runs a fast silent rehearsal. `assets/julklapp/qr.js` is qrcode-generator 1.4.4 (MIT).
 
+## Sverigespåret in seven languages, and the newsletter
+
+`scripts/startsidor.py` writes `/sverigesparet` (Swedish) and `/sverigesparet/{en,es,fr,de,fi,ar}` plus a support page each; on sverigesparet.com they are `/`, `/en`, `/ar` … Texts: `assets/startsidor/sprak.json`; each trail's one-line description: `texter.json` (add the new trail there, otherwise the Swedish line is shown). Arabic is right-to-left. The quizzes themselves stay in Swedish. Season quizzes listed in `FORST` sit on top.
+
+The sign-up form posts to `/api/sparbrev` (double opt-in, nothing stored before the link is opened). Confirmed addresses go to Resend with the topic *Sverigespåret · Nya orter* and `spar_sprak`; letters are sent as a broadcast to the General segment with that topic, so unsubscribing is handled by Resend.
+
+### The map of Sweden and the travel passport
+
+`assets/startsidor/orter.json` holds each trail's place name, province and position. **Add a new trail there**, or `startsidor.py` stops with a KeyError. The three watercolour maps come from `scripts/sverigekarta.py` (run again only when a crop changes); each dot lands on the most detailed map that has room for it.
+
+The passport (`assets/spar/motor/pass.js`) stamps a trail when the final standings are shown. Stamps live in the browser's own storage: no account, nothing sent to a server. The games also run on systemicactions.com, a different origin from sverigesparet.com, so the link to the passport carries the stamps after `#pass=` and the start page merges them. The same link moves a passport to another device.
+
+### Clue of the day and Challenge a friend
+
+`assets/startsidor/dagens.js` picks one place a day from the date, so everyone gets the same one; season quizzes are left out and a place does not return within 30 days. The result and the streak stay in the browser. `?dag=20270101` shows another day when testing. Answers are judged by `assets/spar/motor/ratt.js`, the same code as in the games.
+
+`assets/spar/motor/utmana.js` adds *Utmana en vän* after the final standings: a link with the name and score after `#utmaning=`, never sent to a server. The receiver sees what to beat, and afterwards who won.
+
 ## Vretaspåret (`/vretasparet`)
 
 The same *På spåret* format as Julspåret, for the area around Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo and Dalby. Swedish only and `noindex`. `/vretasparet` is the screen, `/vretasparet/spela?k=KOD` the phone page behind the QR code.
@@ -236,6 +254,13 @@ The Vretaspåret game for Tyresö: Kumla herrgård, Tyresö centrum, Alby friluf
 - The narration was recorded as 21 takes and cut at the pauses (`ljud/`, 83 clips).
 - It shares the Supabase tables with the other games and keeps its own `localStorage` key. The `omg-*` surroundings watercolours are Vretaspåret's; the twenty place images and the map are logged in `assets/tyresosparet/bild/LOGG.md`.
 
+## Upplandsspåret (`/upplandssparet`)
+
+The Vretaspåret game for the province of Uppland, from lake Mälaren to the river Dalälven: Härkeberga kyrka, Skoklosters slott, Örbyhus slott, Älvkarleby, Lövstabruk, Dannemora gruva, Öregrund, Arholma, Pythagoras in Norrtälje and Vaxholms kastell. A package on the shared engine, built with `bygg_sv.py`; places that already have a part in another trail in Uppland are left out.
+
+- `assets/upplandssparet/innehall.py` is the single source. Sources for every part are listed in `assets/upplandssparet/bild/LOGG.md`: Länsstyrelsen i Uppsala län, Svenska kyrkan, Skoklosters slott, Örbyhus slott, Vattenfall, Norrtälje kommun and Wikipedia.
+- The twenty place images are made from photographs of the real places on Wikimedia Commons and compared with them; addresses and motifs are in `bild/motiv.json` and `bild/LOGG.md`.
+
 ## Start pages for sverigesparet.com and trailofplaces.com
 
 `/sverigesparet` lists the Swedish trails and `/trailofplaces` the English ones. `python3 scripts/startsidor.py` reads every trail's own `index.html`, makes the small cover images in `assets/startsidor/`, writes both pages and the redirects by host name in `vercel.json` (the domain root goes to its start page, `sverigesparet.com/nacka` to `/nackasparet`, `trailofplaces.com/boston` to `/boston-trail`). Run it again when a trail is added. All addresses on systemicactions.com work as before.
@@ -244,7 +269,17 @@ Below the trails the Swedish page shows the queue and lets a visitor wish for a 
 
 ## Building a new Swedish trail (`scripts/trail/bygg_sv.py`)
 
-New Swedish trails are built with the same tools as the English ones. `assets/<ort>sparet/innehall.py` holds `META` and ten places and calls `bygg_sv.py`, which checks the answers, turns numbers into Swedish words for the narration, and stamps the pages and code out of `scripts/trail/mall_sv/` (taken from Solnaspåret). `ljud.py`, `bilder.py`, `karta.py` and `prov.py` work for both languages. The trails made before 2026-12-30 have their own copies of the code and are not generated.
+**One engine, many packages.** All trails run on one engine, `assets/spar/motor/` (`start.js` loads the rest, `sida.js` holds the markup, `tv.js` the screen, `mobil.js` the phones, `dela.js` sharing). A trail is only a package: `assets/<slug>/paket.json` (names, texts, language, version), `innehall.js`, `sek.js`, `karta.js`, `ljud/` and `bild/`, plus two thin pages written by `python3 scripts/trail/paket.py <slug>|alla`. Swedish and English are the same engine; the package's `sprak` picks the language, and texts sit side by side as `S('svenska', 'English')` or `{svenska|English}`. When an engine file changes, raise `MOTOR` in `start.js` (never cached, see `vercel.json`) and every trail gets it at once. When a trail's content changes, run `paket.py <slug> hoj`. Never copy the engine into a trail. Julspåret (`/julklapp`) is an older game and not on the engine.
+
+**Three ways to play.** The start page offers *solo* (everything on one screen, no network), *a group on your phones* (`l-mobil`: the host's phone shows the QR code, reads aloud and plays too; the guests' phones show clue, picture and answers from `lage.ledtrad`, `lage.bild`, `lage.facit`) and *a group with a TV or computer* (`l-tv`: always landscape; on an upright phone the whole screen is drawn in an upright 16:9 frame). Sizes in `tv.css` and `stod.css` use `var(--vh)`/`var(--vw)` so that the frame can scale them; write new sizes the same way. If the host's own phone is locked or another app is opened, the game pauses.
+
+**Motion.** `rorelse.css` and `rorelse.js` follow Vreta Collective 3.0, "Interaktivt och rörelse": views glide in once (700 ms, 60 ms apart), a thread is drawn under headings, in the time bars and between the ten places on the map (1.2 s), at most 40 seeds drift around headings, cards tilt at most 4° and only with a mouse, buttons answer with a ring, the place picture turns from watercolour to photo (280 ms), and hit areas are about 44 px. Everything is off with `prefers-reduced-motion`. Use the variables `--snabb`, `--lugn`, `--inglid`, `--trad` for new motion.
+
+**Joining from elsewhere.** The lobby and the pause screen have *Kopiera länken* and *Dela länken* in both group modes. The link is the QR address plus `&distans`; with it a phone shows clue, picture and answers itself even when the game runs on a TV. The narration is only heard at the host's.
+
+**Pause.** The person who started the game pauses from the screen: the Paus/Pause button in the header, or the space bar. Everything timed uses `nu()` and `efter()` in `tv.js`, so sound, clues, the answer clock and the countdown after the answers all stop. Phones learn it from `lage.paus` and `lage.kvar`, lock the answer boxes and show that the clock is stopped.
+
+New Swedish trails are built with the same tools as the English ones. `assets/<ort>sparet/innehall.py` holds `META` and ten places and calls `bygg_sv.py`, which checks the answers, turns numbers into Swedish words for the narration, and writes the package. `ljud.py`, `bilder.py`, `karta.py` and `prov.py` work for both languages. The trails made before 2026-12-30 have their own copies of the code and are not generated.
 
 ## Last stop: support for the game (`assets/spar/stod.js`)
 
@@ -256,7 +291,7 @@ After choosing an amount the giver presses "Klart, jag har swishat" (Swish to a 
 
 The Vretaspåret game in English for American cities, at `/chicago-trail` and so on; see the Vretaspåret section for how the game works. Each city has its page in `<city>-trail/` and its content, narration, place images and map in `assets/<city>-trail/`.
 
-- `assets/<city>-trail/innehall.py` is the single source for a city: `META` (name, tagline) and ten places with five clues, three questions, answer patterns, image motifs and sources. Running it writes `innehall.js`, stamps the code out of the English template in `scripts/trail/mall/` (so `tv.js`, `mobil.js`, `dela.js`, `tv.css` and the two pages are generated, not edited by hand) and writes `bild/LOGG.md`. Numbers and years are written as digits on screen and turned into words for the narration by `scripts/trail/bygg.py`, which also checks that every answer matches its own pattern and no other place's.
+- `assets/<city>-trail/innehall.py` is the single source for a city: `META` (name, tagline) and ten places with five clues, three questions, answer patterns, image motifs and sources. Running it writes `innehall.js`, writes the package (the code is the shared engine) and writes `bild/LOGG.md`. Numbers and years are written as digits on screen and turned into words for the narration by `scripts/trail/bygg.py`, which also checks that every answer matches its own pattern and no other place's.
 - `scripts/trail/tagningar.py` splits the narration script into takes, `ljud.py` cuts the recorded takes into one clip per line (it transcribes each take with faster-whisper, fits the transcript to the script and cuts in the real silence before the next line) and writes `sek.js`, `bilder.py` turns the image originals into 1600 × 900 JPEGs, `karta.py` builds the map before the final standings, and `prov.py` plays a whole game locally with Playwright.
 - The sixteen surroundings watercolours shown during the clues are American scenes shared by all English trails, in `assets/trail/omg/`. The trails share the Supabase tables `vretasparet_spel` and `vretasparet_svar` with the Swedish games and keep their own `localStorage` keys.
 

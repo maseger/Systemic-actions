@@ -1,0 +1,77 @@
+/* Spelmotorn: rörelse och återkoppling, för skärmen och mobilen. Följer Vreta Collective 3.0, "Interaktivt och rörelse":
+   en väv som andas, lugn, med en tråd som löper igenom. Färger och typsnitt är Ortsspårens egna.
+   Direction, Ideas, text and design by MS, editing and generation by AI. */
+:root {
+  --snabb: 140ms cubic-bezier(.2,0,0,1);        /* hovring, tryck, fokus */
+  --lugn: 280ms cubic-bezier(.2,.7,.2,1);       /* byte av läge, vändning */
+  --inglid: 700ms cubic-bezier(.2,.7,.2,1);     /* innehåll som kommer in, 60 ms mellan syskon */
+  --trad: 1200ms cubic-bezier(.65,0,.35,1);     /* en tråd som ritas */
+}
+@keyframes glid { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes tona { from { opacity: 0; } to { opacity: 1; } }
+@keyframes trad { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Inglidning: bara när en vy visas (klassen .nyss sätts av rorelse.js). En omritning i samma vy syns direkt. */
+.nyss > *, .nyss .mitten > *, .nyss .lobby-v > *, .nyss .tre-h > *, .nyss .kartsida > * { animation: glid var(--inglid) both; animation-delay: calc(var(--i, 0) * 60ms); }
+.nyss > .mitten, .nyss > .lobby-v, .nyss > .tre-h, .nyss > .kartsida { animation: none; }
+.nyss table tr, .nyss .trefragor li, .nyss .kartlista li { animation: glid var(--inglid) both; animation-delay: calc(var(--i, 0) * 60ms + 120ms); }
+.poang span.ny, .niva.ny { animation: glid var(--lugn); }
+#bilder img.in { animation: tona var(--inglid) both; }
+.bilder img { position: absolute; inset: 0; }
+.panel { animation: panelin var(--lugn); } @keyframes panelin { from { transform: translateX(100%); } }
+.pausruta:not([hidden]) { animation: tona var(--lugn); } .pausruta:not([hidden]) > * { animation: glid var(--inglid) both; } .pausruta > :nth-child(2) { animation-delay: 60ms !important; } .pausruta > :nth-child(3) { animation-delay: 120ms !important; }
+
+/* Tråden: under rubriken, i tidmätarna, över kartan och medan sidan laddas */
+.vy h1:not(:empty), .pausruta h1, main h1:not(:empty) { position: relative; padding-bottom: .2em; }
+.vy h1:not(:empty)::after, .pausruta h1::after, main h1:not(:empty)::after { content: ""; position: absolute; bottom: 0; left: 0; width: 2.4em; height: max(2px, .02em); border-radius: 9px; background: linear-gradient(90deg, var(--copper-light), rgba(var(--ljus-rgb,224,165,122),.15)); transform-origin: left; }
+.mitten h1:not(:empty)::after, .pausruta h1::after, main h1:not(:empty)::after { left: calc(50% - 1.2em); }
+.nyss h1::after, .pausruta:not([hidden]) h1::after { animation: trad var(--trad) .2s both; }
+.tid { height: max(2px, calc(.35 * var(--vh, 1vh))); overflow: visible; } .tid.smal { height: max(2px, calc(.3 * var(--vh, 1vh))); }
+.tid i { position: relative; border-radius: 9px; }
+.tid i::after { content: ""; position: absolute; right: -4px; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%; background: var(--copper-light); box-shadow: 0 0 12px 2px rgba(var(--ljus-rgb,224,165,122),.5); }
+.tid i[style*="width: 0"]::after, .tid i:not([style])::after { opacity: 0; }
+.karttrad { position: absolute; inset: 0; width: 100%; height: 100%; } .karttrad path { fill: none; stroke: var(--streck,#12261d); stroke-width: .9; stroke-linecap: round; stroke-linejoin: round; opacity: .8; stroke-dasharray: 1; stroke-dashoffset: 0; animation: ritas var(--trad) .3s both; }
+@keyframes ritas { from { stroke-dashoffset: 1; } }
+.kartpunkt { animation: tona var(--lugn) both; }
+.laddar { position: fixed; left: 30vw; right: 30vw; top: 50%; height: 2px; background: var(--copper-light); border-radius: 9px; transform-origin: left; animation: trad var(--trad) infinite alternate; }
+
+/* Knappar och kort: lyft, tryck och en ring där man trycker */
+.knapp, .poangknapp, .valkort, .stodkort, .dom, .fart button, input { transition: transform var(--snabb), background-color var(--snabb), border-color var(--snabb), color var(--snabb), box-shadow var(--lugn), opacity var(--lugn); }
+.knapp { position: relative; overflow: hidden; }
+@media (hover: hover) { .knapp:not(:disabled):hover, .poangknapp:hover { transform: translateY(-2px); } .valkort:hover, .stodkort:hover { box-shadow: 0 14px 36px rgba(0,0,0,.35); border-color: var(--copper-light); } .dom:hover { border-color: var(--copper-light); } }
+.knapp:not(:disabled):active, .poangknapp:active, .valkort:active, .stodkort:active, .dom:active { transform: scale(.97); }
+.valkort, .stodkort { position: relative; overflow: hidden; }
+.ring { position: absolute; border-radius: 50%; pointer-events: none; background: var(--cream); opacity: .3; transform: scale(0); animation: ring var(--inglid) forwards; }
+@keyframes ring { to { transform: scale(2.4); opacity: 0; } }
+.lank { text-decoration: none; background-image: linear-gradient(var(--copper-light), var(--copper-light)), linear-gradient(rgba(var(--mjuk-rgb,175,187,179),.5), rgba(var(--mjuk-rgb,175,187,179),.5)); background-size: 0 2px, 100% 1px; background-position: 0 100%; background-repeat: no-repeat; transition: background-size var(--lugn), color var(--snabb); padding: .35em 0; }
+.lank:hover, .lank:focus-visible { background-size: 100% 2px, 100% 1px; color: var(--cream); }
+.knapp:focus-visible, .poangknapp:focus-visible, .lank:focus-visible, .dom:focus-visible, .valkort:focus-visible, .stodkort:focus-visible, .fart button:focus-visible, .vand:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--copper-light); outline-offset: 2px; }
+.fart button:focus-visible { outline-offset: -3px; }
+.klocka.snart { animation: none; }   /* sista tio sekunderna: färgen säger det, siffran står stilla så att den går att läsa */
+
+/* Klickytan är minst ungefär 44 px även när knappen ser mindre ut */
+.poangknapp, .dom, .lank { position: relative; } .poangknapp::before, .dom::before, .lank::before { content: ""; position: absolute; inset: -9px -5px; }
+@media (orientation: portrait) { body.staende .fart button { min-height: 44px; } body.staende .poangknapp { min-height: 34px; } body.staende .lank { min-height: 44px; }
+  body.staende .tre-v { width: 100%; } body.staende .bilder.sida.vandbar { display: block; flex: none; width: 100%; height: 50vw; margin-bottom: 6vw; } body.staende .vand { border-radius: 4vw; } body.staende .vandtips { font-size: 2.6vw; margin-top: 1.5vw; } }
+
+/* Vändning: platsens bild har akvarell på ena sidan och foto på den andra */
+.bilder.vandbar { overflow: visible; background: none; border: 0; perspective: 1200px; }
+.vand { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: none; color: inherit; border-radius: calc(2.5 * var(--vh)); transform-style: preserve-3d; transition: transform var(--lugn); }
+.vand[aria-pressed="true"] { transform: rotateY(180deg); }
+.vand img { border-radius: inherit; border: 1px solid var(--moss); backface-visibility: hidden; -webkit-backface-visibility: hidden; } .vand img + img { transform: rotateY(180deg); }
+.vandtips { position: absolute; left: 0; right: 0; top: 100%; margin: calc(1 * var(--vh)) 0 0; text-align: center; font-size: calc(1.4 * var(--vh)); color: var(--cream-soft); }
+
+/* Frön: högst 40, bara runt rubrikerna, aldrig bakom löptext */
+.fron { position: absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; opacity: 0; transition: opacity var(--inglid); -webkit-mask-image: radial-gradient(ellipse 62% 60% at 50% 50%, transparent 70%, #000 100%); mask-image: radial-gradient(ellipse 62% 60% at 50% 50%, transparent 70%, #000 100%); }
+.fron.pa { opacity: 1; }
+@media (orientation: portrait) { body.staende .fron { height: 42vw; -webkit-mask-image: linear-gradient(#000 40%, transparent); mask-image: linear-gradient(#000 40%, transparent); } }
+
+/* Mobilen: kvittot på svaret glider in */
+#mitt:not([hidden]) { animation: glid var(--lugn); } .gbild:not([hidden]) { animation: tona var(--inglid); } .pausrad:not([hidden]) { animation: glid var(--lugn); }
+
+/* Minskad rörelse: allt byts direkt och allt går att använda ändå */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .fron, .ring { display: none; } .laddar { animation: none; }
+  .knapp:hover, .knapp:active, .poangknapp:hover, .poangknapp:active, .valkort, .stodkort { transform: none !important; }
+}

@@ -87,6 +87,8 @@ for gid, m in medier.items():
             nasta, forra = hort[j][1], hort[j - 1][2] if j else 0.0
         kand = [(s, e) for s, e in tyst if e > forra - 0.35 and s < nasta + 0.35]
         if kand: s, e = max(kand, key=lambda x: x[1] - x[0]); granser.append((s + e) / 2)
+        elif [1 for s, e in tyst if nasta < s < nasta + 1.2 and e - s >= 0.35]:   # ordtiderna låg lite för tidigt: ta nästa tydliga paus
+            s, e = next((s, e) for s, e in tyst if nasta < s < nasta + 1.2 and e - s >= 0.35); granser.append((s + e) / 2); varningar.append('%s: klippt i nästa paus (%.1f s), kontrollera' % (nycklar[n], s))
         else: granser.append((forra + nasta) / 2); varningar.append('%s: ingen tydlig tystnad före repliken (%.1f s)' % (nycklar[n], nasta))
     granser.append(langd)
     for n, k in enumerate(nycklar):
