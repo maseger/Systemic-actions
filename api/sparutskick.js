@@ -2,7 +2,7 @@
 
 // Nyhetsbrevet när ett nytt spår har kommit ut (sverigesparet.com).
 // POST /api/sparutskick                 -> jämför spåren på sajten med breven i Resend och gör ett brev om det som är nytt.
-// GET  /api/sparutskick?visa=<slug>     -> visar hur brevet ser ut. Rör inte Resend.
+// GET  /api/sparutskick?visa=<slug>&sprak=sv|en -> brevet i webbläsaren, på det språk man väljer. Rör inte Resend.
 //
 // Brevet blir bara ett UTKAST i Resend tills miljövariabeln SPARBREV_SKICKA är "ja" i Vercel. Sätt den inte utan Mattias ja.
 // Adressen är öppen, men det går inte att styra innehållet: allt läses ur de spår som redan ligger på sajten, varje spår kommer med i ett
@@ -35,24 +35,28 @@ async function spar(slug, ort) {   // namn och beskrivning på båda språken, u
 }
 function rada(l, och) { return l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' ' + och + ' ' + l[l.length - 1]; }
 
-function brev(nya) {
-  const orter = nya.map((x) => x.ort), en = nya.filter((x) => x.en), F = "font-family:Georgia,'Times New Roman',serif;";
-  const amne = (nya.length > 1 ? 'Nya orter: ' : 'Ny ort: ') + rada(orter, 'och');
-  const kort = (x, l, knapp) => '<tr><td style="padding:0 0 26px;' + F + 'font-size:19px;line-height:1.5;color:#ECE7DC">' +
-    (l === 'sv' ? '<a href="' + SITE + '/' + x.slug + '?sprak=sv"><img src="' + SITE + '/assets/startsidor/' + x.slug + '.jpg" width="496" height="279" border="0" alt="" style="display:block;width:100%;max-width:496px;height:auto;border-radius:10px"></a>' : '') +
+const T = {   // ett språk i taget; länken överst öppnar samma brev i webbläsaren på det andra språket
+  sv: { nya: 'Nya orter: ', ny: 'Ny ort: ', och: 'och', flera: (n, o) => 'Nu går det att resa till ' + n + ' nya orter: ' + o + '.', en: (o) => 'Nu går det att resa till en ny ort: ' + o + '.', om: ' Tio platser, fem ledtrådar till varje och tre frågor när ni är framme.', spela: 'Spela', byt: 'In English', varfor: 'Du får brevet för att du har anmält dig på ', sluta: 'Avsluta brevet', hem: HOME },
+  en: { nya: 'New places: ', ny: 'New place: ', och: 'and', flera: (n, o) => 'There are ' + n + ' new places to visit: ' + o + '.', en: (o) => 'There is a new place to visit: ' + o + '.', om: ' Ten places, five clues to each and three questions when you arrive.', spela: 'Play', byt: 'På svenska', varfor: 'You get this letter because you signed up at ', sluta: 'Unsubscribe', hem: HOME + '/en' }
+};
+function brev(nya, l, webb) {
+  l = l === 'en' && nya.some((x) => x.en) ? 'en' : 'sv'; if (l === 'en') nya = nya.filter((x) => x.en);
+  const t = T[l], orter = nya.map((x) => x.ort), F = "font-family:Georgia,'Times New Roman',serif;", annat = l === 'sv' ? 'en' : 'sv', byta = l === 'en' || nya.some((x) => x.en);
+  const amne = (nya.length > 1 ? t.nya : t.ny) + rada(orter, t.och), hej = (nya.length > 1 ? t.flera(nya.length, rada(orter, t.och)) : t.en(orter[0])) + t.om, lank = SITE + '/api/sparutskick?visa=' + nya.map((x) => x.slug).join(',') + '&sprak=' + annat;
+  const kort = (x) => '<tr><td style="padding:0 0 26px;' + F + 'font-size:19px;line-height:1.5;color:#ECE7DC">' +
+    '<a href="' + SITE + '/' + x.slug + '?sprak=' + l + '"><img src="' + SITE + '/assets/startsidor/' + x.slug + '.jpg" width="496" height="279" border="0" alt="" style="display:block;width:100%;max-width:496px;height:auto;border-radius:10px"></a>' +
     '<p style="margin:14px 0 4px;font-size:26px;line-height:1.2;color:#E0A57A">' + esc(x[l].namn) + '</p><p style="margin:0 0 16px">' + esc(x[l].text) + '.</p>' +
-    '<p style="margin:0"><a href="' + SITE + '/' + x.slug + '?sprak=' + l + '" style="display:inline-block;background:#A65A2E;color:#F1EDE4;text-decoration:none;padding:12px 24px;border-radius:999px">' + knapp + '</a></p></td></tr>';
-  const html = '<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + esc(amne) + '</title></head><body style="margin:0;padding:0;background:#F1EDE4">' +
+    '<p style="margin:0"><a href="' + SITE + '/' + x.slug + '?sprak=' + l + '" style="display:inline-block;background:#A65A2E;color:#F1EDE4;text-decoration:none;padding:12px 24px;border-radius:999px">' + t.spela + '</a></p></td></tr>';
+  const html = '<!doctype html><html lang="' + l + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + esc(amne) + '</title></head><body style="margin:0;padding:0;background:#F1EDE4">' +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F1EDE4"><tr><td align="center" style="padding:28px 14px">' +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:560px;background:#183229;border-radius:14px"><tr><td style="padding:34px 32px">' +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">' +
-    '<tr><td style="padding:0 0 22px;' + F + 'font-size:19px;line-height:1.5;color:#ECE7DC"><p style="margin:0 0 18px;font-size:34px;line-height:1.1">Sverige<em style="color:#E0A57A">spåret</em></p><p style="margin:0">' +
-    (nya.length > 1 ? 'Nu går det att resa till ' + nya.length + ' nya orter: ' + esc(rada(orter, 'och')) + '.' : 'Nu går det att resa till en ny ort: ' + esc(orter[0]) + '.') + ' Tio platser, fem ledtrådar till varje och tre frågor när ni är framme.</p></td></tr>' +
-    nya.map((x) => kort(x, 'sv', 'Spela')).join('') +
-    (en.length ? '<tr><td lang="en" style="padding:22px 0;border-top:1px solid #2E5548;' + F + 'font-size:19px;line-height:1.5;color:#ECE7DC"><p style="margin:0;font-size:16px;color:#AFBBB3">In English</p><p style="margin:4px 0 0">' + (en.length > 1 ? 'New places to play.' : 'A new place to play.') + ' Ten places, five clues to each and three questions when you arrive.</p></td></tr>' + en.map((x) => kort(x, 'en', 'Play')).join('') : '') +
-    '<tr><td style="padding:20px 0 0;border-top:1px solid #2E5548;' + F + 'font-size:15px;line-height:1.5;color:#AFBBB3">Du får brevet för att du har anmält dig på <a href="' + HOME + '" style="color:#E0A57A">sverigesparet.com</a>. <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color:#E0A57A">Avsluta brevet</a><br><span lang="en">You signed up for this letter. <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color:#E0A57A">Unsubscribe</a></span></td></tr>' +
+    (byta ? '<tr><td align="right" style="padding:0 0 14px;' + F + 'font-size:17px"><a href="' + esc(lank) + '" lang="' + annat + '" style="display:inline-block;color:#ECE7DC;text-decoration:none;border:1px solid #AFBBB3;padding:9px 18px;border-radius:999px">' + t.byt + '</a></td></tr>' : '') +
+    '<tr><td style="padding:0 0 22px;' + F + 'font-size:19px;line-height:1.5;color:#ECE7DC"><p style="margin:0 0 18px;font-size:34px;line-height:1.1">Sverige<em style="color:#E0A57A">spåret</em></p><p style="margin:0">' + esc(hej) + '</p></td></tr>' +
+    nya.map(kort).join('') +
+    '<tr><td style="padding:20px 0 0;border-top:1px solid #2E5548;' + F + 'font-size:15px;line-height:1.5;color:#AFBBB3">' + (webb ? '<a href="' + t.hem + '" style="color:#E0A57A">sverigesparet.com</a>' : t.varfor + '<a href="' + t.hem + '" style="color:#E0A57A">sverigesparet.com</a>. <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color:#E0A57A">' + t.sluta + '</a>') + '</td></tr>' +
     '</table></td></tr></table></td></tr></table></body></html>';
-  const text = ['Sverigespåret', '', amne, ''].concat(...nya.map((x) => [x.sv.namn, x.sv.text + '.', SITE + '/' + x.slug + '?sprak=sv', '']), en.length ? ['In English', ''] : [], ...en.map((x) => [x.en.namn, x.en.text + '.', SITE + '/' + x.slug + '?sprak=en', '']), ['Avsluta brevet / Unsubscribe: {{{RESEND_UNSUBSCRIBE_URL}}}']).join('\n');
+  const text = ['Sverigespåret', ''].concat(byta ? [t.byt + ': ' + lank, ''] : [], [hej, ''], ...nya.map((x) => [x[l].namn, x[l].text + '.', SITE + '/' + x.slug + '?sprak=' + l, '']), [t.sluta + ': {{{RESEND_UNSUBSCRIBE_URL}}}']).join('\n');
   return { amne, html, text };
 }
 
@@ -92,9 +96,9 @@ module.exports = async (req, res) => {
     if (req.method === 'GET') {
       const orter = await json('/assets/startsidor/orter.json'), v = String((req.query && req.query.visa) || '').split(',').filter((s) => Object.prototype.hasOwnProperty.call(orter, s)).slice(0, PER_BREV);
       if (!v.length) return res.status(400).json({ ok: false, fel: 'visa=<slug>' });
-      const b = brev(await Promise.all(v.map((s) => spar(s, orter[s].ort))));
+      const b = brev(await Promise.all(v.map((s) => spar(s, orter[s].ort))), String((req.query && req.query.sprak) || 'sv'), true);
       res.setHeader('Content-Type', 'text/html; charset=utf-8'); res.setHeader('X-Robots-Tag', 'noindex');
-      return res.status(200).send(b.html.replace(/\{\{\{RESEND_UNSUBSCRIBE_URL\}\}\}/g, '#'));
+      return res.status(200).send(b.html);
     }
     if (req.method === 'POST') return res.status(200).json(Object.assign({ ok: true }, await utskick()));
     res.setHeader('Allow', 'GET, POST'); return res.status(405).json({ ok: false });
