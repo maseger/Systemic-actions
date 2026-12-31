@@ -217,6 +217,10 @@
   "guld": [
    "★ Guldstämpel: åk till en av platserna på riktigt, öppna spårets sida Läs mer och svara på bonusfrågan. Din position stannar i telefonen. Finns för:",
    "Sidorna berättar också svaren, så spela först."
+  ],
+  "tema": [
+   "Temaresor",
+   "Tio platser ur olika spår, samlade kring ett tema. En resa genom hela landet i stället för en enda trakt."
   ]
  },
  "en": {
@@ -437,6 +441,10 @@
   "guld": [
    "★ Gold stamp: go to one of the places for real, open the trail’s Read more page and answer the bonus question. Your location stays in your phone. Available for:",
    "The pages also give the answers, so play first."
+  ],
+  "tema": [
+   "Theme trips",
+   "Ten places from different trails, gathered around one theme. A journey through the whole country instead of a single area."
   ]
  },
  "es": {
@@ -657,6 +665,10 @@
   "guld": [
    "★ Sello de oro: visita de verdad uno de los lugares, abre la página de la ruta y responde a la pregunta extra. Tu ubicación no sale del teléfono. Disponible para:",
    "Las páginas, en inglés, también dan las respuestas, así que juega primero."
+  ],
+  "tema": [
+   "Viajes temáticos",
+   "Diez lugares de distintas rutas reunidos en torno a un tema. Un viaje por todo el país en lugar de una sola zona. En inglés."
   ]
  },
  "fr": {
@@ -877,6 +889,10 @@
   "guld": [
    "★ Tampon d’or : rendez-vous sur l’un des lieux, ouvrez la page du parcours et répondez à la question bonus. Votre position reste dans le téléphone. Disponible pour :",
    "Les pages, en anglais, donnent aussi les réponses : jouez d’abord."
+  ],
+  "tema": [
+   "Voyages à thème",
+   "Dix lieux tirés de différents parcours, réunis autour d’un thème. Un voyage à travers tout le pays plutôt qu’une seule région. En anglais."
   ]
  },
  "de": {
@@ -1097,6 +1113,10 @@
   "guld": [
    "★ Goldstempel: Fahr wirklich zu einem der Orte, öffne die Seite der Tour und beantworte die Bonusfrage. Dein Standort bleibt im Handy. Verfügbar für:",
    "Die Seiten auf Englisch verraten auch die Antworten, also spiel zuerst."
+  ],
+  "tema": [
+   "Themenreisen",
+   "Zehn Orte aus verschiedenen Touren rund um ein Thema. Eine Reise durch das ganze Land statt durch eine einzige Gegend. Auf Englisch."
   ]
  },
  "fi": {
@@ -1317,6 +1337,10 @@
   "guld": [
    "★ Kultaleima: käy oikeasti jossakin paikoista, avaa reitin sivu ja vastaa lisäkysymykseen. Sijaintisi pysyy puhelimessa. Saatavilla:",
    "Englanninkieliset sivut kertovat myös vastaukset, joten pelaa ensin."
+  ],
+  "tema": [
+   "Teemamatkat",
+   "Kymmenen paikkaa eri reiteiltä yhden teeman ympärillä. Matka koko maan halki yhden seudun sijaan. Englanniksi."
   ]
  },
  "ar": {
@@ -1537,6 +1561,10 @@
   "guld": [
    "★ الختم الذهبي: زُر أحد الأماكن فعلًا، وافتح صفحة المسار، وأجب عن السؤال الإضافي. موقعك يبقى في هاتفك. متوفر في:",
    "الصفحات بالإنجليزية وتكشف الإجابات أيضًا، لذا العب أولًا."
+  ],
+  "tema": [
+   "رحلات حسب الموضوع",
+   "عشرة أماكن من مسارات مختلفة يجمعها موضوع واحد. رحلة عبر البلاد كلها بدلًا من منطقة واحدة. باللغة الإنجليزية."
   ]
  }
 }

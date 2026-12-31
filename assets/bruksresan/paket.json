@@ -1,0 +1,34 @@
+{
+ "slug": "bruksresan",
+ "sprak": "sv",
+ "pfx": "TEMABRUK",
+ "namn": "Bruksresan",
+ "tag": "järn, olja, lera och ånga",
+ "resa": "frågeresa genom tio bruk och fabriker, från Gustavsberg till Ådalen",
+ "omrade": "genom bruk och fabriker",
+ "quiztext": "Bruksresan: en frågeresa genom tio bruk och fabriker, från Gustavsberg till Ådalen. Hur många platser känner du igen?",
+ "kicker": "BRUKSRESAN · TIO PLATSER I SVERIGE",
+ "tal": {
+  "intro": "Välkomna till Bruksresan. En frågeresa genom tio bruk och fabriker, från Gustavsberg till Ådalen. Varje del börjar med frågan: vart är vi på väg?",
+  "slut": "Det var den sista resan. Här är slutställningen."
+ },
+ "beskrivning": "En frågeresa genom tio bruk och fabriker, från Gustavsberg till Ådalen. Spela själv eller tävla i ett sällskap.",
+ "bild": "../../fagerstasparet/bild/engelsberg",
+ "omg": "/assets/vretasparet/bild/",
+ "andra": {
+  "sprak": "en",
+  "rubrik": "The Ironworks <em>Trail</em>",
+  "namn": "The Ironworks Trail",
+  "tag": "iron, oil, clay and steam",
+  "resa": "quiz journey through ten Swedish ironworks and factories, from Gustavsberg to Ådalen",
+  "omrade": "through ironworks and factories",
+  "quiztext": "The Ironworks Trail: a quiz journey through ten Swedish ironworks and factories, from Gustavsberg to Ådalen. How many of the places do you recognise?",
+  "kicker": "THE IRONWORKS TRAIL · TEN PLACES IN SWEDEN",
+  "tal": {
+   "intro": "Welcome to The Ironworks Trail. A quiz journey through ten Swedish ironworks and factories, from Gustavsberg to Ådalen. Every part begins with the question: where are we going?",
+   "slut": "That was the last journey. Here are the final standings."
+  }
+ },
+ "v": 2,
+ "summa": "db725f5af927"
+}

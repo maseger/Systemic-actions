@@ -84,6 +84,12 @@ After the final standings a player can add the score to a home place (`assets/sp
 
 *On the spot*: on the Read more pages, whoever stands at the place gets a bonus question and a gold stamp. `assets/lasmer/paplats.json` holds position, radius, question and answer. The browser's location is asked for only on a press, compared in the phone and never stored or sent. Gold stamps live in `localStorage` (`sparguld`); the passport link carries them as `g.<slug>.<place>.<date>`, and `assets/startsidor/guld.js` shows them. Private houses have a large radius so that nobody needs to go up to them.
 
+### Theme trips, and the letter about new trails
+
+`assets/tema/teman.json` gathers ten places from different trails around a theme: Slottsresan, Kyrkoresan, Bruksresan, Naturresan and Forntidsresan. `python3 scripts/tema.py` writes each one as a thin package (`/slottsresan` and so on). Clues and questions are copied from the trails, pictures and narration are used where they already are: the image names point into the trails' folders, and `SparTema` in `sek.js` tells `tv.js` where each clip is. **Run it again, and then `startsidor.py`, when a trail that is part of a theme has changed.** The introduction and the closing line have no narration. Theme trips do not count in the passport or Place against place.
+
+`api/sparutskick.js` makes the letter about new trails. After a push to `main` that changes `orter.json`, `.github/workflows/sparbrev.yml` waits for Vercel and calls it. It compares the trails on the site with the letters already in Resend (the slugs are in the broadcast's name), and makes one letter in Swedish and English about what is new, at most one a day. **The letter stays a draft until the environment variable `SPARBREV_SKICKA` is `ja` in Vercel, which needs Mattias' yes.** `GET /api/sparutskick?visa=<slug>` shows what a letter looks like.
+
 ## Vretaspåret (`/vretasparet`)
 
 The same *På spåret* format as Julspåret, for the area around Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo and Dalby. Swedish only and `noindex`. `/vretasparet` is the screen, `/vretasparet/spela?k=KOD` the phone page behind the QR code.

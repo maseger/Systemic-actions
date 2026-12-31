@@ -1,0 +1,34 @@
+{
+ "slug": "slottsresan",
+ "sprak": "sv",
+ "pfx": "TEMASLOTT",
+ "namn": "Slottsresan",
+ "tag": "tio slott, från Skåne till Gävle",
+ "resa": "frågeresa genom tio svenska slott, från Sofiero till Gävle",
+ "omrade": "genom svenska slott",
+ "quiztext": "Slottsresan: en frågeresa genom tio svenska slott, från Sofiero till Gävle. Hur många platser känner du igen?",
+ "kicker": "SLOTTSRESAN · TIO PLATSER I SVERIGE",
+ "tal": {
+  "intro": "Välkomna till Slottsresan. En frågeresa genom tio svenska slott, från Sofiero till Gävle. Varje del börjar med frågan: vart är vi på väg?",
+  "slut": "Det var den sista resan. Här är slutställningen."
+ },
+ "beskrivning": "En frågeresa genom tio svenska slott, från Sofiero till Gävle. Spela själv eller tävla i ett sällskap.",
+ "bild": "../../ekerosparet/bild/drottningholm",
+ "omg": "/assets/vretasparet/bild/",
+ "andra": {
+  "sprak": "en",
+  "rubrik": "The Castle <em>Trail</em>",
+  "namn": "The Castle Trail",
+  "tag": "ten castles, from Skåne to Gävle",
+  "resa": "quiz journey through ten Swedish castles, from Sofiero to Gävle",
+  "omrade": "through Swedish castles",
+  "quiztext": "The Castle Trail: a quiz journey through ten Swedish castles, from Sofiero to Gävle. How many of the places do you recognise?",
+  "kicker": "THE CASTLE TRAIL · TEN PLACES IN SWEDEN",
+  "tal": {
+   "intro": "Welcome to The Castle Trail. A quiz journey through ten Swedish castles, from Sofiero to Gävle. Every part begins with the question: where are we going?",
+   "slut": "That was the last journey. Here are the final standings."
+  }
+ },
+ "v": 2,
+ "summa": "e47b627f0274"
+}
