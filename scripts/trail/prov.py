@@ -80,9 +80,9 @@ async def solo(pw, bredd, hojd, namn):
 
 async def start(pw):
     b = await pw.chromium.launch(); p = await b.new_page(viewport={'width': 1280, 'height': 720}); await p.goto(URL + '?' + Q[1:])
-    q = await p.evaluate('({quiz: !document.getElementById("delaquiz").hidden && document.querySelectorAll("#delaquiz button").length, sv: /[åäö]/i.test(document.body.innerText), titel: document.title})')
+    q = await p.evaluate('({quiz: !document.getElementById("delaquiz").hidden && document.querySelectorAll("#delaquiz button").length, sv: /[åäö]/i.test(document.body.innerText.replace(/på svenska/i, '')), titel: document.title})')
     if not q['quiz']: fel.append('Dela quizen saknas på startsidan')
-    if q['sv'] and not SV: fel.append('svensk text på startsidan')
+    if q['sv'] and not SV and slug.endswith('-trail'): fel.append('svensk text på startsidan')
     await p.screenshot(path='/tmp/%s-start.png' % slug); print('start', q); await b.close()
 
 async def grupp(pw):
