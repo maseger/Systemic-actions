@@ -19,7 +19,7 @@ window.SODER_DELAR = [
    },
    {
     "q": "In which palace has the royal couple lived since the early 1980s?",
-    "facit": "Drottningholm |",
+    "facit": "Drottningholm",
     "ratt": "drottningholm"
    },
    {
@@ -43,17 +43,17 @@ window.SODER_DELAR = [
   "fragor": [
    {
     "q": "Which saint kills the dragon in the sculpture?",
-    "facit": "Saint George |",
+    "facit": "Saint George",
     "ratt": "goran|george|georg"
    },
    {
     "q": "Which royal couple were married here in June 2010?",
-    "facit": "Crown Princess Victoria and Prince Daniel |",
+    "facit": "Crown Princess Victoria and Prince Daniel",
     "ratt": "victoria|daniel"
    },
    {
     "q": "Wordplay with a long jump: big in Greek has become a prefix for a million. Which prefix?",
-    "facit": "Mega |",
+    "facit": "Mega",
     "ratt": "mega"
    }
   ]
@@ -72,17 +72,17 @@ window.SODER_DELAR = [
   "fragor": [
    {
     "q": "Which nobleman, who lost his father in the bloodbath, became king of Sweden in 1523?",
-    "facit": "Gustav Vasa |",
+    "facit": "Gustav Vasa",
     "ratt": "vasa|gustav eriksson"
    },
    {
     "q": "Which museum about a world-famous prize is in the old stock exchange?",
-    "facit": "The Nobel Prize Museum |",
+    "facit": "The Nobel Prize Museum",
     "ratt": "nobel"
    },
    {
     "q": "Wordplay with a long jump: a square is a piazza in Italian. Drop a letter and get a dish. Which one?",
-    "facit": "Pizza |",
+    "facit": "Pizza",
     "ratt": "pizza|pitza"
    }
   ]
@@ -101,17 +101,17 @@ window.SODER_DELAR = [
   "fragor": [
    {
     "q": "Who is said to have nailed his theses to a church door in Wittenberg in 1517?",
-    "facit": "Martin Luther |",
+    "facit": "Martin Luther",
     "ratt": "luther"
    },
    {
     "q": "Which town in Dalarna grew up around the great copper mountain?",
-    "facit": "Falun |",
+    "facit": "Falun",
     "ratt": "falun"
    },
    {
     "q": "Wordplay with a long jump: change the end of the merchant's last name and get a Russian revolutionary, murdered in Mexico in 1940. Who?",
-    "facit": "Trotsky |",
+    "facit": "Trotsky",
     "ratt": "trotsk|trotzk"
    }
   ]
@@ -130,17 +130,17 @@ window.SODER_DELAR = [
   "fragor": [
    {
     "q": "Which monarch of that time is not buried here, but in St Peter's in Rome?",
-    "facit": "Queen Christina |",
+    "facit": "Queen Christina",
     "ratt": "kristina|christina"
    },
    {
     "q": "Which order, founded by a saint from Assisi, did the Greyfriars belong to?",
-    "facit": "The Franciscans |",
+    "facit": "The Franciscans",
     "ratt": "francis|fransis"
    },
    {
     "q": "Wordplay with a long jump: a knight. What was the talking car in the TV series Knight Rider called?",
-    "facit": "KITT |",
+    "facit": "KITT",
     "ratt": "\\bkitt?\\b"
    }
   ]
@@ -169,7 +169,7 @@ window.SODER_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: a sluss is a lock. Change one letter and end up by a Scottish lake. What is the monster there called?",
-    "facit": "Nessie (the Loch Ness Monster) |",
+    "facit": "Nessie (the Loch Ness Monster)",
     "ratt": "ness"
    }
   ]
@@ -198,7 +198,7 @@ window.SODER_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: the man in the name led his people across a sea without getting wet, according to the Bible. Which one?",
-    "facit": "The Red Sea |",
+    "facit": "The Red Sea",
     "ratt": "roda havet|red sea"
    }
   ]
@@ -217,7 +217,7 @@ window.SODER_DELAR = [
   "fragor": [
    {
     "q": "The church is named after the mother of Karl X Gustav. In which Danish town did he make peace in 1658?",
-    "facit": "Roskilde |",
+    "facit": "Roskilde",
     "ratt": "roskilde"
    },
    {
@@ -227,7 +227,7 @@ window.SODER_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: change a couple of letters in the name and get a hurricane. Which American city did it flood in 2005?",
-    "facit": "New Orleans |",
+    "facit": "New Orleans",
     "ratt": "orleans"
    }
   ]
@@ -246,7 +246,7 @@ window.SODER_DELAR = [
   "fragor": [
    {
     "q": "What is the great beer festival held every autumn in that city called?",
-    "facit": "Oktoberfest |",
+    "facit": "Oktoberfest",
     "ratt": "oktoberfest|october"
    },
    {
@@ -256,7 +256,7 @@ window.SODER_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: in Italian Munich is called Monaco. Which princely family rules the other Monaco?",
-    "facit": "Grimaldi |",
+    "facit": "Grimaldi",
     "ratt": "grimaldi"
    }
   ]
@@ -275,7 +275,7 @@ window.SODER_DELAR = [
   "fragor": [
    {
     "q": "Which device was used at Sweden's last execution, which took place here in 1910?",
-    "facit": "The guillotine |",
+    "facit": "The guillotine",
     "ratt": "giljotin|guillotin"
    },
    {
@@ -285,7 +285,7 @@ window.SODER_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: translate the name into English and end up on an island by the Atlantic. In which American state is it?",
-    "facit": "New York (Long Island) |",
+    "facit": "New York (Long Island)",
     "ratt": "new york|newyork"
    }
   ]

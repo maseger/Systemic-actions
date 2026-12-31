@@ -24,7 +24,7 @@ window.GOTLAND_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: which band sang in 1979 that it was just another brick in it?",
-    "facit": "Pink Floyd |",
+    "facit": "Pink Floyd",
     "ratt": "floyd"
    }
   ]
@@ -43,7 +43,7 @@ window.GOTLAND_DELAR = [
   "fragor": [
    {
     "q": "What was the minister on the lorry called, who became prime minister the following year?",
-    "facit": "Olof Palme |",
+    "facit": "Olof Palme",
     "ratt": "palme"
    },
    {
@@ -72,7 +72,7 @@ window.GOTLAND_DELAR = [
   "fragor": [
    {
     "q": "What are the dripstones called that hang down from the ceiling of a cave?",
-    "facit": "Stalactites |",
+    "facit": "Stalactites",
     "ratt": "stalaktit|stalactit"
    },
    {
@@ -82,7 +82,7 @@ window.GOTLAND_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: in a famous allegory from antiquity prisoners sit chained in a cave and see only shadows. Which philosopher told it?",
-    "facit": "Plato |",
+    "facit": "Plato",
     "ratt": "platon|plato\\b"
    }
   ]
@@ -106,12 +106,12 @@ window.GOTLAND_DELAR = [
    },
    {
     "q": "Cement is mixed with sand, stone and water. What is the finished building material called?",
-    "facit": "Concrete |",
+    "facit": "Concrete",
     "ratt": "betong|concrete"
    },
    {
     "q": "Wordplay with a long jump: worn out. Which blue fabric, named after the French town of Nîmes, is often sold already worn?",
-    "facit": "Denim |",
+    "facit": "Denim",
     "ratt": "denim|jeans"
    }
   ]
@@ -140,7 +140,7 @@ window.GOTLAND_DELAR = [
    },
    {
     "q": "Wordplay with a long jump, literally: in which country did the world's first commercial bungy jump open, in 1988?",
-    "facit": "New Zealand |",
+    "facit": "New Zealand",
     "ratt": "nya zeeland|new zealand|nya zealand|nya seland"
    }
   ]
@@ -164,12 +164,12 @@ window.GOTLAND_DELAR = [
    },
    {
     "q": "Gotland's limestone was formed in a geological period named after a Celtic people in Wales. Which one?",
-    "facit": "The Silurian |",
+    "facit": "The Silurian",
     "ratt": "silur"
    },
    {
     "q": "Wordplay with a long jump: one more hammer. Which artist had a giant hit in 1990 with U Can't Touch This?",
-    "facit": "MC Hammer |",
+    "facit": "MC Hammer",
     "ratt": "hammer"
    }
   ]
@@ -188,17 +188,17 @@ window.GOTLAND_DELAR = [
   "fragor": [
    {
     "q": "Which order of monks did the house belong to?",
-    "facit": "The Cistercians |",
+    "facit": "The Cistercians",
     "ratt": "cisterc|cisters|sisters|sisterc"
    },
    {
     "q": "In which play by Shakespeare does the main character say: to be, or not to be?",
-    "facit": "Hamlet |",
+    "facit": "Hamlet",
     "ratt": "hamlet"
    },
    {
     "q": "Wordplay with a long jump: read Roma backwards and get the Roman god of love. What is his counterpart among the Greeks called?",
-    "facit": "Eros |",
+    "facit": "Eros",
     "ratt": "\\beros\\b"
    }
   ]
@@ -217,7 +217,7 @@ window.GOTLAND_DELAR = [
   "fragor": [
    {
     "q": "What is the hammer of the god of thunder called?",
-    "facit": "Mjölnir |",
+    "facit": "Mjölnir",
     "ratt": "mjolner|mjolnir|mjollnir"
    },
    {
@@ -227,7 +227,7 @@ window.GOTLAND_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: the god of thunder became a comic book hero and a film star. What is his brother and constant opponent called, the god of lies?",
-    "facit": "Loki |",
+    "facit": "Loki",
     "ratt": "loke|loki"
    }
   ]
@@ -246,7 +246,7 @@ window.GOTLAND_DELAR = [
   "fragor": [
    {
     "q": "Which area in the USA, protected in 1872, is usually considered the world's first national park?",
-    "facit": "Yellowstone |",
+    "facit": "Yellowstone",
     "ratt": "yellowstone|yellow stone"
    },
    {
@@ -275,17 +275,17 @@ window.GOTLAND_DELAR = [
   "fragor": [
    {
     "q": "Which country lies closest due south of here, on the other side of the Baltic?",
-    "facit": "Poland |",
+    "facit": "Poland",
     "ratt": "polen|poland|polska"
    },
    {
     "q": "Most asteroids orbit in a belt between Mars and another planet. Which one?",
-    "facit": "Jupiter |",
+    "facit": "Jupiter",
     "ratt": "jupiter"
    },
    {
     "q": "Wordplay with a long jump: Ho is the chemical symbol for an element named after Stockholm. What is it called?",
-    "facit": "Holmium |",
+    "facit": "Holmium",
     "ratt": "holmium"
    }
   ]

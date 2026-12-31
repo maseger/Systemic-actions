@@ -24,7 +24,7 @@ window.ALANDS_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: read the name in English and you get a market. Which Scottish economist wrote about an invisible hand?",
-    "facit": "Adam Smith |",
+    "facit": "Adam Smith",
     "ratt": "\\badam\\b|smith"
    }
   ]
@@ -43,7 +43,7 @@ window.ALANDS_DELAR = [
   "fragor": [
    {
     "q": "What was the architect, born in Berlin, called?",
-    "facit": "Carl Ludvig Engel |",
+    "facit": "Carl Ludvig Engel",
     "ratt": "engel"
    },
    {
@@ -53,7 +53,7 @@ window.ALANDS_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: change the o in post to an e, and you get a pest. Which French author wrote The Plague?",
-    "facit": "Albert Camus |",
+    "facit": "Albert Camus",
     "ratt": "[ck]amus?\\b"
    }
   ]
@@ -72,17 +72,17 @@ window.ALANDS_DELAR = [
   "fragor": [
    {
     "q": "What was the shipowner who bought her called?",
-    "facit": "Gustaf Erikson |",
+    "facit": "Gustaf Erikson",
     "ratt": "eri[ck]+s+on"
    },
    {
     "q": "Mariehamn was founded in 1861. Which tsar gave the town its name, after his wife Maria?",
-    "facit": "Alexander II |",
+    "facit": "Alexander II",
     "ratt": "ale[xk]+s?ander"
    },
    {
     "q": "Wordplay with a long jump: Pomerania has also given its name to a small fluffy dog. Which queen made the breed popular in Britain?",
-    "facit": "Victoria |",
+    "facit": "Victoria",
     "ratt": "vi[ck]toria"
    }
   ]
@@ -106,12 +106,12 @@ window.ALANDS_DELAR = [
    },
    {
     "q": "The Norwegian king fell in a battle in 1030. Where was it fought?",
-    "facit": "Stiklestad |",
+    "facit": "Stiklestad",
     "ratt": "sti[ck]+e?le?sta"
    },
    {
     "q": "Wordplay with a long jump: the parish name is like jumala, Finnish for god. What is the god of thunder called in Finnish mythology?",
-    "facit": "Ukko |",
+    "facit": "Ukko",
     "ratt": "\\bu[kc]+o"
    }
   ]
@@ -130,17 +130,17 @@ window.ALANDS_DELAR = [
   "fragor": [
    {
     "q": "What was the painter who founded the artists' colony called?",
-    "facit": "Victor Westerholm |",
+    "facit": "Victor Westerholm",
     "ratt": "[wv]+esterhol+m"
    },
    {
     "q": "The Swedish member J.A.G. Acke married Eva. Her father was one of Finland's most loved writers of fairy tales. What was he called?",
-    "facit": "Zacharias Topelius |",
+    "facit": "Zacharias Topelius",
     "ratt": "topeli"
    },
    {
     "q": "Wordplay with a long jump: the painter's house in the village was called Tomtebo, home of the gnomes. Which Swedish author wrote and drew Children of the Forest, about a family just like that?",
-    "facit": "Elsa Beskow |",
+    "facit": "Elsa Beskow",
     "ratt": "bes[ck]o[wv]|elsa"
    }
   ]
@@ -164,12 +164,12 @@ window.ALANDS_DELAR = [
    },
    {
     "q": "The very highest point on Åland lies further east and is 129 metres. What is it called?",
-    "facit": "Orrdalsklint |",
+    "facit": "Orrdalsklint",
     "ratt": "or+dal"
    },
    {
     "q": "Wordplay with a long jump: a Greek god had horns and the feet of a goat, and could frighten anyone. The word panic comes from his name. What was he called?",
-    "facit": "Pan |",
+    "facit": "Pan",
     "ratt": "\\bpan\\b"
    }
   ]
@@ -193,12 +193,12 @@ window.ALANDS_DELAR = [
    },
    {
     "q": "His wife was the daughter of a soldier, and became queen. What was she called?",
-    "facit": "Karin Månsdotter |",
+    "facit": "Karin Månsdotter",
     "ratt": "karin|mansdot"
    },
    {
     "q": "Wordplay with a long jump: the king is said to have died from poisoned pea soup. Which sweet liqueur is often drunk warm with pea soup in Sweden?",
-    "facit": "Punsch |",
+    "facit": "Punsch",
     "ratt": "punsch|punch"
    }
   ]
@@ -222,12 +222,12 @@ window.ALANDS_DELAR = [
    },
    {
     "q": "In an attack here, Charles Lucas threw a burning shell overboard. Which British medal did he receive, as the very first?",
-    "facit": "The Victoria Cross |",
+    "facit": "The Victoria Cross",
     "ratt": "vi[ck]toria"
    },
    {
     "q": "Wordplay with a long jump: another battle in the same war has given its name to a hat that covers almost the whole face. What is it called?",
-    "facit": "Balaclava |",
+    "facit": "Balaclava",
     "ratt": "bala[ck]lava"
    }
   ]
@@ -251,7 +251,7 @@ window.ALANDS_DELAR = [
    },
    {
     "q": "What is the red granite that much of Åland is made of called? The name is Finnish.",
-    "facit": "Rapakivi |",
+    "facit": "Rapakivi",
     "ratt": "rapa"
    },
    {
@@ -285,7 +285,7 @@ window.ALANDS_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: from seal hunters it is a short step to a sealed deal. Who wrote the play Death of a Salesman?",
-    "facit": "Arthur Miller |",
+    "facit": "Arthur Miller",
     "ratt": "mil+er"
    }
   ]

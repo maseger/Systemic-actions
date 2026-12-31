@@ -14,7 +14,7 @@ window.FAGERSTA_DELAR = [
   "fragor": [
    {
     "q": "The lake Barken is divided into Norra and Södra Barken. Which place lies by the strait between them?",
-    "facit": "Söderbärke |",
+    "facit": "Söderbärke",
     "ratt": "soderbarke"
    },
    {
@@ -53,7 +53,7 @@ window.FAGERSTA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: the bun in warm milk is called hetvägg, hot wall. Which British band released the album The Wall in 1979?",
-    "facit": "Pink Floyd |",
+    "facit": "Pink Floyd",
     "ratt": "pink ?floyd|floyd"
    }
   ]
@@ -72,12 +72,12 @@ window.FAGERSTA_DELAR = [
   "fragor": [
    {
     "q": "What was the engineer called, whose measure of hardness still bears his name?",
-    "facit": "Johan August Brinell |",
+    "facit": "Johan August Brinell",
     "ratt": "brinell|brinel"
    },
    {
     "q": "Which rock band from here, in black and white suits, broke through with Hate to Say I Told You So?",
-    "facit": "The Hives |",
+    "facit": "The Hives",
     "ratt": "hives"
    },
    {
@@ -111,7 +111,7 @@ window.FAGERSTA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: west. Which western hero rode through The Good, the Bad and the Ugly, although he has east in his last name?",
-    "facit": "Clint Eastwood |",
+    "facit": "Clint Eastwood",
     "ratt": "eastwood|clint"
    }
   ]
@@ -130,17 +130,17 @@ window.FAGERSTA_DELAR = [
   "fragor": [
    {
     "q": "Which river, followed by the Strömsholm Canal, flows through the lake on its way to Mälaren?",
-    "facit": "Kolbäcksån |",
+    "facit": "Kolbäcksån",
     "ratt": "kolback"
    },
    {
     "q": "Lake ore gives iron. What is the chemical symbol for iron in the periodic table?",
-    "facit": "Fe |",
+    "facit": "Fe",
     "ratt": "^fe$|\\bfe\\b"
    },
    {
     "q": "Wordplay with a long jump: not a man in sight. Which group sang Gimme! Gimme! Gimme! A Man After Midnight?",
-    "facit": "ABBA |",
+    "facit": "ABBA",
     "ratt": "abba"
    }
   ]
@@ -159,7 +159,7 @@ window.FAGERSTA_DELAR = [
   "fragor": [
    {
     "q": "The church belongs to a diocese with its cathedral in a town by Lake Mälaren. Which town?",
-    "facit": "Västerås |",
+    "facit": "Västerås",
     "ratt": "vasteras"
    },
    {
@@ -188,17 +188,17 @@ window.FAGERSTA_DELAR = [
   "fragor": [
    {
     "q": "The miner who gave the place its name is said to have been the grandfather of a rebel leader in the 1430s. Which one?",
-    "facit": "Engelbrekt Engelbrektsson |",
+    "facit": "Engelbrekt Engelbrektsson",
     "ratt": "engelbre[kc]"
    },
    {
     "q": "Which UN organisation decides on the World Heritage List?",
-    "facit": "Unesco |",
+    "facit": "Unesco",
     "ratt": "unesco"
    },
    {
     "q": "Wordplay with a long jump: the city of angels is Los Angeles. Which basketball team there is named after lakes?",
-    "facit": "Los Angeles Lakers |",
+    "facit": "Los Angeles Lakers",
     "ratt": "lakers"
    }
   ]
@@ -217,12 +217,12 @@ window.FAGERSTA_DELAR = [
   "fragor": [
    {
     "q": "The lamp oil was called fotogen in Swedish. What is it called in the USA?",
-    "facit": "Kerosene |",
+    "facit": "Kerosene",
     "ratt": "k[ea]rosen|kerosin"
    },
    {
     "q": "In which American state was the first commercial oil well drilled, in 1859?",
-    "facit": "Pennsylvania |",
+    "facit": "Pennsylvania",
     "ratt": "penn?s[yi]lvania"
    },
    {
@@ -251,12 +251,12 @@ window.FAGERSTA_DELAR = [
    },
    {
     "q": "What is the waste product called, often glassy and black or blue-green, that is left over when iron is made?",
-    "facit": "Slag |",
+    "facit": "Slag",
     "ratt": "slagg|slag\\b"
    },
    {
     "q": "Wordplay with a long jump: keep the hammer. Which rapper in very wide trousers asked us not to touch, in U Can't Touch This?",
-    "facit": "MC Hammer |",
+    "facit": "MC Hammer",
     "ratt": "hammer"
    }
   ]
@@ -285,7 +285,7 @@ window.FAGERSTA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: drums. What was the drummer in the Beatles called?",
-    "facit": "Ringo Starr |",
+    "facit": "Ringo Starr",
     "ratt": "ringo|starr|starkey"
    }
   ]

@@ -14,12 +14,12 @@ window.LOSANGELES_DELAR = [
   "fragor": [
    {
     "q": "Coast Starlight går norrut längs Stillahavskusten. I vilken stad i delstaten Washington slutar den?",
-    "facit": "Seattle |",
+    "facit": "Seattle",
     "ratt": "seattle"
    },
    {
     "q": "Vem regisserade Blade Runner?",
-    "facit": "Ridley Scott |",
+    "facit": "Ridley Scott",
     "ratt": "scott"
    },
    {
@@ -72,7 +72,7 @@ window.LOSANGELES_DELAR = [
   "fragor": [
    {
     "q": "Järnarbetet visades på en världsutställning innan det sattes på plats. I vilken stad, 1893?",
-    "facit": "Chicago |",
+    "facit": "Chicago",
     "ratt": "chicago"
    },
    {
@@ -101,7 +101,7 @@ window.LOSANGELES_DELAR = [
   "fragor": [
    {
     "q": "Vem spelade Mia i La La Land, och fick en Oscar för det?",
-    "facit": "Emma Stone |",
+    "facit": "Emma Stone",
     "ratt": "stone|emma"
    },
    {
@@ -111,7 +111,7 @@ window.LOSANGELES_DELAR = [
    },
    {
     "q": "Ordlek med långt hopp: från änglar till basebollaget Angels. I vilken stad, intill Disneyland, spelar de?",
-    "facit": "Anaheim |",
+    "facit": "Anaheim",
     "ratt": "anaheim"
    }
   ]
@@ -130,17 +130,17 @@ window.LOSANGELES_DELAR = [
   "fragor": [
    {
     "q": "Vilket lag vann den första Super Bowl, i januari 1967?",
-    "facit": "Green Bay Packers |",
+    "facit": "Green Bay Packers",
     "ratt": "packers|green bay"
    },
    {
     "q": "1984 vann en amerikan fyra guld här: på två sprintsträckor, i längdhopp och stafett. Vem?",
-    "facit": "Carl Lewis |",
+    "facit": "Carl Lewis",
     "ratt": "lewis"
    },
    {
     "q": "Ordlek med långt hopp: från Trojans till den trojanska hästen. Vilken grekisk hjälte sägs ha kommit på den?",
-    "facit": "Odysseus |",
+    "facit": "Odysseus",
     "ratt": "odysseus|odyseus|ulysses|ulises"
    }
   ]
@@ -188,7 +188,7 @@ window.LOSANGELES_DELAR = [
   "fragor": [
    {
     "q": "Lloyd Wrights far var en ännu mer berömd arkitekt. Vem?",
-    "facit": "Frank Lloyd Wright |",
+    "facit": "Frank Lloyd Wright",
     "ratt": "frank"
    },
    {
@@ -217,12 +217,12 @@ window.LOSANGELES_DELAR = [
   "fragor": [
    {
     "q": "En pendel i hallen visar att jorden snurrar. Vilken fransk fysiker är den uppkallad efter?",
-    "facit": "Léon Foucault |",
+    "facit": "Léon Foucault",
     "ratt": "foucault|foucalt|foucoult"
    },
    {
     "q": "Sex astronomer står på monumentet på gräsmattan. Vem av dem ställdes inför inkvisitionen 1633?",
-    "facit": "Galileo Galilei |",
+    "facit": "Galileo Galilei",
     "ratt": "galile"
    },
    {
@@ -246,7 +246,7 @@ window.LOSANGELES_DELAR = [
   "fragor": [
    {
     "q": "Vilken byggherre skapade badorten, och har gett namn åt en boulevard i närheten?",
-    "facit": "Abbot Kinney |",
+    "facit": "Abbot Kinney",
     "ratt": "kinney|kinnie"
    },
    {
@@ -280,12 +280,12 @@ window.LOSANGELES_DELAR = [
    },
    {
     "q": "Ett stort grått slagskepp är museum i San Pedros hamn. Vilken delstat är hon uppkallad efter?",
-    "facit": "Iowa |",
+    "facit": "Iowa",
     "ratt": "iowa"
    },
    {
     "q": "Ordlek med långt hopp: från en fyr till en roman från 1927, Mot fyren. Vem skrev den?",
-    "facit": "Virginia Woolf |",
+    "facit": "Virginia Woolf",
     "ratt": "woolf|wolf|wolfe"
    }
   ]

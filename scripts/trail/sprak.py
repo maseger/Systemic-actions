@@ -28,7 +28,7 @@ def bygg(slug):
             if o.get('vyer'): d['vyer'] = o['vyer']
         elif rad[0] == '?':
             q, r = rad[1:].rsplit(' = ', 1); f, _, m = r.partition(' | '); o = alla[d['id']]['fragor'][len(d['fragor'])]
-            d['fragor'].append(dict(q=q.strip(), facit=f.strip(), ratt=m.strip() or o['ratt']))
+            d['fragor'].append(dict(q=q.strip(), facit=f.rstrip('| ').strip(), ratt=m.strip() or o['ratt']))
         else: n, t = rad.split(' ', 1); d['steg'][n] = t.strip()
     for i, d in ut.items():
         if list(d['steg']) != ['10', '8', '6', '4', '2'] or len(d['fragor']) != 3: fel.append('%s: %s, %d frågor' % (i, list(d['steg']), len(d['fragor'])))

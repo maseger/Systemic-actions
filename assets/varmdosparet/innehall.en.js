@@ -14,17 +14,17 @@ window.VARMDO_DELAR = [
   "fragor": [
    {
     "q": "Stig Lindberg designed a dinner service in 1960 with green leaves in rows. What is it called?",
-    "facit": "Berså |",
+    "facit": "Berså",
     "ratt": "bersa"
    },
    {
     "q": "What is the white clay called that is the most important raw material in porcelain?",
-    "facit": "Kaolin (china clay) |",
+    "facit": "Kaolin (china clay)",
     "ratt": "kaolin"
    },
    {
     "q": "Wordplay with a long jump: one more Gustaf. In Swedish that is the name of an orange, lazy comic-strip cat. What is he called in English?",
-    "facit": "Garfield |",
+    "facit": "Garfield",
     "ratt": "garfield|garfild"
    }
   ]
@@ -43,7 +43,7 @@ window.VARMDO_DELAR = [
   "fragor": [
    {
     "q": "Who directed The Seventh Seal, which opened in 1957?",
-    "facit": "Ingmar Bergman |",
+    "facit": "Ingmar Bergman",
     "ratt": "bergman"
    },
    {
@@ -53,7 +53,7 @@ window.VARMDO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: from one cave to another. Which Greek philosopher wrote the allegory of the cave?",
-    "facit": "Plato |",
+    "facit": "Plato",
     "ratt": "platon?\\b"
    }
   ]
@@ -72,7 +72,7 @@ window.VARMDO_DELAR = [
   "fragor": [
    {
     "q": "What is the company called that the founder Björn Jakobson started in 1961?",
-    "facit": "BabyBjörn |",
+    "facit": "BabyBjörn",
     "ratt": "baby ?bjorn"
    },
    {
@@ -111,7 +111,7 @@ window.VARMDO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: one more bear. Which bear lives in the Hundred Acre Wood and loves honey?",
-    "facit": "Winnie-the-Pooh |",
+    "facit": "Winnie-the-Pooh",
     "ratt": "puh|pooh"
    }
   ]
@@ -130,17 +130,17 @@ window.VARMDO_DELAR = [
   "fragor": [
    {
     "q": "Which Swedish canal was opened in 1832 and runs between Mem by the Baltic and Sjötorp by Lake Vänern?",
-    "facit": "Göta Canal |",
+    "facit": "Göta Canal",
     "ratt": "gota"
    },
    {
     "q": "What is the canal that connects the Mediterranean with the Red Sea called?",
-    "facit": "The Suez Canal |",
+    "facit": "The Suez Canal",
     "ratt": "sue[sz]"
    },
    {
     "q": "Wordplay with a long jump: ström is also a current. In which unit is electric current measured?",
-    "facit": "Ampere |",
+    "facit": "Ampere",
     "ratt": "amp"
    }
   ]
@@ -159,7 +159,7 @@ window.VARMDO_DELAR = [
   "fragor": [
    {
     "q": "The belfry is from 1809. Which part of the country did Sweden lose the same year, in the peace of Fredrikshamn?",
-    "facit": "Finland |",
+    "facit": "Finland",
     "ratt": "finland"
    },
    {
@@ -169,7 +169,7 @@ window.VARMDO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: värme is heat. Which temperature scale begins at absolute zero?",
-    "facit": "Kelvin |",
+    "facit": "Kelvin",
     "ratt": "kelvin"
    }
   ]
@@ -193,7 +193,7 @@ window.VARMDO_DELAR = [
    },
    {
     "q": "Camping in comfort is called glamping. Which two words is it made up of?",
-    "facit": "Glamorous and camping |",
+    "facit": "Glamorous and camping",
     "ratt": "glam.*camp|camp.*glam"
    },
    {
@@ -222,12 +222,12 @@ window.VARMDO_DELAR = [
    },
    {
     "q": "What is the island on the other side of Oxdjupet called, where the younger fort is?",
-    "facit": "Rindö |",
+    "facit": "Rindö",
     "ratt": "rind ?o"
    },
    {
     "q": "Wordplay with a long jump: Oxdjupet, the Ox Deep. Which English university city has a name that means a crossing place for oxen?",
-    "facit": "Oxford |",
+    "facit": "Oxford",
     "ratt": "oxford"
    }
   ]
@@ -246,7 +246,7 @@ window.VARMDO_DELAR = [
   "fragor": [
    {
     "q": "Which large island does the ocean race round that finishes here every summer?",
-    "facit": "Gotland |",
+    "facit": "Gotland",
     "ratt": "gotland"
    },
    {
@@ -256,7 +256,7 @@ window.VARMDO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: sand. Which band released the song Enter Sandman in 1991?",
-    "facit": "Metallica |",
+    "facit": "Metallica",
     "ratt": "metal+ica"
    }
   ]
@@ -280,12 +280,12 @@ window.VARMDO_DELAR = [
    },
    {
     "q": "What was the match king called, who died in Paris in 1932?",
-    "facit": "Ivar Kreuger |",
+    "facit": "Ivar Kreuger",
     "ratt": "ivar|kreuger|kruger|kryger"
    },
    {
     "q": "Wordplay with a long jump: noise is measured in decibels. Which inventor has given his name to the unit?",
-    "facit": "Alexander Graham Bell |",
+    "facit": "Alexander Graham Bell",
     "ratt": "\\bbell\\b"
    }
   ]

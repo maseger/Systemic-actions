@@ -14,17 +14,17 @@ window.SKANE_DELAR = [
   "fragor": [
    {
     "q": "What is the seaside resort and harbour close by called, three kilometres away?",
-    "facit": "Mölle |",
+    "facit": "Mölle",
     "ratt": "\\bmolle\\b"
    },
    {
     "q": "The large lenses are of a type named after a French physicist. What is the type of lens called?",
-    "facit": "Fresnel lens |",
+    "facit": "Fresnel lens",
     "ratt": "fresnel|frenel|fresnell"
    },
    {
     "q": "Wordplay with a long jump: which author wrote the novel To the Lighthouse?",
-    "facit": "Virginia Woolf |",
+    "facit": "Virginia Woolf",
     "ratt": "wo+l+f|virginia"
    }
   ]
@@ -48,12 +48,12 @@ window.SKANE_DELAR = [
    },
    {
     "q": "In 1979 the first concert was held in the park. Which famous soprano from Skåne sang?",
-    "facit": "Birgit Nilsson |",
+    "facit": "Birgit Nilsson",
     "ratt": "nils+on|birgit"
    },
    {
     "q": "Wordplay with a long jump: rhododendron begins almost like a Greek island. What is the giant statue that stood there in antiquity called?",
-    "facit": "The Colossus of Rhodes |",
+    "facit": "The Colossus of Rhodes",
     "ratt": "[kc]olos+"
    }
   ]
@@ -72,7 +72,7 @@ window.SKANE_DELAR = [
   "fragor": [
    {
     "q": "What was the astronomer who lived here called?",
-    "facit": "Tycho Brahe |",
+    "facit": "Tycho Brahe",
     "ratt": "brahe|tycho|tyko"
    },
    {
@@ -82,7 +82,7 @@ window.SKANE_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: Venus is also the first name of a tennis star. What is her sister called, who has won Wimbledon too?",
-    "facit": "Serena Williams |",
+    "facit": "Serena Williams",
     "ratt": "ser+ena"
    }
   ]
@@ -111,7 +111,7 @@ window.SKANE_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: an ås without its ring is an as, a Norse god. Which of them has a hammer called Mjölnir?",
-    "facit": "Thor |",
+    "facit": "Thor",
     "ratt": "\\bth?or\\b"
    }
   ]
@@ -130,17 +130,17 @@ window.SKANE_DELAR = [
   "fragor": [
    {
     "q": "What is the giant in the tale called?",
-    "facit": "Finn |",
+    "facit": "Finn",
     "ratt": "\\bfin+\\b"
    },
    {
     "q": "Which medieval Christmas carol does the clock play?",
-    "facit": "In dulci jubilo |",
+    "facit": "In dulci jubilo",
     "ratt": "dul[cks]+i|jubilo"
    },
    {
     "q": "Wordplay with a long jump: crypt comes from a word for hidden. Which made-up substance, often green, makes Superman weak?",
-    "facit": "Kryptonite |",
+    "facit": "Kryptonite",
     "ratt": "[kc]r[yi]pton"
    }
   ]
@@ -159,7 +159,7 @@ window.SKANE_DELAR = [
   "fragor": [
    {
     "q": "Under what title is the Scottish prisoner known, earl of what?",
-    "facit": "Bothwell |",
+    "facit": "Bothwell",
     "ratt": "bot+h?wel|hepburn"
    },
    {
@@ -193,12 +193,12 @@ window.SKANE_DELAR = [
    },
    {
     "q": "The woman who modelled for the statue became the grandmother of an American film star, known from Kill Bill. Who?",
-    "facit": "Uma Thurman |",
+    "facit": "Uma Thurman",
     "ratt": "\\buma\\b|t+h?urman"
    },
    {
     "q": "Wordplay with a long jump: huk sounds like Huck. Who wrote the book about Huckleberry Finn?",
-    "facit": "Mark Twain |",
+    "facit": "Mark Twain",
     "ratt": "twain|tvain|clemens"
    }
   ]
@@ -217,7 +217,7 @@ window.SKANE_DELAR = [
   "fragor": [
    {
     "q": "Which Danish island can you see from here in clear weather?",
-    "facit": "Bornholm |",
+    "facit": "Bornholm",
     "ratt": "bornhol"
    },
    {
@@ -227,7 +227,7 @@ window.SKANE_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: what is the singer in the rock group that rolls called?",
-    "facit": "Mick Jagger |",
+    "facit": "Mick Jagger",
     "ratt": "jag+er|\\bmick\\b"
    }
   ]
@@ -246,7 +246,7 @@ window.SKANE_DELAR = [
   "fragor": [
    {
     "q": "What was the German master builder called, who also worked on Lund Cathedral?",
-    "facit": "Adam van Düren |",
+    "facit": "Adam van Düren",
     "ratt": "du+ren|dyren"
    },
    {
@@ -256,7 +256,7 @@ window.SKANE_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: all that glitters is not gold. What is the chemical symbol for gold?",
-    "facit": "Au |",
+    "facit": "Au",
     "ratt": "^(det ar )?a ?u$|\\bau\\b|\\baurum\\b"
    }
   ]
@@ -280,12 +280,12 @@ window.SKANE_DELAR = [
    },
    {
     "q": "The organ front from 1631 is famous. What was the organ builder called?",
-    "facit": "Johan Lorentz |",
+    "facit": "Johan Lorentz",
     "ratt": "loren[tzs]+"
    },
    {
     "q": "Wordplay with a long jump: in which film from 1999 is a hacker in black leather named just like the church?",
-    "facit": "The Matrix |",
+    "facit": "The Matrix",
     "ratt": "matrix"
    }
   ]

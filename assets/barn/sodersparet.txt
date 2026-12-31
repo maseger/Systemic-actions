@@ -1,0 +1,91 @@
+# Lätt läge för barn: Söderspåret. Direction, Ideas, text and design by MS, editing and generation by AI.
+== slottet
+10 | Vi ska till ett jättestort hus med mer än 600 rum. | We are going to a huge building with more than 600 rooms.
+8 | Här låg en borg för länge sedan. Den brann ner. | There was a castle here long ago. It burned down.
+6 | Soldater i fina uniformer går vakt utanför. | Soldiers in fine uniforms stand guard outside.
+4 | Kungen arbetar här. | The king works here.
+2 | Ett hus där en kung bor kallas slott. Det här är kungens slott i Stockholm. | A building where a king lives is called a palace. This is the king's palace in Stockholm.
+? | Vad har en kung på huvudet på gamla bilder? (Krona, keps eller cykelhjälm) | Krona | What does a king wear on his head in old pictures? (Crown, cap or bicycle helmet) | Crown
+? | Vilket djur brukar kallas djurens konung? (Lejonet, musen eller grodan) | Lejonet | Which animal is called the king of the animals? (The lion, the mouse or the frog) | The lion
+? | Vem är gift med kungen? (Drottningen, riddaren eller kocken) | Drottningen | Who is married to the king? (The queen, the knight or the cook) | The queen
+== storkyrkan
+10 | Vi ska till ett hus som är över 700 år gammalt. | We are going to a building that is over 700 years old.
+8 | Här inne sitter en riddare på sin häst. Han är gjord av trä. | Inside, a knight sits on his horse. He is made of wood.
+6 | Riddaren slåss mot en drake! | The knight is fighting a dragon!
+4 | En prinsessa gifte sig här. Hon heter Victoria. | A princess got married here. Her name is Victoria.
+2 | Det är en kyrka, och den är stor. Säg stor och sedan kyrkan. | It is a church, and it is great. Its name is Storkyrkan, the Great Church.
+? | Vad kan en drake i sagan spruta? (Eld, saft eller såpbubblor) | Eld | What can a dragon breathe in fairy tales? (Fire, juice or soap bubbles) | Fire
+? | Vad rider en riddare på? (En häst, en ko eller en cykel) | En häst | What does a knight ride? (A horse, a cow or a bicycle) | A horse
+? | Vad har man på fingret när man har gift sig? (En ring, en sko eller en mössa) | En ring | What do you wear on your finger when you are married? (A ring, a shoe or a hat) | A ring
+== stortorget
+10 | Vi ska till en öppen plats mitt i gamla staden. | We are going to an open place in the middle of the old town.
+8 | Runt om står gamla hus i rött, gult och grönt. | Old houses in red, yellow and green stand around it.
+6 | Mitt på platsen finns en brunn. | There is a well in the middle.
+4 | Till jul brukar det finnas en marknad här. | At Christmas there is usually a market here.
+2 | En sådan plats kallas torg, och det här är stort. | A place like this is called a square, torg in Swedish, and this one is stor, which means big.
+? | Vad hämtar man i en brunn? (Vatten, sand eller godis) | Vatten | What do you get from a well? (Water, sand or sweets) | Water
+? | Vad dricker man varm när det är kallt ute? (Choklad, sjövatten eller såpa) | Choklad | What do you drink warm when it is cold outside? (Chocolate, lake water or soap) | Chocolate
+? | Vilken färg får man av gult och blått? (Grönt, rött eller vitt) | Grönt | Which colour do you get from yellow and blue? (Green, red or white) | Green
+== trotzig
+10 | Vi ska till en gata där man inte kan åka bil. | We are going to a street where you cannot drive a car.
+8 | Här finns en trappa med 36 steg. | There are 36 steps here.
+6 | Det är så trångt att du kan ta på båda väggarna samtidigt! | It is so narrow that you can touch both walls at the same time!
+4 | Det är den smalaste gränden i hela Stockholm. | It is the narrowest alley in all of Stockholm.
+2 | Den har namn efter en man som hette Mårten Trotzig. | It is named after a man called Mårten Trotzig.
+? | Vad är motsatsen till smal? (Bred, blöt eller blå) | Bred | What is the opposite of narrow? (Wide, wet or blue) | Wide
+? | Hur många är tre tior och sex till? (36, 12 eller 100) | 36 | How many are three tens and six more? (36, 12 or 100) | 36
+? | Vilket djur kan gå genom det minsta hålet? (Myran, hästen eller elefanten) | Myran | Which animal can get through the smallest hole? (The ant, the horse or the elephant) | The ant
+== riddarholmskyrkan
+10 | Vi ska till en liten ö där många kungar är begravda. | We are going to a small island where many kings are buried.
+8 | Först bodde munkar i grå kläder här. | First, friars in grey clothes lived here.
+6 | Tornet har en svart spira med hål i, som spets. | The tower has a black spire full of holes, like lace.
+4 | Blixten slog ner i tornet en gång, och det började brinna. | Lightning once struck the tower, and it caught fire.
+2 | Det är en kyrka. Ön heter som en riddare och en holme: Riddarholmen. | It is a church. The island is called Riddarholmen, the knights' island.
+? | Vad hör man efter en blixt? (Åska, musik eller skratt) | Åska | What do you hear after lightning? (Thunder, music or laughter) | Thunder
+? | Vad har en riddare på sig? (Rustning, pyjamas eller badbyxor) | Rustning | What does a knight wear? (Armour, pyjamas or swimming trunks) | Armour
+? | Vad är en holme? (En liten ö, en stor bil eller en hög sten) | En liten ö | What is an islet? (A small island, a big car or a tall stone) | A small island
+== slussen
+10 | Vi ska till en plats där en sjö möter havet. | We are going to a place where a lake meets the sea.
+8 | Här åker båtar hiss! Vattnet lyfter dem upp eller sänker dem ner. | Boats take a lift here! The water raises them up or lowers them down.
+6 | Förr drog hästar i portarna för att öppna dem. | Long ago, horses pulled the gates open.
+4 | En stor bro i guldfärg går över vattnet. | A big gold-coloured bridge crosses the water.
+2 | En hiss för båtar kallas sluss. Säg det ordet och lägg till en. | A lift for boats is called a lock, sluss in Swedish. The place is called Slussen.
+? | Vad åker man på vatten med? (Båt, buss eller tåg) | Båt | What do you travel on water in? (A boat, a bus or a train) | A boat
+? | Hur smakar vattnet i havet? (Salt, sött eller surt) | Salt | What does sea water taste like? (Salty, sweet or sour) | Salty
+? | Vad åker man upp i ett högt hus med? (Hiss, kanot eller släde) | Hiss | What takes you up in a tall building? (A lift, a canoe or a sledge) | A lift
+== mosebacke
+10 | Vi ska till en plats högt uppe, där man ser nästan hela stan. | We are going to a place high up where you can see almost the whole city.
+8 | Förr snurrade väderkvarnar här. | Windmills used to turn here.
+6 | Här finns ett torn av tegel. Det var fullt av vatten! | There is a brick tower here. It was full of water!
+4 | Här ligger en teater. | There is a theatre here.
+2 | Namnet är Mose och sedan ordet backe. | The name is Mose followed by backe, the Swedish word for hill.
+? | Vad får en väderkvarn att snurra? (Vinden, månen eller en hund) | Vinden | What makes a windmill turn? (The wind, the moon or a dog) | The wind
+? | Vad gör man på en teater? (Tittar på skådespelare, badar eller handlar mat) | Tittar på skådespelare | What do you do at a theatre? (Watch actors, swim or buy food) | Watch actors
+? | Vad är roligast att åka nerför en backe på vintern? (Pulka, soffa eller stege) | Pulka | What is most fun to ride down a hill in winter? (A sledge, a sofa or a ladder) | A sledge
+== katarina
+10 | Vi ska till ett hus med ett runt tak, högt uppe på ett berg. | We are going to a building with a round roof, high up on a hill.
+8 | Huset har namn efter en kungs mamma. | It is named after the mother of a king.
+6 | Det har brunnit två gånger. Båda gångerna byggde man upp det igen. | It has burned down twice. Both times it was built up again.
+4 | Det är en kyrka. | It is a church.
+2 | Kyrkan har ett flicknamn som börjar på Kata och slutar på rina. | The church has a girl's name that begins with Kata and ends with rina.
+? | Vem kommer och släcker när det brinner? (Brandkåren, bagaren eller tandläkaren) | Brandkåren | Who comes to put out a fire? (The fire brigade, the baker or the dentist) | The fire brigade
+? | Vad slår man in en spik med? (Hammare, sked eller kudde) | Hammare | What do you hit a nail with? (A hammer, a spoon or a pillow) | A hammer
+? | Vilken form har en boll? (Rund, fyrkantig eller platt) | Rund | What shape is a ball? (Round, square or flat) | Round
+== munchenbryggeriet
+10 | Vi ska till ett hus vid vattnet som ser ut som en borg. | We are going to a building by the water that looks like a castle.
+8 | Det är byggt av röda tegelstenar. | It is built of red bricks.
+6 | Förr var det en fabrik. Man tog is från sjön för att kyla det man gjorde. | It used to be a factory. They took ice from the lake to cool what they made.
+4 | Här gjorde man öl, en dryck för vuxna. Det kallas att brygga. | Beer, a drink for grown-ups, was made here. That is called brewing.
+2 | Huset heter som en stad i Tyskland, München, och sedan bryggeriet. | It is named after a city in Germany, München, followed by bryggeriet, the brewery.
+? | Vad är is gjort av? (Vatten, glas eller socker) | Vatten | What is ice made of? (Water, glass or sugar) | Water
+? | I vilket land ligger staden München? (Tyskland, Kina eller Brasilien) | Tyskland | In which country is the city of Munich? (Germany, China or Brazil) | Germany
+? | Vilken färg har en tegelsten oftast? (Röd, lila eller blå) | Röd | What colour is a brick usually? (Red, purple or blue) | Red
+== langholmen
+10 | Vi ska till en grön ö mitt i stan, där man kan bada. | We are going to a green island in the middle of the city, where you can swim.
+8 | Förr var här bara berg. De som bodde här bar hit jord och planterade 3 000 träd. | It used to be bare rock. The people kept here carried in soil and planted 3,000 trees.
+6 | Ön var ett fängelse i 250 år. | The island was a prison for 250 years.
+4 | Nu är fängelset ett hotell. Du kan sova i en cell och har en egen nyckel! | Now the prison is a hotel. You can sleep in a cell and have your own key!
+2 | Ön är inte kort, den är lång. Namnet är lång och sedan holmen. | The island is not short, it is long: Långholmen, the long island.
+? | Vad öppnar man en låst dörr med? (Nyckel, gaffel eller penna) | Nyckel | What do you open a locked door with? (A key, a fork or a pen) | A key
+? | Vad behöver ett träd för att växa? (Vatten, glass eller strumpor) | Vatten | What does a tree need to grow? (Water, ice cream or socks) | Water
+? | Vad är motsatsen till lång? (Kort, varm eller glad) | Kort | What is the opposite of long? (Short, warm or happy) | Short

@@ -3,13 +3,13 @@
 "nackasparet": {
  "hellasgarden": [59.29025, 18.16009, 500, "Vad heter sjön nedanför bastun?", "What is the name of the lake below the sauna?", "Källtorpssjön", "kalltorp"],
  "nackagard": [59.29831, 18.14659, 400, "Vad hänger på ladugårdens gavel?", "What hangs on the gable of the barn?", "En vällingklocka (a bell)", "klocka|bell"],
- "jaktslottet": [59.3040, 18.1200, 700, "Vad heter monteringshallen från 1908, där motorer byggdes?", "What is the name of the assembly hall from 1908, where engines were built?", "Dieselverkstaden", "diesel"],
+ "jaktslottet": [59.304, 18.12, 700, "Vad heter monteringshallen från 1908, där motorer byggdes?", "What is the name of the assembly hall from 1908, where engines were built?", "Dieselverkstaden", "diesel"],
  "svindersvik": [59.31032, 18.13006, 400, "I vilken stil är husen byggda, den som var på modet på 1740-talet?", "In which style are the houses built, the one in fashion in the 1740s?", "Rokoko (rococo)", "rokoko|rococo"],
  "danvikshem": [59.31519, 18.11777, 450, "Vad är huset klätt med på utsidan?", "What is the outside of the building made of?", "Tegel (brick)", "tegel|brick"],
  "nackastrand": [59.31834, 18.15928, 500, "Titta upp mot bågen i vattnet. Vad är det gestalten fäster på himlen?", "Look up at the arc in the water. What is the figure fixing to the sky?", "Stjärnor (stars)", "stjarn|star"],
  "nyckelviken": [59.32242, 18.19044, 500, "Hur många hörn har lusthuset i trädgården?", "How many corners does the garden pavilion have?", "Åtta (eight)", "\\b8\\b|\\batta\\b|eight"],
  "baggensstaket": [59.3025, 18.2797, 900, "Vid Skogsömonumentet står kanoner. Mot vilken stad är de märkligt nog riktade?", "There are cannons at the Skogsö monument. Towards which city do they, oddly enough, point?", "Stockholm", "stockholm"],
- "erstavik": [59.2700, 18.2410, 800, "Vilket slags träd står i alléerna mot herrgården?", "What kind of trees line the avenues to the manor?", "Kastanj (chestnut)", "kastanj|chestnut"],
+ "erstavik": [59.27, 18.241, 800, "Vilket slags träd står i alléerna mot herrgården?", "What kind of trees line the avenues to the manor?", "Kastanj (chestnut)", "kastanj|chestnut"],
  "saltsjobaden": [59.2782, 18.3105, 600, "Vad heter det stora hotellet vid vattnet?", "What is the big hotel by the water called?", "Grand Hôtel", "grand"]
 },
 "uppsalasparet": {
@@ -18,7 +18,7 @@
  "gustavianum": [59.85794, 17.63169, 200, "Vilken metall täcker kupolen?", "Which metal covers the dome?", "Koppar (copper)", "koppar|copper"],
  "carolina": [59.85498, 17.63113, 200, "Vad kallas backen utanför, där studenterna samlas den 30 april?", "What is the slope outside called, where the students gather on 30 April?", "Carolinabacken", "carolina"],
  "slottet": [59.85333, 17.63528, 250, "Vilken färg har slottet?", "What colour is the castle?", "Rosa (pink)", "rosa|pink|rod|red"],
- "fyrisan": [59.8554, 17.6440, 400, "Vad har byggts vid fallet för att fisken ska komma förbi?", "What has been built at the weir to let the fish get past?", "En fiskväg (a fish passage)", "fiskvag|fisktrapp|trappa|omlop|passage|ladder|fishway|fish way"],
+ "fyrisan": [59.8554, 17.644, 400, "Vad har byggts vid fallet för att fisken ska komma förbi?", "What has been built at the weir to let the fish get past?", "En fiskväg (a fish passage)", "fiskvag|fisktrapp|trappa|omlop|passage|ladder|fishway|fish way"],
  "ekebybruk": [59.84873, 17.61194, 500, "Vad gjordes här allra först, av lera?", "What was made here first of all, out of clay?", "Tegel och kakel (bricks and tiles)", "tegel|kakel|brick|tile"],
  "flogsta": [59.85009, 17.59169, 600, "Vad heter gatan längs höghusen?", "What is the name of the street along the high-rises?", "Sernanders väg", "sernander"],
  "kungsangen": [59.83664, 17.66358, 700, "Vad heter huset med utställningen om ängen?", "What is the building with the exhibition about the meadow called?", "Ängsladan (the hay barn)", "angslada|ladan|barn"],
@@ -28,12 +28,36 @@
  "hammarskog": [59.77048, 17.56049, 500, "Vad sitter över herrgårdens port?", "What is above the door of the manor?", "Ett adligt vapen (a coat of arms)", "vapen|skold|arms|crest"],
  "lurbo": [59.80383, 17.60398, 400, "Vad heter ån under bron?", "What is the name of the river under the bridge?", "Hågaån", "haga"],
  "dalbykyrka": [59.75954, 17.57247, 400, "Vad heter viken nedanför kyrkan?", "What is the bay below the church called?", "Dalbyviken", "dalbyvik"],
- "bodarna": [59.79154, 17.6090, 600, "Vad heter viken som Bodarna ser ut över?", "Which bay does Bodarna look out over?", "Näsviken", "nasvik"],
+ "bodarna": [59.79154, 17.609, 600, "Vad heter viken som Bodarna ser ut över?", "Which bay does Bodarna look out over?", "Näsviken", "nasvik"],
  "vretaudd": [59.75965, 17.59434, 500, "Vilken färg har stolparna som märker ut stigen?", "What colour are the posts that mark the path?", "Orange", "orang"],
  "stabby": [59.79422, 17.57638, 700, "Vad kallas en så stor gravhög som den vid Stabby?", "What do archaeologists call a burial mound as large as the one at Stabby?", "En storhög (a great mound)", "storhog|hog|mound"],
  "dalkarlskarret": [59.7775, 17.5832, 500, "Vad kan man klättra upp i för att se fåglarna?", "What can you climb to watch the birds?", "Ett fågeltorn (a bird tower)", "torn|tower"],
  "ytternas": [59.78266, 17.60425, 600, "Vilken stor sjö ligger utanför?", "Which great lake lies outside?", "Mälaren", "malaren|ekoln"],
- "dalbyviken": [59.7640, 17.5720, 800, "Vad går man på längs viken till badplatsen?", "What do you walk on along the bay to the bathing place?", "En träspång (a boardwalk)", "spang|boardwalk|board walk|bridge|brygga"],
- "vreta": [59.7680, 17.5940, 600, "Vilken högtid firas varje år på ängen vid Vreta torp?", "Which holiday is celebrated every year in the meadow at Vreta torp?", "Midsommar (midsummer)", "midsom|midsum"]
+ "dalbyviken": [59.764, 17.572, 800, "Vad går man på längs viken till badplatsen?", "What do you walk on along the bay to the bathing place?", "En träspång (a boardwalk)", "spang|boardwalk|board walk|bridge|brygga"],
+ "vreta": [59.768, 17.594, 600, "Vilken högtid firas varje år på ängen vid Vreta torp?", "Which holiday is celebrated every year in the meadow at Vreta torp?", "Midsommar (midsummer)", "midsom|midsum"]
+},
+"sodersparet": {
+ "slottet": [59.3268, 18.0717, 250, "Vilka djur av brons vaktar rampen mot Norrbro?", "Which bronze animals guard the ramp facing Norrbro?", "Lejon (lions)", "lejon|lion"],
+ "storkyrkan": [59.3258, 18.0707, 150, "Vilken reformator står staty utanför kyrkan?", "Which Swedish reformer has a statue outside the church?", "Olaus Petri", "olaus|petri|olavus"],
+ "stortorget": [59.325, 18.0708, 150, "Vad står mitt på torget?", "What stands in the middle of the square?", "En brunn (a well)", "brunn|well|fountain|pump"],
+ "trotzig": [59.32289, 18.07267, 150, "Räkna trappstegen i gränden. Hur många är de?", "Count the steps in the alley. How many are there?", "36", "\\b36\\b|trettiosex|thirty ?six"],
+ "riddarholmskyrkan": [59.3248, 18.0645, 150, "Titta upp. Vilken metall är spiran gjord av?", "Look up. Which metal is the spire made of?", "Järn (iron)", "jarn|iron"],
+ "slussen": [59.3203, 18.0723, 350, "Vilken färg har den stora bron?", "What colour is the big bridge?", "Guld (gold)", "guld|gul|gold|yellow"],
+ "mosebacke": [59.3181, 18.075, 250, "Vilken författare står staty på terrassen?", "Which writer has a statue on the terrace?", "August Strindberg", "strindberg"],
+ "katarina": [59.3169, 18.0783, 200, "Vad kallas det stora runda taket mitt på kyrkan?", "What is the big round roof in the middle of the church called?", "En kupol (a dome)", "kupol|dome|cupola"],
+ "munchenbryggeriet": [59.3205, 18.0563, 350, "Vad är husets väggar byggda av?", "What are the walls of the building made of?", "Tegel (brick)", "tegel|brick"],
+ "langholmen": [59.3215, 18.0291, 800, "Vad är det gamla fängelset i dag?", "What is the old prison used for today?", "Hotell, vandrarhem och museum (hotel, hostel and museum)", "hotell?|vandrarhem|hostel|museum|vardshus"]
+},
+"norrmalmssparet": {
+ "afchapman": [59.3253, 18.0801, 250, "Räkna masterna. Hur många har fartyget?", "Count the masts. How many does the ship have?", "Tre (three)", "\\b3\\b|\\btre\\b|three"],
+ "nationalmuseum": [59.3286, 18.0781, 200, "Vilken svensk botaniker finns bland skulpturerna på fasaden?", "Which Swedish botanist is among the sculptures on the front?", "Carl von Linné (Linnaeus)", "linne|linnaeus|linneus"],
+ "kungstradgarden": [59.3314, 18.0714, 300, "Vad har statyn av Karl XII i ena handen?", "What is the statue of Karl XII holding in one hand?", "Ett svärd (a sword)", "svard|varja|sword|sabel|sabre"],
+ "sergelstorg": [59.3323, 18.0644, 200, "Vilken form har figurerna i golvets mönster?", "What shape are the figures in the pattern of the floor?", "Trianglar (triangles)", "triang|trekant"],
+ "adolffredrik": [59.338, 18.0602, 200, "Vilken statsminister, som sköts 1986, är begravd här?", "Which prime minister, shot in 1986, is buried here?", "Olof Palme", "palme"],
+ "observatoriet": [59.3416, 18.055, 250, "Vilket sagoväsen, hälften människa och hälften häst, står staty på kullen?", "Which mythical creature, half human and half horse, is the statue on the hill?", "En kentaur (a centaur)", "kentaur|centaur"],
+ "stadsbiblioteket": [59.3433, 18.0549, 200, "Vilken form har husets höga mittdel?", "What shape is the tall middle part of the building?", "Rund, en cylinder (round, a cylinder)", "rund|cylind|cirk|round|circ|rotund"],
+ "rorstrand": [59.3406, 18.0322, 450, "Vilken gata har namn efter slottet och porslinet?", "Which street is named after the palace and the porcelain?", "Rörstrandsgatan", "rorstrand"],
+ "ralambshov": [59.3285, 18.0268, 500, "Vad heter den stora bron vid parken?", "What is the name of the big bridge by the park?", "Västerbron", "vasterbro"],
+ "stadshuset": [59.3275, 18.0546, 250, "Vad sitter högst upp på tornet?", "What is at the very top of the tower?", "Tre kronor (three crowns)", "kron|crown"]
 }
 }

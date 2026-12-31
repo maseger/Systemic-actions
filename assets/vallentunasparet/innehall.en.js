@@ -14,17 +14,17 @@ window.VALLENTUNA_DELAR = [
   "fragor": [
    {
     "q": "What is the runic alphabet of the Viking Age with sixteen characters called, after its first runes?",
-    "facit": "The futhark |",
+    "facit": "The futhark",
     "ratt": "fu ?(th|t|d)?ark"
    },
    {
     "q": "What is the parliament of Iceland called, which traces its origin to an assembly in the 900s?",
-    "facit": "The Althing |",
+    "facit": "The Althing",
     "ratt": "allting|alting|althing"
    },
    {
     "q": "Wordplay with a long jump: Noah's Ark. On which mountain is the ark said to have come to rest?",
-    "facit": "Ararat |",
+    "facit": "Ararat",
     "ratt": "ararat"
    }
   ]
@@ -48,12 +48,12 @@ window.VALLENTUNA_DELAR = [
    },
    {
     "q": "It was restored in the 1930s by the architect Evert Milles. What was the first name of his half-brother, the sculptor?",
-    "facit": "Carl |",
+    "facit": "Carl",
     "ratt": "carl|karl"
    },
    {
     "q": "Wordplay with a long jump: Vallentuna begins like val, a whale. What is the white whale in Herman Melville's novel called?",
-    "facit": "Moby Dick |",
+    "facit": "Moby Dick",
     "ratt": "moby"
    }
   ]
@@ -77,12 +77,12 @@ window.VALLENTUNA_DELAR = [
    },
    {
     "q": "Which Swedish swimmer won Olympic gold in the hundred metres butterfly in Rio in 2016?",
-    "facit": "Sarah Sjöström |",
+    "facit": "Sarah Sjöström",
     "ratt": "sjostrom|sarah"
    },
    {
     "q": "Wordplay with a long jump: bad. Which artist released the album Bad in 1987?",
-    "facit": "Michael Jackson |",
+    "facit": "Michael Jackson",
     "ratt": "jackson"
    }
   ]
@@ -101,7 +101,7 @@ window.VALLENTUNA_DELAR = [
   "fragor": [
    {
     "q": "Gustav Vasa is said to have been born here. In which cathedral is he buried?",
-    "facit": "Uppsala Cathedral |",
+    "facit": "Uppsala Cathedral",
     "ratt": "uppsala|upsala"
    },
    {
@@ -111,7 +111,7 @@ window.VALLENTUNA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: in the middle of the name hides holme, almost Holmes. On which street did Sherlock Holmes live?",
-    "facit": "Baker Street |",
+    "facit": "Baker Street",
     "ratt": "baker"
    }
   ]
@@ -130,12 +130,12 @@ window.VALLENTUNA_DELAR = [
   "fragor": [
    {
     "q": "By Orkesta Church stands a runestone to Ulf, who was paid three times in England not to plunder. What is that tax called?",
-    "facit": "Danegeld |",
+    "facit": "Danegeld",
     "ratt": "danagald|danegald|danegeld|danagaeld"
    },
    {
     "q": "Which god hung for nine nights in the World Tree, according to the myth, to learn the runes?",
-    "facit": "Odin |",
+    "facit": "Odin",
     "ratt": "\\boden|\\bodin"
    },
    {
@@ -159,12 +159,12 @@ window.VALLENTUNA_DELAR = [
   "fragor": [
    {
     "q": "To which town did the trains go on from here until 1981?",
-    "facit": "Rimbo |",
+    "facit": "Rimbo",
     "ratt": "rimbo"
    },
    {
     "q": "The railway has three branches. One ends here and one in Näsbypark. Where does the third end?",
-    "facit": "Österskär |",
+    "facit": "Österskär",
     "ratt": "osterskar"
    },
    {
@@ -198,7 +198,7 @@ window.VALLENTUNA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: Vada sounds almost like Darth Vader. What is his son called?",
-    "facit": "Luke Skywalker |",
+    "facit": "Luke Skywalker",
     "ratt": "luke|skywalker"
    }
   ]
@@ -227,7 +227,7 @@ window.VALLENTUNA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: brott is crime. Who wrote the novel Crime and Punishment?",
-    "facit": "Fyodor Dostoevsky |",
+    "facit": "Fyodor Dostoevsky",
     "ratt": "dosto"
    }
   ]
@@ -246,7 +246,7 @@ window.VALLENTUNA_DELAR = [
   "fragor": [
    {
     "q": "Garnsviken is connected to the sea by a canal in Åkersberga. What is the canal called?",
-    "facit": "Åkers kanal |",
+    "facit": "Åkers kanal",
     "ratt": "\\bakers"
    },
    {
@@ -256,7 +256,7 @@ window.VALLENTUNA_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: from a ruin to being ruined. In which board game can a hotel on the most expensive street ruin you?",
-    "facit": "Monopoly |",
+    "facit": "Monopoly",
     "ratt": "monopol"
    }
   ]

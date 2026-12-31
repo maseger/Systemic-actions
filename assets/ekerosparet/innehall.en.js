@@ -14,17 +14,17 @@ window.EKERO_DELAR = [
   "fragor": [
    {
     "q": "Which architect designed both the palace theatre and the Chinese Pavilion?",
-    "facit": "Carl Fredrik Adelcrantz |",
+    "facit": "Carl Fredrik Adelcrantz",
     "ratt": "adel ?[ck]rant"
    },
    {
     "q": "The palace stands on an island that has also given its name to a church and a waterworks. Which island?",
-    "facit": "Lovön |",
+    "facit": "Lovön",
     "ratt": "lovo"
    },
    {
     "q": "Wordplay with a long jump: drottning means queen. What was the singer in the band Queen called?",
-    "facit": "Freddie Mercury |",
+    "facit": "Freddie Mercury",
     "ratt": "mercury|freddie"
    }
   ]
@@ -43,7 +43,7 @@ window.EKERO_DELAR = [
   "fragor": [
    {
     "q": "The field marshal was called Carl Gustaf Wrangel. Which great castle by Lake Mälaren, between Bålsta and Uppsala, did he also have built?",
-    "facit": "Skokloster |",
+    "facit": "Skokloster",
     "ratt": "skokloster|sko kloster"
    },
    {
@@ -53,7 +53,7 @@ window.EKERO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: Ekeby is also the manor in a novel by Selma Lagerlöf, filmed in 1924 with the young Greta Garbo. Which novel?",
-    "facit": "Gösta Berling's Saga |",
+    "facit": "Gösta Berling's Saga",
     "ratt": "gosta|berling"
    }
   ]
@@ -77,12 +77,12 @@ window.EKERO_DELAR = [
    },
    {
     "q": "What was the prince called who according to tradition became the Buddha? One of his names is enough.",
-    "facit": "Siddhartha Gautama |",
+    "facit": "Siddhartha Gautama",
     "ratt": "sid+h?art|gautama|gotama"
    },
    {
     "q": "Wordplay with a long jump: helg can also be a holiday. Which American singer broke through with the song Holiday in 1983?",
-    "facit": "Madonna |",
+    "facit": "Madonna",
     "ratt": "madonna"
    }
   ]
@@ -101,7 +101,7 @@ window.EKERO_DELAR = [
   "fragor": [
    {
     "q": "The psychiatrist was called Skå-Gustav. What was his last name?",
-    "facit": "Jonsson |",
+    "facit": "Jonsson",
     "ratt": "jon+s+on|johns+on"
    },
    {
@@ -111,7 +111,7 @@ window.EKERO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: Skå sounds almost like skål, cheers. In which country do people say kanpai when they toast?",
-    "facit": "Japan |",
+    "facit": "Japan",
     "ratt": "japan"
    }
   ]
@@ -130,12 +130,12 @@ window.EKERO_DELAR = [
   "fragor": [
    {
     "q": "Which queen was the hunting lodge built for? She was the sister of Charles XII.",
-    "facit": "Ulrika Eleonora |",
+    "facit": "Ulrika Eleonora",
     "ratt": "ulrika"
    },
    {
     "q": "The palace is called Sweden's first in a playful style that followed the Baroque. Which style?",
-    "facit": "Rococo |",
+    "facit": "Rococo",
     "ratt": "ro[ck]o[ck]o"
    },
    {
@@ -159,7 +159,7 @@ window.EKERO_DELAR = [
   "fragor": [
    {
     "q": "Which rock is the most common in Swedish paving stones?",
-    "facit": "Granite |",
+    "facit": "Granite",
     "ratt": "granit"
    },
    {
@@ -169,7 +169,7 @@ window.EKERO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: stone. Which band has Mick Jagger as its singer?",
-    "facit": "The Rolling Stones |",
+    "facit": "The Rolling Stones",
     "ratt": "stones"
    }
   ]
@@ -198,7 +198,7 @@ window.EKERO_DELAR = [
    },
    {
     "q": "Wordplay with a long jump: yarn. Which princess gave Theseus a thread, so that he found his way out of the labyrinth?",
-    "facit": "Ariadne |",
+    "facit": "Ariadne",
     "ratt": "ariadne"
    }
   ]
@@ -217,12 +217,12 @@ window.EKERO_DELAR = [
   "fragor": [
    {
     "q": "Björn Ironside was, according to the sagas, the son of a famous Viking. Which one?",
-    "facit": "Ragnar Lodbrok |",
+    "facit": "Ragnar Lodbrok",
     "ratt": "ragnar|lodbro"
    },
    {
     "q": "On which Danish island do four famous round churches stand, among them Østerlars?",
-    "facit": "Bornholm |",
+    "facit": "Bornholm",
     "ratt": "bornholm"
    },
    {
@@ -246,17 +246,17 @@ window.EKERO_DELAR = [
   "fragor": [
    {
     "q": "What was the father of Magnus Ladulås called, who is usually said to have founded Stockholm?",
-    "facit": "Birger Jarl |",
+    "facit": "Birger Jarl",
     "ratt": "birger"
    },
    {
     "q": "Which UN organisation keeps the list of World Heritage Sites?",
-    "facit": "Unesco |",
+    "facit": "Unesco",
     "ratt": "unesco"
    },
    {
     "q": "Wordplay with a long jump: a court. Which sport is played on a court with a net, a racket and a yellow ball?",
-    "facit": "Tennis |",
+    "facit": "Tennis",
     "ratt": "tennis"
    }
   ]
@@ -275,17 +275,17 @@ window.EKERO_DELAR = [
   "fragor": [
    {
     "q": "What was the archaeologist who excavated the graves in the 1800s called? The last name is enough.",
-    "facit": "Hjalmar Stolpe |",
+    "facit": "Hjalmar Stolpe",
     "ratt": "stolpe"
    },
    {
     "q": "What was the monk called who came here and is known as the Apostle of the North?",
-    "facit": "Ansgar |",
+    "facit": "Ansgar",
     "ratt": "ansgar"
    },
    {
     "q": "Wordplay with a long jump: the island is called Björkö. Which Icelandic singer is named like it, without the last letter?",
-    "facit": "Björk |",
+    "facit": "Björk",
     "ratt": "^bjork$"
    }
   ]
