@@ -46,6 +46,12 @@ A family Christmas quiz in the style of *På spåret*, Swedish only and `noindex
 
 The sign-up form posts to `/api/sparbrev` (double opt-in, nothing stored before the link is opened). Confirmed addresses go to Resend with the topic *Sverigespåret · Nya orter* and `spar_sprak`; letters are sent as a broadcast to the General segment with that topic, so unsubscribing is handled by Resend.
 
+### The look: Vreta Collective
+
+The Sverigespåret pages carry the class `vc` on `<main>` (Trail of Places does not): big capitals in Instrument Sans with the last part of the name in Bodoni Moda italic, the nine team colours of Vreta Collective as a band, the map of the whole country in the page header with rails out to every place, and the watercolours as tall posters in one row per map. The rules are at the end of `assets/startsidor/start.css`; `liv.js` lets posters and headings glide in. A dot on a map shows that trail's card under the same map (`pass.js` copies the poster marked `data-kort`).
+
+`assets/spar/motor/bakgrund.js` draws thin lines behind the content instead of a plain green surface: one motif per trail, taken from the place (tree rings for Vreta, the royal mounds for Uppsala, waves for Gotland …), and contour lines with a gold thread on the start page. **A new trail gets a motif of its own worked out from its slug**; to give it a hand-made one, add a line to `MOTIV` in that file. The motif is full on the opening page of a game and faint during play, off in high-contrast mode, and still when reduced motion is asked for.
+
 ### The map of Sweden and the travel passport
 
 `assets/startsidor/orter.json` holds each trail's place name, province and position. **Add a new trail there**, or `startsidor.py` stops with a KeyError. The three watercolour maps come from `scripts/sverigekarta.py` (run again only when a crop changes); each dot lands on the most detailed map that has room for it.

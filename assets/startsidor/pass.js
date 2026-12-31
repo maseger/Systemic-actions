@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   var T = JSON.parse(document.getElementById('spartext').textContent).pass, ark = document.getElementById('stamplar'), P = window.SparPass; if (!ark || !P) return;
-  var antal = document.getElementById('passantal'), besked = document.getElementById('passbesked'), kort = document.getElementById('kartkort'), sprak = document.documentElement.lang;
+  var antal = document.getElementById('passantal'), besked = document.getElementById('passbesked'), sprak = document.documentElement.lang;
   function alla(q, r) { return Array.prototype.slice.call((r || document).querySelectorAll(q)); }
   function datum(d) { try { return new Date(+d.slice(0, 4), d.slice(4, 6) - 1, +d.slice(6)).toLocaleDateString(sprak === 'ar' ? 'ar-u-nu-latn' : sprak, { day: 'numeric', month: 'short', year: 'numeric' }); } catch (e) { return d; } }
   function rita() {
@@ -22,12 +22,14 @@
     var ny = P.lagg(P.tolka(decodeURIComponent(h.slice(6)))); history.replaceState(null, '', location.pathname + location.search + '#pass');
     rita(); besked.textContent = ny ? T.inne.replace('{n}', ny) : ''; document.getElementById('pass').scrollIntoView();
   }
-  alla('[data-punkt]').forEach(function (a) {
+  alla('[data-punkt]').forEach(function (a) {   // en punkt visar ortens kort under sin karta, och tänder rälsen dit
     a.addEventListener('click', function (e) {
-      if (e.ctrlKey || e.metaKey || e.shiftKey || !kort) return; e.preventDefault();
+      var grupp = a.closest('.kartgrupp'), kort = grupp && grupp.querySelector('.kartkort'), mall = document.querySelector('[data-kort="' + a.dataset.punkt + '"]');
+      if (e.ctrlKey || e.metaKey || e.shiftKey || !kort || !mall) return; e.preventDefault();
       alla('[data-punkt][aria-current]').forEach(function (x) { x.removeAttribute('aria-current'); }); a.setAttribute('aria-current', 'true');
-      var u = document.querySelector('.spar a[href="/' + a.dataset.punkt + '"]').cloneNode(true); u.querySelector('img').loading = 'eager';
-      kort.textContent = ''; kort.appendChild(u); u.focus({ preventScroll: true });
+      alla('.rals path').forEach(function (x) { x.classList.toggle('vald', x.getAttribute('data-till') === a.dataset.punkt); });
+      var u = mall.cloneNode(true); u.removeAttribute('data-kort'); u.querySelector('img').loading = 'eager';
+      alla('.kartkort').forEach(function (x) { x.textContent = ''; }); kort.appendChild(u); u.focus({ preventScroll: true });
       var r = kort.getBoundingClientRect(); if (r.bottom > innerHeight || r.top < 0) kort.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     });
   });

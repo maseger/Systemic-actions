@@ -221,7 +221,8 @@
   "tema": [
    "Temaresor",
    "Tio platser ur olika spår, samlade kring ett tema. En resa genom hela landet i stället för en enda trakt."
-  ]
+  ],
+  "fran": "Ett spår från"
  },
  "en": {
   "namn": "English",
@@ -445,7 +446,8 @@
   "tema": [
    "Theme trips",
    "Ten places from different trails, gathered around one theme. A journey through the whole country instead of a single area."
-  ]
+  ],
+  "fran": "A trail from"
  },
  "es": {
   "namn": "Español",
@@ -669,7 +671,8 @@
   "tema": [
    "Viajes temáticos",
    "Diez lugares de distintas rutas reunidos en torno a un tema. Un viaje por todo el país en lugar de una sola zona. En inglés."
-  ]
+  ],
+  "fran": "Una ruta de"
  },
  "fr": {
   "namn": "Français",
@@ -893,7 +896,8 @@
   "tema": [
    "Voyages à thème",
    "Dix lieux tirés de différents parcours, réunis autour d’un thème. Un voyage à travers tout le pays plutôt qu’une seule région. En anglais."
-  ]
+  ],
+  "fran": "Un parcours de"
  },
  "de": {
   "namn": "Deutsch",
@@ -1117,7 +1121,8 @@
   "tema": [
    "Themenreisen",
    "Zehn Orte aus verschiedenen Touren rund um ein Thema. Eine Reise durch das ganze Land statt durch eine einzige Gegend. Auf Englisch."
-  ]
+  ],
+  "fran": "Eine Tour von"
  },
  "fi": {
   "namn": "Suomi",
@@ -1341,7 +1346,8 @@
   "tema": [
    "Teemamatkat",
    "Kymmenen paikkaa eri reiteiltä yhden teeman ympärillä. Matka koko maan halki yhden seudun sijaan. Englanniksi."
-  ]
+  ],
+  "fran": "Tekijä:"
  },
  "ar": {
   "namn": "العربية",
@@ -1565,6 +1571,7 @@
   "tema": [
    "رحلات حسب الموضوع",
    "عشرة أماكن من مسارات مختلفة يجمعها موضوع واحد. رحلة عبر البلاد كلها بدلًا من منطقة واحدة. باللغة الإنجليزية."
-  ]
+  ],
+  "fran": "مسار من"
  }
 }
