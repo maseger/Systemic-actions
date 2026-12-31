@@ -58,6 +58,12 @@ The passport (`assets/spar/motor/pass.js`) stamps a trail when the final standin
 
 `assets/spar/motor/utmana.js` adds *Utmana en vän* after the final standings: a link with the name and score after `#utmaning=`, never sent to a server. The receiver sees what to beat, and afterwards who won.
 
+### Province diploma and tips from the locals
+
+`assets/startsidor/diplom.js` counts the stamps per province (`landskap` in `orter.json`) and offers a diploma to print when all of them are there. The name stays in the browser. The printout uses a copy outside the dialog, since not every browser prints dialogs.
+
+`assets/startsidor/tips.js` sends tips to the Supabase table `spartips` (place, tip, optional name). Visitors can only add rows. **Nothing is shown before review:** read `tips`, write the text to show in `visning` and set `status` to `visad` (or `nej`). The final standings of each place trail link to the form with the place already chosen (`?ort=<slug>#tips`).
+
 ## Vretaspåret (`/vretasparet`)
 
 The same *På spåret* format as Julspåret, for the area around Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo and Dalby. Swedish only and `noindex`. `/vretasparet` is the screen, `/vretasparet/spela?k=KOD` the phone page behind the QR code.

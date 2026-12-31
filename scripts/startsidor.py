@@ -35,7 +35,7 @@ e = html.escape
 SPRAK = json.loads((UT / 'sprak.json').read_text(encoding='utf-8')); TEXTER = json.loads((UT / 'texter.json').read_text(encoding='utf-8'))
 def adr(l, del_=''): return '/sverigesparet' + ('' if l == 'sv' else '/' + l) + del_
 def skript(l, spar=()): return '<script type="application/json" id="spartext">%s</script>\n' % json.dumps(dict(SPRAK[l]['js'], spar=[[x['slug'], x['pfx'], x['v'], x['titel']] for x in spar]), ensure_ascii=False).replace('<', '\\u003c') + '\n'.join(
-    '<script src="%s"></script>' % x for x in ('/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', '/assets/spar/motor/pass.js?v=7', '/assets/startsidor/pass.js?v=1', '/assets/spar/motor/ratt.js?v=7', '/assets/startsidor/dagens.js?v=1', '/assets/startsidor/onska.js?v=2', '/assets/startsidor/brev.js?v=1'))
+    '<script src="%s"></script>' % x for x in ('/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', '/assets/spar/motor/pass.js?v=8', '/assets/startsidor/pass.js?v=2', '/assets/startsidor/diplom.js?v=1', '/assets/startsidor/tips.js?v=1', '/assets/spar/motor/ratt.js?v=8', '/assets/startsidor/dagens.js?v=1', '/assets/startsidor/onska.js?v=2', '/assets/startsidor/brev.js?v=1'))
 def sprakval(l, del_=''): return '    <nav class="sprak" aria-label="Language">' + ' '.join(
     '<a href="%s" lang="%s" hreflang="%s"%s>%s</a>' % (adr(x, del_), x, x, ' aria-current="page"' if x == l else '', SPRAK[x]['namn']) for x in SPRAK) + '</nav>\n'
 ORTER = json.loads((UT / 'orter.json').read_text(encoding='utf-8'))   # ortens namn, landskap och läge; ett nytt spår läggs till här, annars syns det varken på kartan eller i passet
@@ -78,7 +78,7 @@ def karta(spar, l):
 '''
 def resepass(spar, l):
     r, ing, kn = map(e, SPRAK[l]['pass']); n = len(spar)
-    li = '\n'.join('      <li data-spar="%s"><a href="/%s"><b lang="sv"><bdi>%s</bdi></b><small></small></a></li>' % (x['slug'], x['slug'], e(ORTER[x['slug']]['ort'])) for x in spar)
+    li = '\n'.join('      <li data-spar="%s"%s><a href="/%s"><b lang="sv"><bdi>%s</bdi></b><small></small></a></li>' % (x['slug'], ' data-landskap="%s"' % e(ORTER[x['slug']]['landskap']) if 'landskap' in ORTER[x['slug']] else '', x['slug'], e(ORTER[x['slug']]['ort'])) for x in spar)
     return f'''  <section class="del" id="pass">
     <h2>{r}</h2>
     <p>{ing}</p>
@@ -88,6 +88,35 @@ def resepass(spar, l):
     </ul>
     <button class="knapp" id="passflytt" type="button" hidden>{kn}</button>
     <p class="besked" id="passbesked" role="status"></p>
+{diplom(l)}  </section>
+'''
+def diplom(l):
+    r, ing, falt, tr, st = map(e, SPRAK[l]['diplom'])
+    return f'''    <h3 class="under">{r}</h3>
+    <p class="undertext">{ing}</p>
+    <ul class="ko landskapen" id="landskapen"></ul>
+    <dialog class="diplom" id="diplom" aria-label="{r}">
+      <div class="diplomark"></div>
+      <form class="onskan"><label for="diplomnamn">{falt}</label>
+        <div class="onskerad"><input id="diplomnamn" type="text" maxlength="60" autocomplete="name"><button class="knapp" type="submit">{tr}</button><button class="lankknapp" type="button" data-stang>{st}</button></div></form>
+    </dialog>
+'''
+def tips(spar, l):
+    r, t, ort, valj, tp, nm, kn, fin, tack, kort, vfel, fel = map(e, SPRAK[l]['tips'])
+    val = ''.join('<option value="%s" lang="sv">%s</option>' % (x['slug'], e(ORTER[x['slug']]['ort'])) for x in spar if 'landskap' in ORTER[x['slug']])
+    return f'''  <section class="del" id="tips">
+    <h2>{r}</h2>
+    <p>{t}</p>
+    <ul class="tipslista" id="tipslista" hidden></ul>
+    <form class="onskan tipsform" data-tips data-tack="{tack}" data-kort="{kort}" data-valj="{vfel}" data-fel="{fel}" novalidate>
+      <label for="tipsort">{ort}</label><select id="tipsort" name="ort" required><option value="">{valj}</option>{val}</select>
+      <label for="tipstext">{tp}</label><textarea id="tipstext" name="tips" rows="4" maxlength="400" required dir="auto"></textarea>
+      <label for="tipsnamn">{nm}</label><input id="tipsnamn" name="namn" type="text" maxlength="40" autocomplete="given-name" dir="auto">
+      <input class="falla" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="not">{fin}</p>
+      <button class="knapp" type="submit">{kn}</button>
+    </form>
+    <p class="besked" role="status"></p>
   </section>
 '''
 def pa_tur(l, n=8):
@@ -157,7 +186,7 @@ def huvud(t, titel, besk, rot, vag, omslag, alt=''):
 <meta property="og:type" content="website">
 {alt}<link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=6">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=7">
 </head>
 <body>
 '''
@@ -194,7 +223,7 @@ def sida_sv(spar, l):
     <h1 lang="sv"><bdi>Sverige<em>spåret</em></bdi></h1>
     <p class="ingress">{e(t['ingress'])}</p>
 {not_}    <ol class="sa">{sa}</ol>
-    <p class="genvag"><a href="#dagens">{e(t['dagens'][0])}</a> <a href="#karta">{e(t['karta'][0])}</a> <a href="#pass">{e(t['pass'][0])}</a> <a href="#ko">{e(g[0])}</a> <a href="#onska">{e(g[1])}</a> <a href="#brev">{e(g[2])}</a> <a href="{adr(l, '/stod')}">{e(g[3])}</a></p>
+    <p class="genvag"><a href="#dagens">{e(t['dagens'][0])}</a> <a href="#karta">{e(t['karta'][0])}</a> <a href="#pass">{e(t['pass'][0])}</a> <a href="#tips">{e(t['tips'][0])}</a> <a href="#ko">{e(g[0])}</a> <a href="#onska">{e(g[1])}</a> <a href="#brev">{e(g[2])}</a> <a href="{adr(l, '/stod')}">{e(g[3])}</a></p>
   </header>
   <ul class="spar">
 {kortlista([x for x in spar if x['slug'] in FORST], l, t['spela'])}
@@ -210,7 +239,7 @@ def sida_sv(spar, l):
 {kortlista([x for x in spar if x['slug'] not in FORST], l, t['spela'])}
   </ul>
   </section>
-{resepass(spar, l)}{brev(l)}{onska(l)}  <footer><a href="{adr(l, '/stod')}">{e(g[3])}</a> · <a href="https://trailofplaces.com/" lang="en">In English: Trail of Places</a></footer>
+{resepass(spar, l)}{tips(spar, l)}{brev(l)}{onska(l)}  <footer><a href="{adr(l, '/stod')}">{e(g[3])}</a> · <a href="https://trailofplaces.com/" lang="en">In English: Trail of Places</a></footer>
 </main>
 {skript(l, [x for x in spar if x['slug'] not in FORST])}
 </body>

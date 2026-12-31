@@ -106,6 +106,13 @@
     "dela": "Dela resultatet",
     "delatext": "Jag fick {p} av 10 poäng på Dagens ledtråd. Vad får du?",
     "kopierad": "Texten är kopierad."
+   },
+   "diplom": {
+    "antal": "{n} av {m}",
+    "visa": "Visa diplomet",
+    "diplom": "Diplom",
+    "rest": "har rest genom hela {l}",
+    "poang": "{p} poäng"
    }
   },
   "karta": [
@@ -124,6 +131,27 @@
   "dagens": [
    "Dagens ledtråd",
    "En ny plats varje dag. Gissa tidigt för höga poäng, du får ett svar per ledtråd."
+  ],
+  "diplom": [
+   "Hela landskapet",
+   "Spela alla spår i ett landskap, så får du ett diplom att skriva ut. Kommer det fler orter senare växer landskapet.",
+   "Namn på diplomet",
+   "Skriv ut",
+   "Stäng"
+  ],
+  "tips": [
+   "Ortsbornas tips",
+   "Bor du på en av orterna? Berätta vad vi har missat: ett smultronställe, en historia, ett namn som bara de som bor där använder.",
+   "Ort",
+   "Välj ort",
+   "Ditt tips",
+   "Ditt namn (frivilligt)",
+   "Skicka tipset",
+   "Vi läser alla tips innan de visas här. Skriver du ditt namn visas det bredvid tipset.",
+   "Tack! Tipset visas här när vi har läst det.",
+   "Skriv lite mer, minst tio tecken.",
+   "Välj en ort först.",
+   "Tipset kom inte fram. Försök igen."
   ]
  },
  "en": {
@@ -233,6 +261,13 @@
     "dela": "Share your result",
     "delatext": "I scored {p} out of 10 on today’s clue. How about you?",
     "kopierad": "The text is copied."
+   },
+   "diplom": {
+    "antal": "{n} of {m}",
+    "visa": "Show the diploma",
+    "diplom": "Diploma",
+    "rest": "has travelled through all of {l}",
+    "poang": "{p} points"
    }
   },
   "karta": [
@@ -251,6 +286,27 @@
   "dagens": [
    "Clue of the day",
    "A new place every day. Guess early for more points, with one answer per clue. The clues are in Swedish."
+  ],
+  "diplom": [
+   "The whole province",
+   "Play every trail in a province and you get a diploma to print. The province grows when new places are added.",
+   "Name on the diploma",
+   "Print",
+   "Close"
+  ],
+  "tips": [
+   "Tips from the locals",
+   "Do you live in one of the places? Tell us what we have missed: a hidden gem, a story, a name only locals use.",
+   "Place",
+   "Choose a place",
+   "Your tip",
+   "Your name (optional)",
+   "Send the tip",
+   "We read every tip before it is shown here. If you give your name, it is shown next to the tip.",
+   "Thank you! The tip is shown here once we have read it.",
+   "Write a little more, at least ten characters.",
+   "Choose a place first.",
+   "The tip did not get through. Please try again."
   ]
  },
  "es": {
@@ -360,6 +416,13 @@
     "dela": "Compartir el resultado",
     "delatext": "He conseguido {p} de 10 puntos en la pista del día. ¿Y tú?",
     "kopierad": "Texto copiado."
+   },
+   "diplom": {
+    "antal": "{n} de {m}",
+    "visa": "Ver el diploma",
+    "diplom": "Diploma",
+    "rest": "ha recorrido toda la provincia de {l}",
+    "poang": "{p} puntos"
    }
   },
   "karta": [
@@ -378,6 +441,27 @@
   "dagens": [
    "La pista del día",
    "Un lugar nuevo cada día. Cuanto antes aciertes, más puntos; una respuesta por pista. Las pistas están en sueco."
+  ],
+  "diplom": [
+   "La provincia entera",
+   "Juega todas las rutas de una provincia y recibirás un diploma para imprimir. La provincia crece cuando llegan lugares nuevos.",
+   "Nombre en el diploma",
+   "Imprimir",
+   "Cerrar"
+  ],
+  "tips": [
+   "Consejos de la gente del lugar",
+   "¿Vives en uno de estos lugares? Cuéntanos qué nos falta: un rincón especial, una historia, un nombre que solo usan los de allí.",
+   "Lugar",
+   "Elige un lugar",
+   "Tu consejo",
+   "Tu nombre (opcional)",
+   "Enviar el consejo",
+   "Leemos todos los consejos antes de mostrarlos aquí. Si escribes tu nombre, aparece junto al consejo.",
+   "¡Gracias! El consejo se mostrará aquí cuando lo hayamos leído.",
+   "Escribe un poco más, al menos diez caracteres.",
+   "Elige primero un lugar.",
+   "El consejo no llegó. Inténtalo de nuevo."
   ]
  },
  "fr": {
@@ -487,6 +571,13 @@
     "dela": "Partager le résultat",
     "delatext": "J’ai marqué {p} points sur 10 à l’indice du jour. Et vous ?",
     "kopierad": "Le texte est copié."
+   },
+   "diplom": {
+    "antal": "{n} sur {m}",
+    "visa": "Voir le diplôme",
+    "diplom": "Diplôme",
+    "rest": "a parcouru toute la province de {l}",
+    "poang": "{p} points"
    }
   },
   "karta": [
@@ -505,6 +596,27 @@
   "dagens": [
    "L’indice du jour",
    "Un nouveau lieu chaque jour. Plus vous trouvez tôt, plus vous marquez de points ; une réponse par indice. Les indices sont en suédois."
+  ],
+  "diplom": [
+   "La province entière",
+   "Jouez tous les parcours d’une province et vous obtenez un diplôme à imprimer. La province grandit quand de nouveaux lieux s’ajoutent.",
+   "Nom sur le diplôme",
+   "Imprimer",
+   "Fermer"
+  ],
+  "tips": [
+   "Les conseils des habitants",
+   "Vous habitez l’un de ces lieux ? Dites-nous ce qui nous a échappé : un coin secret, une histoire, un nom que seuls les gens du coin utilisent.",
+   "Lieu",
+   "Choisir un lieu",
+   "Votre conseil",
+   "Votre nom (facultatif)",
+   "Envoyer le conseil",
+   "Nous lisons chaque conseil avant de l’afficher ici. Si vous donnez votre nom, il apparaît à côté du conseil.",
+   "Merci ! Le conseil s’affichera ici quand nous l’aurons lu.",
+   "Écrivez un peu plus, au moins dix caractères.",
+   "Choisissez d’abord un lieu.",
+   "Le conseil n’est pas arrivé. Réessayez."
   ]
  },
  "de": {
@@ -614,6 +726,13 @@
     "dela": "Ergebnis teilen",
     "delatext": "Ich habe {p} von 10 Punkten beim Hinweis des Tages. Und du?",
     "kopierad": "Der Text ist kopiert."
+   },
+   "diplom": {
+    "antal": "{n} von {m}",
+    "visa": "Diplom ansehen",
+    "diplom": "Diplom",
+    "rest": "hat die ganze Provinz {l} bereist",
+    "poang": "{p} Punkte"
    }
   },
   "karta": [
@@ -632,6 +751,27 @@
   "dagens": [
    "Der Hinweis des Tages",
    "Jeden Tag ein neuer Ort. Wer früh richtig rät, bekommt mehr Punkte; eine Antwort pro Hinweis. Die Hinweise sind auf Schwedisch."
+  ],
+  "diplom": [
+   "Die ganze Provinz",
+   "Spiel alle Strecken einer Provinz, dann bekommst du ein Diplom zum Ausdrucken. Kommen neue Orte dazu, wächst die Provinz.",
+   "Name auf dem Diplom",
+   "Drucken",
+   "Schließen"
+  ],
+  "tips": [
+   "Tipps von Einheimischen",
+   "Wohnst du an einem der Orte? Erzähl uns, was uns entgangen ist: ein Lieblingsplatz, eine Geschichte, ein Name, den nur Einheimische benutzen.",
+   "Ort",
+   "Ort wählen",
+   "Dein Tipp",
+   "Dein Name (freiwillig)",
+   "Tipp senden",
+   "Wir lesen jeden Tipp, bevor er hier erscheint. Gibst du deinen Namen an, steht er neben dem Tipp.",
+   "Danke! Der Tipp erscheint hier, sobald wir ihn gelesen haben.",
+   "Schreib etwas mehr, mindestens zehn Zeichen.",
+   "Wähl zuerst einen Ort.",
+   "Der Tipp kam nicht an. Versuch es noch einmal."
   ]
  },
  "fi": {
@@ -741,6 +881,13 @@
     "dela": "Jaa tulos",
     "delatext": "Sain päivän vihjeestä {p}/10 pistettä. Entä sinä?",
     "kopierad": "Teksti on kopioitu."
+   },
+   "diplom": {
+    "antal": "{n}/{m}",
+    "visa": "Näytä kunniakirja",
+    "diplom": "Kunniakirja",
+    "rest": "on matkustanut läpi koko maakunnan: {l}",
+    "poang": "{p} pistettä"
    }
   },
   "karta": [
@@ -759,6 +906,27 @@
   "dagens": [
    "Päivän vihje",
    "Uusi paikka joka päivä. Mitä aiemmin arvaat, sitä enemmän pisteitä; yksi vastaus vihjettä kohti. Vihjeet ovat ruotsiksi."
+  ],
+  "diplom": [
+   "Koko maakunta",
+   "Pelaa kaikki maakunnan reitit, niin saat tulostettavan kunniakirjan. Maakunta kasvaa, kun uusia paikkoja tulee lisää.",
+   "Nimi kunniakirjaan",
+   "Tulosta",
+   "Sulje"
+  ],
+  "tips": [
+   "Paikallisten vinkit",
+   "Asutko jollakin näistä paikoista? Kerro, mitä meiltä jäi huomaamatta: helmi, tarina tai nimi, jota vain paikalliset käyttävät.",
+   "Paikka",
+   "Valitse paikka",
+   "Vinkkisi",
+   "Nimesi (vapaaehtoinen)",
+   "Lähetä vinkki",
+   "Luemme kaikki vinkit, ennen kuin ne näkyvät täällä. Jos annat nimesi, se näkyy vinkin vieressä.",
+   "Kiitos! Vinkki näkyy täällä, kun olemme lukeneet sen.",
+   "Kirjoita vähän enemmän, vähintään kymmenen merkkiä.",
+   "Valitse ensin paikka.",
+   "Vinkki ei tullut perille. Yritä uudelleen."
   ]
  },
  "ar": {
@@ -868,6 +1036,13 @@
     "dela": "شارك النتيجة",
     "delatext": "حصلت على {p} من 10 في تلميح اليوم. وأنت؟",
     "kopierad": "تم نسخ النص."
+   },
+   "diplom": {
+    "antal": "{n} من {m}",
+    "visa": "عرض الشهادة",
+    "diplom": "شهادة",
+    "rest": "جاب مقاطعة {l} كاملة",
+    "poang": "{p} نقطة"
    }
   },
   "karta": [
@@ -886,6 +1061,27 @@
   "dagens": [
    "تلميح اليوم",
    "مكان جديد كل يوم. كلما خمّنت أبكر زادت نقاطك، ولك إجابة واحدة لكل تلميح. التلميحات باللغة السويدية."
+  ],
+  "diplom": [
+   "المقاطعة كاملة",
+   "العب كل مسارات مقاطعة واحدة لتحصل على شهادة يمكنك طباعتها. تكبر المقاطعة كلما أضيفت أماكن جديدة.",
+   "الاسم على الشهادة",
+   "طباعة",
+   "إغلاق"
+  ],
+  "tips": [
+   "نصائح أهل المكان",
+   "هل تسكن في أحد هذه الأماكن؟ أخبرنا بما فاتنا: ركن مميز، أو قصة، أو اسم لا يستخدمه إلا أهل المكان.",
+   "المكان",
+   "اختر مكانًا",
+   "نصيحتك",
+   "اسمك (اختياري)",
+   "أرسل النصيحة",
+   "نقرأ كل نصيحة قبل عرضها هنا. إذا كتبت اسمك فسيظهر بجانب النصيحة.",
+   "شكرًا! ستظهر النصيحة هنا بعد أن نقرأها.",
+   "اكتب أكثر قليلًا، عشرة أحرف على الأقل.",
+   "اختر مكانًا أولًا.",
+   "لم تصل النصيحة. حاول مرة أخرى."
   ]
  }
 }
