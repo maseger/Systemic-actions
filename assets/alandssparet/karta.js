@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap); punkter som låg på varandra är isärskjutna. */
+window.ALANDS_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[12.0, 29.2], [29.91, 41.79], [46.54, 60.88], [47.54, 51.93], [50.07, 57.64], [43.33, 15.95], [53.29, 39.81], [60.16, 42.99], [54.14, 52.71], [88.0, 84.05]]};
