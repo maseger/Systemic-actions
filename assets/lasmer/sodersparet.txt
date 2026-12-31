@@ -1,0 +1,109 @@
+# Läs mer efteråt: Söderspåret. Direction, Ideas, text and design by MS, editing and generation by AI.
+# Varje plats: == id, sedan SV/EN (berättelse), BSV/BEN (besök), OSM (sökord för kartan) och K (källa | adress). Byggs av scripts/lasmer.py.
+
+== slottet
+SV: Klockan två på eftermiddagen den 7 maj 1697 började det brinna på vinden ovanför Rikssalen i slottet Tre Kronor. En av brandvakterna var ute på ett ärende, och en annan hade gått från sin post. Alla kom ut, men mängder av böcker och handlingar i riksarkivet och biblioteket gick upp i rök.
+SV: Redan efter sex veckor hade Nicodemus Tessin den yngre ritningar till ett nytt slott. Det skulle ta några få år att bygga men tog nästan sextio. I december 1754 kunde Adolf Fredrik och Lovisa Ulrika flytta in.
+EN: At two in the afternoon on 7 May 1697 a fire broke out in the attic above the Hall of State in the old castle, Tre Kronor. One of the fire guards was out on an errand and another had left his post. Everyone got out, but great numbers of books and documents in the national archives and the library went up in smoke.
+EN: Only six weeks later Nicodemus Tessin the Younger had drawings for a new palace. It was meant to take a few years to build but took almost sixty. In December 1754 King Adolf Fredrik and Queen Lovisa Ulrika could move in.
+BSV: Gå runt hela slottet. Varje sida har sin egen karaktär: den norra mot Norrbro är sträng, och den södra ser ut som en romersk triumfbåge.
+BEN: Walk all the way around the palace. Each side has its own character: the north one, facing Norrbro, is austere, and the south one looks like a Roman triumphal arch.
+OSM: Kungliga slottet, Stockholm
+K: Kungliga slotten: The Royal Palace of Stockholm, a history | https://www.kungligaslotten.se/english/articles-movies-360/the-royal-palace/2018-04-13-the-royal-palace-of-stockholm-a-history.html
+K: Kungliga slotten: The Royal Palace, history | https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-royal-palace/history.html
+
+== storkyrkan
+SV: År 1279 skrev riddaren Johan Karlsson sitt testamente och gav en mark silver till Stockholms stora kyrka. Det är det äldsta skriftliga beviset för att kyrkan fanns. Den helgades åt Sankt Nikolaus, sjöfararnas helgon, som senare också gav upphov till jultomten.
+SV: På 1400-talet stod här över trettio altare åt olika helgon. När det nya slottet byggdes tyckte man att kyrkan såg för medeltida ut, och åren 1736 till 1742 fick den en ny utsida i barock. Inne i kyrkan syns teglet igen: putsen på pelarna togs bort i början av 1900-talet.
+EN: In 1279 the knight Johan Karlsson wrote his will and left one mark of silver to the great church of Stockholm. It is the oldest written proof that the church existed. It was dedicated to Saint Nicholas, patron of seafarers, who later also gave rise to Santa Claus.
+EN: In the 1400s there were more than thirty altars here for different saints. When the new palace was built, people thought the church looked too medieval, and between 1736 and 1742 it got a new baroque exterior. Inside, the brick can be seen again: the plaster on the pillars was removed in the early 1900s.
+BSV: Titta ner när du går in. Gamla gravstenar ligger kvar i golvet, och några som gick sönder på 1850-talet är lagda som mosaik.
+BEN: Look down when you go in. Old gravestones are still in the floor, and some that broke in the 1850s have been laid as a mosaic.
+OSM: Storkyrkan, Stockholm
+K: Stockholms domkyrkoförsamling: Storkyrkans historia | https://www.svenskakyrkan.se/stockholmsdomkyrkoforsamling/storkyrkans-historia
+
+== stortorget
+SV: Under medeltiden låg rådhuset vid torget, och under det fanns häktet. Mitt på torget stod kåken, en låg timrad byggnad där fångar låstes in. Ovanpå den stod skampålen, där den som hade dömts fick spöstraff inför alla. Skampålen flyttades härifrån 1776.
+SV: I november 1520 lät den danske kungen Kristian den andre avrätta ungefär nittio av landets ledande personer här, det som kallas Stockholms blodbad. Senare revs rådhuset för att ge plats åt Börshuset.
+EN: In the Middle Ages the town hall stood by the square, with the jail beneath it. In the middle of the square was kåken, a low timber building where prisoners were locked up. On top of it stood the pillory, where those who had been sentenced were whipped in public. It was moved away in 1776.
+EN: In November 1520 the Danish king Christian II had about ninety of the country's leading people executed here, in what is called the Stockholm Bloodbath. Later the town hall was torn down to make room for the stock exchange building.
+BSV: Bakom de putsade fasaderna runt torget finns fortfarande murar från medeltiden. Härifrån gick stadens gator ner mot portarna i muren.
+BEN: Behind the plastered fronts around the square there are still walls from the Middle Ages. From here the streets of the town ran down to the gates in the city wall.
+OSM: Stortorget, Gamla stan, Stockholm
+K: Stadsmuseet, Blick: Brott och straff | https://stockholmskallan.stockholm.se/postfiles/SMF/SD/SSMB_0024566_01.pdf
+K: Stadsmuseet, Stockholms spår: Gamla stan | https://stockholmskallan.stockholm.se/contentfiles/SSM/Texter/Text_0001/SSM_DOK_000037.pdf
+K: Katarina församling: Guide till Katarina kyrka (om blodbadet) | https://www.svenskakyrkan.se/filer/502017/Guide-KatarinaKyrka-WWW.pdf
+
+== trotzig
+SV: Mårten Trotzig kom från Tyskland till Sverige 1581 och köpte hus vid gränden 1597, 1599 och 1600. Men gränden är äldre än så. År 1544 kallades den "den tronge trappe grenden", och 1608 Trappegränden.
+SV: I mitten av 1800-talet spikades den igen med plank i båda ändar. Först 1945 öppnades den igen, och 1949 fick den sitt namn på riktigt.
+EN: Mårten Trotzig came to Sweden from Germany in 1581 and bought houses by the alley in 1597, 1599 and 1600. But the alley is older than that. In 1544 it was called the narrow stair alley, and in 1608 simply Stair Alley.
+EN: In the middle of the 1800s it was boarded up at both ends. It was not opened again until 1945, and in 1949 it officially got its name.
+BSV: Börja nere på Västerlånggatan nära Järntorget och gå uppför trappan till Prästgatan. Möter du någon får en av er vänta.
+BEN: Start on Västerlånggatan near Järntorget and climb the steps to Prästgatan. If you meet someone, one of you has to wait.
+OSM: Mårten Trotzigs gränd, Stockholm
+K: Wikipedia, efter Stockholms gatunamn: Mårten Trotzigs gränd | https://sv.wikipedia.org/wiki/M%C3%A5rten_Trotzigs_gr%C3%A4nd
+
+== riddarholmskyrkan
+SV: Omkring 1270 grundades ett kloster för gråbröderna här, munkar som följde Franciskus av Assisi. Här trycktes den första boken i Sverige, 1483. När klostren stängdes på 1500-talet fick munkarna gå, men kyrkan blev kvar och blev kungarnas gravkyrka.
+SV: Kung Magnus Ladulås skrev i sitt testamente att han ville begravas här, och länge trodde alla att han låg i graven med hans namn. År 2011 öppnades den. Där låg en familj från 1400- och 1500-talen. Var kungen vilar vet ingen.
+EN: Around 1270 a friary was founded here for the Greyfriars, who followed Francis of Assisi. The first book printed in Sweden was made here, in 1483. When the friaries were closed in the 1500s the friars had to leave, but the church remained and became the burial church of the kings.
+EN: King Magnus Ladulås wrote in his will that he wanted to be buried here, and for a long time everyone believed that he lay in the tomb with his name. In 2011 it was opened. Inside was a family from the 1400s and 1500s. Nobody knows where the king rests.
+BSV: Titta på väggarna. Där hänger vapensköldarna för Serafimerordens döda riddare. När en riddare begravs ringer Serafimerklockan.
+BEN: Look at the walls, where the coats of arms of the deceased knights of the Order of the Seraphim hang. On the day of a knight's funeral the Seraphim bell is rung.
+OSM: Riddarholmskyrkan, Stockholm
+K: Kungliga slotten: The Riddarholmen Church, a history | https://www.kungligaslotten.se/english/articles-and-movies/news/2018-04-06-the-riddarholmen-church-a-history.html
+K: Stockholmskällan: Riddarholmen | https://stockholmskallan.stockholm.se/teman/Stockholmsplatser/riddarholmen/
+
+== slussen
+SV: Innan det fanns en sluss fick båtarna dras för hand uppför strömmen in i Mälaren. Den första slussen byggdes av holländare och öppnade 1642. Den fick namn efter drottning Kristina, och portarna smordes med smör och sälfett för att glida bra. Det var hästar som drog upp dem.
+SV: På 1900-talet blev trafiken på land det stora problemet. Spårvagnar, bilar och båtar trängdes, och folk talade om Slusseneländet. Lösningen blev klöverbladet 1935, troligen den första trafikplatsen av sitt slag i Europa.
+EN: Before there was a lock, boats had to be hauled by hand up the current into Lake Mälaren. The first lock was built by Dutchmen and opened in 1642. It was named after Queen Christina, and the gates were greased with butter and seal fat to glide well. Horses pulled them open.
+EN: In the 1900s the traffic on land became the great problem. Trams, cars and boats crowded together, and people spoke of the Slussen misery. The answer was the cloverleaf of 1935, probably the first interchange of its kind in Europe.
+BSV: Ställ dig vid vattnet mellan Gamla stan och Södermalm. På ena sidan ligger sjön Mälaren, på den andra Östersjön, som är lägre.
+BEN: Stand by the water between Gamla stan and Södermalm. On one side is Lake Mälaren, on the other the Baltic Sea, which is lower.
+OSM: Slussen, Stockholm
+K: Kerstin Söderlund, Slussen genom tiderna (Stockholmia) | https://skonhetsradet.stockholm/wp-content/uploads/sites/45/2023/08/slussen-genom-tiderna-stockholmia-webbversion.pdf
+K: Stockholmskällan: Slussen | https://stockholmskallan.stockholm.se/teman/Stockholmsplatser/slussen/
+
+== mosebacke
+SV: På 1600-talet byggde mjölnaren Johan Hansson Hök två väderkvarnar här uppe. Den ena hette Hökens kvarn. Den andra kallades Mosis kvarn efter hans svärson Moses Israelsson, som också var mjölnare.
+SV: På kvällen den 26 augusti 1857 värmde någon tjära på Hökens gränd, och det tog eld. Tjugofem hus brann ner och 600 människor blev utan hem. Ur askan kom både torget och dagens Södra Teatern, som invigdes 1859.
+EN: In the 1600s the miller Johan Hansson Hök built two windmills up here. One was called Hök's mill. The other was called Mosis mill after his son-in-law Moses Israelsson, who was also a miller.
+EN: On the evening of 26 August 1857 someone was heating tar on Hökens gränd, and it caught fire. Twenty-five houses burned down and 600 people lost their homes. Out of the ashes came both the square and today's theatre, Södra Teatern, which opened in 1859.
+BSV: Gå in på Mosebacketerrassen bakom teatern. Där står August Strindberg staty och ser ut över staden, precis som Arvid Falk gör i början av Röda rummet.
+BEN: Go in to the Mosebacke terrace behind the theatre. There is a statue of the writer August Strindberg looking out over the city, just as Arvid Falk does at the start of his novel The Red Room.
+OSM: Mosebacke torg, Stockholm
+K: Stockholmskällan: Mosebacke | https://stockholmskallan.stockholm.se/teman/Stockholmsplatser/mosebacke/
+K: AB Stadsholmen: Mosebacke 11 | https://www.stadsholmen.se/app/uploads/2018/09/Mosebacke11-FAKTABLAD.pdf
+
+== katarina
+SV: Kyrkan började byggas 1656 och ritades av Jean de la Vallée. Den fick namn efter kungens mor, Katarina. Från havet syntes den så bra att den ritades in på sjökorten.
+SV: Natten till den 17 maj 1990 brann kyrkan för andra gången, och tornet föll klockan 03.25. Den byggdes upp på gammalt vis. Takstolarna är sågade av 150 år gamla granar från Hälsingland, och hantverkarna använde 52 000 handsmidda spikar och 120 000 tegelstenar. I maj 1995 invigdes den igen.
+EN: Building began in 1656, to a design by Jean de la Vallée. The church was named after the king's mother, Katarina. It could be seen so well from the sea that it was marked on the sailing charts.
+EN: On the night of 17 May 1990 the church burned for the second time, and the tower fell at 3.25 in the morning. It was rebuilt in the old way. The roof trusses were sawn from 150-year-old spruces from Hälsingland, and the craftsmen used 52,000 hand-forged nails and 120,000 bricks. In May 1995 it was opened again.
+BSV: Kyrkogården är öppen och lugn, mitt på Södermalm. Offren för Stockholms blodbad brändes och begravdes i dess sydvästra del.
+BEN: The churchyard is open and quiet, in the middle of Södermalm. The victims of the Stockholm Bloodbath were burned and buried in its south-western part.
+OSM: Katarina kyrka, Stockholm
+K: Katarina församling: Guide till Katarina kyrka | https://www.svenskakyrkan.se/filer/502017/Guide-KatarinaKyrka-WWW.pdf
+
+== munchenbryggeriet
+SV: År 1857 började man brygga öl här under namnet Münchens bryggeribolag, efter ölstaden i Bayern. Läget vid vattnet var praktiskt: flaskorna kunde skickas med båt, och på vintern hämtades is till ölet direkt från Mälaren. Efter en brand 1893 byggdes den stora tegelborgen.
+SV: År 1901 startade kvinnorna i bryggeriet en egen fackförening, Avdelning 15. Deras viktigaste krav var lika lön för lika arbete. I september 1971 flyttade ölet till Bromma.
+EN: In 1857 people began brewing beer here under the name of Munich, the beer city in Bavaria. The place by the water was practical: the bottles could be sent by boat, and in winter ice for the beer was taken straight from Lake Mälaren. After a fire in 1893 the great brick castle was built.
+EN: In 1901 the women at the brewery started a trade union of their own, Section 15. Their most important demand was equal pay for equal work. In September 1971 the brewing moved to Bromma.
+BSV: Bäst ser du huset från vattnet eller från andra sidan Riddarfjärden. Längs Söder Mälarstrand går det att promenera hela vägen till Slussen.
+BEN: The best view of the building is from the water or from the other side of Riddarfjärden. You can walk along Söder Mälarstrand all the way to Slussen.
+OSM: Münchenbryggeriet, Stockholm
+K: Stockholmskällan: Münchenbryggeriet | https://stockholmskallan.stockholm.se/teman/Stockholmsplatser/munchenbryggeriet/
+
+== langholmen
+SV: En rik bryggare, Jochum Ahlstedt, byggde sig ett fint hus på ön på 1600-talet. År 1724 köpte staten det och gjorde det till spinnhus, ett fängelse där kvinnor tvingades spinna garn. Sedan var ön fängelse i 250 år, ända till 1975.
+SV: Ön var från början mest kala berg. På 1800-talet bar fångarna ut stora mängder jord och planterade 3 000 träd. Därför är Långholmen så grön i dag.
+EN: A rich brewer, Jochum Ahlstedt, built himself a fine house on the island in the 1600s. In 1724 the state acquired it and turned it into a spinning house, a prison where women were forced to spin yarn. After that the island was a prison for 250 years, right up to 1975.
+EN: In the beginning the island was mostly bare rock. In the 1800s the prisoners carried out large amounts of soil and planted 3,000 trees. That is why Långholmen is so green today.
+BSV: Det finns flera badplatser på ön. I det gamla fängelset ligger hotell, vandrarhem och ett litet museum där du kan se hur cellerna såg ut.
+BEN: There are several bathing places on the island. The old prison is now a hotel, a hostel and a small museum where you can see what the cells looked like.
+OSM: Långholmen, Stockholm
+K: Långholmen: History | https://langholmen.com/en/?p=12847
+K: Stockholmskällan: Långholmen | https://stockholmskallan.stockholm.se/teman/Stockholmsplatser/langholmen/

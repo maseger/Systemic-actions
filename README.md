@@ -74,7 +74,7 @@ After the final standings a player can add the score to a home place (`assets/sp
 
 ### Read more afterwards, and the school package
 
-`python3 scripts/lasmer.py` turns `assets/lasmer/<slug>.txt` into `/<slug>/las-mer` (Swedish) and `/<slug>/read-more` (English): a short story, visiting tips, a map link and the sources for each of the ten places. Every fact must be found in a listed source. Three trails have it so far (Nacka, Uppsala, Vreta); a new one also goes into the list in `assets/spar/motor/lasmer.js`, which shows the link after the final standings. Run the script again when a trail's images, names or map change.
+`python3 scripts/lasmer.py` turns `assets/lasmer/<slug>.txt` into `/<slug>/las-mer` (Swedish) and `/<slug>/read-more` (English): a short story, visiting tips, a map link and the sources for each of the ten places. Every fact must be found in a listed source. Five trails have it so far (Nacka, Norrmalm, Söder, Uppsala, Vreta); a new one also goes into the list in `assets/spar/motor/lasmer.js`, which shows the link after the final standings. Run the script again when a trail's images, names or map change.
 
 `/skolpaket?spar=<slug>&sprak=sv|en` (`assets/skolpaket/`) prints any trail on paper: leader's sheet, clues and answers to read aloud, answer sheet, question sheet, map with answers and a sheet for making a trail of one's own. It reads the trail's own package, so nothing needs updating when a trail is added.
 

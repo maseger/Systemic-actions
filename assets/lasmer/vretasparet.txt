@@ -55,9 +55,9 @@ K: Länsstyrelsen i Uppsala län: Vreta udd | https://www.lansstyrelsen.se/uppsa
 K: Vreta-Ytternäs Villaägareförening: Om Vreta-Ytternäs | https://www.vretaytternas.se/att-bo-haer/18-om-vreta-ytternaes?showall=1
 
 == stabby
-SV: Vid Stabby ligger en storhög, en av de stora gravhögarna i Uppsalatrakten. Hela socknen är rik på spår från forntiden: ungefär 850 fornlämningar är kända, och 19 av dem är gravfält från järnåldern.
+SV: Byn nämns 1292, samma år som Magnus Johansson av ätten Ängel testamenterade jord till kyrkan i Uppsala-Näs. Här ligger också en storhög, en av de stora gravhögarna i Uppsalatrakten. Hela socknen är rik på spår från forntiden: ungefär 850 fornlämningar är kända, och 19 av dem är gravfält från järnåldern.
 SV: Stabby vägskäl var länge en viktig plats i vardagen. När ångbåtarna slutade gå kördes mjölken från Vreta hit med häst, och här tog mjölkbilen över.
-EN: At Stabby there is a great burial mound, one of the large ones around Uppsala. The whole parish is rich in traces of the distant past: about 850 ancient remains are known, and 19 of them are Iron Age burial grounds.
+EN: The village is mentioned in 1292, the same year that Magnus Johansson of the Ängel family left land to the church in Uppsala-Näs. There is also a great burial mound here, one of the large ones around Uppsala. The whole parish is rich in traces of the distant past: about 850 ancient remains are known, and 19 of them are Iron Age burial grounds.
 EN: The crossroads at Stabby was important in everyday life. When the steamboats stopped running, the milk from Vreta was brought here by horse, and the milk lorry took over.
 BSV: Fornlämningar är skyddade enligt lag. Titta gärna, men gräv inte och flytta inga stenar.
 BEN: Ancient remains are protected by law. You are welcome to look, but do not dig or move any stones.

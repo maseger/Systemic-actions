@@ -1,0 +1,109 @@
+# Läs mer efteråt: Norrmalmsspåret. Direction, Ideas, text and design by MS, editing and generation by AI.
+# Varje plats: == id, sedan SV/EN (berättelse), BSV/BEN (besök), OSM (sökord för kartan) och K (källa | adress). Byggs av scripts/lasmer.py.
+
+== afchapman
+SV: Fartyget byggdes 1888 i Whitehaven i England och hette Dunboyne. Ett svenskt rederi köpte henne 1915 och gav henne namnet G.D. Kennedy. År 1923 tog flottan över, byggde om lastrummet för 200 skeppsgossar och kallade henne af Chapman.
+SV: Efter kriget skulle hon bli skrot. Staden fick köpa henne för 5 000 kronor, och tidens skribent skämtade om att hon var billigare än en folkbåt. Den 24 april 1949 invigdes hon som vandrarhem.
+EN: The ship was built in 1888 in Whitehaven, England, and was called Dunboyne. A Swedish shipping company bought her in 1915 and named her G.D. Kennedy. In 1923 the navy took over, rebuilt the hold for 200 ship's boys and called her af Chapman.
+EN: After the war she was to be scrapped. The city was allowed to buy her for 5,000 kronor, and a writer of the time joked that she was cheaper than a small sailing boat. On 24 April 1949 she opened as a hostel.
+BSV: Hon ligger vid Skeppsholmens västra strand. Från Skeppsholmsbron har du både skeppet och slottet framför dig.
+BEN: She lies by the western shore of Skeppsholmen. From the bridge, Skeppsholmsbron, you have both the ship and the Royal Palace in front of you.
+OSM: af Chapman, Skeppsholmen, Stockholm
+K: Stockholms stadsfullmäktige, bihang 33 år 1949: Af Chapman, fullriggaren som blev vandrarhem | https://stockholmskallan.stockholm.se/postfiles/KUL/SSMB_0002789_01.pdf
+
+== nationalmuseum
+SV: Det tog tjugo år att bygga museet, och det var ett av de dyraste byggen som riksdagen hade sagt ja till. Arkitekten Friedrich August Stüler ritade samtidigt ett museum i Berlin. Den 15 juni 1866 öppnade huset för alla.
+SV: Fönsterglasen var de största i landet och kom från Aachen i Tyskland. Högst upp är valven byggda av 59 000 ihåliga lerkrukor, så att taket skulle bli lätt. Elektriskt ljus kom först 1931.
+EN: It took twenty years to build the museum, and it was one of the most expensive projects parliament had agreed to. The architect, Friedrich August Stüler, was building a museum in Berlin at the same time. On 15 June 1866 the doors opened to everyone.
+EN: The window panes were the largest in the country and came from Aachen in Germany. At the top, the vaults are built of 59,000 hollow clay pots to keep the ceiling light. Electricity was not installed until 1931.
+BSV: Stanna utanför och titta upp. På fasaden står kända svenskar som konstnärerna Ehrenstrahl och Sergel och vetenskapsmännen Linné och Berzelius.
+BEN: Stop outside and look up. On the front are famous Swedes such as the artists Ehrenstrahl and Sergel and the scientists Linnaeus and Berzelius.
+OSM: Nationalmuseum, Stockholm
+K: Nationalmuseum: Byggnadens historia | https://www.nationalmuseum.se/om-nationalmuseum/byggnadens-historia
+
+== kungstradgarden
+SV: Redan på 1400-talet odlade kungen kål här. Gustav Vasa anställde en holländsk trädgårdsmästare, och på Gustav II Adolfs tid växte här äpplen, päron, plommon, timjan och salvia. I slutet av 1700-talet öppnades trädgården som park för promenader.
+SV: Karl XIV Johan använde platsen till något helt annat: hans livvakt fick exercera här. År 1971 skulle almarna fällas för en tunnelbaneuppgång. Så många kom för att skydda dem att träden fick stå kvar.
+EN: As early as the 1400s the king grew cabbages here. Gustav Vasa hired a Dutch gardener, and in the time of Gustav II Adolf there were apples, pears, plums, thyme and sage. At the end of the 1700s the garden was opened as a park for walks.
+EN: King Karl XIV Johan used the place for something quite different: his guards drilled here. In 1971 the elms were to be cut down for an underground station entrance. So many people came to protect them that the trees were left standing.
+BSV: Parken ligger mitt i staden och är öppen året om. Mitt i den står Karl XIII staty, som Karl XIV Johan lät resa.
+BEN: The park is in the middle of the city and open all year. In its centre is the statue of Karl XIII, put up by Karl XIV Johan.
+OSM: Kungsträdgården, Stockholm
+K: Stockholmskällan: En Kungsträdgård för alla tider | https://stockholmskallan.stockholm.se/postfiles/UTB/ArtiklarDirektPress/artikel_augusti1_2009_kungstradgarden.pdf
+
+== sergelstorg
+SV: Torget var klart 1967, och redan på 1960-talet började tidningarna kalla det Plattan. Det var först tänkt att heta Sveaplatsen, sedan Malmtorget. Namnet Sergels torg föreslogs av visdiktaren Evert Taube.
+SV: Glaspelaren i fontänen kom på plats 1974. Den är 37,5 meter hög, har 60 000 glasprismor från Småland och är gjord av skulptören Edvin Öhrström. Det svartvita mönstret på golvet ritades av arkitekten Jörgen Kjaersgaard.
+EN: The square was finished in 1967, and even in the 1960s the newspapers began to call it Plattan, the Slab. It was first meant to be called Sveaplatsen, then Malmtorget. The name Sergels torg was suggested by the poet and songwriter Evert Taube.
+EN: The glass column in the fountain was put in place in 1974. It is 37.5 metres tall, has 60,000 glass prisms made in Småland and is the work of the sculptor Edvin Öhrström. The black and white pattern of the floor was drawn by the architect Jörgen Kjaersgaard.
+BSV: Kom gärna när det är mörkt. Pelaren lyser hela natten, i olika färger under året.
+BEN: Come after dark if you can. The column is lit all night, in different colours through the year.
+OSM: Sergels torg, Stockholm
+K: Stockholmskällan: Sergels torg | https://stockholmskallan.stockholm.se/teman/Stockholmsplatser/sergels-torg/
+
+== adolffredrik
+SV: Före kyrkan stod här ett träkapell från 1674, Sankt Olof, på en ännu äldre begravningsplats. Kung Adolf Fredrik lade själv grundstenen till den nya kyrkan, som byggdes 1768 till 1774 efter ritningar av Carl Fredrik Adelcrantz.
+SV: Filosofen René Descartes begravdes här 1650, och först 1666 fördes han hem till Frankrike. Inne i kyrkan finns ett monument över honom av Johan Tobias Sergel, beställt av Gustav III. Sergel gjorde också altartavlan.
+EN: Before the church there was a wooden chapel here from 1674, Saint Olof's, on an even older burial ground. King Adolf Fredrik himself laid the foundation stone of the new church, built between 1768 and 1774 to a design by Carl Fredrik Adelcrantz.
+EN: The philosopher René Descartes was buried here in 1650, and not until 1666 was he taken home to France. Inside the church is a monument to him by Johan Tobias Sergel, commissioned by Gustav III. Sergel also made the altarpiece.
+BSV: Gå in på kyrkogården från Sveavägen. Här ligger statsministrarna Hjalmar Branting och Olof Palme.
+BEN: Enter the churchyard from Sveavägen. The prime ministers Hjalmar Branting and Olof Palme are buried here.
+OSM: Adolf Fredriks kyrka, Stockholm
+K: Adolf Fredriks församling: Historik | https://www.svenskakyrkan.se/adolf-fredriks/historik
+K: Adolf Fredriks församling: The church of Adolf Fredrik | https://www.svenskakyrkan.se/adolffredrik/in-english
+
+== observatoriet
+SV: Staden skänkte marken högst uppe på åsen, och 1753 stod Vetenskapsakademiens observatorium klart. Den första som arbetade här var Pehr Wargentin. Han studerade Jupiters månar och räknade också Sveriges befolkning.
+SV: Wargentin bodde i huset och hade en termometer utanför sitt fönster. Sedan 1756 har vädret antecknats här, en av världens längsta obrutna serier. Till slut blev stadens ljus för starkt för att se stjärnorna, och 1931 flyttade astronomerna till Saltsjöbaden.
+EN: The city gave the land at the very top of the ridge, and in 1753 the observatory of the Academy of Sciences was finished. The first to work here was Pehr Wargentin. He studied the moons of Jupiter and also counted the population of Sweden.
+EN: Wargentin lived in the house and kept a thermometer outside his window. The weather has been recorded here since 1756, one of the longest unbroken series in the world. In the end the city lights were too bright for watching stars, and in 1931 the astronomers moved to Saltsjöbaden.
+BSV: Gå upp på kullen för utsikten. Där står också skulpturen Kentaur av Sigrid Fridman, från 1939. Nedanför ligger dammen vid Sveavägen.
+BEN: Climb the hill for the view. The sculpture Centaur by Sigrid Fridman, from 1939, is up there too. Below is the pond by Sveavägen.
+OSM: Observatorielunden, Stockholm
+K: Stockholms universitet: Historik över Stockholms observatorium | https://www.su.se/enheter/institutionen-for-astronomi/om-institutionen/om-oss/historik-over-stockholms-observatorium
+K: SMHI: Väderobservationer vid Stockholms observatorium 250 år | https://www.smhi.se/publikationer-fran-smhi/sok-publikationer/2006-01-19-vaderobservationer-vid-stockholms-observatorium-250-ar
+K: Stadsmuseet, Stockholms spår: Rådmansgatan | https://stockholmskallan.stockholm.se/contentfiles/SSM/Texter/Text_0001/SSM_DOK_000060.pdf
+
+== stadsbiblioteket
+SV: År 1907 reste Valfrid Palmgren till USA och besökte bibliotek i över trettio städer. Hemma igen skrev och talade hon om det hon hade sett, och hon drev på för ett stadsbibliotek åt alla i Stockholm. Den 31 mars 1928 invigdes Gunnar Asplunds hus.
+SV: Rotundan är ungefär 24 meter hög, och golvets mönster är hämtat från Pantheon i Rom. Tanken var att man skulle lämna den bullriga gatan, gå uppför trapporna och komma fram till himlen.
+EN: In 1907 Valfrid Palmgren travelled to the USA and visited libraries in more than thirty cities. Back home she wrote and lectured about what she had seen, and she pushed for a city library for everyone in Stockholm. On 31 March 1928 Gunnar Asplund's building was opened.
+EN: The rotunda is about 24 metres high, and the pattern of the floor comes from the Pantheon in Rome. The idea was that you would leave the noisy street, climb the stairs and arrive in heaven.
+BSV: Titta på bården högt uppe på fasaden. De 294 små bilderna visar allt som går att läsa om i huset. Se efter på bibliotekets sida om huset är öppet när du kommer.
+BEN: Look at the frieze high up on the outside. Its 294 small pictures show everything you can read about inside. Check the library's website to see whether the building is open when you visit.
+OSM: Stockholms stadsbibliotek, Sveavägen
+K: Stockholms stadsbibliotek: About the Stockholm Public Library by Gunnar Asplund | https://biblioteket.stockholm.se/about-the-stockholm-public-library-by-gunnar-asplund
+K: Stockholmskällan: Stadsbiblioteket | https://stockholmskallan.stockholm.se/teman/Stockholmsplatser/stadsbiblioteket/
+
+== rorstrand
+SV: Namnet kommer av vassen: Klara sjö var full av rör längs stranden. På 1630-talet byggde Mårten Rosenstierna ett slott här som morgongåva till sin hustru, med en trädgård där gångarna bildade stjärnor.
+SV: År 1726 startade porslinsfabriken. Omkring 1900 arbetade 1 100 personer här, och fabriken var känd i hela världen. När staden växte behövdes marken till bostäder. Fabriken lades ner 1926 och flyttade först till Göteborg och sedan till Lidköping.
+EN: The name comes from the reeds, rör in Swedish, that filled the shore of the lake Klara sjö. In the 1630s Mårten Rosenstierna built a palace here as a wedding gift to his wife, with a garden where the paths formed stars.
+EN: The porcelain factory started in 1726. Around 1900 it had 1,100 workers and was known all over the world. As the city grew, the land was needed for homes. The factory closed in 1926 and moved first to Gothenburg and then to Lidköping.
+BSV: Spår av slottet finns i husen vid Rörstrandsgatan, nära Sankt Eriksplan. Kvar av fabriken är en gammal tipp med porslinsskärvor. Den är skyddad enligt lag, så låt skärvorna ligga.
+BEN: Traces of the palace remain in the buildings on Rörstrandsgatan, near Sankt Eriksplan. What is left of the factory is an old dump of broken porcelain. It is protected by law, so leave the pieces where they are.
+OSM: Rörstrandsgatan, Stockholm
+K: Stockholms stadsmuseum, skylten Rörstrand, industrilämning | https://stockholmskallan.stockholm.se/contentfiles/SSM/Texter/Text_0001/Skylt_Rorstrand_industrilamning.pdf
+
+== ralambshov
+SV: Parken har namn efter friherre Åke Rålamb, som hyrde gården här från 1706. Efter tio år blev han vräkt, för han betalade inte. Det trähus som står kvar vid Västerbron byggdes 1801 av arkitekten Carl Christoffer Gjörwell.
+SV: Före parken låg här skräp, skjul och små trähus, och marken var sank. År 1936, när Västerbron hade byggts, började man anlägga gräsmattorna. Amfiteatern invigdes 1953, när Stockholm fyllde 700 år. Den revs på 2000-talet och byggdes upp igen efter de första ritningarna.
+EN: The park is named after Baron Åke Rålamb, who leased the farm here from 1706. After ten years he was evicted because he did not pay. The wooden house that still stands by the bridge Västerbron was built in 1801 by the architect Carl Christoffer Gjörwell.
+EN: Before the park there was rubbish, sheds and small wooden houses here, and the ground was marshy. In 1936, when Västerbron had been built, work on the lawns began. The amphitheatre opened in 1953, when Stockholm turned 700. It was torn down in the 2000s and rebuilt from the original drawings.
+BSV: Ta med en filt. Här finns lekplats med plaskdamm, utegym och en skatepark under Lilla Västerbron.
+BEN: Bring a blanket. There is a playground with a paddling pool, an outdoor gym and a skate park under the bridge Lilla Västerbron.
+OSM: Rålambshovsparken, Stockholm
+K: Stockholms stad: Rålambshovsparken | https://parker.stockholm/parker/ralambshovsparken/
+K: Stockholmskällan: Rålambshovsparken | https://stockholmskallan.stockholm.se/teman/Stockholmsplatser/ralambshovsparken/
+K: Stockholmskällan: Rålambshovs gård | https://stockholmskallan.stockholm.se/teman/Stockholmsplatser/ralambshovs-gard/
+
+== stadshuset
+SV: Från början skulle det bli ett domstolshus. Ragnar Östberg vann tävlingen, men hans förslag var så storslaget att staden 1907 bestämde sig för att bygga ett stadshus i stället. Tolv år tog bygget, och på midsommarafton 1923 var det klart.
+SV: Huset byggdes för att se äldre ut än det är. Teglet är slaget för hand, i samma storlek som i det gamla slottet Tre Kronor. När pengarna till koppartaket tog slut fick stockholmarna köpa var sin plåt för 25 kronor och få sitt namn på den.
+EN: At first it was meant to be a courthouse. Ragnar Östberg won the competition, but his design was so grand that in 1907 the city decided to build a city hall instead. Construction took twelve years, and on Midsummer Eve 1923 it was finished.
+EN: The building was made to look older than it is. The bricks were made by hand, in the same size as those of the old castle Tre Kronor. When the money for the copper roof ran out, people in Stockholm could buy a sheet each for 25 kronor and have their name engraved on it.
+BSV: Gå in på borggården och ner till vattnet. Titta upp mot tornet: de tre gyllene kronorna är vända mot slottet i Gamla stan.
+BEN: Walk into the courtyard and down to the water. Look up at the tower: the three golden crowns face the Royal Palace in Gamla stan.
+OSM: Stockholms stadshus
+K: Stockholms stad: History of the City Hall | https://stadshuset.stockholm/en/explore-the-city-hall/history
+K: Stockholmskällan: Stadshuset | https://stockholmskallan.stockholm.se/teman/Stockholmsplatser/stadshuset/
