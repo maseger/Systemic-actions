@@ -21,12 +21,16 @@
 <link rel="alternate" hreflang="ar" href="https://sverigesparet.com/ar">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=11">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=12">
 </head>
 <body>
-<main class="start vc">
-  <header class="hjalte">
-    <nav class="sprak" aria-label="Language"><a href="/sverigesparet" lang="sv" hreflang="sv">Svenska</a> <a href="/sverigesparet/en" lang="en" hreflang="en">English</a> <a href="/sverigesparet/es" lang="es" hreflang="es" aria-current="page">Español</a> <a href="/sverigesparet/fr" lang="fr" hreflang="fr">Français</a> <a href="/sverigesparet/de" lang="de" hreflang="de">Deutsch</a> <a href="/sverigesparet/fi" lang="fi" hreflang="fi">Suomi</a> <a href="/sverigesparet/ar" lang="ar" hreflang="ar">العربية</a></nav>
+<div class="topp">
+  <a class="namn" href="#spela" lang="sv"><span class="prickar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><bdi>Sverige<em>spåret</em></bdi></a>
+  <nav class="flikar"><a href="#spela" data-flik="spela">Jugar</a><a href="#karta" data-flik="karta">Mapa</a><a href="#pass" data-flik="pass">Pasaporte</a><a href="#kvall" data-flik="sallskap">En grupo</a></nav>
+  <details class="sprakmeny"><summary aria-label="Language: Español"><span class="hel" lang="es">Español</span><span class="kod" aria-hidden="true">ES</span></summary><nav class="sprak" aria-label="Language"><a href="/sverigesparet" lang="sv" hreflang="sv">Svenska</a><a href="/sverigesparet/en" lang="en" hreflang="en">English</a><a href="/sverigesparet/es" lang="es" hreflang="es" aria-current="page">Español</a><a href="/sverigesparet/fr" lang="fr" hreflang="fr">Français</a><a href="/sverigesparet/de" lang="de" hreflang="de">Deutsch</a><a href="/sverigesparet/fi" lang="fi" hreflang="fi">Suomi</a><a href="/sverigesparet/ar" lang="ar" hreflang="ar">العربية</a></nav></details>
+</div>
+<main class="start vc" data-vy="spela">
+  <header class="hjalte" id="spela" data-grupp="spela karta">
     <div class="h-text">
       <p class="mono kicker">25 viajes de preguntas · gratis en el navegador</p>
       <h1 lang="sv"><bdi>Sverige<em>spåret</em></bdi></h1>
@@ -36,7 +40,7 @@
       <p class="h-knappar"><a class="stor" href="#alla">Elige una ruta</a> <a class="stor kant" href="#dagens">La pista del día</a></p>
       <ol class="sa"><li><b>Elige una ruta</b> Empieza por un sitio que conozcas o por uno en el que nunca hayas estado.</li><li><b>Adivina adónde vamos</b> Cinco pistas, de diez puntos a dos.</li><li><b>Juega a solas o en grupo</b> Muestra el juego en la tele y cada uno responde desde su móvil.</li></ol>
     </div>
-    <div class="h-karta kartgrupp" id="karta">
+    <div class="h-karta kartgrupp" id="karta" data-grupp="karta spela">
       <figure class="karta k-sverige" id="karta-sverige"><figcaption>Todo el país</figcaption><div dir="ltr"><img src="/assets/startsidor/karta-sverige.jpg?v=1" width="900" height="2001" alt="">
         <svg class="rals" viewBox="0 0 100 222.38" preserveAspectRatio="none" aria-hidden="true" focusable="false">
           <path pathLength="1" data-till="fagerstasparet" d="M54.35 160.34Q45.64 162.88 37.08 159.90"/>
@@ -62,17 +66,15 @@
       <p class="not" dir="ltr">Stamen Design, CC BY 4.0 · data © OpenStreetMap</p>
     </div>
   </header>
-  <nav class="genvag"><a href="#alla">Jugar</a> <a href="#karta">El mapa de Suecia</a> <a href="#pass">Tu pasaporte de viaje</a> <a href="#kvall">Noche de preguntas</a></nav>
-  <p class="genvag mer"><a href="#dagens">La pista del día</a> <a href="#tema">Viajes temáticos</a> <a href="#ortskamp">Lugar contra lugar</a> <a href="#skola">Paquete para escuelas y asociaciones</a> <a href="#tips">Consejos de la gente del lugar</a> <a href="#ko">Ver la cola</a> <a href="#onska">Pedir un viaje</a> <a href="#brev">Boletín</a> <a href="/sverigesparet/es/stod">Apoyar las rutas</a></p>
-  <ul class="spar">
+  <ul class="spar" data-grupp="spela">
     <li class="sasong"><a href="/nyarssparet?sprak=en"><img src="/assets/startsidor/nyarssparet.jpg?v=1" width="640" height="360" alt="" ><span><b lang="en"><bdi>The New Year Trail</bdi></b><small>Por la Suecia de 2026, del espacio en el norte al mar en el sur.</small><i>Jugar</i></span></a></li>
   </ul>
-  <section class="del" id="dagens" hidden>
+  <section data-grupp="spela" class="del" id="dagens" hidden>
     <h2>La pista del día</h2>
     <p>Un lugar nuevo cada día. Cuanto antes aciertes, más puntos; una respuesta por pista. Las pistas están en inglés.</p>
     <div id="dagensruta"></div>
   </section>
-  <section class="del" id="alla">
+  <section data-grupp="spela" class="del" id="alla">
   <h2>Todas las rutas</h2>
   <h3 class="trakt t-malardalen"><i aria-hidden="true"></i>Valle de Mälaren y Roslagen <small>6 rutas</small></h3>
   <ul class="affischer t-malardalen">
@@ -108,7 +110,18 @@
     <li><a href="/alandssparet?sprak=en" data-kort="alandssparet"><img src="/assets/startsidor/alandssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Åland <em>Trail</em></bdi></b><small>Por Åland, del mar de Åland al mar del Archipiélago.</small><i>Jugar</i></span></a></li>
   </ul>
   </section>
-  <section class="del kartgrupp" id="narkartor">
+  <section data-grupp="spela" class="del" id="tema">
+    <h2>Viajes temáticos</h2>
+    <p>Diez lugares de distintas rutas reunidos en torno a un tema. Un viaje por todo el país en lugar de una sola zona. En inglés.</p>
+    <ul class="affischer t-tema">
+    <li><a href="/slottsresan?sprak=en" data-kort="slottsresan"><img src="/assets/startsidor/slottsresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>El viaje de los castillos</b><small>Diez castillos y palacios, de Escania a Gävle.</small><i>Jugar</i></span></a></li>
+    <li><a href="/kyrkoresan?sprak=en" data-kort="kyrkoresan"><img src="/assets/startsidor/kyrkoresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>El viaje de las iglesias</b><small>Diez iglesias, de Lund a Ådalen.</small><i>Jugar</i></span></a></li>
+    <li><a href="/bruksresan?sprak=en" data-kort="bruksresan"><img src="/assets/startsidor/bruksresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>El viaje de las fábricas</b><small>Hierro, petróleo, arcilla y vapor: diez fábricas antiguas.</small><i>Jugar</i></span></a></li>
+    <li><a href="/naturresan?sprak=en" data-kort="naturresan"><img src="/assets/startsidor/naturresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>El viaje de la naturaleza</b><small>Barrancos, farallones, bosque antiguo e islas.</small><i>Jugar</i></span></a></li>
+    <li><a href="/forntidsresan?sprak=en" data-kort="forntidsresan"><img src="/assets/startsidor/forntidsresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>El viaje a la antigüedad</b><small>Túmulos, asambleas, fortalezas y ciudades vikingas.</small><i>Jugar</i></span></a></li>
+    </ul>
+  </section>
+  <section data-grupp="karta" class="del kartgrupp" id="narkartor">
     <h2>El mapa de Suecia</h2>
     <p>Toca un punto para ver la ruta. Los puntos rellenos son lugares que ya has jugado.</p>
     <div class="kartor">
@@ -137,18 +150,7 @@
     <div class="kartkort" aria-live="polite"></div>
     <p class="not" dir="ltr">Stamen Design, CC BY 4.0 · data © OpenStreetMap</p>
   </section>
-  <section class="del" id="tema">
-    <h2>Viajes temáticos</h2>
-    <p>Diez lugares de distintas rutas reunidos en torno a un tema. Un viaje por todo el país en lugar de una sola zona. En inglés.</p>
-    <ul class="affischer t-tema">
-    <li><a href="/slottsresan?sprak=en" data-kort="slottsresan"><img src="/assets/startsidor/slottsresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>El viaje de los castillos</b><small>Diez castillos y palacios, de Escania a Gävle.</small><i>Jugar</i></span></a></li>
-    <li><a href="/kyrkoresan?sprak=en" data-kort="kyrkoresan"><img src="/assets/startsidor/kyrkoresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>El viaje de las iglesias</b><small>Diez iglesias, de Lund a Ådalen.</small><i>Jugar</i></span></a></li>
-    <li><a href="/bruksresan?sprak=en" data-kort="bruksresan"><img src="/assets/startsidor/bruksresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>El viaje de las fábricas</b><small>Hierro, petróleo, arcilla y vapor: diez fábricas antiguas.</small><i>Jugar</i></span></a></li>
-    <li><a href="/naturresan?sprak=en" data-kort="naturresan"><img src="/assets/startsidor/naturresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>El viaje de la naturaleza</b><small>Barrancos, farallones, bosque antiguo e islas.</small><i>Jugar</i></span></a></li>
-    <li><a href="/forntidsresan?sprak=en" data-kort="forntidsresan"><img src="/assets/startsidor/forntidsresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>El viaje a la antigüedad</b><small>Túmulos, asambleas, fortalezas y ciudades vikingas.</small><i>Jugar</i></span></a></li>
-    </ul>
-  </section>
-  <section class="del" id="pass">
+  <section data-grupp="pass" class="del" id="pass">
     <h2>Tu pasaporte de viaje</h2>
     <p>Cada lugar que juegas te da un sello. El pasaporte se guarda en este navegador, sin cuenta.</p>
     <p class="passantal" id="passantal"></p>
@@ -191,18 +193,7 @@
         <div class="onskerad"><input id="diplomnamn" type="text" maxlength="60" autocomplete="name"><button class="knapp" type="submit">Imprimir</button><button class="lankknapp" type="button" data-stang>Cerrar</button></div></form>
     </dialog>
   </section>
-  <section class="del" id="ortskamp">
-    <h2>Lugar contra lugar</h2>
-    <p>Juega la ruta que quieras y suma tus puntos a tu lugar. La media más alta lidera el mes. Elige dos lugares para ver cómo van.</p>
-    <div class="tipsform kampval tvafalt"><div><label for="kampa">Tu lugar</label><select id="kampa"><option value="">Elige un lugar</option><option value="danderydssparet" lang="sv">Danderyd</option><option value="ekerosparet" lang="sv">Ekerö</option><option value="fagerstasparet" lang="sv">Fagersta</option><option value="gotlandssparet" lang="sv">Gotland</option><option value="gavlesparet" lang="sv">Gävle</option><option value="lidingosparet" lang="sv">Lidingö</option><option value="nackasparet" lang="sv">Nacka</option><option value="norrmalmssparet" lang="sv">Norrmalm</option><option value="sigtunasparet" lang="sv">Sigtuna</option><option value="siljanssparet" lang="sv">Siljan</option><option value="skanesparet" lang="sv">Skåne</option><option value="solnasparet" lang="sv">Solna</option><option value="saterhedemorasparet" lang="sv">Säter–Hedemora</option><option value="sodersparet" lang="sv">Söder</option><option value="tyresosparet" lang="sv">Tyresö</option><option value="upplandssparet" lang="sv">Uppland</option><option value="uppsalasparet" lang="sv">Uppsala</option><option value="vallentunasparet" lang="sv">Vallentuna</option><option value="vretasparet" lang="sv">Vreta</option><option value="vaddosparet" lang="sv">Väddö</option><option value="varmdosparet" lang="sv">Värmdö</option><option value="adalssparet" lang="sv">Ådalen</option><option value="ostermalmssparet" lang="sv">Östermalm</option></select></div><div><label for="kampb">Contra</label><select id="kampb"><option value="">Elige un lugar</option><option value="danderydssparet" lang="sv">Danderyd</option><option value="ekerosparet" lang="sv">Ekerö</option><option value="fagerstasparet" lang="sv">Fagersta</option><option value="gotlandssparet" lang="sv">Gotland</option><option value="gavlesparet" lang="sv">Gävle</option><option value="lidingosparet" lang="sv">Lidingö</option><option value="nackasparet" lang="sv">Nacka</option><option value="norrmalmssparet" lang="sv">Norrmalm</option><option value="sigtunasparet" lang="sv">Sigtuna</option><option value="siljanssparet" lang="sv">Siljan</option><option value="skanesparet" lang="sv">Skåne</option><option value="solnasparet" lang="sv">Solna</option><option value="saterhedemorasparet" lang="sv">Säter–Hedemora</option><option value="sodersparet" lang="sv">Söder</option><option value="tyresosparet" lang="sv">Tyresö</option><option value="upplandssparet" lang="sv">Uppland</option><option value="uppsalasparet" lang="sv">Uppsala</option><option value="vallentunasparet" lang="sv">Vallentuna</option><option value="vretasparet" lang="sv">Vreta</option><option value="vaddosparet" lang="sv">Väddö</option><option value="varmdosparet" lang="sv">Värmdö</option><option value="adalssparet" lang="sv">Ådalen</option><option value="ostermalmssparet" lang="sv">Östermalm</option></select></div></div>
-    <div id="duell" aria-live="polite"></div>
-    <button class="knapp" id="kampdela" type="button" hidden>Desafiar al lugar</button>
-    <p class="besked" role="status"></p>
-    <h3 class="under">La tabla del mes</h3>
-    <ul class="ko" id="kamptabell"></ul>
-    <p class="not">Hacen falta tres viajes para entrar en la tabla.</p>
-  </section>
-  <section class="del" id="kvall">
+  <section data-grupp="sallskap" class="del" id="kvall">
     <h2>Noche de preguntas</h2>
     <p>Elige un día e invita. Tus invitados reciben un enlace con la hora, una cita para el calendario y la entrada al juego.</p>
     <form class="onskan tipsform" data-kvall novalidate>
@@ -217,7 +208,23 @@
     <div id="kvallista" hidden></div>
     <dialog class="bjudkort" id="inbjudan" aria-labelledby="inbjudanrubrik"><div class="inbjudan"></div></dialog>
   </section>
-  <section class="del" id="tips">
+  <section data-grupp="sallskap" class="del" id="ortskamp">
+    <h2>Lugar contra lugar</h2>
+    <p>Juega la ruta que quieras y suma tus puntos a tu lugar. La media más alta lidera el mes. Elige dos lugares para ver cómo van.</p>
+    <div class="tipsform kampval tvafalt"><div><label for="kampa">Tu lugar</label><select id="kampa"><option value="">Elige un lugar</option><option value="danderydssparet" lang="sv">Danderyd</option><option value="ekerosparet" lang="sv">Ekerö</option><option value="fagerstasparet" lang="sv">Fagersta</option><option value="gotlandssparet" lang="sv">Gotland</option><option value="gavlesparet" lang="sv">Gävle</option><option value="lidingosparet" lang="sv">Lidingö</option><option value="nackasparet" lang="sv">Nacka</option><option value="norrmalmssparet" lang="sv">Norrmalm</option><option value="sigtunasparet" lang="sv">Sigtuna</option><option value="siljanssparet" lang="sv">Siljan</option><option value="skanesparet" lang="sv">Skåne</option><option value="solnasparet" lang="sv">Solna</option><option value="saterhedemorasparet" lang="sv">Säter–Hedemora</option><option value="sodersparet" lang="sv">Söder</option><option value="tyresosparet" lang="sv">Tyresö</option><option value="upplandssparet" lang="sv">Uppland</option><option value="uppsalasparet" lang="sv">Uppsala</option><option value="vallentunasparet" lang="sv">Vallentuna</option><option value="vretasparet" lang="sv">Vreta</option><option value="vaddosparet" lang="sv">Väddö</option><option value="varmdosparet" lang="sv">Värmdö</option><option value="adalssparet" lang="sv">Ådalen</option><option value="ostermalmssparet" lang="sv">Östermalm</option></select></div><div><label for="kampb">Contra</label><select id="kampb"><option value="">Elige un lugar</option><option value="danderydssparet" lang="sv">Danderyd</option><option value="ekerosparet" lang="sv">Ekerö</option><option value="fagerstasparet" lang="sv">Fagersta</option><option value="gotlandssparet" lang="sv">Gotland</option><option value="gavlesparet" lang="sv">Gävle</option><option value="lidingosparet" lang="sv">Lidingö</option><option value="nackasparet" lang="sv">Nacka</option><option value="norrmalmssparet" lang="sv">Norrmalm</option><option value="sigtunasparet" lang="sv">Sigtuna</option><option value="siljanssparet" lang="sv">Siljan</option><option value="skanesparet" lang="sv">Skåne</option><option value="solnasparet" lang="sv">Solna</option><option value="saterhedemorasparet" lang="sv">Säter–Hedemora</option><option value="sodersparet" lang="sv">Söder</option><option value="tyresosparet" lang="sv">Tyresö</option><option value="upplandssparet" lang="sv">Uppland</option><option value="uppsalasparet" lang="sv">Uppsala</option><option value="vallentunasparet" lang="sv">Vallentuna</option><option value="vretasparet" lang="sv">Vreta</option><option value="vaddosparet" lang="sv">Väddö</option><option value="varmdosparet" lang="sv">Värmdö</option><option value="adalssparet" lang="sv">Ådalen</option><option value="ostermalmssparet" lang="sv">Östermalm</option></select></div></div>
+    <div id="duell" aria-live="polite"></div>
+    <button class="knapp" id="kampdela" type="button" hidden>Desafiar al lugar</button>
+    <p class="besked" role="status"></p>
+    <h3 class="under">La tabla del mes</h3>
+    <ul class="ko" id="kamptabell"></ul>
+    <p class="not">Hacen falta tres viajes para entrar en la tabla.</p>
+  </section>
+  <section data-grupp="sallskap" class="del" id="skola">
+    <h2>Paquete para escuelas y asociaciones</h2>
+    <p>Imprime una ruta entera en papel: guía, pistas para leer en voz alta, hojas de respuestas, soluciones, mapa y una hoja para crear vuestra propia ruta. El material está en sueco y en inglés.</p>
+    <p><a class="knapp lankad" href="/skolpaket?sprak=en">Abrir el paquete</a></p>
+  </section>
+  <section data-grupp="sallskap" class="del" id="tips">
     <h2>Consejos de la gente del lugar</h2>
     <p>¿Vives en uno de estos lugares? Cuéntanos qué nos falta: un rincón especial, una historia, un nombre que solo usan los de allí.</p>
     <ul class="tipslista" id="tipslista" hidden></ul>
@@ -231,12 +238,7 @@
     </form>
     <p class="besked" role="status"></p>
   </section>
-  <section class="del" id="skola">
-    <h2>Paquete para escuelas y asociaciones</h2>
-    <p>Imprime una ruta entera en papel: guía, pistas para leer en voz alta, hojas de respuestas, soluciones, mapa y una hoja para crear vuestra propia ruta. El material está en sueco y en inglés.</p>
-    <p><a class="knapp lankad" href="/skolpaket?sprak=en">Abrir el paquete</a></p>
-  </section>
-  <section class="del" id="brev">
+  <section data-grupp="mer" class="del" id="brev">
     <h2>Entérate cuando se abra un lugar nuevo</h2>
     <p>Una carta breve cuando haya un lugar nuevo para jugar. Como mucho una al día, y solo si hay novedades. La carta está en sueco, con unas líneas en inglés.</p>
     <form class="onskan" data-brev data-klart="¡Ya casi está! Abre el correo que acabamos de enviarte y pulsa el botón para confirmar." data-fel="Revisa la dirección de correo e inténtalo de nuevo." data-trasigt="Ahora mismo no ha funcionado. Inténtalo de nuevo dentro de un rato." novalidate>
@@ -247,7 +249,7 @@
     </form>
     <p class="besked" role="status"></p>
   </section>
-  <section class="del" id="ko">
+  <section data-grupp="mer" class="del" id="ko">
     <h2>La cola</h2>
     <p>El objetivo son dos rutas nuevas al día. Los deseos van primero. Entre medias recorremos las provincias históricas, después las ciudades principales y por último los municipios, de mayor a menor.</p>
     <div class="koer">
@@ -266,14 +268,15 @@
       </ul></div>
     </div>
   </section>
-  <section class="del" id="onska">
+  <section data-grupp="mer" class="del" id="onska">
     <h2>Pide un viaje</h2>
     <p>¿Falta algún lugar? Envía una pequeña cantidad con Swish y podrás elegir adónde va el próximo viaje. <a href="/sverigesparet/es/stod">A qué se destina el dinero</a></p>
     <div data-stod></div>
   </section>
-  <footer class="fot"><p class="fotlankar"><a href="/sverigesparet/es/stod">Apoyar las rutas</a> · <a href="https://trailofplaces.com/" lang="en">USA: Trail of Places</a></p><a class="avs" href="https://vretacollective.com/"><span class="prickar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>Una ruta de <em lang="sv">Vreta Collective</em></span></a><p class="mono kred" lang="en" dir="ltr">Direction, Ideas, text and design by MS, editing and generation by AI</p></footer>
+  <footer class="fot"><p class="fotlankar"><a href="#onska">Pedir un viaje</a> · <a href="#ko">Ver la cola</a> · <a href="#brev">Boletín</a> · <a href="/sverigesparet/es/stod">Apoyar las rutas</a> · <a href="https://trailofplaces.com/" lang="en">USA: Trail of Places</a></p><a class="avs" href="https://vretacollective.com/"><span class="prickar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>Una ruta de <em lang="sv">Vreta Collective</em></span></a><p class="mono kred" lang="en" dir="ltr">Direction, Ideas, text and design by MS, editing and generation by AI</p></footer>
 </main>
 <script type="application/json" id="spartext">{"planerad": "En la cola", "byggs": "En construcción", "klar": "Jugar", "klart": "Lista", "ben": ["Un clavo de vía", "Una traviesa", "Un cambio de vía entero"], "swishat": "Listo, ya lo he enviado", "valj": "Elige una cantidad", "skanna": "Escanea con el móvil y Swish se abre con {b} ya indicado.", "vart": "¡Gracias! ¿Adónde debe ir el próximo viaje?", "skicka": "Enviar deseo", "plats": "Un lugar o una ciudad de Suecia", "skriv": "Escribe primero un lugar o una ciudad.", "tack": "¡Gracias! Hemos recibido tu deseo: {o}. Aparecerá en la cola cuando se haya leído, normalmente en un día.", "fel": "Tu deseo no ha llegado. Inténtalo de nuevo.", "not": "Swish (una aplicación de pago sueca) a Mattias Seger, +46 73 531 01 31. Totalmente voluntario. Todas las rutas son gratis.", "tom": "Ahora mismo no hay deseos.", "kofel": "No se ha podido cargar la cola.", "pass": {"p": "ptos.", "spelad": "jugada", "antal": "{n} de {m} sellos", "inne": "Sellos nuevos en tu pasaporte: {n}.", "kopierad": "Enlace copiado. Ábrelo en el otro dispositivo y tus sellos irán con él.", "sjalv": "Copia el enlace y ábrelo en el otro dispositivo:"}, "dagens": {"fraga": "¿Adónde vamos?", "svara": "Responder", "nasta": "Siguiente pista", "visa": "Ver la respuesta", "fel": "No es {s}. Aquí tienes la siguiente pista.", "ratt": "¡Correcto! Has conseguido {p} puntos.", "miss": "Era difícil. Hoy no hay puntos.", "svit": "¡{n} días seguidos!", "imorgon": "Mañana habrá un lugar nuevo.", "resa": "Sigue el viaje con {spar}", "dela": "Compartir el resultado", "delatext": "He conseguido {p} de 10 puntos en la pista del día. ¿Y tú?", "kopierad": "Texto copiado."}, "diplom": {"antal": "{n} de {m}", "visa": "Ver el diploma", "diplom": "Diploma", "rest": "ha recorrido toda la provincia de {l}", "poang": "{p} puntos"}, "kvall": {"valj": "Elige primero una ruta.", "tid": "Elige un día y una hora que no hayan pasado.", "bjuder": "{namn} te invita a una noche de preguntas", "bjudna": "Te han invitado a una noche de preguntas", "kalender": "Añadir al calendario", "google": "Google Calendar", "gamed": "Entrar en el juego", "sahar": "Abre el enlace en el móvil cuando empiece la noche y pulsa Entrar en el juego. Si estás en otro lugar, verás las pistas en tu propia pantalla.", "dela": "Compartir la invitación", "kopiera": "Copiar la invitación", "kopierad": "La invitación está copiada. Pégala en un mensaje.", "starta": "Empezar la noche", "vard": "Copiar el enlace de anfitrión", "vardrad": "Tú eres el anfitrión. Pulsa Empezar la noche en el dispositivo que mostrará el juego, o abre allí el enlace de anfitrión.", "dina": "Tus noches de preguntas", "bort": "Quitar", "stang": "Cerrar", "forbi": "Esta noche ya ha pasado.", "titel": "Noche de preguntas: {spar}", "text": "Noche de preguntas con {spar}, {tid}. ¡Vente!"}, "kamp": {"valj": "Elige un lugar", "snitt": "{p} de media", "resor": "{n} viajes", "resa": "1 viaje", "inga": "Aún no hay viajes", "leder": "{ort} va ganando", "lika": "Hay empate", "behov": "Hacen falta tres viajes para entrar en la tabla.", "tom": "Ningún lugar tiene aún tres viajes este mes. ¡Sé el primero!", "fel": "No se ha podido cargar la tabla.", "text": "{a} desafía a {b} en Sverigespåret. ¡Juega y suma tus puntos a tu lugar!", "kopierad": "El desafío está copiado. Pégalo en un mensaje o en un grupo."}, "guld": "{n} de 10 visitados", "spar": [["danderydssparet", "DANDERYD", 17, "The Danderyd Trail"], ["ekerosparet", "EKERO", 6, "The Ekerö Trail"], ["fagerstasparet", "FAGERSTA", 12, "The Fagersta Trail"], ["gotlandssparet", "GOTLAND", 6, "The Gotland Trail"], ["gavlesparet", "GAVLE", 8, "The Gävle Trail"], ["lidingosparet", "LIDINGO", 12, "The Lidingö Trail"], ["nackasparet", "NACKA", 12, "The Nacka Trail"], ["norrmalmssparet", "NORRMALM", 6, "The Norrmalm Trail"], ["sigtunasparet", "SIGTUNA", 12, "The Sigtuna Trail"], ["siljanssparet", "SILJAN", 8, "The Siljan Trail"], ["skanesparet", "SKANE", 5, "The Skåne Trail"], ["solnasparet", "SOLNA", 6, "The Solna Trail"], ["saterhedemorasparet", "SATERHEDEMORA", 8, "The Säter and Hedemora Trail"], ["sodersparet", "SODER", 23, "The Söder Trail"], ["tyresosparet", "TYRESO", 13, "The Tyresö Trail"], ["upplandssparet", "UPPLANDS", 5, "The Uppland Trail"], ["uppsalasparet", "UPPSALA", 12, "The Uppsala Trail"], ["vallentunasparet", "VALLENTUNA", 6, "The Vallentuna Trail"], ["vretasparet", "VRETA", 12, "The Vreta Trail"], ["vaddosparet", "VADDO", 12, "The Väddö Trail"], ["varmdosparet", "VARMDO", 6, "The Värmdö Trail"], ["adalssparet", "ADALEN", 14, "The Ådalen Trail"], ["alandssparet", "ALANDS", 7, "The Åland Trail"], ["ostermalmssparet", "OSTERMALM", 6, "The Östermalm Trail"]]}</script>
+<script src="/assets/startsidor/flikar.js?v=1"></script>
 <script src="/assets/julklapp/qr.js?v=1"></script>
 <script src="/assets/julklapp/gemensam.js?v=1"></script>
 <script src="/assets/spar/motor/pass.js?v=13"></script>
