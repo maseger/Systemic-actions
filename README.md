@@ -40,6 +40,12 @@ A family Christmas quiz in the style of *På spåret*, Swedish only and `noindex
 - Apple TV has no browser, so the screen page is shown by AirPlay screen mirroring from a Mac, iPad or iPhone in landscape. The start button unlocks audio for iOS, keeps the screen awake and asks for full screen; the page can also be added to the Home Screen to run without Safari's bars.
 - `/julklapp?prov` runs a fast silent rehearsal. `assets/julklapp/qr.js` is qrcode-generator 1.4.4 (MIT).
 
+## Sverigespåret in seven languages, and the newsletter
+
+`scripts/startsidor.py` writes `/sverigesparet` (Swedish) and `/sverigesparet/{en,es,fr,de,fi,ar}` plus a support page each; on sverigesparet.com they are `/`, `/en`, `/ar` … Texts: `assets/startsidor/sprak.json`; each trail's one-line description: `texter.json` (add the new trail there, otherwise the Swedish line is shown). Arabic is right-to-left. The quizzes themselves stay in Swedish. Season quizzes listed in `FORST` sit on top.
+
+The sign-up form posts to `/api/sparbrev` (double opt-in, nothing stored before the link is opened). Confirmed addresses go to Resend with the topic *Sverigespåret · Nya orter* and `spar_sprak`; letters are sent as a broadcast to the General segment with that topic, so unsubscribing is handled by Resend.
+
 ## Vretaspåret (`/vretasparet`)
 
 The same *På spåret* format as Julspåret, for the area around Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo and Dalby. Swedish only and `noindex`. `/vretasparet` is the screen, `/vretasparet/spela?k=KOD` the phone page behind the QR code.

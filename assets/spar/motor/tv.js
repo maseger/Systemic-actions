@@ -421,7 +421,7 @@
     $('nytt').hidden = true; sattGar(true);
     var kedja = Promise.resolve();
     if (fran === 1) {
-      textvy(S('Tio delar · tio platser i trakten', 'Ten parts · ten places'), P.rubrik, S('Först: vart är vi på väg? Sedan tre frågor om platsen.', 'First: where are we going? Then three questions about the place.'));
+      textvy(S('Tio delar · tio platser ' + (P.omrade || 'i trakten'), 'Ten parts · ten places'), P.rubrik, S('Först: vart är vi på väg? Sedan tre frågor om platsen.', 'First: where are we going? Then three questions about the place.'));
       satt({ fas: 'mellan', del: 0 }); kedja = spela('intro');
     }
     for (var d = fran; d <= ANTAL; d++) (function (d) {

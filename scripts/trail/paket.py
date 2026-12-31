@@ -10,6 +10,7 @@ Direction, Ideas, text and design by MS, editing and generation by AI.
 """
 import html, json, pathlib, sys
 ROT = pathlib.Path(__file__).resolve().parent.parent.parent
+TEMAN = {None: '#183229', 'nyar': '#12264A'}   # sidans bakgrund innan spelet har laddats; färgerna i övrigt i assets/spar/motor/tema.css
 GAMLA = ('tv.js', 'tv.css', 'mobil.js', 'dela.js')   # före den gemensamma motorn hade varje spår egna kopior
 
 def las(slug):
@@ -22,7 +23,7 @@ def sidor(P):
     sv = P['sprak'] == 'sv'; e = html.escape; slug = P['slug']; A = ROT / 'assets' / slug; (ROT / slug).mkdir(exist_ok=True)
     for f in GAMLA: (A / f).unlink(missing_ok=True)
     def paket(mobil):
-        nycklar = ['slug', 'sprak', 'pfx', 'namn', 'tag', 'resa', 'quiztext', 'kicker', 'bild', 'omg', 'bonus', 'v']
+        nycklar = ['slug', 'sprak', 'pfx', 'namn', 'tag', 'resa', 'quiztext', 'kicker', 'bild', 'omg', 'bonus', 'tema', 'omrade', 'v']
         d = {k: P[k] for k in nycklar if k in P}
         if mobil: d['mobil'] = 1
         return json.dumps(d, ensure_ascii=False).replace('<', '\\u003c')
@@ -37,13 +38,13 @@ window.SPAR = %s;
 </html>
 ''' % (('Spelet behöver JavaScript.', paket(mobil), 'Sidan laddades inte. Ladda om den.') if sv else ('The game needs JavaScript.', paket(mobil), 'This page did not load. Please reload it.'))
     topp = '''<!doctype html>
-<html lang="%s" style="background:#183229">
+<html lang="%s" style="background:%s">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#183229">
-''' % P['sprak']
+<meta name="theme-color" content="%s">
+''' % (P['sprak'], TEMAN[P.get('tema')], TEMAN[P.get('tema')])
     bild = '/assets/%s/bild/%s-f.jpg%s' % (slug, P.get('ogbild', P['bild']), '?v=%d' % P['ogv'] if P.get('ogv') else '')
     (ROT / slug / 'index.html').write_text(topp + '''<meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">

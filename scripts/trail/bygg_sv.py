@@ -10,7 +10,7 @@ Ortens fil börjar så här:
     META = dict(slug='skanesparet', namn='Skånespåret', trakt='Skåne',            # "Tio resor genom <trakt>", "Hur väl kan du <kort>?"
                 franTill='från Kullaberg i väster till Stenshuvud i öster',       # läses upp i introt
                 blurb='genom Skåne, från Kullaberg till Stenshuvud',              # "En frågeresa i tio delar <blurb>."
-                tagline='Skåne, från Kullaberg till Stenshuvud', delningsbild='<id>')   # valfritt: kort, prep, pfx
+                tagline='Skåne, från Kullaberg till Stenshuvud', delningsbild='<id>')   # valfritt: kort, prep, pfx, kicker, slut, tema (motor/tema.css), omrade ("i trakten" på startvyn)
     DELAR = [dict(id=..., plats=..., ratt=r'mönster', steg=[(10, skärm, uppläst eller None), 8, 6, 4, 2],
                   fragor=[(fråga, facit, mönster, uppläst facit eller None)] * 3,
                   bild=(akvarellmotiv, fotomotiv), kallor='...'), ...]            # valfritt: platstal, fragetal, aven, forbjudna, punkt
@@ -54,7 +54,7 @@ def tala(s):
     s = re.sub(r'\b(%s) (XVI|XIV|XIII|XII|XI|XV|X|IX|VIII|VII|VI|IV|V|III|II|I)\b' % KUNG, lambda m: m[1] + ' den ' + ROMER[m[2]], s)
     s = re.sub(r'\b(\d{4})-tal(et|ets)?\b', lambda m: artal(int(m[1])) + 'tal' + (m[2] or ''), s)
     s = re.sub(r'\b(\d{2})-tal(et|ets)?\b', lambda m: under100(int(m[1])) + 'tal' + (m[2] or ''), s)
-    s = re.sub(r'\b(den )?(\d{1,2}) (%s)\b' % MANAD, lambda m: 'den ' + ordning(int(m[2])) + ' ' + m[3], s)
+    s = re.sub(r'\b([Dd]en )?(\d{1,2}) (%s)\b' % MANAD, lambda m: (m[1] or 'den ') + ordning(int(m[2])) + ' ' + m[3], s)
     s = re.sub(r'\b(\d{1,2}):[ae]\b', lambda m: ordning(int(m[1])), s)
     s = re.sub(r'\b(\d+),(\d+)\b', lambda m: heltal(int(m[1])) + ' komma ' + ' '.join(ETT[int(c)] for c in m[2]), s)
     s = re.sub(r'\b(1[1-9]\d\d|20\d\d)\b(?! (?:%s)\b)' % MATT, lambda m: artal(int(m[1])), s)
@@ -64,6 +64,7 @@ def tala(s):
 
 ORD = 'ett två tre fyra fem sex sju åtta nio tio'.split()
 POANG = {10: 'Tio', 8: 'Åtta', 6: 'Sex', 4: 'Fyra', 2: 'Två'}
+STIL_TEMA = {'nyar': ('forest green, moss, warm copper and cream', 'midnight blue, ice blue, silver and small touches of warm gold')}
 STIL = ['Stilblock `-a`: Loose, luminous watercolour painting on textured paper, wet-on-wet washes, soft edges, muted palette of forest green, moss, warm copper and cream. Motif: … No people, no text, no signature. Wide landscape format 16:9.', '',
         'Stilblock `-f`: Photorealistic photograph, natural light, documentary style. Motif: … No people, no text. Wide landscape format 16:9.']
 
@@ -79,7 +80,7 @@ def bygg(META, DELAR, argv=()):
                     + 'Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. '
                     'Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.')
     tal['valkommen'] = 'Välkomna till %s. Visa den här skärmen på en teve eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.' % namn
-    tal['slut'] = 'Det var den sista resan. Här är slutställningen. Tack för att ni följde med på %s.' % namn
+    tal['slut'] = 'Det var den sista resan. Här är slutställningen. Tack för att ni följde med på %s.%s' % (namn, META.get('slut', ''))
     for i, d in enumerate(DELAR):
         n = i + 1; steg = {}
         for p, s, t in d['steg']:
@@ -98,10 +99,10 @@ def bygg(META, DELAR, argv=()):
     bygg_paket(dict(slug=slug, sprak='sv', pfx=pfx, namn=namn, tag=META['tagline'], resa='frågeresa ' + META['blurb'],
                     quiztext='%s: en frågeresa i tio delar %s. Hur väl kan du %s?' % (namn, META['blurb'], kort),
                     beskrivning='En frågeresa i tio delar %s. Spela själv eller tävla i ett sällskap.' % META['blurb'],
-                    kicker=namn.upper() + ' · TIO PLATSER I TRAKTEN', bild=META['delningsbild']), innehall)
+                    kicker=META.get('kicker') or namn.upper() + ' · TIO PLATSER I TRAKTEN', bild=META['delningsbild'], **{k: META[k] for k in ('tema', 'omrade') if META.get(k)}), innehall)
     for f in (ROT / 'assets/vretasparet/bild').glob('omg-*.jpg'):
         if not (A / 'bild' / f.name).exists(): shutil.copy(f, A / 'bild' / f.name)
-    logg = ['# Bildlogg, %s' % namn, '', 'Platsbilder gjorda i ChatGPT, beskurna till 1600 × 900 JPEG. `-a` är akvarell, `-f` fotografisk bild. Motiv som säger "painted from photographs" eller "made from photographs" är skrivna efter foton av den verkliga platsen, och den färdiga bilden är jämförd med dem; övriga är illustrationer som inte har jämförts.', ''] + STIL + ['', '| Fil | Motiv i prompten |', '|---|---|']
+    logg = ['# Bildlogg, %s' % namn, '', 'Platsbilder gjorda i ChatGPT, beskurna till 1600 × 900 JPEG. `-a` är akvarell, `-f` fotografisk bild. Motiv som säger "painted from photographs" eller "made from photographs" är skrivna efter foton av den verkliga platsen, och den färdiga bilden är jämförd med dem; övriga är illustrationer som inte har jämförts.', ''] + [x.replace(*STIL_TEMA[META['tema']]) if META.get('tema') else x for x in STIL] + ['', '| Fil | Motiv i prompten |', '|---|---|']
     for d in DELAR: logg += ['| %s-a | %s |' % (d['id'], d['bild'][0]), '| %s-f | %s |' % (d['id'], d['bild'][1])]
     logg += ['', '## Källor', ''] + ['- %s: %s' % (d['plats'], d.get('kallor', '')) for d in DELAR]
     logg += ['', '## Karta', '', 'Koordinater från OpenStreetMap (Nominatim) om inget annat sägs.', ''] + ['- %s: %s' % (d['plats'], d['punkt']) for d in DELAR if d.get('punkt')]

@@ -23,14 +23,14 @@
 
 /* Tråden: under rubriken, i tidmätarna, över kartan och medan sidan laddas */
 .vy h1:not(:empty), .pausruta h1, main h1:not(:empty) { position: relative; padding-bottom: .2em; }
-.vy h1:not(:empty)::after, .pausruta h1::after, main h1:not(:empty)::after { content: ""; position: absolute; bottom: 0; left: 0; width: 2.4em; height: max(2px, .02em); border-radius: 9px; background: linear-gradient(90deg, var(--copper-light), rgba(224,165,122,.15)); transform-origin: left; }
+.vy h1:not(:empty)::after, .pausruta h1::after, main h1:not(:empty)::after { content: ""; position: absolute; bottom: 0; left: 0; width: 2.4em; height: max(2px, .02em); border-radius: 9px; background: linear-gradient(90deg, var(--copper-light), rgba(var(--ljus-rgb,224,165,122),.15)); transform-origin: left; }
 .mitten h1:not(:empty)::after, .pausruta h1::after, main h1:not(:empty)::after { left: calc(50% - 1.2em); }
 .nyss h1::after, .pausruta:not([hidden]) h1::after { animation: trad var(--trad) .2s both; }
 .tid { height: max(2px, calc(.35 * var(--vh, 1vh))); overflow: visible; } .tid.smal { height: max(2px, calc(.3 * var(--vh, 1vh))); }
 .tid i { position: relative; border-radius: 9px; }
-.tid i::after { content: ""; position: absolute; right: -4px; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%; background: var(--copper-light); box-shadow: 0 0 12px 2px rgba(224,165,122,.5); }
+.tid i::after { content: ""; position: absolute; right: -4px; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%; background: var(--copper-light); box-shadow: 0 0 12px 2px rgba(var(--ljus-rgb,224,165,122),.5); }
 .tid i[style*="width: 0"]::after, .tid i:not([style])::after { opacity: 0; }
-.karttrad { position: absolute; inset: 0; width: 100%; height: 100%; } .karttrad path { fill: none; stroke: #12261d; stroke-width: .9; stroke-linecap: round; stroke-linejoin: round; opacity: .8; stroke-dasharray: 1; stroke-dashoffset: 0; animation: ritas var(--trad) .3s both; }
+.karttrad { position: absolute; inset: 0; width: 100%; height: 100%; } .karttrad path { fill: none; stroke: var(--streck,#12261d); stroke-width: .9; stroke-linecap: round; stroke-linejoin: round; opacity: .8; stroke-dasharray: 1; stroke-dashoffset: 0; animation: ritas var(--trad) .3s both; }
 @keyframes ritas { from { stroke-dashoffset: 1; } }
 .kartpunkt { animation: tona var(--lugn) both; }
 .laddar { position: fixed; left: 30vw; right: 30vw; top: 50%; height: 2px; background: var(--copper-light); border-radius: 9px; transform-origin: left; animation: trad var(--trad) infinite alternate; }
@@ -43,7 +43,7 @@
 .valkort, .stodkort { position: relative; overflow: hidden; }
 .ring { position: absolute; border-radius: 50%; pointer-events: none; background: var(--cream); opacity: .3; transform: scale(0); animation: ring var(--inglid) forwards; }
 @keyframes ring { to { transform: scale(2.4); opacity: 0; } }
-.lank { text-decoration: none; background-image: linear-gradient(var(--copper-light), var(--copper-light)), linear-gradient(rgba(175,187,179,.5), rgba(175,187,179,.5)); background-size: 0 2px, 100% 1px; background-position: 0 100%; background-repeat: no-repeat; transition: background-size var(--lugn), color var(--snabb); padding: .35em 0; }
+.lank { text-decoration: none; background-image: linear-gradient(var(--copper-light), var(--copper-light)), linear-gradient(rgba(var(--mjuk-rgb,175,187,179),.5), rgba(var(--mjuk-rgb,175,187,179),.5)); background-size: 0 2px, 100% 1px; background-position: 0 100%; background-repeat: no-repeat; transition: background-size var(--lugn), color var(--snabb); padding: .35em 0; }
 .lank:hover, .lank:focus-visible { background-size: 100% 2px, 100% 1px; color: var(--cream); }
 .knapp:focus-visible, .poangknapp:focus-visible, .lank:focus-visible, .dom:focus-visible, .valkort:focus-visible, .stodkort:focus-visible, .fart button:focus-visible, .vand:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--copper-light); outline-offset: 2px; }
 .fart button:focus-visible { outline-offset: -3px; }

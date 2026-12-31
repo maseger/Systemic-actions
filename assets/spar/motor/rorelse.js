@@ -26,12 +26,13 @@
   function fron(id) { if (!duk) return; pa = !!MEDFRON[id]; duk.classList.toggle('pa', pa); if (pa) { storlek(); starta(); } }
   function storlek() { dpr = Math.min(window.devicePixelRatio || 1, 2); W = duk.width = duk.clientWidth * dpr; H = duk.height = duk.clientHeight * dpr; }
   function nytt(var_) { return { x: Math.random() * W, y: var_ ? Math.random() * H : -10 * dpr, r: (1 + Math.random() * 2.2) * dpr, vx: (Math.random() - .5) * .25 * dpr, vy: (.12 + Math.random() * .35) * dpr, fas: Math.random() * 6.28, k: Math.random() < .5 }; }
+  var farg = function (n, r) { return getComputedStyle(d.documentElement).getPropertyValue(n).trim() || r; }, GLIMT = farg('--glimt', '') || farg('--copper-light', '#E0A57A'), LJUS = farg('--cream', '#ECE7DC');   // följer spårets tema
   function starta() { if (!raf && pa && !d.hidden) raf = requestAnimationFrame(rita); }
   function rita() {
     raf = 0; if (!pa || d.hidden) return; x.clearRect(0, 0, W, H);
     for (var i = 0; i < p.length; i++) {
       var q = p[i]; q.fas += .008; q.x += q.vx + Math.sin(q.fas) * .2 * dpr; q.y += q.vy; if (q.y > H + 12 || q.x < -20 || q.x > W + 20) q = p[i] = nytt(false);
-      x.globalAlpha = .42 + .25 * Math.sin(q.fas * 2); x.fillStyle = q.k ? '#E0A57A' : '#ECE7DC'; x.beginPath(); x.ellipse(q.x, q.y, q.r * 1.8, q.r * .8, q.fas, 0, 6.28); x.fill();
+      x.globalAlpha = .42 + .25 * Math.sin(q.fas * 2); x.fillStyle = q.k ? GLIMT : LJUS; x.beginPath(); x.ellipse(q.x, q.y, q.r * 1.8, q.r * .8, q.fas, 0, 6.28); x.fill();
     }
     raf = requestAnimationFrame(rita);
   }
