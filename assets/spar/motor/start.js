@@ -4,7 +4,7 @@
    Direction, Ideas, text and design by MS, editing and generation by AI. */
 (function () {
   'use strict';
-  var MOTOR = 15;
+  var MOTOR = 16;
   var P = window.SPAR, ur = P.sprak, andra = P.andra && P.andra.sprak;
   /* Språk: varje spår finns på svenska och engelska (P.andra är det andra språkets paket). Adressen går först (?sprak=en), sedan det man
      valt förut. Annars gäller spårets eget språk, utom i USA där engelska är standard. Tidszonen avgör; inget skickas någonstans. */
@@ -22,7 +22,7 @@
   var L = P.mobil
     ? [M + 'sida.js' + m, M + 'las.js' + m, M + 'lag.js' + m, '/assets/julklapp/gemensam.js?v=1', M + 'dela.js' + m, M + 'pass.js' + m, M + 'utmana.js' + m, M + 'mobil.js' + m, M + 'rorelse.js' + m]
     : [M + 'sida.js' + m, M + 'las.js' + m, M + 'lag.js' + m, '/assets/julklapp/qr.js?v=1', '/assets/julklapp/gemensam.js?v=1', A + (P.oversatt ? 'innehall.' + P.sprak + '.js' : 'innehall.js') + v, A + (P.oversatt && P.rost ? 'sek.' + P.sprak + '.js' : 'sek.js') + v, A + 'karta.js' + v, M + 'dela.js' + m, M + 'pass.js' + m, M + 'utmana.js' + m, M + 'ratt.js' + m, M + 'tv.js' + m, '/assets/spar/stod.js?v=4', M + 'rorelse.js' + m];
-  L.splice(1, 0, M + 'kvall.js' + m); L.splice(L.length - 1, 0, M + 'efterat.js' + m, M + 'lasmer.js' + m, M + 'ortskamp.js' + m);   // tillägg i egna filer; det sista i listan (rorelse.js) ska ligga sist
+  L.splice(1, 0, M + 'kvall.js' + m); L.splice(L.length - 1, 0, M + 'efterat.js' + m, M + 'lasmer.js' + m, M + 'ortskamp.js' + m, M + 'bakgrund.js' + m);   // tillägg i egna filer; det sista i listan (rorelse.js) ska ligga sist
   var BARN = ['nackasparet', 'norrmalmssparet', 'sodersparet', 'uppsalasparet', 'vretasparet'], barn = /[?&]barn\b/.test(location.search); try { barn = barn || !/[?&]vanligt\b/.test(location.search) && sessionStorage.getItem('sparbarn') === P.slug; } catch (e) {}   // lätt läge (barn.js)
   if (BARN.indexOf(P.slug) >= 0) { L.splice(1, 0, M + 'barn.js' + m); if (barn && !P.mobil) { P.barn = P.oversatt = true; P.rost = false; L.splice(L.indexOf(M + 'tv.js' + m), 0, '/assets/barn/' + P.slug + '.' + P.sprak + '.js' + m); } }
   function fel() {

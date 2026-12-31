@@ -21,32 +21,33 @@
 <link rel="alternate" hreflang="ar" href="https://sverigesparet.com/ar">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=10">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=11">
 </head>
 <body>
-<main class="start">
-  <header>
+<main class="start vc">
+  <header class="hjalte">
     <nav class="sprak" aria-label="Language"><a href="/sverigesparet" lang="sv" hreflang="sv">Svenska</a> <a href="/sverigesparet/en" lang="en" hreflang="en">English</a> <a href="/sverigesparet/es" lang="es" hreflang="es">Español</a> <a href="/sverigesparet/fr" lang="fr" hreflang="fr">Français</a> <a href="/sverigesparet/de" lang="de" hreflang="de" aria-current="page">Deutsch</a> <a href="/sverigesparet/fi" lang="fi" hreflang="fi">Suomi</a> <a href="/sverigesparet/ar" lang="ar" hreflang="ar">العربية</a></nav>
-    <p class="mono kicker">25 Quizreisen · kostenlos im Browser</p>
-    <h1 lang="sv"><bdi>Sverige<em>spåret</em></bdi></h1>
-    <p class="ingress">Wie gut kennst du Schweden? Jede Tour führt zu zehn Orten. Fünf Hinweise bringen dich hin, dann folgen drei Fragen zum Ort.</p>
-    <p class="sprakrad">Alle Quizze gibt es auf Englisch und Schwedisch. Städte in den USA: <a href="https://trailofplaces.com/" lang="en"><bdi>Trail of Places</bdi></a></p>
-    <ol class="sa"><li><b>Wähl eine Tour</b> Beginne dort, wo du dich auskennst, oder an einem Ort, an dem du noch nie warst.</li><li><b>Rate, wohin wir fahren</b> Fünf Hinweise, von zehn Punkten bis zwei.</li><li><b>Spiel allein oder zusammen</b> Zeig das Spiel auf dem Fernseher, und alle antworten auf dem eigenen Handy.</li></ol>
-    <p class="genvag"><a href="#dagens">Der Hinweis des Tages</a> <a href="#karta">Die Schwedenkarte</a> <a href="#tema">Themenreisen</a> <a href="#pass">Dein Reisepass</a> <a href="#kvall">Quizabend</a> <a href="#ortskamp">Ort gegen Ort</a> <a href="#skola">Paket für Schulen und Vereine</a> <a href="#tips">Tipps von Einheimischen</a> <a href="#ko">Zur Warteliste</a> <a href="#onska">Reise wünschen</a> <a href="#brev">Newsletter</a> <a href="/sverigesparet/de/stod">Touren unterstützen</a></p>
-  </header>
-  <ul class="spar">
-    <li class="sasong"><a href="/nyarssparet?sprak=en"><img src="/assets/startsidor/nyarssparet.jpg?v=1" width="640" height="360" alt="" ><span><b lang="en"><bdi>The New Year Trail</bdi></b><small>Durch Schweden im Jahr 2026, vom Weltraum im Norden bis zum Meer im Süden.</small><i>Spielen</i></span></a></li>
-  </ul>
-  <section class="del" id="dagens" hidden>
-    <h2>Der Hinweis des Tages</h2>
-    <p>Jeden Tag ein neuer Ort. Wer früh richtig rät, bekommt mehr Punkte; eine Antwort pro Hinweis. Die Hinweise sind auf Englisch.</p>
-    <div id="dagensruta"></div>
-  </section>
-  <section class="del" id="karta">
-    <h2>Die Schwedenkarte</h2>
-    <p>Tipp auf einen Punkt, um die Tour zu sehen. Gefüllte Punkte hast du schon gespielt.</p>
-    <div class="kartor">
-      <figure class="karta k-sverige" id="karta-sverige"><figcaption>Das ganze Land</figcaption><div dir="ltr"><img src="/assets/startsidor/karta-sverige.jpg?v=1" width="900" height="2001" alt="" loading="lazy">
+    <div class="h-text">
+      <p class="mono kicker">25 Quizreisen · kostenlos im Browser</p>
+      <h1 lang="sv"><bdi>Sverige<em>spåret</em></bdi></h1>
+      <div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="ingress">Wie gut kennst du Schweden? Jede Tour führt zu zehn Orten. Fünf Hinweise bringen dich hin, dann folgen drei Fragen zum Ort.</p>
+      <p class="sprakrad">Alle Quizze gibt es auf Englisch und Schwedisch. Städte in den USA: <a href="https://trailofplaces.com/" lang="en"><bdi>Trail of Places</bdi></a></p>
+      <p class="h-knappar"><a class="stor" href="#alla">Wähl eine Tour</a> <a class="stor kant" href="#dagens">Der Hinweis des Tages</a></p>
+      <ol class="sa"><li><b>Wähl eine Tour</b> Beginne dort, wo du dich auskennst, oder an einem Ort, an dem du noch nie warst.</li><li><b>Rate, wohin wir fahren</b> Fünf Hinweise, von zehn Punkten bis zwei.</li><li><b>Spiel allein oder zusammen</b> Zeig das Spiel auf dem Fernseher, und alle antworten auf dem eigenen Handy.</li></ol>
+    </div>
+    <div class="h-karta kartgrupp" id="karta">
+      <figure class="karta k-sverige" id="karta-sverige"><figcaption>Das ganze Land</figcaption><div dir="ltr"><img src="/assets/startsidor/karta-sverige.jpg?v=1" width="900" height="2001" alt="">
+        <svg class="rals" viewBox="0 0 100 222.38" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path pathLength="1" data-till="fagerstasparet" d="M54.35 160.34Q45.64 162.88 37.08 159.90"/>
+          <path pathLength="1" data-till="gotlandssparet" d="M54.35 160.34Q50.89 176.15 57.25 191.02"/>
+          <path pathLength="1" data-till="gavlesparet" d="M54.35 160.34Q49.26 153.94 48.83 145.76"/>
+          <path pathLength="1" data-till="siljanssparet" d="M54.35 160.34Q45.23 147.89 30.58 143.04"/>
+          <path pathLength="1" data-till="skanesparet" d="M54.35 160.34Q46.44 191.78 21.74 212.79"/>
+          <path pathLength="1" data-till="saterhedemorasparet" d="M54.35 160.34Q48.40 152.44 38.98 149.46"/>
+          <path pathLength="1" data-till="adalssparet" d="M54.35 160.34Q45.39 136.34 52.03 111.60"/>
+          <path pathLength="1" data-till="alandssparet" d="M54.35 160.34Q62.38 158.96 68.12 153.18"/>
+        </svg>
         <a class="punkt" href="/fagerstasparet?sprak=en" data-punkt="fagerstasparet" data-ort="Fagersta" aria-label="Fagersta" style="left:37.08%;top:71.90%"><span lang="sv">Fagersta</span></a>
         <a class="punkt" href="/gotlandssparet?sprak=en" data-punkt="gotlandssparet" data-ort="Gotland" aria-label="Gotland" style="left:57.25%;top:85.90%"><span lang="sv">Gotland</span></a>
         <a class="punkt" href="/gavlesparet?sprak=en" data-punkt="gavlesparet" data-ort="Gävle" aria-label="Gävle" style="left:48.83%;top:65.55%"><span lang="sv">Gävle</span></a>
@@ -55,8 +56,62 @@
         <a class="punkt" href="/saterhedemorasparet?sprak=en" data-punkt="saterhedemorasparet" data-ort="Säter–Hedemora" aria-label="Säter–Hedemora" style="left:38.98%;top:67.21%"><span lang="sv">Säter–Hedemora</span></a>
         <a class="punkt" href="/adalssparet?sprak=en" data-punkt="adalssparet" data-ort="Ådalen" aria-label="Ådalen" style="left:52.03%;top:50.18%"><span lang="sv">Ådalen</span></a>
         <a class="punkt" href="/alandssparet?sprak=en" data-punkt="alandssparet" data-ort="Åland" aria-label="Åland" style="left:68.12%;top:68.88%"><span lang="sv">Åland</span></a>
-        <a class="klunga" href="#karta-malardalen" style="left:54.35%;top:72.10%"><bdi>17 Touren</bdi></a>
+        <a class="klunga" href="#karta-malardalen" style="left:54.35%;top:72.10%"><bdi>16 Touren</bdi></a>
       </div></figure>
+      <div class="kartkort" aria-live="polite"></div>
+      <p class="not" dir="ltr">Stamen Design, CC BY 4.0 · data © OpenStreetMap</p>
+    </div>
+  </header>
+  <nav class="genvag"><a href="#alla">Spielen</a> <a href="#karta">Die Schwedenkarte</a> <a href="#pass">Dein Reisepass</a> <a href="#kvall">Quizabend</a></nav>
+  <p class="genvag mer"><a href="#dagens">Der Hinweis des Tages</a> <a href="#tema">Themenreisen</a> <a href="#ortskamp">Ort gegen Ort</a> <a href="#skola">Paket für Schulen und Vereine</a> <a href="#tips">Tipps von Einheimischen</a> <a href="#ko">Zur Warteliste</a> <a href="#onska">Reise wünschen</a> <a href="#brev">Newsletter</a> <a href="/sverigesparet/de/stod">Touren unterstützen</a></p>
+  <ul class="spar">
+    <li class="sasong"><a href="/nyarssparet?sprak=en"><img src="/assets/startsidor/nyarssparet.jpg?v=1" width="640" height="360" alt="" ><span><b lang="en"><bdi>The New Year Trail</bdi></b><small>Durch Schweden im Jahr 2026, vom Weltraum im Norden bis zum Meer im Süden.</small><i>Spielen</i></span></a></li>
+  </ul>
+  <section class="del" id="dagens" hidden>
+    <h2>Der Hinweis des Tages</h2>
+    <p>Jeden Tag ein neuer Ort. Wer früh richtig rät, bekommt mehr Punkte; eine Antwort pro Hinweis. Die Hinweise sind auf Englisch.</p>
+    <div id="dagensruta"></div>
+  </section>
+  <section class="del" id="alla">
+  <h2>Alle Touren</h2>
+  <h3 class="trakt t-malardalen"><i aria-hidden="true"></i>Mälartal und Roslagen <small>6 Touren</small></h3>
+  <ul class="affischer t-malardalen">
+    <li><a href="/sigtunasparet?sprak=en" data-kort="sigtunasparet"><img src="/assets/startsidor/sigtunasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Sigtuna <em>Trail</em></bdi></b><small>Durch Sigtuna, von der Stora gatan und den Schlössern bis Arlanda.</small><i>Spielen</i></span></a></li>
+    <li><a href="/upplandssparet?sprak=en" data-kort="upplandssparet"><img src="/assets/startsidor/upplandssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Uppland <em>Trail</em></bdi></b><small>Durch Uppland, vom Mälaren bis zum Fluss Dalälven.</small><i>Spielen</i></span></a></li>
+    <li><a href="/uppsalasparet?sprak=en" data-kort="uppsalasparet"><img src="/assets/startsidor/uppsalasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Uppsala <em>Trail</em></bdi></b><small>Durch Uppsala, von den Hügeln in Gamla Uppsala bis zu Linnés Hammarby.</small><i>Spielen</i></span></a></li>
+    <li><a href="/vallentunasparet?sprak=en" data-kort="vallentunasparet"><img src="/assets/startsidor/vallentunasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Vallentuna <em>Trail</em></bdi></b><small>Durch Vallentuna, von Arkils Thingstätte und der Kirche am See bis Kårsta und Angarnssjöängen.</small><i>Spielen</i></span></a></li>
+    <li><a href="/vretasparet?sprak=en" data-kort="vretasparet"><img src="/assets/startsidor/vretasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Vreta <em>Trail</em></bdi></b><small>Rund um Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo und Dalby.</small><i>Spielen</i></span></a></li>
+    <li><a href="/vaddosparet?sprak=en" data-kort="vaddosparet"><img src="/assets/startsidor/vaddosparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Väddö <em>Trail</em></bdi></b><small>Rund um Väddö, von Hallstavik und Herräng bis Grisslehamn und Barnens ö.</small><i>Spielen</i></span></a></li>
+  </ul>
+  <h3 class="trakt t-stockholm"><i aria-hidden="true"></i>Stockholm <small>10 Touren</small></h3>
+  <ul class="affischer t-stockholm">
+    <li><a href="/danderydssparet?sprak=en" data-kort="danderydssparet"><img src="/assets/startsidor/danderydssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Danderyd <em>Trail</em></bdi></b><small>Durch Danderyd, von Stocksundet bis Enebyberg.</small><i>Spielen</i></span></a></li>
+    <li><a href="/ekerosparet?sprak=en" data-kort="ekerosparet"><img src="/assets/startsidor/ekerosparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Ekerö <em>Trail</em></bdi></b><small>Durch Ekerö, von Drottningholm und Ekebyhov bis Birka.</small><i>Spielen</i></span></a></li>
+    <li><a href="/lidingosparet?sprak=en" data-kort="lidingosparet"><img src="/assets/startsidor/lidingosparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Lidingö <em>Trail</em></bdi></b><small>Quer über Lidingö, von der Brücke und Millesgården bis Elfvik und Fågelöudde.</small><i>Spielen</i></span></a></li>
+    <li><a href="/nackasparet?sprak=en" data-kort="nackasparet"><img src="/assets/startsidor/nackasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Nacka <em>Trail</em></bdi></b><small>Durch Nacka, von Sickla und Hellasgården bis Saltsjöbaden.</small><i>Spielen</i></span></a></li>
+    <li><a href="/norrmalmssparet?sprak=en" data-kort="norrmalmssparet"><img src="/assets/startsidor/norrmalmssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Norrmalm <em>Trail</em></bdi></b><small>Durch Norrmalm, Vasastan, Birkastan und Kungsholmen, von Skeppsholmen bis Riddarfjärden.</small><i>Spielen</i></span></a></li>
+    <li><a href="/solnasparet?sprak=en" data-kort="solnasparet"><img src="/assets/startsidor/solnasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Solna <em>Trail</em></bdi></b><small>Durch Solna, Haga und Sundbyberg, vom Karlbergkanal bis Edsviken.</small><i>Spielen</i></span></a></li>
+    <li><a href="/sodersparet?sprak=en" data-kort="sodersparet"><img src="/assets/startsidor/sodersparet.jpg?v=2" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Söder <em>Trail</em></bdi></b><small>Durch Gamla stan und Södermalm, von den Gassen auf Stadsholmen bis ans Ufer des Mälaren.</small><i>Spielen</i></span></a></li>
+    <li><a href="/tyresosparet?sprak=en" data-kort="tyresosparet"><img src="/assets/startsidor/tyresosparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Tyresö <em>Trail</em></bdi></b><small>Durch Tyresö, vom Gutshof Kumla und dem Schloss bis Telegrafberget.</small><i>Spielen</i></span></a></li>
+    <li><a href="/varmdosparet?sprak=en" data-kort="varmdosparet"><img src="/assets/startsidor/varmdosparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Värmdö <em>Trail</em></bdi></b><small>Durch Värmdö, von der Porzellanfabrik in Gustavsberg bis Sandhamn und Bullerön.</small><i>Spielen</i></span></a></li>
+    <li><a href="/ostermalmssparet?sprak=en" data-kort="ostermalmssparet"><img src="/assets/startsidor/ostermalmssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Östermalm <em>Trail</em></bdi></b><small>Durch Östermalm, über Gärdet und hinaus nach Djurgården.</small><i>Spielen</i></span></a></li>
+  </ul>
+  <h3 class="trakt t-sverige"><i aria-hidden="true"></i>Das ganze Land <small>8 Touren</small></h3>
+  <ul class="affischer t-sverige">
+    <li><a href="/fagerstasparet?sprak=en" data-kort="fagerstasparet"><img src="/assets/startsidor/fagerstasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Fagersta <em>Trail</em></bdi></b><small>Am Strömsholm-Kanal entlang, von Vad am See Barken über Fagersta und Västanfors bis Västervåla.</small><i>Spielen</i></span></a></li>
+    <li><a href="/gotlandssparet?sprak=en" data-kort="gotlandssparet"><img src="/assets/startsidor/gotlandssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Gotland <em>Trail</em></bdi></b><small>Quer über Gotland, von der Stadtmauer in Visby bis zu den Raukar auf Fårö und nach Hoburgen.</small><i>Spielen</i></span></a></li>
+    <li><a href="/gavlesparet?sprak=en" data-kort="gavlesparet"><img src="/assets/startsidor/gavlesparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Gävle <em>Trail</em></bdi></b><small>Am Fluss Gavleån entlang, von Forsbacka am See Storsjön durch Gävle bis hinaus zur Insel Limön.</small><i>Spielen</i></span></a></li>
+    <li><a href="/siljanssparet?sprak=en" data-kort="siljanssparet"><img src="/assets/startsidor/siljanssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Siljan <em>Trail</em></bdi></b><small>Am Siljansee entlang, durch Leksand und Rättvik, von Insjön bis Styggforsen.</small><i>Spielen</i></span></a></li>
+    <li><a href="/skanesparet?sprak=en" data-kort="skanesparet"><img src="/assets/startsidor/skanesparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Skåne <em>Trail</em></bdi></b><small>Durch Schonen, vom Öresund bis zur Hanöbucht.</small><i>Spielen</i></span></a></li>
+    <li><a href="/saterhedemorasparet?sprak=en" data-kort="saterhedemorasparet"><img src="/assets/startsidor/saterhedemorasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Säter and Hedemora <em>Trail</em></bdi></b><small>Durch Säter und Hedemora, von Östra Silvberg und dem Sätertal bis Garpenberg und Stjärnsund.</small><i>Spielen</i></span></a></li>
+    <li><a href="/adalssparet?sprak=en" data-kort="adalssparet"><img src="/assets/startsidor/adalssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Ådalen <em>Trail</em></bdi></b><small>Durch Kramfors und Ådalen, von der Sandöbrücke bis Häxberget und Styresholm.</small><i>Spielen</i></span></a></li>
+    <li><a href="/alandssparet?sprak=en" data-kort="alandssparet"><img src="/assets/startsidor/alandssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Åland <em>Trail</em></bdi></b><small>Durch Åland, von der Ålandsee bis zur Schärensee.</small><i>Spielen</i></span></a></li>
+  </ul>
+  </section>
+  <section class="del kartgrupp" id="narkartor">
+    <h2>Die Schwedenkarte</h2>
+    <p>Tipp auf einen Punkt, um die Tour zu sehen. Gefüllte Punkte hast du schon gespielt.</p>
+    <div class="kartor">
       <figure class="karta k-malardalen" id="karta-malardalen"><figcaption>Mälartal und Roslagen</figcaption><div dir="ltr"><img src="/assets/startsidor/karta-malardalen.jpg?v=1" width="1100" height="1015" alt="" loading="lazy">
         <a class="punkt" href="/sigtunasparet?sprak=en" data-punkt="sigtunasparet" data-ort="Sigtuna" aria-label="Sigtuna" style="left:33.61%;top:58.61%"><span lang="sv">Sigtuna</span></a>
         <a class="punkt" href="/upplandssparet?sprak=en" data-punkt="upplandssparet" data-ort="Uppland" aria-label="Uppland" style="left:42.17%;top:11.38%"><span lang="sv">Uppland</span></a>
@@ -78,48 +133,19 @@
         <a class="punkt" href="/varmdosparet?sprak=en" data-punkt="varmdosparet" data-ort="Värmdö" aria-label="Värmdö" style="left:85.77%;top:46.30%"><span lang="sv">Värmdö</span></a>
         <a class="punkt" href="/ostermalmssparet?sprak=en" data-punkt="ostermalmssparet" data-ort="Östermalm" aria-label="Östermalm" style="left:50.07%;top:41.17%"><span lang="sv">Östermalm</span></a>
       </div></figure>
-      <div id="kartkort" class="spar" aria-live="polite"></div>
     </div>
+    <div class="kartkort" aria-live="polite"></div>
     <p class="not" dir="ltr">Stamen Design, CC BY 4.0 · data © OpenStreetMap</p>
-  </section>
-  <section class="del" id="alla">
-  <h2>Alle Touren</h2>
-  <ul class="spar">
-    <li><a href="/danderydssparet?sprak=en"><img src="/assets/startsidor/danderydssparet.jpg?v=1" width="640" height="360" alt="" ><span><b lang="en"><bdi>The Danderyd Trail</bdi></b><small>Durch Danderyd, von Stocksundet bis Enebyberg.</small><i>Spielen</i></span></a></li>
-    <li><a href="/ekerosparet?sprak=en"><img src="/assets/startsidor/ekerosparet.jpg?v=1" width="640" height="360" alt="" ><span><b lang="en"><bdi>The Ekerö Trail</bdi></b><small>Durch Ekerö, von Drottningholm und Ekebyhov bis Birka.</small><i>Spielen</i></span></a></li>
-    <li><a href="/fagerstasparet?sprak=en"><img src="/assets/startsidor/fagerstasparet.jpg?v=1" width="640" height="360" alt="" ><span><b lang="en"><bdi>The Fagersta Trail</bdi></b><small>Am Strömsholm-Kanal entlang, von Vad am See Barken über Fagersta und Västanfors bis Västervåla.</small><i>Spielen</i></span></a></li>
-    <li><a href="/gotlandssparet?sprak=en"><img src="/assets/startsidor/gotlandssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Gotland Trail</bdi></b><small>Quer über Gotland, von der Stadtmauer in Visby bis zu den Raukar auf Fårö und nach Hoburgen.</small><i>Spielen</i></span></a></li>
-    <li><a href="/gavlesparet?sprak=en"><img src="/assets/startsidor/gavlesparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Gävle Trail</bdi></b><small>Am Fluss Gavleån entlang, von Forsbacka am See Storsjön durch Gävle bis hinaus zur Insel Limön.</small><i>Spielen</i></span></a></li>
-    <li><a href="/lidingosparet?sprak=en"><img src="/assets/startsidor/lidingosparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Lidingö Trail</bdi></b><small>Quer über Lidingö, von der Brücke und Millesgården bis Elfvik und Fågelöudde.</small><i>Spielen</i></span></a></li>
-    <li><a href="/nackasparet?sprak=en"><img src="/assets/startsidor/nackasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Nacka Trail</bdi></b><small>Durch Nacka, von Sickla und Hellasgården bis Saltsjöbaden.</small><i>Spielen</i></span></a></li>
-    <li><a href="/norrmalmssparet?sprak=en"><img src="/assets/startsidor/norrmalmssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Norrmalm Trail</bdi></b><small>Durch Norrmalm, Vasastan, Birkastan und Kungsholmen, von Skeppsholmen bis Riddarfjärden.</small><i>Spielen</i></span></a></li>
-    <li><a href="/sigtunasparet?sprak=en"><img src="/assets/startsidor/sigtunasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Sigtuna Trail</bdi></b><small>Durch Sigtuna, von der Stora gatan und den Schlössern bis Arlanda.</small><i>Spielen</i></span></a></li>
-    <li><a href="/siljanssparet?sprak=en"><img src="/assets/startsidor/siljanssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Siljan Trail</bdi></b><small>Am Siljansee entlang, durch Leksand und Rättvik, von Insjön bis Styggforsen.</small><i>Spielen</i></span></a></li>
-    <li><a href="/skanesparet?sprak=en"><img src="/assets/startsidor/skanesparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Skåne Trail</bdi></b><small>Durch Schonen, vom Öresund bis zur Hanöbucht.</small><i>Spielen</i></span></a></li>
-    <li><a href="/solnasparet?sprak=en"><img src="/assets/startsidor/solnasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Solna Trail</bdi></b><small>Durch Solna, Haga und Sundbyberg, vom Karlbergkanal bis Edsviken.</small><i>Spielen</i></span></a></li>
-    <li><a href="/saterhedemorasparet?sprak=en"><img src="/assets/startsidor/saterhedemorasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Säter and Hedemora Trail</bdi></b><small>Durch Säter und Hedemora, von Östra Silvberg und dem Sätertal bis Garpenberg und Stjärnsund.</small><i>Spielen</i></span></a></li>
-    <li><a href="/sodersparet?sprak=en"><img src="/assets/startsidor/sodersparet.jpg?v=2" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Söder Trail</bdi></b><small>Durch Gamla stan und Södermalm, von den Gassen auf Stadsholmen bis ans Ufer des Mälaren.</small><i>Spielen</i></span></a></li>
-    <li><a href="/tyresosparet?sprak=en"><img src="/assets/startsidor/tyresosparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Tyresö Trail</bdi></b><small>Durch Tyresö, vom Gutshof Kumla und dem Schloss bis Telegrafberget.</small><i>Spielen</i></span></a></li>
-    <li><a href="/upplandssparet?sprak=en"><img src="/assets/startsidor/upplandssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Uppland Trail</bdi></b><small>Durch Uppland, vom Mälaren bis zum Fluss Dalälven.</small><i>Spielen</i></span></a></li>
-    <li><a href="/uppsalasparet?sprak=en"><img src="/assets/startsidor/uppsalasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Uppsala Trail</bdi></b><small>Durch Uppsala, von den Hügeln in Gamla Uppsala bis zu Linnés Hammarby.</small><i>Spielen</i></span></a></li>
-    <li><a href="/vallentunasparet?sprak=en"><img src="/assets/startsidor/vallentunasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Vallentuna Trail</bdi></b><small>Durch Vallentuna, von Arkils Thingstätte und der Kirche am See bis Kårsta und Angarnssjöängen.</small><i>Spielen</i></span></a></li>
-    <li><a href="/vretasparet?sprak=en"><img src="/assets/startsidor/vretasparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Vreta Trail</bdi></b><small>Rund um Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo und Dalby.</small><i>Spielen</i></span></a></li>
-    <li><a href="/vaddosparet?sprak=en"><img src="/assets/startsidor/vaddosparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Väddö Trail</bdi></b><small>Rund um Väddö, von Hallstavik und Herräng bis Grisslehamn und Barnens ö.</small><i>Spielen</i></span></a></li>
-    <li><a href="/varmdosparet?sprak=en"><img src="/assets/startsidor/varmdosparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Värmdö Trail</bdi></b><small>Durch Värmdö, von der Porzellanfabrik in Gustavsberg bis Sandhamn und Bullerön.</small><i>Spielen</i></span></a></li>
-    <li><a href="/adalssparet?sprak=en"><img src="/assets/startsidor/adalssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Ådalen Trail</bdi></b><small>Durch Kramfors und Ådalen, von der Sandöbrücke bis Häxberget und Styresholm.</small><i>Spielen</i></span></a></li>
-    <li><a href="/alandssparet?sprak=en"><img src="/assets/startsidor/alandssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Åland Trail</bdi></b><small>Durch Åland, von der Ålandsee bis zur Schärensee.</small><i>Spielen</i></span></a></li>
-    <li><a href="/ostermalmssparet?sprak=en"><img src="/assets/startsidor/ostermalmssparet.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b lang="en"><bdi>The Östermalm Trail</bdi></b><small>Durch Östermalm, über Gärdet und hinaus nach Djurgården.</small><i>Spielen</i></span></a></li>
-  </ul>
   </section>
   <section class="del" id="tema">
     <h2>Themenreisen</h2>
     <p>Zehn Orte aus verschiedenen Touren rund um ein Thema. Eine Reise durch das ganze Land statt durch eine einzige Gegend. Auf Englisch.</p>
-    <ul class="spar">
-    <li><a href="/slottsresan?sprak=en"><img src="/assets/startsidor/slottsresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>Die Schlösserreise</b><small>Zehn Schlösser, von Schonen bis Gävle.</small><i>Spielen</i></span></a></li>
-    <li><a href="/kyrkoresan?sprak=en"><img src="/assets/startsidor/kyrkoresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>Die Kirchenreise</b><small>Zehn Kirchen, von Lund bis Ådalen.</small><i>Spielen</i></span></a></li>
-    <li><a href="/bruksresan?sprak=en"><img src="/assets/startsidor/bruksresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>Die Hüttenreise</b><small>Eisen, Öl, Ton und Dampf: zehn alte Werke.</small><i>Spielen</i></span></a></li>
-    <li><a href="/naturresan?sprak=en"><img src="/assets/startsidor/naturresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>Die Naturreise</b><small>Schluchten, Raukar, Urwald und Schären.</small><i>Spielen</i></span></a></li>
-    <li><a href="/forntidsresan?sprak=en"><img src="/assets/startsidor/forntidsresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>Die Vorzeitreise</b><small>Grabhügel, Thingplätze, Burgen und Wikingerstädte.</small><i>Spielen</i></span></a></li>
+    <ul class="affischer t-tema">
+    <li><a href="/slottsresan?sprak=en" data-kort="slottsresan"><img src="/assets/startsidor/slottsresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>Die Schlösserreise</b><small>Zehn Schlösser, von Schonen bis Gävle.</small><i>Spielen</i></span></a></li>
+    <li><a href="/kyrkoresan?sprak=en" data-kort="kyrkoresan"><img src="/assets/startsidor/kyrkoresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>Die Kirchenreise</b><small>Zehn Kirchen, von Lund bis Ådalen.</small><i>Spielen</i></span></a></li>
+    <li><a href="/bruksresan?sprak=en" data-kort="bruksresan"><img src="/assets/startsidor/bruksresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>Die Hüttenreise</b><small>Eisen, Öl, Ton und Dampf: zehn alte Werke.</small><i>Spielen</i></span></a></li>
+    <li><a href="/naturresan?sprak=en" data-kort="naturresan"><img src="/assets/startsidor/naturresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>Die Naturreise</b><small>Schluchten, Raukar, Urwald und Schären.</small><i>Spielen</i></span></a></li>
+    <li><a href="/forntidsresan?sprak=en" data-kort="forntidsresan"><img src="/assets/startsidor/forntidsresan.jpg?v=1" width="640" height="360" alt="" loading="lazy"><span><b>Die Vorzeitreise</b><small>Grabhügel, Thingplätze, Burgen und Wikingerstädte.</small><i>Spielen</i></span></a></li>
     </ul>
   </section>
   <section class="del" id="pass">
@@ -245,14 +271,14 @@
     <p>Fehlt ein Ort? Schick den Touren mit Swish einen kleinen Betrag, dann darfst du das nächste Ziel wünschen. <a href="/sverigesparet/de/stod">Wofür das Geld verwendet wird</a></p>
     <div data-stod></div>
   </section>
-  <footer><a href="/sverigesparet/de/stod">Touren unterstützen</a> · <a href="https://trailofplaces.com/" lang="en">USA: Trail of Places</a></footer>
+  <footer class="fot"><p class="fotlankar"><a href="/sverigesparet/de/stod">Touren unterstützen</a> · <a href="https://trailofplaces.com/" lang="en">USA: Trail of Places</a></p><a class="avs" href="https://vretacollective.com/"><span class="prickar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>Eine Tour von <em lang="sv">Vreta Collective</em></span></a><p class="mono kred" lang="en" dir="ltr">Direction, Ideas, text and design by MS, editing and generation by AI</p></footer>
 </main>
 <script type="application/json" id="spartext">{"planerad": "Auf der Liste", "byggs": "Wird gebaut", "klar": "Spielen", "klart": "Fertig", "ben": ["Ein Schienennagel", "Eine Schwelle", "Eine ganze Weiche"], "swishat": "Fertig, ich habe gezahlt", "valj": "Betrag wählen", "skanna": "Scann den Code mit dem Handy, dann öffnet sich Swish mit {b}.", "vart": "Danke! Wohin soll die nächste Reise gehen?", "skicka": "Wunsch senden", "plats": "Ein Ort in Schweden", "skriv": "Schreib zuerst einen Ort.", "tack": "Danke! Dein Wunsch ist angekommen: {o}. Er steht auf der Liste, sobald er gelesen wurde, meist innerhalb eines Tages.", "fel": "Dein Wunsch ist nicht angekommen. Versuch es noch einmal.", "not": "Swish (eine schwedische Bezahl-App) an Mattias Seger, +46 73 531 01 31. Ganz freiwillig. Alle Touren sind kostenlos.", "tom": "Im Moment keine Wünsche.", "kofel": "Die Liste konnte gerade nicht geladen werden.", "pass": {"p": "Pkt.", "spelad": "gespielt", "antal": "{n} von {m} Stempeln", "inne": "Neue Stempel in deinem Pass: {n}.", "kopierad": "Link kopiert. Öffne ihn auf dem anderen Gerät, dann kommen deine Stempel mit.", "sjalv": "Kopier den Link und öffne ihn auf dem anderen Gerät:"}, "dagens": {"fraga": "Wohin fahren wir?", "svara": "Antworten", "nasta": "Nächster Hinweis", "visa": "Antwort zeigen", "fel": "{s} ist es nicht. Hier kommt der nächste Hinweis.", "ratt": "Richtig! Du bekommst {p} Punkte.", "miss": "Das war schwer. Heute keine Punkte.", "svit": "{n} Tage in Folge!", "imorgon": "Morgen kommt ein neuer Ort.", "resa": "Weiter mit {spar}", "dela": "Ergebnis teilen", "delatext": "Ich habe {p} von 10 Punkten beim Hinweis des Tages. Und du?", "kopierad": "Der Text ist kopiert."}, "diplom": {"antal": "{n} von {m}", "visa": "Diplom ansehen", "diplom": "Diplom", "rest": "hat die ganze Provinz {l} bereist", "poang": "{p} Punkte"}, "kvall": {"valj": "Wähl zuerst eine Tour.", "tid": "Wähl einen Tag und eine Uhrzeit, die noch kommen.", "bjuder": "{namn} lädt zum Quizabend ein", "bjudna": "Du bist zum Quizabend eingeladen", "kalender": "In den Kalender", "google": "Google Kalender", "gamed": "Mitspielen", "sahar": "Öffne den Link auf dem Handy, wenn der Abend beginnt, und drück auf Mitspielen. Bist du woanders, siehst du die Hinweise auf deinem eigenen Bildschirm.", "dela": "Einladung teilen", "kopiera": "Einladung kopieren", "kopierad": "Die Einladung ist kopiert. Füg sie in eine Nachricht ein.", "starta": "Abend starten", "vard": "Gastgeberlink kopieren", "vardrad": "Du bist Gastgeber. Drück auf Abend starten auf dem Gerät, das das Spiel zeigen soll, oder öffne dort den Gastgeberlink.", "dina": "Deine Quizabende", "bort": "Entfernen", "stang": "Schließen", "forbi": "Dieser Abend ist schon vorbei.", "titel": "Quizabend: {spar}", "text": "Quizabend mit {spar}, {tid}. Komm mit!"}, "kamp": {"valj": "Ort wählen", "snitt": "{p} im Schnitt", "resor": "{n} Reisen", "resa": "1 Reise", "inga": "Noch keine Reisen", "leder": "{ort} führt", "lika": "Es steht unentschieden", "behov": "Für einen Platz in der Tabelle braucht es drei Reisen.", "tom": "Noch hat kein Ort drei Reisen in diesem Monat. Sei der Erste!", "fel": "Die Tabelle konnte gerade nicht geladen werden.", "text": "{a} fordert {b} auf Sverigespåret heraus. Spiel mit und gib deine Punkte deinem Ort!", "kopierad": "Die Herausforderung ist kopiert. Füg sie in eine Nachricht oder Gruppe ein."}, "guld": "{n} von 10 besucht", "spar": [["danderydssparet", "DANDERYD", 17, "The Danderyd Trail"], ["ekerosparet", "EKERO", 6, "The Ekerö Trail"], ["fagerstasparet", "FAGERSTA", 12, "The Fagersta Trail"], ["gotlandssparet", "GOTLAND", 6, "The Gotland Trail"], ["gavlesparet", "GAVLE", 8, "The Gävle Trail"], ["lidingosparet", "LIDINGO", 12, "The Lidingö Trail"], ["nackasparet", "NACKA", 12, "The Nacka Trail"], ["norrmalmssparet", "NORRMALM", 6, "The Norrmalm Trail"], ["sigtunasparet", "SIGTUNA", 12, "The Sigtuna Trail"], ["siljanssparet", "SILJAN", 8, "The Siljan Trail"], ["skanesparet", "SKANE", 5, "The Skåne Trail"], ["solnasparet", "SOLNA", 6, "The Solna Trail"], ["saterhedemorasparet", "SATERHEDEMORA", 8, "The Säter and Hedemora Trail"], ["sodersparet", "SODER", 23, "The Söder Trail"], ["tyresosparet", "TYRESO", 13, "The Tyresö Trail"], ["upplandssparet", "UPPLANDS", 5, "The Uppland Trail"], ["uppsalasparet", "UPPSALA", 12, "The Uppsala Trail"], ["vallentunasparet", "VALLENTUNA", 6, "The Vallentuna Trail"], ["vretasparet", "VRETA", 12, "The Vreta Trail"], ["vaddosparet", "VADDO", 12, "The Väddö Trail"], ["varmdosparet", "VARMDO", 6, "The Värmdö Trail"], ["adalssparet", "ADALEN", 14, "The Ådalen Trail"], ["alandssparet", "ALANDS", 7, "The Åland Trail"], ["ostermalmssparet", "OSTERMALM", 6, "The Östermalm Trail"]]}</script>
 <script src="/assets/julklapp/qr.js?v=1"></script>
 <script src="/assets/julklapp/gemensam.js?v=1"></script>
 <script src="/assets/spar/motor/pass.js?v=13"></script>
 <script src="/assets/startsidor/guld.js?v=1"></script>
-<script src="/assets/startsidor/pass.js?v=2"></script>
+<script src="/assets/startsidor/pass.js?v=3"></script>
 <script src="/assets/startsidor/diplom.js?v=1"></script>
 <script src="/assets/startsidor/tips.js?v=2"></script>
 <script src="/assets/startsidor/kvall.js?v=1"></script>
@@ -261,5 +287,7 @@
 <script src="/assets/startsidor/dagens.js?v=2"></script>
 <script src="/assets/startsidor/onska.js?v=3"></script>
 <script src="/assets/startsidor/brev.js?v=1"></script>
+<script src="/assets/startsidor/liv.js?v=1"></script>
+<script src="/assets/spar/motor/bakgrund.js?v=16" data-bakgrund="start"></script>
 </body>
 </html>
