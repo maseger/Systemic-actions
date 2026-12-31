@@ -9,7 +9,7 @@
  "beskrivning": "En frågeresa i tio delar genom Skåne, från Öresund till Hanöbukten. Spela själv eller tävla i ett sällskap.",
  "kicker": "SKÅNESPÅRET · TIO PLATSER I TRAKTEN",
  "bild": "kullen",
- "v": 5,
+ "v": 6,
  "ogv": 2,
  "tal": {
   "intro": "Välkomna till Skånespåret. Tio resor genom Skåne, från Öresund i väster till Hanöbukten i öster. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
@@ -29,6 +29,7 @@
    "intro": "Welcome to The Skåne Trail. Ten journeys through Skåne, from Öresund in the west to Hanöbukten in the east. Every part begins with the question: where are we going? Answer early for high points: ten, eight, six, four or two. Changing your answer costs one point. Then come three questions about the place. You then have sixty seconds, and every correct answer gives one point.",
    "valkommen": "Welcome to The Skåne Trail. Show this screen on a TV or a big screen, for example by sharing the screen from your computer or phone. Each player joins on their own phone: scan the code on the screen, or type in the address and the game code. When everyone is in, press start.",
    "slut": "That was the last journey. Here are the final standings. Thank you for travelling with us on The Skåne Trail."
-  }
+  },
+  "rost": 1
  }
 }

@@ -93,7 +93,7 @@ window.TEMAKYRKA_DELAR = [
   "ratt": "riddarholm",
   "steg": {
    "10": "Byggnaden vi söker började som klosterkyrka åt gråbröderna, grundad omkring 1270.",
-   "8": "Kung Magnus Ladulås ligger begravd i koret.",
+   "8": "Kung Magnus Ladulås ville bli begravd här. Men när graven i koret öppnades 2011 låg andra i den.",
    "6": "En julidag 1835 slog blixten ned i tornet. Den nya spiran göts i järn.",
    "4": "På väggarna hänger vapensköldar för döda riddare av Serafimerorden, och här vilar regenterna från Gustav II Adolf till Gustaf V, alla utom en.",
    "2": "Vi är på holmen strax väster om Gamla stan. Det vi söker är en kyrka, och holmen heter som den som bär rustning och rider."

@@ -49,3 +49,7 @@ Den första bilden stämde inte med den verkliga platsen (granskning mot foton p
 Prompt:
 
 > Create an image: Photorealistic photograph, natural light, documentary style. It must show the real Stockholm City Hall (Stockholms stadshus) by Ragnar Östberg, completed 1923, as it actually looks, seen across the water of Riddarfjärden from the south-east. Do not invent details. Facts to follow: a large building of dark red hand-made brick standing directly on the waterfront; at its south-east corner a massive, slightly tapering square brick tower about 106 metres high, topped by an open lantern with a green copper cap carrying three golden crowns on a spire; along the water a long open arcade of round arches on stone columns at ground level; green copper roofs; a small waterfront garden terrace with lawns and trees in front of the south facade. Calm water in the foreground reflecting the building, clear early summer evening light on the brick. No boats in the foreground, no people, no text, no signature. Wide landscape format 16:9.
+
+### Rättat 2026-12-31
+
+Klippen d9_10 (Rålambshovsparken) lästes in på nytt sedan ledtrådarna rättats mot källorna i Läs mer. ElevenLabs, röst `wQAxcy6Lt3471wIcuqzG`, modell `eleven_v4`.
