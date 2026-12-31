@@ -133,7 +133,7 @@ SparBarn.byt({
  "observatoriet": {
   "steg": {
    "10": "Vi ska upp på en kulle i en park.",
-   "8": "Där står ett gammalt hus med ett runt torn.",
+   "8": "Högst upp står ett gammalt hus, byggt för mer än 250 år sedan.",
    "6": "En man i huset tittade på termometern varje dag och skrev upp vädret.",
    "4": "På natten tittade han på stjärnorna i en kikare.",
    "2": "Ett hus där man tittar på stjärnor kallas observatorium."
@@ -161,7 +161,7 @@ SparBarn.byt({
    "10": "Vi ska till ett orange hus som är runt i mitten.",
    "8": "Inne är det alldeles tyst, och väggarna är fulla av hyllor.",
    "6": "Här får du låna hem saker gratis, om du lämnar tillbaka dem.",
-   "4": "Det finns 40 000 böcker i det runda rummet.",
+   "4": "I det runda rummet finns tiotusentals böcker.",
    "2": "Ett hus där man lånar böcker heter bibliotek. Det här är stadens."
   },
   "fragor": [

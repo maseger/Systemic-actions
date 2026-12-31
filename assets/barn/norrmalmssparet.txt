@@ -46,7 +46,7 @@
 ? | Hur många namn är Adolf Fredrik? (Två, fem eller nio) | Två | How many names are Adolf Fredrik? (Two, five or nine) | Two
 == observatoriet
 10 | Vi ska upp på en kulle i en park. | We are going up a hill in a park.
-8 | Där står ett gammalt hus med ett runt torn. | An old house with a round tower stands there.
+8 | Högst upp står ett gammalt hus, byggt för mer än 250 år sedan. | At the very top is an old house, built more than 250 years ago.
 6 | En man i huset tittade på termometern varje dag och skrev upp vädret. | A man in the house looked at the thermometer every day and wrote down the weather.
 4 | På natten tittade han på stjärnorna i en kikare. | At night he looked at the stars through a telescope.
 2 | Ett hus där man tittar på stjärnor kallas observatorium. | A building where you watch the stars is called an observatory.
@@ -57,7 +57,7 @@
 10 | Vi ska till ett orange hus som är runt i mitten. | We are going to an orange building that is round in the middle.
 8 | Inne är det alldeles tyst, och väggarna är fulla av hyllor. | Inside it is very quiet, and the walls are full of shelves.
 6 | Här får du låna hem saker gratis, om du lämnar tillbaka dem. | Here you can borrow things for free, if you bring them back.
-4 | Det finns 40 000 böcker i det runda rummet. | There are 40,000 books in the round room.
+4 | I det runda rummet finns tiotusentals böcker. | There are tens of thousands of books in the round room.
 2 | Ett hus där man lånar böcker heter bibliotek. Det här är stadens. | A building where you borrow books is a library. This one is the city's.
 ? | Vad gör man med en bok? (Läser den, äter den eller badar i den) | Läser den | What do you do with a book? (Read it, eat it or swim in it) | Read it
 ? | Hur ska man vara på ett bibliotek? (Tyst, blöt eller arg) | Tyst | How should you be in a library? (Quiet, wet or angry) | Quiet

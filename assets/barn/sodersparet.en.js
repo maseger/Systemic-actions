@@ -185,7 +185,7 @@ SparBarn.byt({
  "katarina": {
   "steg": {
    "10": "We are going to a building with a round roof, high up on a hill.",
-   "8": "Sailors looked for it to find their way to Stockholm.",
+   "8": "It is named after the mother of a king.",
    "6": "It has burned down twice. Both times it was built up again.",
    "4": "It is a church.",
    "2": "The church has a girl's name that begins with Kata and ends with rina."

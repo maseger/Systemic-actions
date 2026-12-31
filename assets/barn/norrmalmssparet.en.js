@@ -133,7 +133,7 @@ SparBarn.byt({
  "observatoriet": {
   "steg": {
    "10": "We are going up a hill in a park.",
-   "8": "An old house with a round tower stands there.",
+   "8": "At the very top is an old house, built more than 250 years ago.",
    "6": "A man in the house looked at the thermometer every day and wrote down the weather.",
    "4": "At night he looked at the stars through a telescope.",
    "2": "A building where you watch the stars is called an observatory."
@@ -161,7 +161,7 @@ SparBarn.byt({
    "10": "We are going to an orange building that is round in the middle.",
    "8": "Inside it is very quiet, and the walls are full of shelves.",
    "6": "Here you can borrow things for free, if you bring them back.",
-   "4": "There are 40,000 books in the round room.",
+   "4": "There are tens of thousands of books in the round room.",
    "2": "A building where you borrow books is a library. This one is the city's."
   },
   "fragor": [

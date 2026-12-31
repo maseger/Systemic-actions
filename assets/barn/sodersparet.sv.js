@@ -185,7 +185,7 @@ SparBarn.byt({
  "katarina": {
   "steg": {
    "10": "Vi ska till ett hus med ett runt tak, högt uppe på ett berg.",
-   "8": "Sjömännen tittade efter huset för att hitta till Stockholm.",
+   "8": "Huset har namn efter en kungs mamma.",
    "6": "Det har brunnit två gånger. Båda gångerna byggde man upp det igen.",
    "4": "Det är en kyrka.",
    "2": "Kyrkan har ett flicknamn som börjar på Kata och slutar på rina."
