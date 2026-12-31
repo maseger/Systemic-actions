@@ -21,7 +21,7 @@
 <link rel="alternate" hreflang="ar" href="https://sverigesparet.com/ar">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=5">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=6">
 </head>
 <body>
 <main class="start">
@@ -32,11 +32,16 @@
     <p class="ingress">إلى أي حد تعرف السويد؟ كل مسار يزور عشرة أماكن. خمسة تلميحات تقودك إلى المكان، ثم تأتي ثلاثة أسئلة عنه.</p>
     <p class="sprakrad">الأسئلة وصوت الراوي باللغة السويدية. مسارات بالإنجليزية: <a href="https://trailofplaces.com/" lang="en"><bdi>Trail of Places</bdi></a></p>
     <ol class="sa"><li><b>اختر مسارًا</b> ابدأ من مكان تعرفه، أو من مكان لم تزره من قبل.</li><li><b>خمّن إلى أين نحن ذاهبون</b> خمسة تلميحات، من عشر نقاط إلى نقطتين.</li><li><b>العب وحدك أو مع الآخرين</b> اعرض اللعبة على التلفاز، ويجيب كل شخص من هاتفه.</li></ol>
-    <p class="genvag"><a href="#karta">خريطة السويد</a> <a href="#pass">جواز سفرك</a> <a href="#ko">قائمة الانتظار</a> <a href="#onska">اطلب رحلة</a> <a href="#brev">النشرة البريدية</a> <a href="/sverigesparet/ar/stod">ادعم المسارات</a></p>
+    <p class="genvag"><a href="#dagens">تلميح اليوم</a> <a href="#karta">خريطة السويد</a> <a href="#pass">جواز سفرك</a> <a href="#ko">قائمة الانتظار</a> <a href="#onska">اطلب رحلة</a> <a href="#brev">النشرة البريدية</a> <a href="/sverigesparet/ar/stod">ادعم المسارات</a></p>
   </header>
   <ul class="spar">
     <li class="sasong"><a href="/nyarssparet"><img src="/assets/startsidor/nyarssparet.jpg?v=1" width="640" height="360" alt="" ><span><b lang="sv"><bdi>Nyårsspåret</bdi></b><small>عبر السويد في عام 2026، من الفضاء في الشمال إلى البحر في الجنوب.</small><i>العب</i></span></a></li>
   </ul>
+  <section class="del" id="dagens" hidden>
+    <h2>تلميح اليوم</h2>
+    <p>مكان جديد كل يوم. كلما خمّنت أبكر زادت نقاطك، ولك إجابة واحدة لكل تلميح. التلميحات باللغة السويدية.</p>
+    <div id="dagensruta"></div>
+  </section>
   <section class="del" id="karta">
     <h2>خريطة السويد</h2>
     <p>اضغط على نقطة لترى المسار. النقاط الممتلئة هي الأماكن التي لعبتها.</p>
@@ -171,11 +176,13 @@
   </section>
   <footer><a href="/sverigesparet/ar/stod">ادعم المسارات</a> · <a href="https://trailofplaces.com/" lang="en">In English: Trail of Places</a></footer>
 </main>
-<script type="application/json" id="spartext">{"planerad": "في القائمة", "byggs": "قيد الإنشاء", "klar": "العب", "klart": "جاهز", "ben": ["مسمار سكة", "عارضة خشبية", "محوّل سكة كامل"], "swishat": "تم، لقد أرسلت المبلغ", "valj": "اختر المبلغ", "skanna": "امسح الرمز بهاتفك ليفتح Swish بالمبلغ {b}.", "vart": "شكرًا! إلى أين تذهب الرحلة القادمة؟", "skicka": "أرسل الطلب", "plats": "مكان أو مدينة في السويد", "skriv": "اكتب مكانًا أو مدينة أولًا.", "tack": "شكرًا! وصل طلبك: {o}. سيظهر في القائمة بعد قراءته، عادة خلال يوم.", "fel": "لم يصل طلبك. حاول مرة أخرى.", "not": "عبر Swish (تطبيق دفع سويدي) إلى Mattias Seger، ‎+46 73 531 01 31. الدعم اختياري تمامًا، وكل المسارات مجانية.", "tom": "لا توجد طلبات الآن.", "kofel": "تعذّر تحميل القائمة الآن.", "pass": {"p": "نقطة", "spelad": "تم اللعب", "antal": "الأختام: {n} من {m}", "inne": "أختام جديدة في جوازك: {n}.", "kopierad": "تم نسخ الرابط. افتحه على الجهاز الآخر لتنتقل أختامك معه.", "sjalv": "انسخ الرابط وافتحه على الجهاز الآخر:"}}</script>
+<script type="application/json" id="spartext">{"planerad": "في القائمة", "byggs": "قيد الإنشاء", "klar": "العب", "klart": "جاهز", "ben": ["مسمار سكة", "عارضة خشبية", "محوّل سكة كامل"], "swishat": "تم، لقد أرسلت المبلغ", "valj": "اختر المبلغ", "skanna": "امسح الرمز بهاتفك ليفتح Swish بالمبلغ {b}.", "vart": "شكرًا! إلى أين تذهب الرحلة القادمة؟", "skicka": "أرسل الطلب", "plats": "مكان أو مدينة في السويد", "skriv": "اكتب مكانًا أو مدينة أولًا.", "tack": "شكرًا! وصل طلبك: {o}. سيظهر في القائمة بعد قراءته، عادة خلال يوم.", "fel": "لم يصل طلبك. حاول مرة أخرى.", "not": "عبر Swish (تطبيق دفع سويدي) إلى Mattias Seger، ‎+46 73 531 01 31. الدعم اختياري تمامًا، وكل المسارات مجانية.", "tom": "لا توجد طلبات الآن.", "kofel": "تعذّر تحميل القائمة الآن.", "pass": {"p": "نقطة", "spelad": "تم اللعب", "antal": "الأختام: {n} من {m}", "inne": "أختام جديدة في جوازك: {n}.", "kopierad": "تم نسخ الرابط. افتحه على الجهاز الآخر لتنتقل أختامك معه.", "sjalv": "انسخ الرابط وافتحه على الجهاز الآخر:"}, "dagens": {"fraga": "إلى أين نحن ذاهبون؟", "svara": "أجب", "nasta": "التلميح التالي", "visa": "أظهر الإجابة", "fel": "ليست {s}. إليك التلميح التالي.", "ratt": "صحيح! النقاط: {p}.", "miss": "كان صعبًا. لا نقاط اليوم.", "svit": "أيام متتالية: {n}!", "imorgon": "غدًا مكان جديد.", "resa": "تابع الرحلة مع {spar}", "dela": "شارك النتيجة", "delatext": "حصلت على {p} من 10 في تلميح اليوم. وأنت؟", "kopierad": "تم نسخ النص."}, "spar": [["danderydssparet", "DANDERYD", 14, "Danderydsspåret"], ["ekerosparet", "EKERO", 4, "Ekeröspåret"], ["fagerstasparet", "FAGERSTA", 10, "Fagerstaspåret"], ["gotlandssparet", "GOTLAND", 4, "Gotlandsspåret"], ["gavlesparet", "GAVLE", 6, "Gävlespåret"], ["lidingosparet", "LIDINGO", 10, "Lidingöspåret"], ["nackasparet", "NACKA", 10, "Nackaspåret"], ["norrmalmssparet", "NORRMALM", 4, "Norrmalmsspåret"], ["sigtunasparet", "SIGTUNA", 10, "Sigtunaspåret"], ["siljanssparet", "SILJAN", 6, "Siljansspåret"], ["solnasparet", "SOLNA", 4, "Solnaspåret"], ["saterhedemorasparet", "SATERHEDEMORA", 6, "Säter–Hedemoraspåret"], ["sodersparet", "SODER", 21, "Söderspåret"], ["tyresosparet", "TYRESO", 11, "Tyresöspåret"], ["upplandssparet", "UPPLANDS", 3, "Upplandsspåret"], ["uppsalasparet", "UPPSALA", 10, "Uppsalaspåret"], ["vallentunasparet", "VALLENTUNA", 4, "Vallentunaspåret"], ["vretasparet", "VRETA", 10, "Vretaspåret"], ["vaddosparet", "VADDO", 10, "Väddöspåret"], ["varmdosparet", "VARMDO", 4, "Värmdöspåret"], ["adalssparet", "ADALEN", 12, "Ådalsspåret"], ["ostermalmssparet", "OSTERMALM", 4, "Östermalmsspåret"]]}</script>
 <script src="/assets/julklapp/qr.js?v=1"></script>
 <script src="/assets/julklapp/gemensam.js?v=1"></script>
-<script src="/assets/spar/motor/pass.js?v=6"></script>
+<script src="/assets/spar/motor/pass.js?v=7"></script>
 <script src="/assets/startsidor/pass.js?v=1"></script>
+<script src="/assets/spar/motor/ratt.js?v=7"></script>
+<script src="/assets/startsidor/dagens.js?v=1"></script>
 <script src="/assets/startsidor/onska.js?v=2"></script>
 <script src="/assets/startsidor/brev.js?v=1"></script>
 </body>

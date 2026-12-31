@@ -21,7 +21,7 @@
 <link rel="alternate" hreflang="ar" href="https://sverigesparet.com/ar">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=5">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=6">
 </head>
 <body>
 <main class="start">
@@ -32,11 +32,16 @@
     <p class="ingress">¿Cuánto sabes de Suecia? Cada ruta visita diez lugares. Cinco pistas te llevan hasta allí y luego vienen tres preguntas sobre el lugar.</p>
     <p class="sprakrad">Las preguntas y la voz están en sueco. Rutas en inglés: <a href="https://trailofplaces.com/" lang="en"><bdi>Trail of Places</bdi></a></p>
     <ol class="sa"><li><b>Elige una ruta</b> Empieza por un sitio que conozcas o por uno en el que nunca hayas estado.</li><li><b>Adivina adónde vamos</b> Cinco pistas, de diez puntos a dos.</li><li><b>Juega a solas o en grupo</b> Muestra el juego en la tele y cada uno responde desde su móvil.</li></ol>
-    <p class="genvag"><a href="#karta">El mapa de Suecia</a> <a href="#pass">Tu pasaporte de viaje</a> <a href="#ko">Ver la cola</a> <a href="#onska">Pedir un viaje</a> <a href="#brev">Boletín</a> <a href="/sverigesparet/es/stod">Apoyar las rutas</a></p>
+    <p class="genvag"><a href="#dagens">La pista del día</a> <a href="#karta">El mapa de Suecia</a> <a href="#pass">Tu pasaporte de viaje</a> <a href="#ko">Ver la cola</a> <a href="#onska">Pedir un viaje</a> <a href="#brev">Boletín</a> <a href="/sverigesparet/es/stod">Apoyar las rutas</a></p>
   </header>
   <ul class="spar">
     <li class="sasong"><a href="/nyarssparet"><img src="/assets/startsidor/nyarssparet.jpg?v=1" width="640" height="360" alt="" ><span><b lang="sv"><bdi>Nyårsspåret</bdi></b><small>Por la Suecia de 2026, del espacio en el norte al mar en el sur.</small><i>Jugar</i></span></a></li>
   </ul>
+  <section class="del" id="dagens" hidden>
+    <h2>La pista del día</h2>
+    <p>Un lugar nuevo cada día. Cuanto antes aciertes, más puntos; una respuesta por pista. Las pistas están en sueco.</p>
+    <div id="dagensruta"></div>
+  </section>
   <section class="del" id="karta">
     <h2>El mapa de Suecia</h2>
     <p>Toca un punto para ver la ruta. Los puntos rellenos son lugares que ya has jugado.</p>
@@ -171,11 +176,13 @@
   </section>
   <footer><a href="/sverigesparet/es/stod">Apoyar las rutas</a> · <a href="https://trailofplaces.com/" lang="en">In English: Trail of Places</a></footer>
 </main>
-<script type="application/json" id="spartext">{"planerad": "En la cola", "byggs": "En construcción", "klar": "Jugar", "klart": "Lista", "ben": ["Un clavo de vía", "Una traviesa", "Un cambio de vía entero"], "swishat": "Listo, ya lo he enviado", "valj": "Elige una cantidad", "skanna": "Escanea con el móvil y Swish se abre con {b} ya indicado.", "vart": "¡Gracias! ¿Adónde debe ir el próximo viaje?", "skicka": "Enviar deseo", "plats": "Un lugar o una ciudad de Suecia", "skriv": "Escribe primero un lugar o una ciudad.", "tack": "¡Gracias! Hemos recibido tu deseo: {o}. Aparecerá en la cola cuando se haya leído, normalmente en un día.", "fel": "Tu deseo no ha llegado. Inténtalo de nuevo.", "not": "Swish (una aplicación de pago sueca) a Mattias Seger, +46 73 531 01 31. Totalmente voluntario. Todas las rutas son gratis.", "tom": "Ahora mismo no hay deseos.", "kofel": "No se ha podido cargar la cola.", "pass": {"p": "ptos.", "spelad": "jugada", "antal": "{n} de {m} sellos", "inne": "Sellos nuevos en tu pasaporte: {n}.", "kopierad": "Enlace copiado. Ábrelo en el otro dispositivo y tus sellos irán con él.", "sjalv": "Copia el enlace y ábrelo en el otro dispositivo:"}}</script>
+<script type="application/json" id="spartext">{"planerad": "En la cola", "byggs": "En construcción", "klar": "Jugar", "klart": "Lista", "ben": ["Un clavo de vía", "Una traviesa", "Un cambio de vía entero"], "swishat": "Listo, ya lo he enviado", "valj": "Elige una cantidad", "skanna": "Escanea con el móvil y Swish se abre con {b} ya indicado.", "vart": "¡Gracias! ¿Adónde debe ir el próximo viaje?", "skicka": "Enviar deseo", "plats": "Un lugar o una ciudad de Suecia", "skriv": "Escribe primero un lugar o una ciudad.", "tack": "¡Gracias! Hemos recibido tu deseo: {o}. Aparecerá en la cola cuando se haya leído, normalmente en un día.", "fel": "Tu deseo no ha llegado. Inténtalo de nuevo.", "not": "Swish (una aplicación de pago sueca) a Mattias Seger, +46 73 531 01 31. Totalmente voluntario. Todas las rutas son gratis.", "tom": "Ahora mismo no hay deseos.", "kofel": "No se ha podido cargar la cola.", "pass": {"p": "ptos.", "spelad": "jugada", "antal": "{n} de {m} sellos", "inne": "Sellos nuevos en tu pasaporte: {n}.", "kopierad": "Enlace copiado. Ábrelo en el otro dispositivo y tus sellos irán con él.", "sjalv": "Copia el enlace y ábrelo en el otro dispositivo:"}, "dagens": {"fraga": "¿Adónde vamos?", "svara": "Responder", "nasta": "Siguiente pista", "visa": "Ver la respuesta", "fel": "No es {s}. Aquí tienes la siguiente pista.", "ratt": "¡Correcto! Has conseguido {p} puntos.", "miss": "Era difícil. Hoy no hay puntos.", "svit": "¡{n} días seguidos!", "imorgon": "Mañana habrá un lugar nuevo.", "resa": "Sigue el viaje con {spar}", "dela": "Compartir el resultado", "delatext": "He conseguido {p} de 10 puntos en la pista del día. ¿Y tú?", "kopierad": "Texto copiado."}, "spar": [["danderydssparet", "DANDERYD", 14, "Danderydsspåret"], ["ekerosparet", "EKERO", 4, "Ekeröspåret"], ["fagerstasparet", "FAGERSTA", 10, "Fagerstaspåret"], ["gotlandssparet", "GOTLAND", 4, "Gotlandsspåret"], ["gavlesparet", "GAVLE", 6, "Gävlespåret"], ["lidingosparet", "LIDINGO", 10, "Lidingöspåret"], ["nackasparet", "NACKA", 10, "Nackaspåret"], ["norrmalmssparet", "NORRMALM", 4, "Norrmalmsspåret"], ["sigtunasparet", "SIGTUNA", 10, "Sigtunaspåret"], ["siljanssparet", "SILJAN", 6, "Siljansspåret"], ["solnasparet", "SOLNA", 4, "Solnaspåret"], ["saterhedemorasparet", "SATERHEDEMORA", 6, "Säter–Hedemoraspåret"], ["sodersparet", "SODER", 21, "Söderspåret"], ["tyresosparet", "TYRESO", 11, "Tyresöspåret"], ["upplandssparet", "UPPLANDS", 3, "Upplandsspåret"], ["uppsalasparet", "UPPSALA", 10, "Uppsalaspåret"], ["vallentunasparet", "VALLENTUNA", 4, "Vallentunaspåret"], ["vretasparet", "VRETA", 10, "Vretaspåret"], ["vaddosparet", "VADDO", 10, "Väddöspåret"], ["varmdosparet", "VARMDO", 4, "Värmdöspåret"], ["adalssparet", "ADALEN", 12, "Ådalsspåret"], ["ostermalmssparet", "OSTERMALM", 4, "Östermalmsspåret"]]}</script>
 <script src="/assets/julklapp/qr.js?v=1"></script>
 <script src="/assets/julklapp/gemensam.js?v=1"></script>
-<script src="/assets/spar/motor/pass.js?v=6"></script>
+<script src="/assets/spar/motor/pass.js?v=7"></script>
 <script src="/assets/startsidor/pass.js?v=1"></script>
+<script src="/assets/spar/motor/ratt.js?v=7"></script>
+<script src="/assets/startsidor/dagens.js?v=1"></script>
 <script src="/assets/startsidor/onska.js?v=2"></script>
 <script src="/assets/startsidor/brev.js?v=1"></script>
 </body>

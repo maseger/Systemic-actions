@@ -21,7 +21,7 @@
 <link rel="alternate" hreflang="ar" href="https://sverigesparet.com/ar">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=5">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=6">
 </head>
 <body>
 <main class="start">
@@ -31,11 +31,16 @@
     <h1 lang="sv"><bdi>Sverige<em>spåret</em></bdi></h1>
     <p class="ingress">Hur väl kan du din trakt? Varje spår går till tio platser. Fem ledtrådar tar dig dit, och sedan kommer tre frågor om platsen.</p>
     <ol class="sa"><li><b>Välj ett spår</b> Börja hemma eller någonstans du aldrig har varit.</li><li><b>Gissa vart vi är på väg</b> Fem ledtrådar, från tio poäng ner till två.</li><li><b>Spela själv eller ihop</b> Visa spelet på tv:n, så svarar alla på sin egen mobil.</li></ol>
-    <p class="genvag"><a href="#karta">Sverigekartan</a> <a href="#pass">Resepasset</a> <a href="#ko">Se kön</a> <a href="#onska">Önska en resa</a> <a href="#brev">Nyhetsbrev</a> <a href="/sverigesparet/stod">Stöd spåren</a></p>
+    <p class="genvag"><a href="#dagens">Dagens ledtråd</a> <a href="#karta">Sverigekartan</a> <a href="#pass">Resepasset</a> <a href="#ko">Se kön</a> <a href="#onska">Önska en resa</a> <a href="#brev">Nyhetsbrev</a> <a href="/sverigesparet/stod">Stöd spåren</a></p>
   </header>
   <ul class="spar">
     <li class="sasong"><a href="/nyarssparet"><img src="/assets/startsidor/nyarssparet.jpg?v=1" width="640" height="360" alt="" ><span><b lang="sv"><bdi>Nyårsspåret</bdi></b><small>Genom Sverige 2026, från rymden i norr till havet i söder.</small><i>Spela</i></span></a></li>
   </ul>
+  <section class="del" id="dagens" hidden>
+    <h2>Dagens ledtråd</h2>
+    <p>En ny plats varje dag. Gissa tidigt för höga poäng, du får ett svar per ledtråd.</p>
+    <div id="dagensruta"></div>
+  </section>
   <section class="del" id="karta">
     <h2>Sverigekartan</h2>
     <p>Tryck på en punkt, så ser du spåret. Fyllda punkter har du redan spelat.</p>
@@ -170,11 +175,13 @@
   </section>
   <footer><a href="/sverigesparet/stod">Stöd spåren</a> · <a href="https://trailofplaces.com/" lang="en">In English: Trail of Places</a></footer>
 </main>
-<script type="application/json" id="spartext">{"planerad": "I kö", "byggs": "Byggs nu", "klar": "Spela", "klart": "Klar", "ben": ["En rälsspik", "En sliper", "En hel växel"], "swishat": "Klart, jag har swishat", "valj": "Välj belopp", "skanna": "Skanna med mobilen, så öppnas Swish med {b} ifyllt.", "vart": "Tack! Vart ska nästa resa gå?", "skicka": "Skicka önskan", "plats": "En plats eller ort i Sverige", "skriv": "Skriv en plats eller ort först.", "tack": "Tack! Önskan om {o} är mottagen. Den syns i kön när den har lästs, oftast inom ett dygn.", "fel": "Önskan kom inte fram. Försök igen.", "not": "Swish till Mattias Seger, 073-531 01 31. Helt frivilligt. Alla spår är gratis att spela.", "tom": "Inga önskningar just nu.", "kofel": "Kön gick inte att hämta just nu.", "pass": {"p": "p", "spelad": "spelad", "antal": "{n} av {m} stämplar", "inne": "Nya stämplar i passet: {n}.", "kopierad": "Länken är kopierad. Öppna den på den andra enheten, så följer stämplarna med.", "sjalv": "Kopiera länken och öppna den på den andra enheten:"}}</script>
+<script type="application/json" id="spartext">{"planerad": "I kö", "byggs": "Byggs nu", "klar": "Spela", "klart": "Klar", "ben": ["En rälsspik", "En sliper", "En hel växel"], "swishat": "Klart, jag har swishat", "valj": "Välj belopp", "skanna": "Skanna med mobilen, så öppnas Swish med {b} ifyllt.", "vart": "Tack! Vart ska nästa resa gå?", "skicka": "Skicka önskan", "plats": "En plats eller ort i Sverige", "skriv": "Skriv en plats eller ort först.", "tack": "Tack! Önskan om {o} är mottagen. Den syns i kön när den har lästs, oftast inom ett dygn.", "fel": "Önskan kom inte fram. Försök igen.", "not": "Swish till Mattias Seger, 073-531 01 31. Helt frivilligt. Alla spår är gratis att spela.", "tom": "Inga önskningar just nu.", "kofel": "Kön gick inte att hämta just nu.", "pass": {"p": "p", "spelad": "spelad", "antal": "{n} av {m} stämplar", "inne": "Nya stämplar i passet: {n}.", "kopierad": "Länken är kopierad. Öppna den på den andra enheten, så följer stämplarna med.", "sjalv": "Kopiera länken och öppna den på den andra enheten:"}, "dagens": {"fraga": "Vart är vi på väg?", "svara": "Svara", "nasta": "Nästa ledtråd", "visa": "Visa svaret", "fel": "{s} är det inte. Här är nästa ledtråd.", "ratt": "Rätt! Du fick {p} poäng.", "miss": "Den var svår. Inga poäng i dag.", "svit": "{n} dagar i rad!", "imorgon": "I morgon kommer en ny plats.", "resa": "Res vidare med {spar}", "dela": "Dela resultatet", "delatext": "Jag fick {p} av 10 poäng på Dagens ledtråd. Vad får du?", "kopierad": "Texten är kopierad."}, "spar": [["danderydssparet", "DANDERYD", 14, "Danderydsspåret"], ["ekerosparet", "EKERO", 4, "Ekeröspåret"], ["fagerstasparet", "FAGERSTA", 10, "Fagerstaspåret"], ["gotlandssparet", "GOTLAND", 4, "Gotlandsspåret"], ["gavlesparet", "GAVLE", 6, "Gävlespåret"], ["lidingosparet", "LIDINGO", 10, "Lidingöspåret"], ["nackasparet", "NACKA", 10, "Nackaspåret"], ["norrmalmssparet", "NORRMALM", 4, "Norrmalmsspåret"], ["sigtunasparet", "SIGTUNA", 10, "Sigtunaspåret"], ["siljanssparet", "SILJAN", 6, "Siljansspåret"], ["solnasparet", "SOLNA", 4, "Solnaspåret"], ["saterhedemorasparet", "SATERHEDEMORA", 6, "Säter–Hedemoraspåret"], ["sodersparet", "SODER", 21, "Söderspåret"], ["tyresosparet", "TYRESO", 11, "Tyresöspåret"], ["upplandssparet", "UPPLANDS", 3, "Upplandsspåret"], ["uppsalasparet", "UPPSALA", 10, "Uppsalaspåret"], ["vallentunasparet", "VALLENTUNA", 4, "Vallentunaspåret"], ["vretasparet", "VRETA", 10, "Vretaspåret"], ["vaddosparet", "VADDO", 10, "Väddöspåret"], ["varmdosparet", "VARMDO", 4, "Värmdöspåret"], ["adalssparet", "ADALEN", 12, "Ådalsspåret"], ["ostermalmssparet", "OSTERMALM", 4, "Östermalmsspåret"]]}</script>
 <script src="/assets/julklapp/qr.js?v=1"></script>
 <script src="/assets/julklapp/gemensam.js?v=1"></script>
-<script src="/assets/spar/motor/pass.js?v=6"></script>
+<script src="/assets/spar/motor/pass.js?v=7"></script>
 <script src="/assets/startsidor/pass.js?v=1"></script>
+<script src="/assets/spar/motor/ratt.js?v=7"></script>
+<script src="/assets/startsidor/dagens.js?v=1"></script>
 <script src="/assets/startsidor/onska.js?v=2"></script>
 <script src="/assets/startsidor/brev.js?v=1"></script>
 </body>

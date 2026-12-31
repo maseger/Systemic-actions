@@ -21,7 +21,7 @@
 <link rel="alternate" hreflang="ar" href="https://sverigesparet.com/ar">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=5">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=6">
 </head>
 <body>
 <main class="start">
@@ -32,11 +32,16 @@
     <p class="ingress">Kuinka hyvin tunnet Ruotsin? Jokainen reitti käy kymmenessä paikassa. Viisi vihjettä vie perille, ja sitten seuraa kolme kysymystä paikasta.</p>
     <p class="sprakrad">Kysymykset ja kertojan ääni ovat ruotsiksi. Reittejä englanniksi: <a href="https://trailofplaces.com/" lang="en"><bdi>Trail of Places</bdi></a></p>
     <ol class="sa"><li><b>Valitse reitti</b> Aloita tutusta paikasta tai sieltä, missä et ole koskaan käynyt.</li><li><b>Arvaa, minne olemme matkalla</b> Viisi vihjettä, kymmenestä pisteestä kahteen.</li><li><b>Pelaa yksin tai yhdessä</b> Näytä peli televisiossa, niin jokainen vastaa omalla puhelimellaan.</li></ol>
-    <p class="genvag"><a href="#karta">Ruotsin kartta</a> <a href="#pass">Matkapassi</a> <a href="#ko">Katso jono</a> <a href="#onska">Toivo matkaa</a> <a href="#brev">Uutiskirje</a> <a href="/sverigesparet/fi/stod">Tue reittejä</a></p>
+    <p class="genvag"><a href="#dagens">Päivän vihje</a> <a href="#karta">Ruotsin kartta</a> <a href="#pass">Matkapassi</a> <a href="#ko">Katso jono</a> <a href="#onska">Toivo matkaa</a> <a href="#brev">Uutiskirje</a> <a href="/sverigesparet/fi/stod">Tue reittejä</a></p>
   </header>
   <ul class="spar">
     <li class="sasong"><a href="/nyarssparet"><img src="/assets/startsidor/nyarssparet.jpg?v=1" width="640" height="360" alt="" ><span><b lang="sv"><bdi>Nyårsspåret</bdi></b><small>Halki vuoden 2026 Ruotsin, pohjoisen avaruudesta etelän merelle.</small><i>Pelaa</i></span></a></li>
   </ul>
+  <section class="del" id="dagens" hidden>
+    <h2>Päivän vihje</h2>
+    <p>Uusi paikka joka päivä. Mitä aiemmin arvaat, sitä enemmän pisteitä; yksi vastaus vihjettä kohti. Vihjeet ovat ruotsiksi.</p>
+    <div id="dagensruta"></div>
+  </section>
   <section class="del" id="karta">
     <h2>Ruotsin kartta</h2>
     <p>Napauta pistettä, niin näet reitin. Täytetyt pisteet olet jo pelannut.</p>
@@ -171,11 +176,13 @@
   </section>
   <footer><a href="/sverigesparet/fi/stod">Tue reittejä</a> · <a href="https://trailofplaces.com/" lang="en">In English: Trail of Places</a></footer>
 </main>
-<script type="application/json" id="spartext">{"planerad": "Jonossa", "byggs": "Rakenteilla", "klar": "Pelaa", "klart": "Valmis", "ben": ["Ratanaula", "Ratapölkky", "Kokonainen vaihde"], "swishat": "Valmis, olen maksanut", "valj": "Valitse summa", "skanna": "Skannaa puhelimella, niin Swish avautuu ja {b} on valmiina.", "vart": "Kiitos! Minne seuraavan matkan pitäisi viedä?", "skicka": "Lähetä toive", "plats": "Paikka tai paikkakunta Ruotsissa", "skriv": "Kirjoita ensin paikka.", "tack": "Kiitos! Toiveesi on saapunut: {o}. Se näkyy jonossa, kun se on luettu, yleensä vuorokauden kuluessa.", "fel": "Toive ei mennyt perille. Yritä uudelleen.", "not": "Swish (ruotsalainen maksusovellus) saajalle Mattias Seger, +46 73 531 01 31. Täysin vapaaehtoista. Kaikki reitit ovat ilmaisia.", "tom": "Ei toiveita juuri nyt.", "kofel": "Jonoa ei voitu hakea juuri nyt.", "pass": {"p": "p.", "spelad": "pelattu", "antal": "{n}/{m} leimaa", "inne": "Uusia leimoja passissasi: {n}.", "kopierad": "Linkki on kopioitu. Avaa se toisessa laitteessa, niin leimat tulevat mukana.", "sjalv": "Kopioi linkki ja avaa se toisessa laitteessa:"}}</script>
+<script type="application/json" id="spartext">{"planerad": "Jonossa", "byggs": "Rakenteilla", "klar": "Pelaa", "klart": "Valmis", "ben": ["Ratanaula", "Ratapölkky", "Kokonainen vaihde"], "swishat": "Valmis, olen maksanut", "valj": "Valitse summa", "skanna": "Skannaa puhelimella, niin Swish avautuu ja {b} on valmiina.", "vart": "Kiitos! Minne seuraavan matkan pitäisi viedä?", "skicka": "Lähetä toive", "plats": "Paikka tai paikkakunta Ruotsissa", "skriv": "Kirjoita ensin paikka.", "tack": "Kiitos! Toiveesi on saapunut: {o}. Se näkyy jonossa, kun se on luettu, yleensä vuorokauden kuluessa.", "fel": "Toive ei mennyt perille. Yritä uudelleen.", "not": "Swish (ruotsalainen maksusovellus) saajalle Mattias Seger, +46 73 531 01 31. Täysin vapaaehtoista. Kaikki reitit ovat ilmaisia.", "tom": "Ei toiveita juuri nyt.", "kofel": "Jonoa ei voitu hakea juuri nyt.", "pass": {"p": "p.", "spelad": "pelattu", "antal": "{n}/{m} leimaa", "inne": "Uusia leimoja passissasi: {n}.", "kopierad": "Linkki on kopioitu. Avaa se toisessa laitteessa, niin leimat tulevat mukana.", "sjalv": "Kopioi linkki ja avaa se toisessa laitteessa:"}, "dagens": {"fraga": "Minne olemme matkalla?", "svara": "Vastaa", "nasta": "Seuraava vihje", "visa": "Näytä vastaus", "fel": "Ei ole {s}. Tässä seuraava vihje.", "ratt": "Oikein! Sait {p} pistettä.", "miss": "Vaikea paikka. Tänään ei pisteitä.", "svit": "{n} päivää peräkkäin!", "imorgon": "Huomenna tulee uusi paikka.", "resa": "Jatka matkaa: {spar}", "dela": "Jaa tulos", "delatext": "Sain päivän vihjeestä {p}/10 pistettä. Entä sinä?", "kopierad": "Teksti on kopioitu."}, "spar": [["danderydssparet", "DANDERYD", 14, "Danderydsspåret"], ["ekerosparet", "EKERO", 4, "Ekeröspåret"], ["fagerstasparet", "FAGERSTA", 10, "Fagerstaspåret"], ["gotlandssparet", "GOTLAND", 4, "Gotlandsspåret"], ["gavlesparet", "GAVLE", 6, "Gävlespåret"], ["lidingosparet", "LIDINGO", 10, "Lidingöspåret"], ["nackasparet", "NACKA", 10, "Nackaspåret"], ["norrmalmssparet", "NORRMALM", 4, "Norrmalmsspåret"], ["sigtunasparet", "SIGTUNA", 10, "Sigtunaspåret"], ["siljanssparet", "SILJAN", 6, "Siljansspåret"], ["solnasparet", "SOLNA", 4, "Solnaspåret"], ["saterhedemorasparet", "SATERHEDEMORA", 6, "Säter–Hedemoraspåret"], ["sodersparet", "SODER", 21, "Söderspåret"], ["tyresosparet", "TYRESO", 11, "Tyresöspåret"], ["upplandssparet", "UPPLANDS", 3, "Upplandsspåret"], ["uppsalasparet", "UPPSALA", 10, "Uppsalaspåret"], ["vallentunasparet", "VALLENTUNA", 4, "Vallentunaspåret"], ["vretasparet", "VRETA", 10, "Vretaspåret"], ["vaddosparet", "VADDO", 10, "Väddöspåret"], ["varmdosparet", "VARMDO", 4, "Värmdöspåret"], ["adalssparet", "ADALEN", 12, "Ådalsspåret"], ["ostermalmssparet", "OSTERMALM", 4, "Östermalmsspåret"]]}</script>
 <script src="/assets/julklapp/qr.js?v=1"></script>
 <script src="/assets/julklapp/gemensam.js?v=1"></script>
-<script src="/assets/spar/motor/pass.js?v=6"></script>
+<script src="/assets/spar/motor/pass.js?v=7"></script>
 <script src="/assets/startsidor/pass.js?v=1"></script>
+<script src="/assets/spar/motor/ratt.js?v=7"></script>
+<script src="/assets/startsidor/dagens.js?v=1"></script>
 <script src="/assets/startsidor/onska.js?v=2"></script>
 <script src="/assets/startsidor/brev.js?v=1"></script>
 </body>
