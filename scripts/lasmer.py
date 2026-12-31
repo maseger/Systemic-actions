@@ -28,7 +28,7 @@ def las(f):
         assert all(re.fullmatch(r'.+ \| https://\S+', k) for k in d['K']), (f.name, i)
     return ut
 def sida(slug, l, data):
-    t = T[l]; A = ROT / 'assets' / slug; P = json.loads((A / 'paket.json').read_text(encoding='utf-8')); n = P['namn']; v = P['v']
+    t = T[l]; A = ROT / 'assets' / slug; P = json.loads((A / 'paket.json').read_text(encoding='utf-8')); n = P['andra']['namn'] if l == 'en' and P.get('andra') else P['namn']; v = P['v']
     f = A / ('innehall.en.js' if l == 'en' else 'innehall.js'); D = delar(f if f.exists() else A / 'innehall.js'); q = '?sprak=' + l
     assert [d['id'] for d in D[:10]] == list(data), slug
     K = (A / 'karta.js').read_text(encoding='utf-8'); K = json.loads(K[K.index('{', K.index('_KARTA')):K.rindex('}') + 1])
@@ -65,7 +65,7 @@ def sida(slug, l, data):
 <main class="start lasmer">
   <header>
     <nav class="sprak"><a href="{t['hemlank']}">{t['hem']}</a> <a href="/{slug}/{t['annan']}" lang="{'en' if l == 'sv' else 'sv'}">{t['byt']}</a></nav>
-    <p class="mono kicker" lang="sv">{e(n)}</p>
+    <p class="mono kicker">{e(n)}</p>
     <h1>{e(t['titel'].format(n=n))}</h1>
     <p class="ingress">{t['ing']}</p>
     <p class="lasvarning">{t['varning']} <a href="/{slug}{q}">{e(t['spela'].format(n=n))}</a></p>

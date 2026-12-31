@@ -78,6 +78,12 @@ After the final standings a player can add the score to a home place (`assets/sp
 
 `/skolpaket?spar=<slug>&sprak=sv|en` (`assets/skolpaket/`) prints any trail on paper: leader's sheet, clues and answers to read aloud, answer sheet, question sheet, map with answers and a sheet for making a trail of one's own. It reads the trail's own package, so nothing needs updating when a trail is added.
 
+### Easy mode for children, and On the spot
+
+`?barn` starts a trail in easy mode: simpler clues, questions with three answers to press, the slowest pace and the browser's own voice. The texts are in `assets/barn/<slug>.txt` (the first choice in the brackets is always the right one); `python3 scripts/barn.py` mixes the order, checks the answers and writes one file per language, which `assets/spar/motor/barn.js` puts in the place of the ordinary questions just before `tv.js` starts. An ordinary game in progress is put aside and comes back. Guests' phones turn the three choices in the question text into buttons. The stamp in the passport has no points, and the score does not count in Place against place or Challenge a friend. A new trail is also added to `BARN` in `start.js`.
+
+*On the spot*: on the Read more pages, whoever stands at the place gets a bonus question and a gold stamp. `assets/lasmer/paplats.json` holds position, radius, question and answer. The browser's location is asked for only on a press, compared in the phone and never stored or sent. Gold stamps live in `localStorage` (`sparguld`); the passport link carries them as `g.<slug>.<place>.<date>`, and `assets/startsidor/guld.js` shows them. Private houses have a large radius so that nobody needs to go up to them.
+
 ## Vretaspåret (`/vretasparet`)
 
 The same *På spåret* format as Julspåret, for the area around Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo and Dalby. Swedish only and `noindex`. `/vretasparet` is the screen, `/vretasparet/spela?k=KOD` the phone page behind the QR code.

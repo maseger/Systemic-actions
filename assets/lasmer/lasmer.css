@@ -11,3 +11,4 @@
 .paplats { margin: 18px 0 0; padding: 14px 18px 16px; border: 1px solid var(--moss); border-radius: 16px; background: rgba(15,33,27,.55); max-width: 36em; } .paplats h3 { margin-top: 0; } .paplats p { margin: 0 0 10px; font-size: 18px; } .paplats .besked { margin: 10px 0 0; min-height: 0; } .paplats .besked:empty { display: none; } .paplats .knapp { font-size: 18px; } .paplats .onskan { margin: 0; } .paplats .onskan label { font-size: 20px; line-height: 1.35; }
 .guld { border: 2px solid #E9C46A; } .guld p { color: #F3D998; margin: 0; outline: none; } .guldinfo { font-size: 20px; line-height: 1.5; max-width: 36em; margin: 0 0 14px; } #guldrad { font-size: 20px; color: #F3D998; margin: 0 0 40px; }
 @media print { .paplats, .guldinfo, #guldrad { display: none; } }
+#guldrad a { color: #F3D998; text-underline-offset: 4px; }
