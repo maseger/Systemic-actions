@@ -261,6 +261,12 @@ The Vretaspåret game for the province of Uppland, from lake Mälaren to the riv
 - `assets/upplandssparet/innehall.py` is the single source. Sources for every part are listed in `assets/upplandssparet/bild/LOGG.md`: Länsstyrelsen i Uppsala län, Svenska kyrkan, Skoklosters slott, Örbyhus slott, Vattenfall, Norrtälje kommun and Wikipedia.
 - The twenty place images are made from photographs of the real places on Wikimedia Commons and compared with them; addresses and motifs are in `bild/motiv.json` and `bild/LOGG.md`.
 
+## Skånespåret (`/skanesparet`)
+
+The Vretaspåret game for the province of Skåne, from Öresund to Hanöbukten: Kullens fyr, Sofiero slott, Ven, Söderåsens nationalpark, Lunds domkyrka, Malmöhus slott, Smygehuk, Ales stenar, Glimmingehus and Heliga Trefaldighetskyrkan in Kristianstad. A package on the shared engine, built with `bygg_sv.py`.
+
+- `assets/skanesparet/innehall.py` is the single source. Sources for every part are listed in `assets/skanesparet/bild/LOGG.md`: Svenska kyrkan, Sveriges nationalparker, Länsstyrelsen Skåne, Malmö stad, Visit Trelleborg, Svenska Fyrsällskapet, Lex.dk and Wikipedia.
+
 ## Start pages for sverigesparet.com and trailofplaces.com
 
 `/sverigesparet` lists the Swedish trails and `/trailofplaces` the English ones. `python3 scripts/startsidor.py` reads every trail's own `index.html`, makes the small cover images in `assets/startsidor/`, writes both pages and the redirects by host name in `vercel.json` (the domain root goes to its start page, `sverigesparet.com/nacka` to `/nackasparet`, `trailofplaces.com/boston` to `/boston-trail`). Run it again when a trail is added. All addresses on systemicactions.com work as before.
