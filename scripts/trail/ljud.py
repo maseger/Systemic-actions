@@ -14,11 +14,13 @@ from faster_whisper import WhisperModel
 ROT = pathlib.Path(__file__).resolve().parent.parent.parent
 slug, talfil, statusar = sys.argv[1], sys.argv[2], [a for a in sys.argv[3:] if a != '--plan']
 MEDPLAN = '--plan' in sys.argv
-tal = json.load(open(talfil)); A = ROT / 'assets' / slug; (A / 'ljud').mkdir(parents=True, exist_ok=True)
+tal = json.load(open(talfil)); A = ROT / 'assets' / slug
 ARB = pathlib.Path(talfil).parent / 'ratt'; ARB.mkdir(exist_ok=True)
 meta = json.load(open(pathlib.Path(talfil).parent / 'meta.json'))
+ANDRA = meta.get('andra')   # 'en' eller 'sv': spårets andra språk (rost_andra.py), eget manus, egen ljudmapp och egen sek-fil
+LJUD = A / ('ljud-' + ANDRA if ANDRA else 'ljud'); LJUD.mkdir(parents=True, exist_ok=True)
 SV = meta.get('sprak') == 'sv'   # svenska spår (bygg_sv.py): flerspråkig modell och svenska räkneord
-pfx = meta['pfx'] if SV else re.sub(r'[^A-Z]', '', meta['stad'].upper())
+pfx = meta['pfx'] if SV or ANDRA else re.sub(r'[^A-Z]', '', meta['stad'].upper())
 platt = lambda s: re.sub(r'\s+', ' ', s).strip()
 SIFFRA = {'10': 'ten', '8': 'eight', '6': 'six', '4': 'four', '2': 'two', '1': 'one', '3': 'three', '5': 'five', '7': 'seven', '9': 'nine'}
 if SV: SIFFRA = {'10': 'tio', '8': 'åtta', '6': 'sex', '4': 'fyra', '2': 'två', '1': 'ett', '3': 'tre', '5': 'fem', '7': 'sju', '9': 'nio'}
@@ -90,6 +92,10 @@ for gid, m in medier.items():
         elif [1 for s, e in tyst if nasta < s < nasta + 1.2 and e - s >= 0.35]:   # ordtiderna låg lite för tidigt: ta nästa tydliga paus
             s, e = next((s, e) for s, e in tyst if nasta < s < nasta + 1.2 and e - s >= 0.35); granser.append((s + e) / 2); varningar.append('%s: klippt i nästa paus (%.1f s), kontrollera' % (nycklar[n], s))
         else: granser.append((forra + nasta) / 2); varningar.append('%s: ingen tydlig tystnad före repliken (%.1f s)' % (nycklar[n], nasta))
+    for n in range(1, len(granser)):   # två gränser i samma paus: den senare hör hemma i nästa tydliga paus (en replik är minst 0,8 s)
+        a, b = granser[n - 1], granser[n]
+        if a is not None and b is not None and b - a < 0.8:
+            s, e = next((s, e) for s, e in tyst if s > a + 0.8 and e - s >= 0.25); granser[n] = (s + e) / 2; varningar.append('%s: flyttad till nästa paus (%.1f s), kontrollera' % (nycklar[n], s))
     granser.append(langd)
     for n, k in enumerate(nycklar):
         a, b = granser[n], granser[n + 1]
@@ -100,9 +106,9 @@ for gid, m in medier.items():
             if e >= b - 0.05 and s < b: b = min(b, s + 0.3)
         if b - a < 0.8: varningar.append('%s: bara %.2f s' % (k, b - a))
         subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '%.3f' % a, '-to', '%.3f' % b, '-i', str(ra), '-af', 'afade=t=in:d=0.03,afade=t=out:st=%.3f:d=0.08' % (b - a - 0.08),
-                        '-ac', '1', '-ar', '44100', '-b:a', '96k', str(A / 'ljud' / (k + '.mp3'))], check=True)
+                        '-ac', '1', '-ar', '44100', '-b:a', '96k', str(LJUD / (k + '.mp3'))], check=True)
         sek[k] = round(b - a, 2); kvar.pop(k, None)
     print('  tagning %s: %d repliker, %.0f s, avskrift %.0f %%' % (gid[:6], len(nycklar), langd, 100 * sm.ratio()))
-(A / 'sek.js').write_text('/* %s: klippens längd i sekunder (reservtid om ljudet inte går att spela). */\nwindow.%s_SEK = %s;\n' % (meta['namn'] if SV else 'The %s Trail' % meta['stad'], pfx, json.dumps(dict(sorted(sek.items())))))
+(A / ('sek.%s.js' % ANDRA if ANDRA else 'sek.js')).write_text('/* %s: klippens längd i sekunder (reservtid om ljudet inte går att spela). */\nwindow.%s_SEK = %s;\n' % (meta['namn'] if SV or ANDRA else 'The %s Trail' % meta['stad'], pfx, json.dumps(dict(sorted(sek.items())))))
 for v in varningar: print('VARNING', v)
 print(len(sek), 'klipp klippta,', len(kvar), 'saknas:', ' '.join(sorted(kvar))[:300])
