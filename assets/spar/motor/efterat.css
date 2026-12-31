@@ -10,3 +10,9 @@
 @media (orientation: portrait) { .efterat { font-size: 19px; } .efterrad .knapp { flex: 1 1 100%; } }
 :root[data-stor] .efterat { font-size: clamp(22px, calc(3 * var(--vh, 1vh)), 36px); } :root[data-stor] .efterdel label, :root[data-stor] .efterdel p { font-size: 1em; }
 :root[data-kontrast] .efterdel { background: #000; border-color: #C9D6CF; }
+
+/* Lätt läge för barn (barn.js) */
+.barnval { display: flex; flex-wrap: wrap; gap: 10px; margin: .45em 0 .2em; width: 100%; } .soloform .barnval { justify-content: center; } .barnval button { font: inherit; font-size: clamp(17px, calc(2.6 * var(--vh, 1vh)), 34px); line-height: 1.15; min-height: 48px; padding: .4em .95em; border-radius: 999px; border: 2px solid var(--copper-light); background: rgba(var(--night-rgb,15,33,27),.6); color: var(--cream); cursor: pointer; }
+.barnval button[aria-pressed="true"] { background: var(--copper-light); color: var(--night); } .barnval button:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; } #trefragor .barninput { display: none; }
+.barnrad { font-size: clamp(18px, calc(2.4 * var(--vh, 1vh)), 30px); line-height: 1.4; margin: 1em auto 0; color: var(--cream); } .barnrad a, .utmaning a { color: var(--copper-light); text-underline-offset: 4px; } .barnrad a:focus-visible, .utmaning a:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; }
+@media (orientation: portrait) { .barnval button { font-size: 18px; } .barnrad { font-size: 19px; } }
