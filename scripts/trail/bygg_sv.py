@@ -20,7 +20,7 @@ Direction, Ideas, text and design by MS, editing and generation by AI.
 """
 import json, pathlib, re, shutil, unicodedata
 from bygg import kontroll
-from paket import bygg_paket
+from paket import bygg_paket, textning
 
 ROT = pathlib.Path(__file__).resolve().parent.parent.parent
 ETT = 'noll ett två tre fyra fem sex sju åtta nio tio elva tolv tretton fjorton femton sexton sjutton arton nitton'.split()
@@ -99,7 +99,7 @@ def bygg(META, DELAR, argv=()):
     bygg_paket(dict(slug=slug, sprak='sv', pfx=pfx, namn=namn, tag=META['tagline'], resa='frågeresa ' + META['blurb'],
                     quiztext='%s: en frågeresa i tio delar %s. Hur väl kan du %s?' % (namn, META['blurb'], kort),
                     beskrivning='En frågeresa i tio delar %s. Spela själv eller tävla i ett sällskap.' % META['blurb'],
-                    kicker=META.get('kicker') or namn.upper() + ' · TIO PLATSER I TRAKTEN', bild=META['delningsbild'], **{k: META[k] for k in ('tema', 'omrade') if META.get(k)}), innehall)
+                    kicker=META.get('kicker') or namn.upper() + ' · TIO PLATSER I TRAKTEN', bild=META['delningsbild'], tal=textning(tal), **{k: META[k] for k in ('tema', 'omrade') if META.get(k)}), innehall)
     for f in (ROT / 'assets/vretasparet/bild').glob('omg-*.jpg'):
         if not (A / 'bild' / f.name).exists(): shutil.copy(f, A / 'bild' / f.name)
     logg = ['# Bildlogg, %s' % namn, '', 'Platsbilder gjorda i ChatGPT, beskurna till 1600 × 900 JPEG. `-a` är akvarell, `-f` fotografisk bild. Motiv som säger "painted from photographs" eller "made from photographs" är skrivna efter foton av den verkliga platsen, och den färdiga bilden är jämförd med dem; övriga är illustrationer som inte har jämförts.', ''] + [x.replace(*STIL_TEMA[META['tema']]) if META.get('tema') else x for x in STIL] + ['', '| Fil | Motiv i prompten |', '|---|---|']

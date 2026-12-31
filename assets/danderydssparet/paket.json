@@ -11,5 +11,27 @@
  "bild": "slottet",
  "ogv": 3,
  "bonus": "Bonusdel: västra Danderyd",
- "v": 14
+ "v": 16,
+ "tal": {
+  "intro": "Välkomna till Danderydsspåret. Tio resor genom Danderyd, från Stocksundet till Enebyberg. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
+  "valkommen": "Välkomna till Danderydsspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
+  "slut": "Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Danderydsspåret."
+ },
+ "bonusandra": "Bonus part: western Danderyd",
+ "andra": {
+  "sprak": "en",
+  "rubrik": "The Danderyd <em>Trail</em>",
+  "namn": "The Danderyd Trail",
+  "tag": "Danderyd, from Stocksundet to Enebyberg",
+  "resa": "quiz journey through Danderyd, from Stocksundet to Enebyberg",
+  "quiztext": "The Danderyd Trail: a quiz journey through Danderyd, from Stocksundet to Enebyberg, in ten parts. How well do you know Danderyd?",
+  "kicker": "THE DANDERYD TRAIL · TEN PLACES",
+  "omrade": "around Danderyd",
+  "bonus": "Bonus part: western Danderyd",
+  "tal": {
+   "intro": "Welcome to The Danderyd Trail. Ten journeys through Danderyd, from Stocksundet to Enebyberg. Every part begins with the question: where are we going? Answer early for high points: ten, eight, six, four or two. Changing your answer costs one point. Then come three questions about the place. You then have sixty seconds, and every correct answer gives one point.",
+   "valkommen": "Welcome to The Danderyd Trail. Show this screen on a TV or a big screen, for example by sharing the screen from your computer or phone. Each player joins on their own phone: scan the code on the screen, or type in the address and the game code. When everyone is in, press start.",
+   "slut": "That was the last journey. Here are the final standings. Thank you for travelling with us on The Danderyd Trail."
+  }
+ }
 }

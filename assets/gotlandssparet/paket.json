@@ -9,5 +9,25 @@
  "beskrivning": "En frågeresa i tio delar över Gotland, från ringmuren i Visby till raukarna på Fårö och Hoburgen. Spela själv eller tävla i ett sällskap.",
  "kicker": "GOTLANDSSPÅRET · TIO PLATSER PÅ ÖN",
  "bild": "langhammars",
- "v": 4
+ "v": 5,
+ "tal": {
+  "intro": "Välkomna till Gotlandsspåret. Tio resor över Gotland, från Visby i väster till Fårö i norr och sydspetsen längst ned. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
+  "valkommen": "Välkomna till Gotlandsspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
+  "slut": "Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Gotlandsspåret."
+ },
+ "andra": {
+  "sprak": "en",
+  "rubrik": "The Gotland <em>Trail</em>",
+  "namn": "The Gotland Trail",
+  "tag": "Gotland, from Visby to Hoburgen",
+  "resa": "quiz journey across Gotland, from the city wall in Visby to the sea stacks of Fårö and Hoburgen",
+  "quiztext": "The Gotland Trail: a quiz journey across Gotland, from the city wall in Visby to the sea stacks of Fårö and Hoburgen, in ten parts. How well do you know Gotland?",
+  "kicker": "THE GOTLAND TRAIL · TEN PLACES",
+  "omrade": "around Gotland",
+  "tal": {
+   "intro": "Welcome to The Gotland Trail. Ten journeys across Gotland, from Visby in the west to Fårö in the north and the southern tip. Every part begins with the question: where are we going? Answer early for high points: ten, eight, six, four or two. Changing your answer costs one point. Then come three questions about the place. You then have sixty seconds, and every correct answer gives one point.",
+   "valkommen": "Welcome to The Gotland Trail. Show this screen on a TV or a big screen, for example by sharing the screen from your computer or phone. Each player joins on their own phone: scan the code on the screen, or type in the address and the game code. When everyone is in, press start.",
+   "slut": "That was the last journey. Here are the final standings. Thank you for travelling with us on The Gotland Trail."
+  }
+ }
 }

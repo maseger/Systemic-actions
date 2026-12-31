@@ -18,7 +18,7 @@
     '      <h1>@RUBRIK@</h1>',
     '      <p class="ingress">{En frågeresa @OMRADE@: först gissar du vart vi är på väg, sedan kommer tre frågor om platsen. Hur vill du spela?|A quiz journey: first you guess where we are going, then come three questions about the place. How would you like to play?}</p>',
     '      <div class="val">',
-    '        <button class="valkort" id="valj-solo"><b>{Spela själv|Play on your own}</b><span>{Allt sker på den här skärmen, på dator, surfplatta eller telefon. Du skriver dina svar direkt här.|Everything happens on this screen, on a computer, tablet or phone. You type your answers right here.}</span></button>',
+    '        <button class="valkort" id="valj-solo"><b>{Spela själv eller som ett lag|On your own or as a team}</b><span>{Allt sker på den här skärmen, på dator, surfplatta eller telefon. Är ni flera turas ni om att skriva.|Everything happens on this screen, on a computer, tablet or phone. If you are several, you take turns to type.}</span></button>',
     '        <button class="valkort" id="valj-mobil"><b>{Sällskap på mobilen|A group on your phones}</b><span>{Ingen tv behövs. Din mobil visar en QR-kod som de andra läser in. Alla ser ledtrådarna på sin egen mobil, och du är själv med.|No TV needed. Your phone shows a QR code for the others to scan. Everyone sees the clues on their own phone, and you play too.}</span></button>',
     '        <button class="valkort" id="valj-sallskap"><b>{Sällskap på tv eller dator|A group with a TV or computer}</b><span>{Frågorna visas på en stor skärm som alla ser, alltid i liggande format. Var och en svarar på sin egen mobil.|The questions are shown on a big screen that everyone can see, always in landscape. Everyone answers on their own phone.}</span></button>',
     '      </div>',
@@ -29,7 +29,7 @@
     '',
     '  <section id="v-solo" class="vy" hidden>',
     '    <div class="mitten bred">',
-    '      <p class="mono kicker"><span class="bara-solo">{Du spelar själv|You are playing on your own}</span><span class="bara-mobil">{Sällskap på mobilen|A group on your phones}</span></p>',
+    '      <p class="mono kicker"><span class="bara-solo">{På den här skärmen|On this screen}</span><span class="bara-mobil">{Sällskap på mobilen|A group on your phones}</span></p>',
     '      <h1>{Vad <em>heter du?</em>|What is <em>your name?</em>}</h1>',
     '      <form id="f-solo" class="soloform start"><label class="tips mono" for="solonamn">{Ditt namn|Your name}</label>',
     '        <input id="solonamn" maxlength="24" autocomplete="given-name" required>',
@@ -182,5 +182,6 @@
   var html = (P.mobil ? MOBIL : SKARM).join('\n')
     .replace(/\{([^{}|]*)\|([^{}|]*)\}/g, function (_, sv, en) { return P.S(sv, en); })
     .replace(/@NAMN@/g, P.namn).replace(/@RUBRIK@/g, P.rubrik).replace(/@TAG@/g, P.tag).replace(/@OMRADE@/g, P.omrade || 'i trakten');
+  if (P.oversatt && !P.rost) html = html.replace(/ · (berättarröst|narration): [^·<]*(?= ·)/, '');   // här läser webbläsarens egen röst
   document.body.insertAdjacentHTML('afterbegin', html);
 })();

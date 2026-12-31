@@ -58,6 +58,12 @@ The passport (`assets/spar/motor/pass.js`) stamps a trail when the final standin
 
 `assets/spar/motor/utmana.js` adds *Utmana en vän* after the final standings: a link with the name and score after `#utmaning=`, never sent to a server. The receiver sees what to beat, and afterwards who won.
 
+### Province diploma and tips from the locals
+
+`assets/startsidor/diplom.js` counts the stamps per province (`landskap` in `orter.json`) and offers a diploma to print when all of them are there. The name stays in the browser. The printout uses a copy outside the dialog, since not every browser prints dialogs.
+
+`assets/startsidor/tips.js` sends tips to the Supabase table `spartips` (place, tip, optional name). Visitors can only add rows. **Nothing is shown before review:** read `tips`, write the text to show in `visning` and set `status` to `visad` (or `nej`). The final standings of each place trail link to the form with the place already chosen (`?ort=<slug>#tips`).
+
 ## Vretaspåret (`/vretasparet`)
 
 The same *På spåret* format as Julspåret, for the area around Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo and Dalby. Swedish only and `noindex`. `/vretasparet` is the screen, `/vretasparet/spela?k=KOD` the phone page behind the QR code.
@@ -276,6 +282,10 @@ Below the trails the Swedish page shows the queue and lets a visitor wish for a 
 ## Building a new Swedish trail (`scripts/trail/bygg_sv.py`)
 
 **One engine, many packages.** All trails run on one engine, `assets/spar/motor/` (`start.js` loads the rest, `sida.js` holds the markup, `tv.js` the screen, `mobil.js` the phones, `dela.js` sharing). A trail is only a package: `assets/<slug>/paket.json` (names, texts, language, version), `innehall.js`, `sek.js`, `karta.js`, `ljud/` and `bild/`, plus two thin pages written by `python3 scripts/trail/paket.py <slug>|alla`. Swedish and English are the same engine; the package's `sprak` picks the language, and texts sit side by side as `S('svenska', 'English')` or `{svenska|English}`. When an engine file changes, raise `MOTOR` in `start.js` (never cached, see `vercel.json`) and every trail gets it at once. When a trail's content changes, run `paket.py <slug> hoj`. Never copy the engine into a trail. Julspåret (`/julklapp`) is an older game and not on the engine.
+
+**Two languages.** Every trail exists in Swedish and English. The original sits in `innehall.py`; the other language is a plain text file, `assets/<slug>/en.txt` (or `sv.txt` for the American trails), turned into `innehall.en.js` / `innehall.sv.js` and the `andra` block of `paket.json` by `python3 scripts/trail/sprak.py <slug>|alla`, which also checks the answers. Puns are rewritten, not translated. `start.js` picks the language: `?sprak=en|sv` in the address first, then the player's earlier choice, then the trail's own language, except that a device in a US time zone gets English. Guests get the host's language through the join link. Until there are clips in `ljud-en/` or `ljud-sv/`, the browser's own voice reads the other language. A new trail needs both languages; `startsidor.py` warns when one is missing. Test with `prov.py <slug> andra`.
+
+**Readability and team play.** `las.js` adds the Aa button on every screen and phone: larger text, high contrast and, on the screen, a caption for what the voice says but the page does not show (the introduction and the closing line). The captions come from `tal` in `paket.json`, written by the build scripts from the same script the voice reads. The choices follow the browser across all trails (`sparlas`); sizes and colours sit last in `tema.css`. `lag.js` lets a table or a family play as one team on one device, on the shared screen or as one of several phones in a group: the team's name is in the standings, the members' names stay in the browser and only say whose turn it is to write.
 
 **Three ways to play.** The start page offers *solo* (everything on one screen, no network), *a group on your phones* (`l-mobil`: the host's phone shows the QR code, reads aloud and plays too; the guests' phones show clue, picture and answers from `lage.ledtrad`, `lage.bild`, `lage.facit`) and *a group with a TV or computer* (`l-tv`: always landscape; on an upright phone the whole screen is drawn in an upright 16:9 frame). Sizes in `tv.css` and `stod.css` use `var(--vh)`/`var(--vw)` so that the frame can scale them; write new sizes the same way. If the host's own phone is locked or another app is opened, the game pauses.
 

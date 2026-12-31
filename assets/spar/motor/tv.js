@@ -8,7 +8,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var HUVUD = window[P.pfx + '_DELAR'], BONUS = window[P.pfx + '_BONUS'] || [], DELAR = HUVUD.concat(BONUS), SEK = window[P.pfx + '_SEK'] || {}, ANTAL = HUVUD.length, ALLA = DELAR.length;
   function delnamn(d) { return d > ANTAL ? S('Bonusdel', 'Bonus part') : S('Del ', 'Part ') + d + S(' av ', ' of ') + ANTAL; }   // en bonusdel spelas på begäran efter slutställningen
-  var LJUD = '/assets/' + P.slug + '/ljud/', BILD = '/assets/' + P.slug + '/bild/', OMG = P.omg || BILD, V = '?v=' + P.v;
+  var LJUD = '/assets/' + P.slug + (P.oversatt ? '/ljud-' + P.sprak + '/' : '/ljud/'), BILD = '/assets/' + P.slug + '/bild/', OMG = P.omg || BILD, V = '?v=' + P.v;
   function sokvag(namn) { return (namn.indexOf('omg-') === 0 ? OMG : BILD) + namn + '.jpg' + V; }   // omgivningsbilderna delas av alla engelska spår
   var NIVAER = [10, 8, 6, 4, 2], BOKSTAV = ['a', 'b', 'c'];
   var PROV = /[?&]prov\b/.test(location.search);   // snabb genomkörning utan ljud, för test
@@ -206,16 +206,19 @@
   var spelarLjud = new Audio(), riktigtLjud = false;
   function vanta(ms) { return new Promise(function (ok) { efter(ms, ok); }); }
   function spela(namn, text) {
+    if (window.SparLas) SparLas.sag(namn);   // textning för den som vill
     if (PROV) return vanta(500);
+    var stum = P.oversatt && !P.rost; if (stum && !text) text = (P.tal || {})[namn];   // det andra språket läses av webbläsarens röst tills egna klipp finns
     if (pausad) return vanta(0).then(function () { return spela(namn, text); });
     return new Promise(function (klart) {
       var gjort = false, reserv, sek = SEK[namn] || 8;
       function slut() { if (gjort) return; gjort = true; ljudIgen = null; if (reserv) reserv(); spelarLjud.onended = spelarLjud.onerror = null; klart(); }
       function utan() {   // om filen saknas: webbläsarens röst, annars bara tid
         if (gjort) return; if (pausad) { efter(0, utan); return; } ljudIgen = null;
-        try { if (text && window.speechSynthesis) { var u = new SpeechSynthesisUtterance(text); u.lang = S('sv-SE', 'en-US'); u.onend = slut; speechSynthesis.speak(u); } } catch (e) {}
-        if (reserv) reserv(); reserv = efter(sek * 1000 + 1500, slut);
+        try { if (text && window.speechSynthesis) { var u = new SpeechSynthesisUtterance(text); u.lang = S('sv-SE', 'en-US'); u.onend = slut; speechSynthesis.cancel(); speechSynthesis.speak(u); } } catch (e) {}
+        if (reserv) reserv(); reserv = efter(Math.max(sek * 1000 + 1500, stum && text ? text.length * 85 + 2500 : 0), slut);
       }
+      if (stum) { utan(); return; }
       riktigtLjud = true; spelarLjud.muted = false;
       spelarLjud.onended = slut; spelarLjud.onerror = utan;
       spelarLjud.src = LJUD + namn + '.mp3' + V;
@@ -224,6 +227,7 @@
     });
   }
   function lasUpp() {   // måste ske i själva tryckningen: iPhone och iPad släpper annars inte fram ljud
+    if (P.oversatt && !P.rost) { try { speechSynthesis.speak(new SpeechSynthesisUtterance(' ')); } catch (e) {} } else
     try { spelarLjud.muted = true; spelarLjud.src = LJUD + 'intro.mp3' + V; var p = spelarLjud.play();
       if (p && p.then) p.then(function () { if (!riktigtLjud) { spelarLjud.pause(); spelarLjud.currentTime = 0; spelarLjud.muted = false; } }).catch(function () { spelarLjud.muted = false; });
       else { spelarLjud.pause(); spelarLjud.muted = false; } } catch (e) { spelarLjud.muted = false; }
@@ -288,8 +292,9 @@
     $('tavelbild').hidden = true;
     visa('v-tavla');
   }
+  function lagrad() { var p = $('lagrad'), l = har ? SparLag.lista() : ''; if (!p) { p = el('p', null, 'lagrad'); p.id = 'lagrad'; $('tavla').parentNode.insertBefore(p, $('tavla')); } p.textContent = l && jag() ? soloNamn() + ': ' + l : ''; p.hidden = !p.textContent; }
   function slutTavla() {
-    var t = $('tavla'); t.textContent = ''; t.className = '';
+    lagrad(); var t = $('tavla'); t.textContent = ''; t.className = '';
     $('f-kicker').textContent = S('Tio delar · tio platser', 'Ten parts · ten places'); $('f-rubrik').textContent = S('Slutställning', 'Final standings'); $('f-under').hidden = true; $('tavelbild').hidden = true; $('domtips').hidden = true;
     t.appendChild(rad([{ th: 1, t: '' }, { th: 1, t: S('Spelare', 'Player') }, { th: 1, t: S('Vart är vi på väg?', 'Where are we going?'), c: 'n' }, { th: 1, t: S('Tre frågor', 'Three questions'), c: 'n' }, { th: 1, t: S('Totalt', 'Total'), c: 'n' }]));
     stallning().forEach(function (x, i) { t.appendChild(rad([{ t: (i + 1) + '.' }, { t: x.namn }, { t: String(x.plats), c: 'n' }, { t: String(x.tre), c: 'n' }, { t: String(x.p), c: 'n tot' }])); });
@@ -327,7 +332,7 @@
     textvy(delnamn(d), S('Vart är vi <em>på väg?</em>', 'Where are we <em>going?</em>'), har ? S('Tidigt svar ger mest: 10, 8, 6, 4 eller 2 poäng. Byte av svar kostar 1 poäng.', 'An early answer scores most: 10, 8, 6, 4 or 2 points. Changing your answer costs 1 point.') : S('Svara på mobilen. Tidigt svar ger mest: 10, 8, 6, 4 eller 2 poäng. Byte av svar kostar 1 poäng.', 'Answer on your phone. An early answer scores most: 10, 8, 6, 4 or 2 points. Changing your answer costs 1 point.'));
     satt({ facit: null, ledtrad: '', bild: '', fas: 'mellan', del: d, omgang: 0, niva: 0, oppen: false, fragor: null, slutar: 0 });
     bild('bilder', nivabild(d, 10), 'in'); forladda(d); forladda(d + 1);
-    $('soloplats').hidden = !har; $('solosvar').value = ''; $('solosvar').disabled = false; $('solomitt').textContent = '';
+    $('soloplats').hidden = !har; $('solosvar').value = ''; $('solosvar').disabled = false; $('solosvar').placeholder = har ? SparLag.rad(d, 0) : ''; $('solomitt').textContent = '';
     kedja = vanta(PROV ? 400 : 2200).then(function () { visa('v-fraga'); });
     NIVAER.forEach(function (niva) { kedja = kedja.then(function () { return steg(d, niva); }); });
     return kedja.then(function () { $('ledtrad').textContent = S('Sista chansen har gått. Nu kommer svaret.', 'The last chance has passed. Here comes the answer.'); $('solosvar').disabled = true; return stang(2 * d - 1); })
@@ -342,7 +347,7 @@
     $('tre-rubrik').textContent = D.plats;
     D.fragor.forEach(function (f, i) {
       var li = el('li'), sp = el('span', f.q); li.appendChild(el('b', BOKSTAV[i] + ')')); li.appendChild(sp);
-      if (har) { var inp = document.createElement('input'); inp.id = 'st' + i; inp.maxLength = 80; inp.autocomplete = 'off'; inp.setAttribute('aria-label', S('Svar ', 'Answer ') + BOKSTAV[i]); sp.appendChild(inp); }
+      if (har) { var inp = document.createElement('input'); inp.id = 'st' + i; inp.maxLength = 80; inp.autocomplete = 'off'; inp.placeholder = SparLag.rad(d, i + 1); inp.setAttribute('aria-label', S('Svar ', 'Answer ') + BOKSTAV[i] + (inp.placeholder ? ', ' + inp.placeholder : '')); sp.appendChild(inp); }
       ol.appendChild(li);
     });
     var klarTidigt = false; $('soloklar').hidden = !solo; $('soloklar').onclick = function () { klarTidigt = true; };
@@ -426,7 +431,8 @@
   $('bonus').addEventListener('click', korBonus);
 
   /* ---------- Start ---------- */
-  var adress = location.origin + '/' + P.slug + '/spela?k=' + kod;
+  var adress = location.origin + '/' + P.slug + '/spela?k=' + kod + (P.andra ? '&sprak=' + P.sprak : '');   // gästerna får samma språk som skärmen
+  if (P.oversatt && !P.rost) $('lyssna').hidden = true;
   try { var q = qrcode(0, 'M'); q.addData(adress); q.make(); $('qr').innerHTML = q.createSvgTag({ scalable: true, margin: 0 }); } catch (e) { $('qr').textContent = adress; }
   $('adress').textContent = adress.replace(/^https?:\/\//, '');
   $('kodruta').textContent = S('Kod ', 'Code ') + kod;
@@ -455,6 +461,7 @@
   $('valj-sallskap').addEventListener('click', lageTv);
   $('bytlage1').addEventListener('click', valj);
   $('bytlage2').addEventListener('click', valj);
+  SparLag.form($('f-solo'), $('solonamn'));   // före spelets egen lyssnare: laget ska vara sparat när resan startar
   $('f-solo').addEventListener('submit', function (e) {
     e.preventDefault();
     var n = $('solonamn').value.trim().slice(0, 24), k = n.toLowerCase(); if (!n) return;
@@ -515,11 +522,11 @@
   }
   /* Introduktionen i lobbyn: hur man visar på tv och ansluter med mobilen. Spelas på begäran, eftersom ljud kräver ett tryck. */
   var intro = new Audio(), introKnapp = $('lyssna');
-  function introSlut() { intro.pause(); introKnapp.textContent = S('Lyssna på introduktionen', 'Listen to the introduction'); introKnapp.setAttribute('aria-pressed', 'false'); }
+  function introSlut() { intro.pause(); if (window.SparLas) SparLas.sag(''); introKnapp.textContent = S('Lyssna på introduktionen', 'Listen to the introduction'); introKnapp.setAttribute('aria-pressed', 'false'); }
   intro.onended = introSlut; intro.onerror = introSlut;
   introKnapp.addEventListener('click', function () {
     if (!intro.paused) { introSlut(); return; }
-    intro.src = LJUD + 'valkommen.mp3' + V; intro.currentTime = 0;
+    intro.src = LJUD + 'valkommen.mp3' + V; intro.currentTime = 0; if (window.SparLas) SparLas.sag('valkommen');
     var p = intro.play(); if (p && p.catch) p.catch(introSlut);
     introKnapp.textContent = S('Stoppa introduktionen', 'Stop the introduction'); introKnapp.setAttribute('aria-pressed', 'true');
   });
@@ -547,7 +554,8 @@
   $('poangknapp').addEventListener('click', function () { panel(); });
   $('panelstang').addEventListener('click', function () { panel(false); });
   document.addEventListener('keydown', function (e) {
-    if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+    if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName) && e.target.type !== 'checkbox') return;
+    if (e.target && e.target.type === 'checkbox' && e.key !== 'Escape') return;   // mellanslag kryssar i rutan, det pausar inte
     if (e.key === 'p' || e.key === 'P') panel();
     if (e.key === 'Escape') panel(false);
     if ((e.key === ' ' || e.code === 'Space') && gar && !(e.target && /BUTTON|A|SUMMARY/.test(e.target.tagName))) { e.preventDefault(); if (!e.repeat) paus(); }

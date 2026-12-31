@@ -76,3 +76,23 @@ html, body { height: auto; } html { background: var(--night); } body { min-heigh
 .lankknapp { background: none; border: 0; padding: 10px 0; margin-top: 10px; font: inherit; font-size: 19px; color: var(--copper-light); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; } .lankknapp:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; }
 .dagklar { display: grid; gap: 24px 32px; align-items: center; margin-bottom: 18px; } .dagklar img { width: 100%; height: auto; border-radius: 16px; display: block; } .dagklar h3 { font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; margin: 0 0 10px; outline: none; } .dagklar p { font-size: 20px; line-height: 1.45; margin: 0 0 20px; } .dagklar a.knapp { display: inline-block; text-align: center; line-height: 1.25; color: var(--paper); text-decoration: none; margin-inline-end: 24px; } .dagklar .besked { margin: 6px 0 0; }
 @media (min-width: 760px) { .dagklar { grid-template-columns: 1fr 1fr; } }
+
+/* Diplom för ett helt landskap (diplom.js) */
+.under { font-weight: 500; font-size: 27px; margin: 48px 0 8px; } .undertext { font-size: 20px; line-height: 1.45; max-width: 34em; margin: 0 0 12px; color: var(--cream-soft); }
+.landskapen { max-width: 780px; } .landskapen li { flex-wrap: wrap; align-items: baseline; gap: 4px 16px; } .landskapen b { flex: 1 1 40%; } .landskapen .lankknapp { margin: 0; padding: 0; min-height: 32px; } .landskapen .klar b { color: var(--copper-light); }
+.diplom { box-sizing: border-box; width: min(940px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow: auto; padding: clamp(12px, 2.4vw, 26px); border: 1px solid var(--moss); border-radius: 18px; background: var(--forest); color: var(--cream); } .diplom::backdrop { background: rgba(10,22,18,.8); }
+.diplom .onskan { margin-top: 18px; } .diplom .lankknapp { margin: 0 8px; }
+.diplomark { container-type: inline-size; box-sizing: border-box; aspect-ratio: 297 / 210; overflow: hidden; background: var(--paper); color: var(--ink); text-align: center; border-radius: 4px; display: flex; flex-direction: column; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.diplomark img { display: block; width: 100%; height: 43%; object-fit: cover; flex: none; } .d-inne { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; padding: 1.4cqw 6cqw 2cqw; } .diplomark .d-inne > * { margin: 0; line-height: 1.2; max-width: 100%; }
+.d-kicker { font-size: 2cqw; color: var(--copper); } .diplomark h3 { font-weight: 500; font-size: 6.4cqw; line-height: 1 !important; color: var(--forest); } .d-namn { font-style: italic; font-size: 4.6cqw; color: var(--copper); min-width: 46cqw; overflow-wrap: anywhere; } .d-namn.tomt { border-bottom: 1px solid var(--copper); }
+.d-text { font-size: 2.9cqw; } .d-text b { font-weight: 500; } .d-orter { font-size: 1.75cqw; color: #4A5750; } .d-fot { font-size: 1.9cqw; color: #4A5750; } .tryck { display: none; }
+@media print {
+  @page { size: A4 landscape; margin: 0; }
+  html:has(body.skriver), body.skriver { background: none; min-height: 0; margin: 0; } body.skriver > :not(.tryck) { display: none !important; } body.skriver::before, body.skriver::after { display: none; }
+  body.skriver .tryck { display: flex; width: 297mm; height: 209.5mm; aspect-ratio: auto; border-radius: 0; }
+}
+
+/* Ortsbornas tips (tips.js) */
+.tipsform { max-width: 640px; } .tipsform label { font-size: 21px; margin: 18px 0 8px; } .tipsform select, .tipsform textarea, .tipsform input:not(.falla) { display: block; box-sizing: border-box; width: 100%; max-width: none; font: inherit; font-size: 20px; padding: .6em .8em; border-radius: 14px; border: 2px solid var(--moss); background: var(--night); color: var(--paper); }
+.tipsform textarea { resize: vertical; line-height: 1.4; } .tipsform select:focus-visible, .tipsform textarea:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 3px; } .tipsform .knapp { margin-top: 20px; }
+.tipslista { list-style: none; margin: 0 0 30px; padding: 0; display: grid; gap: 22px 40px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); } .tipslista a { font-size: 21px; } .tipslista p { margin: 6px 0 0; font-size: 19px; line-height: 1.45; overflow-wrap: anywhere; }
