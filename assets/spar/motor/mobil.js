@@ -18,6 +18,7 @@
 
   if (!kod) { visa('v-vanta'); $('halsning').textContent = S('Ingen spelkod', 'No game code'); $('vantetext').textContent = S('Skanna QR-koden på skärmen en gång till.', 'Scan the QR code on the screen once more.'); return; }
 
+  SparLag.form($('f-namn'), $('namn'));
   $('f-namn').addEventListener('submit', function (e) {
     e.preventDefault();
     var n = $('namn').value.trim().slice(0, 24); if (!n) return;
@@ -95,6 +96,7 @@
       visa('v-plats');
       var o = lage.omgang, m = minne['o' + o];
       $('platsrubrik').textContent = delnamn() + S(' · Vart är vi på väg?', ' · Where are we going?');
+      $('svar').placeholder = SparLag.rad(lage.del, 0);
       $('niva').textContent = lage.niva;
       $('skicka').disabled = $('svar').disabled = !lage.oppen || !!lage.paus;
       $('skicka').textContent = m ? S('Byt svar (−1 poäng)', 'Change answer (−1 point)') : S('Svara', 'Answer');
@@ -109,7 +111,7 @@
       var q = lage.fragor || []; $('qa').textContent = q[0] || ''; $('qb').textContent = q[1] || ''; $('qc').textContent = q[2] || '';
       if (visadOmgang !== lage.omgang) {   // ny omgång: fyll i det som redan är skickat (om sidan laddats om), annars tomt
         visadOmgang = lage.omgang; var sp = minne['o' + lage.omgang] || {};
-        FALT.forEach(function (id, i) { $(id).value = sp[i] || ''; }); $('trestatus').textContent = sp.skickat ? S('Dina svar är inne. Du kan ändra dem.', 'Your answers are in. You can change them.') : ''; fel('');
+        FALT.forEach(function (id, i) { $(id).value = sp[i] || ''; $(id).placeholder = SparLag.rad(lage.del, i + 1); }); $('trestatus').textContent = sp.skickat ? S('Dina svar är inne. Du kan ändra dem.', 'Your answers are in. You can change them.') : ''; fel('');
       }
       if (autoSkickad === lage.omgang && lage.oppen && (lage.paus ? lage.kvar : lage.slutar - tvNu()) > 1500) autoSkickad = 0;   // spelledaren pausade eller gav mer tid just när klockan gick ut
       var oppen = !!lage.oppen && !lage.paus && autoSkickad !== lage.omgang;

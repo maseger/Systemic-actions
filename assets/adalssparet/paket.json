@@ -10,5 +10,10 @@
  "kicker": "ÅDALSSPÅRET · TIO PLATSER I TRAKTEN",
  "bild": "sandobron",
  "ogv": 2,
- "v": 12
+ "v": 12,
+ "tal": {
+  "intro": "Välkomna till Ådalsspåret. Tio resor längs Ångermanälven, från Sandöbron och Kramfors till Häxberget och Styresholm. Varje del börjar med frågan: vart är vi på väg? Svara tidigt för höga poäng: tio, åtta, sex, fyra eller två. Att byta svar kostar en poäng. Sedan följer tre frågor om platsen. Då har ni sextio sekunder på er, och varje rätt svar ger en poäng.",
+  "valkommen": "Välkomna till Ådalsspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
+  "slut": "Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Ådalsspåret."
+ }
 }

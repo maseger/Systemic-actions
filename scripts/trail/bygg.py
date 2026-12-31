@@ -113,11 +113,11 @@ def bygg(META, DELAR, argv=()):
     if kvar: print('FEL siffror kvar i uppläsningen:', kvar)
     A = ROT / 'assets' / slug; (A / 'bild').mkdir(parents=True, exist_ok=True); (A / 'ljud').mkdir(exist_ok=True); (ROT / slug).mkdir(exist_ok=True)
     innehall = '/* %s: frågor och facit. Laddas bara av skärmen, aldrig av mobilerna. Skapad av innehall.py. */\nwindow.%s_DELAR = ' % (namn, pfx) + json.dumps(js, ensure_ascii=False, indent=1) + ';\n'
-    from paket import bygg_paket
+    from paket import bygg_paket, textning
     bygg_paket(dict(slug=slug, sprak='en', pfx=pfx, namn=namn, tag=META['tagline'], resa=re.sub('^a ', '', META['blurb']),
                     quiztext='%s: %s, in ten parts. How well do you know %s?' % (namn, META['blurb'], stad),
                     beskrivning='%s, in ten parts. Play on your own or compete in a group.' % (META['blurb'][0].upper() + META['blurb'][1:]),
-                    kicker=namn.upper() + ' · TEN PLACES', bild=META['delningsbild'], omg='/assets/trail/omg/'), innehall)
+                    kicker=namn.upper() + ' · TEN PLACES', bild=META['delningsbild'], omg='/assets/trail/omg/', tal=textning(tal)), innehall)
     logg = ['# Image log, %s' % namn, '',
             'Place images made in ChatGPT, cropped to 1600 × 900 JPEG. `-a` is a watercolour, `-f` a photographic image. A motif that begins with the name of the place and says "painted from photographs" or "made from photographs" was written from, and the finished image compared with, photographs of the real place (Wikipedia and Wikimedia Commons); the others are illustrations from a written description and have not been compared with photographs.', '',
             'Style block `-a`: Loose, luminous watercolour painting on textured paper, wet-on-wet washes, soft edges, muted palette of forest green, moss, warm copper and cream. Motif: … No people, no text, no signature. Wide landscape format 16:9.', '',
