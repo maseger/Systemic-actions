@@ -2,7 +2,7 @@
    Instagram har ingen delningslänk på webben: där går det via telefonens delningsmeny eller genom att spara bilden. */
 (function () {
   var P = window.SPAR, S = P.S;
-  var ADRESS = 'https://systemicactions.com/' + P.slug, MAX = 130;
+  var ADRESS = 'https://systemicactions.com/' + P.slug + (P.oversatt ? '?sprak=' + P.sprak : ''), MAX = 130;
   function F(n, r) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim() || r; }   // färgerna följer spårets tema
   function laddaBild(src) { return new Promise(function (ok) { var i = new Image(); i.onload = function () { ok(i); }; i.onerror = function () { ok(null); }; i.src = src; }); }
   function rader(c, text, x, y, bredd, radhojd) {

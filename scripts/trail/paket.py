@@ -27,6 +27,7 @@ def sidor(P):
         d = {k: P[k] for k in nycklar if k in P}
         if mobil: d['mobil'] = 1
         elif P.get('tal'): d['tal'] = P['tal']   # textning av inledning och avslut (las.js)
+        if P.get('andra'): d['andra'] = {k: x for k, x in P['andra'].items() if not (mobil and k == 'tal')}   # det andra språket, skrivet av sprak.py
         return json.dumps(d, ensure_ascii=False).replace('<', '\\u003c')
     slut = lambda mobil: '''</head>
 <body>

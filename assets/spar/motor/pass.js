@@ -30,12 +30,13 @@ window.SparPass = (function () {
   function lank() { return HEM + '#pass=' + text(); }
   function stampla(slug, poang) { var o = {}; o[slug] = { d: idag(), p: typeof poang === 'number' ? poang : null }; return lagg(o); }
   function visa(ruta, slug, poang) {   // stämplar och skriver en rad vid slutställningen; bara de svenska spåren har en sida för passet
-    var ny = stampla(slug, poang); if (document.documentElement.lang !== 'sv') return;
+    var ny = stampla(slug, poang); if (!/sparet$/.test(slug)) return;
+    var sv = document.documentElement.lang === 'sv', hem = HEM + (sv ? '' : 'en');
     var p = document.getElementById('passrad'); if (!p) { p = document.createElement('p'); p.id = 'passrad'; p.className = 'passrad'; ruta.parentNode.insertBefore(p, ruta.nextSibling); }
     var n = Object.keys(las()).filter(function (k) { return /sparet$/.test(k); }).length, a = document.createElement('a');
-    p.textContent = ny ? 'Ny stämpel i ditt resepass! Du har ' + n + (n === 1 ? ' stämpel. ' : ' stämplar. ') : 'Den här orten finns redan i ditt resepass. ';
-    a.href = lank(); a.textContent = 'Visa passet'; p.appendChild(a); p.hidden = false;
-    if (window.SPAR && !window.SPAR.tema) { var t = document.createElement('a'); t.href = HEM + '?ort=' + slug + '#tips'; t.textContent = 'Tipsa om orten'; p.appendChild(document.createTextNode('. Bor du här? ')); p.appendChild(t); }
+    p.textContent = !sv ? (ny ? 'A new stamp in your passport! You have ' + n + (n === 1 ? ' stamp. ' : ' stamps. ') : 'This place is already in your passport. ') : ny ? 'Ny stämpel i ditt resepass! Du har ' + n + (n === 1 ? ' stämpel. ' : ' stämplar. ') : 'Den här orten finns redan i ditt resepass. ';
+    a.href = lank().replace(HEM, hem); a.textContent = sv ? 'Visa passet' : 'Show the passport'; p.appendChild(a); p.hidden = false;
+    if (window.SPAR && !window.SPAR.tema) { var t = document.createElement('a'); t.href = hem + '?ort=' + slug + '#tips'; t.textContent = sv ? 'Tipsa om orten' : 'Share a local tip'; p.appendChild(document.createTextNode(sv ? '. Bor du här? ' : '. Do you live here? ')); p.appendChild(t); }
   }
   return { las: las, lagg: lagg, lank: lank, tolka: tolka, stampla: stampla, visa: visa };
 })();
