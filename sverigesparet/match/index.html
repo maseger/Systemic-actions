@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#183229">
+<title>Ort mot ort · Sverigespåret</title>
+<meta name="description" content="Vilken ort kan sin egen trakt bäst? Räkna in dina poäng och utmana grannkommunen.">
+<meta property="og:title" content="Ort mot ort · Sverigespåret">
+<meta property="og:description" content="Vilken ort kan sin egen trakt bäst? Räkna in dina poäng och utmana grannkommunen.">
+<meta property="og:image" content="https://sverigesparet.com/assets/startsidor/nackasparet.jpg">
+<meta property="og:url" content="https://sverigesparet.com/match">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="sv" href="https://sverigesparet.com/match">
+<link rel="alternate" hreflang="en" href="https://sverigesparet.com/en/match">
+<link rel="alternate" hreflang="es" href="https://sverigesparet.com/es/match">
+<link rel="alternate" hreflang="fr" href="https://sverigesparet.com/fr/match">
+<link rel="alternate" hreflang="de" href="https://sverigesparet.com/de/match">
+<link rel="alternate" hreflang="fi" href="https://sverigesparet.com/fi/match">
+<link rel="alternate" hreflang="ar" href="https://sverigesparet.com/ar/match">
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=8">
+</head>
+<body>
+<main class="start">
+  <header>
+    <nav class="sprak" aria-label="Language"><a href="/sverigesparet/match" lang="sv" hreflang="sv" aria-current="page">Svenska</a> <a href="/sverigesparet/en/match" lang="en" hreflang="en">English</a> <a href="/sverigesparet/es/match" lang="es" hreflang="es">Español</a> <a href="/sverigesparet/fr/match" lang="fr" hreflang="fr">Français</a> <a href="/sverigesparet/de/match" lang="de" hreflang="de">Deutsch</a> <a href="/sverigesparet/fi/match" lang="fi" hreflang="fi">Suomi</a> <a href="/sverigesparet/ar/match" lang="ar" hreflang="ar">العربية</a></nav>
+    <p class="mono kicker" lang="sv">Sverigespåret</p>
+    <h1 class="mindre">Ort mot ort</h1>
+  </header>
+  <p class="ingress">Spela spåret där du bor och räkna in dina poäng. Orten med högst snitt leder månaden, så en liten ort kan slå en stor stad.</p>
+  <div class="onskan matchval"><div><label for="orta">Din ort</label><select id="orta"><option value="">Välj ort</option><option value="danderydssparet" lang="sv">Danderyd</option><option value="ekerosparet" lang="sv">Ekerö</option><option value="fagerstasparet" lang="sv">Fagersta</option><option value="gotlandssparet" lang="sv">Gotland</option><option value="gavlesparet" lang="sv">Gävle</option><option value="lidingosparet" lang="sv">Lidingö</option><option value="nackasparet" lang="sv">Nacka</option><option value="norrmalmssparet" lang="sv">Norrmalm</option><option value="sigtunasparet" lang="sv">Sigtuna</option><option value="siljanssparet" lang="sv">Siljan</option><option value="skanesparet" lang="sv">Skåne</option><option value="solnasparet" lang="sv">Solna</option><option value="saterhedemorasparet" lang="sv">Säter–Hedemora</option><option value="sodersparet" lang="sv">Söder</option><option value="tyresosparet" lang="sv">Tyresö</option><option value="upplandssparet" lang="sv">Uppland</option><option value="uppsalasparet" lang="sv">Uppsala</option><option value="vallentunasparet" lang="sv">Vallentuna</option><option value="vretasparet" lang="sv">Vreta</option><option value="vaddosparet" lang="sv">Väddö</option><option value="varmdosparet" lang="sv">Värmdö</option><option value="adalssparet" lang="sv">Ådalen</option><option value="ostermalmssparet" lang="sv">Östermalm</option></select></div><div><label for="ortb">Motståndare</label><select id="ortb"><option value="">Välj ort</option><option value="danderydssparet" lang="sv">Danderyd</option><option value="ekerosparet" lang="sv">Ekerö</option><option value="fagerstasparet" lang="sv">Fagersta</option><option value="gotlandssparet" lang="sv">Gotland</option><option value="gavlesparet" lang="sv">Gävle</option><option value="lidingosparet" lang="sv">Lidingö</option><option value="nackasparet" lang="sv">Nacka</option><option value="norrmalmssparet" lang="sv">Norrmalm</option><option value="sigtunasparet" lang="sv">Sigtuna</option><option value="siljanssparet" lang="sv">Siljan</option><option value="skanesparet" lang="sv">Skåne</option><option value="solnasparet" lang="sv">Solna</option><option value="saterhedemorasparet" lang="sv">Säter–Hedemora</option><option value="sodersparet" lang="sv">Söder</option><option value="tyresosparet" lang="sv">Tyresö</option><option value="upplandssparet" lang="sv">Uppland</option><option value="uppsalasparet" lang="sv">Uppsala</option><option value="vallentunasparet" lang="sv">Vallentuna</option><option value="vretasparet" lang="sv">Vreta</option><option value="vaddosparet" lang="sv">Väddö</option><option value="varmdosparet" lang="sv">Värmdö</option><option value="adalssparet" lang="sv">Ådalen</option><option value="ostermalmssparet" lang="sv">Östermalm</option></select></div></div>
+  <div class="matchen" aria-live="polite"><div class="matchsida" id="sida" hidden></div><p id="kontra" hidden>mot</p><div class="matchsida" id="sidb" hidden></div></div>
+  <p class="leder" id="leder" role="status"></p>
+  <p class="kvallsknappar"><button class="knapp" id="utmana" type="button" hidden></button></p>
+  <p class="besked" id="besked" role="status"></p>
+  <section class="del"><h2>Månadens tabell</h2><p>En ort kommer med i tabellen när tre har räknat in sina poäng. Den första i månaden börjar alla om.</p><ol class="ko matchtabell" id="tabell" hidden></ol><p class="besked" id="tabellfel" role="status"></p></section>
+  <section class="del"><h2>Så räknas det</h2><p>Spela hela resan på din orts spår och tryck på Räkna in mina poäng vid slutställningen. Bara orten och poängen sparas, inget namn. Du räknas en gång i månaden för varje ort.</p></section>
+  <footer><a href="/sverigesparet">Alla 24 spår</a></footer>
+</main>
+<script type="application/json" id="sidtext">{"r": "Ort mot ort", "kort": "Vilken ort kan sin egen trakt bäst? Räkna in dina poäng och utmana grannkommunen.", "ing": "Spela spåret där du bor och räkna in dina poäng. Orten med högst snitt leder månaden, så en liten ort kan slå en stor stad.", "din": "Din ort", "mot": "Motståndare", "valj": "Välj ort", "kontra": "mot", "spelare": "Spelare: {n}", "ingen": "Ingen har räknat in sina poäng än", "snitt": "poäng i snitt", "leder": "{ort} leder med {n} poäng.", "lika": "Det står lika.", "spela": "Spela för {ort}", "utmana": "Utmana {ort}", "tabell": "Månadens tabell", "tabellnot": "En ort kommer med i tabellen när tre har räknat in sina poäng. Den första i månaden börjar alla om.", "hur": "Så räknas det", "hurtext": "Spela hela resan på din orts spår och tryck på Räkna in mina poäng vid slutställningen. Bara orten och poängen sparas, inget namn. Du räknas en gång i månaden för varje ort.", "delatext": "{a} utmanar {b} i Ort mot ort. Vilka kan sin trakt bäst?", "kopierad": "Utmaningen är kopierad. Klistra in den där {ort} ser den.", "fel": "Tabellen gick inte att hämta just nu."}</script>
+<script src="/assets/julklapp/gemensam.js?v=1"></script>
+<script src="/assets/startsidor/match.js?v=1"></script>
+</body>
+</html>

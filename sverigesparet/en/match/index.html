@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#183229">
+<title>Town against town · Sverigespåret</title>
+<meta name="description" content="Which town knows its own area best? Count your points in and challenge your neighbours.">
+<meta property="og:title" content="Town against town · Sverigespåret">
+<meta property="og:description" content="Which town knows its own area best? Count your points in and challenge your neighbours.">
+<meta property="og:image" content="https://sverigesparet.com/assets/startsidor/nackasparet.jpg">
+<meta property="og:url" content="https://sverigesparet.com/en/match">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="sv" href="https://sverigesparet.com/match">
+<link rel="alternate" hreflang="en" href="https://sverigesparet.com/en/match">
+<link rel="alternate" hreflang="es" href="https://sverigesparet.com/es/match">
+<link rel="alternate" hreflang="fr" href="https://sverigesparet.com/fr/match">
+<link rel="alternate" hreflang="de" href="https://sverigesparet.com/de/match">
+<link rel="alternate" hreflang="fi" href="https://sverigesparet.com/fi/match">
+<link rel="alternate" hreflang="ar" href="https://sverigesparet.com/ar/match">
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=8">
+</head>
+<body>
+<main class="start">
+  <header>
+    <nav class="sprak" aria-label="Language"><a href="/sverigesparet/match" lang="sv" hreflang="sv">Svenska</a> <a href="/sverigesparet/en/match" lang="en" hreflang="en" aria-current="page">English</a> <a href="/sverigesparet/es/match" lang="es" hreflang="es">Español</a> <a href="/sverigesparet/fr/match" lang="fr" hreflang="fr">Français</a> <a href="/sverigesparet/de/match" lang="de" hreflang="de">Deutsch</a> <a href="/sverigesparet/fi/match" lang="fi" hreflang="fi">Suomi</a> <a href="/sverigesparet/ar/match" lang="ar" hreflang="ar">العربية</a></nav>
+    <p class="mono kicker" lang="sv">Sverigespåret</p>
+    <h1 class="mindre">Town against town</h1>
+  </header>
+  <p class="ingress">Play the trail where you live and count your points in. The town with the highest average leads the month, so a small town can beat a big city.</p>
+  <div class="onskan matchval"><div><label for="orta">Your town</label><select id="orta"><option value="">Choose a town</option><option value="danderydssparet" lang="sv">Danderyd</option><option value="ekerosparet" lang="sv">Ekerö</option><option value="fagerstasparet" lang="sv">Fagersta</option><option value="gotlandssparet" lang="sv">Gotland</option><option value="gavlesparet" lang="sv">Gävle</option><option value="lidingosparet" lang="sv">Lidingö</option><option value="nackasparet" lang="sv">Nacka</option><option value="norrmalmssparet" lang="sv">Norrmalm</option><option value="sigtunasparet" lang="sv">Sigtuna</option><option value="siljanssparet" lang="sv">Siljan</option><option value="skanesparet" lang="sv">Skåne</option><option value="solnasparet" lang="sv">Solna</option><option value="saterhedemorasparet" lang="sv">Säter–Hedemora</option><option value="sodersparet" lang="sv">Söder</option><option value="tyresosparet" lang="sv">Tyresö</option><option value="upplandssparet" lang="sv">Uppland</option><option value="uppsalasparet" lang="sv">Uppsala</option><option value="vallentunasparet" lang="sv">Vallentuna</option><option value="vretasparet" lang="sv">Vreta</option><option value="vaddosparet" lang="sv">Väddö</option><option value="varmdosparet" lang="sv">Värmdö</option><option value="adalssparet" lang="sv">Ådalen</option><option value="ostermalmssparet" lang="sv">Östermalm</option></select></div><div><label for="ortb">Opponent</label><select id="ortb"><option value="">Choose a town</option><option value="danderydssparet" lang="sv">Danderyd</option><option value="ekerosparet" lang="sv">Ekerö</option><option value="fagerstasparet" lang="sv">Fagersta</option><option value="gotlandssparet" lang="sv">Gotland</option><option value="gavlesparet" lang="sv">Gävle</option><option value="lidingosparet" lang="sv">Lidingö</option><option value="nackasparet" lang="sv">Nacka</option><option value="norrmalmssparet" lang="sv">Norrmalm</option><option value="sigtunasparet" lang="sv">Sigtuna</option><option value="siljanssparet" lang="sv">Siljan</option><option value="skanesparet" lang="sv">Skåne</option><option value="solnasparet" lang="sv">Solna</option><option value="saterhedemorasparet" lang="sv">Säter–Hedemora</option><option value="sodersparet" lang="sv">Söder</option><option value="tyresosparet" lang="sv">Tyresö</option><option value="upplandssparet" lang="sv">Uppland</option><option value="uppsalasparet" lang="sv">Uppsala</option><option value="vallentunasparet" lang="sv">Vallentuna</option><option value="vretasparet" lang="sv">Vreta</option><option value="vaddosparet" lang="sv">Väddö</option><option value="varmdosparet" lang="sv">Värmdö</option><option value="adalssparet" lang="sv">Ådalen</option><option value="ostermalmssparet" lang="sv">Östermalm</option></select></div></div>
+  <div class="matchen" aria-live="polite"><div class="matchsida" id="sida" hidden></div><p id="kontra" hidden>against</p><div class="matchsida" id="sidb" hidden></div></div>
+  <p class="leder" id="leder" role="status"></p>
+  <p class="kvallsknappar"><button class="knapp" id="utmana" type="button" hidden></button></p>
+  <p class="besked" id="besked" role="status"></p>
+  <section class="del"><h2>Table of the month</h2><p>A town enters the table when three people have counted their points in. Everyone starts over on the first of the month.</p><ol class="ko matchtabell" id="tabell" hidden></ol><p class="besked" id="tabellfel" role="status"></p></section>
+  <section class="del"><h2>How it works</h2><p>Play the whole journey on the trail for your town and press Count my points in (Räkna in mina poäng) at the final standings. Only the town and the points are saved, no name. You count once a month for each town.</p></section>
+  <footer><a href="/sverigesparet/en">All 24 trails</a></footer>
+</main>
+<script type="application/json" id="sidtext">{"r": "Town against town", "kort": "Which town knows its own area best? Count your points in and challenge your neighbours.", "ing": "Play the trail where you live and count your points in. The town with the highest average leads the month, so a small town can beat a big city.", "din": "Your town", "mot": "Opponent", "valj": "Choose a town", "kontra": "against", "spelare": "Players: {n}", "ingen": "No one has counted their points in yet", "snitt": "points on average", "leder": "{ort} leads by {n} points.", "lika": "It is a tie.", "spela": "Play for {ort}", "utmana": "Challenge {ort}", "tabell": "Table of the month", "tabellnot": "A town enters the table when three people have counted their points in. Everyone starts over on the first of the month.", "hur": "How it works", "hurtext": "Play the whole journey on the trail for your town and press Count my points in (Räkna in mina poäng) at the final standings. Only the town and the points are saved, no name. You count once a month for each town.", "delatext": "{a} challenges {b} in Town against town. Who knows their area best?", "kopierad": "The challenge is copied. Paste it where {ort} will see it.", "fel": "The table could not be loaded right now."}</script>
+<script src="/assets/julklapp/gemensam.js?v=1"></script>
+<script src="/assets/startsidor/match.js?v=1"></script>
+</body>
+</html>

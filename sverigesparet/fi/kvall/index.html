@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#183229">
+<title>Visailuilta · Sverigespåret</title>
+<meta name="description" content="Valitse ilta, lähetä kutsu ja lisää se kalenteriin. Aula on valmiina, kun tapaatte.">
+<meta property="og:title" content="Visailuilta · Sverigespåret">
+<meta property="og:description" content="Valitse ilta, lähetä kutsu ja lisää se kalenteriin. Aula on valmiina, kun tapaatte.">
+<meta property="og:image" content="https://sverigesparet.com/assets/startsidor/uppsalasparet.jpg">
+<meta property="og:url" content="https://sverigesparet.com/fi/kvall">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="sv" href="https://sverigesparet.com/kvall">
+<link rel="alternate" hreflang="en" href="https://sverigesparet.com/en/kvall">
+<link rel="alternate" hreflang="es" href="https://sverigesparet.com/es/kvall">
+<link rel="alternate" hreflang="fr" href="https://sverigesparet.com/fr/kvall">
+<link rel="alternate" hreflang="de" href="https://sverigesparet.com/de/kvall">
+<link rel="alternate" hreflang="fi" href="https://sverigesparet.com/fi/kvall">
+<link rel="alternate" hreflang="ar" href="https://sverigesparet.com/ar/kvall">
+<link rel="icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=8">
+</head>
+<body>
+<main class="start">
+  <header>
+    <nav class="sprak" aria-label="Language"><a href="/sverigesparet/kvall" lang="sv" hreflang="sv">Svenska</a> <a href="/sverigesparet/en/kvall" lang="en" hreflang="en">English</a> <a href="/sverigesparet/es/kvall" lang="es" hreflang="es">Español</a> <a href="/sverigesparet/fr/kvall" lang="fr" hreflang="fr">Français</a> <a href="/sverigesparet/de/kvall" lang="de" hreflang="de">Deutsch</a> <a href="/sverigesparet/fi/kvall" lang="fi" hreflang="fi" aria-current="page">Suomi</a> <a href="/sverigesparet/ar/kvall" lang="ar" hreflang="ar">العربية</a></nav>
+    <p class="mono kicker" lang="sv">Sverigespåret</p>
+    <h1 class="mindre">Visailuilta</h1>
+  </header>
+  <section id="gast" class="kvall" hidden></section>
+  <div id="ordna">
+  <p class="ingress">Valitse reitti ja aika. Saat lähetettävän kutsun ja oman linkin, joka käynnistää pelin, kun on aika.</p>
+  <section class="del" id="mina" hidden><h2>Visailuiltasi</h2><ul class="ko minakvallar" id="minakvallar"></ul></section>
+  <form class="onskan tipsform" id="kvallsform" novalidate>
+    <label for="kspar">Mikä reitti?</label><select id="kspar" name="spar" required><option value="">Valitse reitti</option><option value="nyarssparet" lang="sv">Nyårsspåret</option><option value="danderydssparet" lang="sv">Danderydsspåret</option><option value="ekerosparet" lang="sv">Ekeröspåret</option><option value="fagerstasparet" lang="sv">Fagerstaspåret</option><option value="gotlandssparet" lang="sv">Gotlandsspåret</option><option value="gavlesparet" lang="sv">Gävlespåret</option><option value="lidingosparet" lang="sv">Lidingöspåret</option><option value="nackasparet" lang="sv">Nackaspåret</option><option value="norrmalmssparet" lang="sv">Norrmalmsspåret</option><option value="sigtunasparet" lang="sv">Sigtunaspåret</option><option value="siljanssparet" lang="sv">Siljansspåret</option><option value="skanesparet" lang="sv">Skånespåret</option><option value="solnasparet" lang="sv">Solnaspåret</option><option value="saterhedemorasparet" lang="sv">Säter–Hedemoraspåret</option><option value="sodersparet" lang="sv">Söderspåret</option><option value="tyresosparet" lang="sv">Tyresöspåret</option><option value="upplandssparet" lang="sv">Upplandsspåret</option><option value="uppsalasparet" lang="sv">Uppsalaspåret</option><option value="vallentunasparet" lang="sv">Vallentunaspåret</option><option value="vretasparet" lang="sv">Vretaspåret</option><option value="vaddosparet" lang="sv">Väddöspåret</option><option value="varmdosparet" lang="sv">Värmdöspåret</option><option value="adalssparet" lang="sv">Ådalsspåret</option><option value="ostermalmssparet" lang="sv">Östermalmsspåret</option></select>
+    <div class="matchval"><div><label for="kdag">Päivä</label><input id="kdag" name="dag" type="date" required></div><div><label for="ktid">Kellonaika</label><input id="ktid" name="tid" type="time" value="19:00" required></div></div>
+    <label for="kvem">Kuka kutsuu? (vapaaehtoinen)</label><input id="kvem" name="vem" type="text" maxlength="40" autocomplete="name" dir="auto">
+    <label for="kvar">Missä tapaatte? (vapaaehtoinen)</label><input id="kvar" name="var" type="text" maxlength="80" placeholder="Meillä kotona tai jokainen omalla puhelimellaan" dir="auto">
+    <p class="besked" id="formfel" role="alert"></p>
+    <button class="knapp" type="submit">Tee kutsu</button>
+    <p class="not">Tiedot ovat itse linkissä. Emme tallenna niitä.</p>
+  </form>
+  <section class="del kvall" id="klar" hidden></section>
+  </div>
+  <footer><a href="/sverigesparet/fi">Kaikki 24 reittiä</a></footer>
+</main>
+<script type="application/json" id="sidtext">{"r": "Visailuilta", "kort": "Valitse ilta, lähetä kutsu ja lisää se kalenteriin. Aula on valmiina, kun tapaatte.", "ing": "Valitse reitti ja aika. Saat lähetettävän kutsun ja oman linkin, joka käynnistää pelin, kun on aika.", "spar": "Mikä reitti?", "valj": "Valitse reitti", "dag": "Päivä", "tid": "Kellonaika", "vem": "Kuka kutsuu? (vapaaehtoinen)", "var": "Missä tapaatte? (vapaaehtoinen)", "varph": "Meillä kotona tai jokainen omalla puhelimellaan", "knapp": "Tee kutsu", "not": "Tiedot ovat itse linkissä. Emme tallenna niitä.", "fel": "Valitse reitti ja aika, joka ei ole vielä mennyt.", "klar": "Kutsu on valmis", "dela": "Lähetä kutsu", "kopiera": "Kopioi linkki", "kopierad": "Linkki on kopioitu.", "ics": "Lisää kalenteriin", "google": "Google Kalenteri", "starta": "Aloita ilta", "startanot": "Avaa tämä näytöllä, jolla pelaatte. Mukaan ilmoittautuneet ovat jo aulassa.", "dina": "Visailuiltasi", "bort": "Poista", "bjuden": "Sinut on kutsuttu visailuiltaan", "bjuder": "{namn} kutsuu visailuiltaan", "vi": "Pelaamme: {spar}", "ja": "Olen mukana", "janot": "Kirjoita nimesi, niin olet aulassa. Avaa sama linkki, kun on aika: vastaat puhelimellasi.", "varit": "Tämä ilta on jo mennyt.", "ny": "Järjestä oma visailuilta", "text": "Visailuilta: {spar}, {tid}. Oletko mukana?", "trasig": "Linkki ei ole kokonainen. Pyydä uusi.", "larm": "Pian on visailuilta", "spela": "Pelaa: {spar}"}</script>
+<script src="/assets/startsidor/kvall.js?v=1"></script>
+</body>
+</html>

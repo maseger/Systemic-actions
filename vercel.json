@@ -90,6 +90,28 @@
       "permanent": false
     },
     {
+      "source": "/match",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/match",
+      "permanent": false
+    },
+    {
+      "source": "/kvall",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/kvall",
+      "permanent": false
+    },
+    {
       "source": "/en",
       "has": [
         {
@@ -109,6 +131,28 @@
         }
       ],
       "destination": "/sverigesparet/en/stod",
+      "permanent": false
+    },
+    {
+      "source": "/en/match",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/en/match",
+      "permanent": false
+    },
+    {
+      "source": "/en/kvall",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/en/kvall",
       "permanent": false
     },
     {
@@ -134,6 +178,28 @@
       "permanent": false
     },
     {
+      "source": "/es/match",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/es/match",
+      "permanent": false
+    },
+    {
+      "source": "/es/kvall",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/es/kvall",
+      "permanent": false
+    },
+    {
       "source": "/fr",
       "has": [
         {
@@ -153,6 +219,28 @@
         }
       ],
       "destination": "/sverigesparet/fr/stod",
+      "permanent": false
+    },
+    {
+      "source": "/fr/match",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/fr/match",
+      "permanent": false
+    },
+    {
+      "source": "/fr/kvall",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/fr/kvall",
       "permanent": false
     },
     {
@@ -178,6 +266,28 @@
       "permanent": false
     },
     {
+      "source": "/de/match",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/de/match",
+      "permanent": false
+    },
+    {
+      "source": "/de/kvall",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/de/kvall",
+      "permanent": false
+    },
+    {
       "source": "/fi",
       "has": [
         {
@@ -200,6 +310,28 @@
       "permanent": false
     },
     {
+      "source": "/fi/match",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/fi/match",
+      "permanent": false
+    },
+    {
+      "source": "/fi/kvall",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/fi/kvall",
+      "permanent": false
+    },
+    {
       "source": "/ar",
       "has": [
         {
@@ -219,6 +351,28 @@
         }
       ],
       "destination": "/sverigesparet/ar/stod",
+      "permanent": false
+    },
+    {
+      "source": "/ar/match",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/ar/match",
+      "permanent": false
+    },
+    {
+      "source": "/ar/kvall",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/sverigesparet/ar/kvall",
       "permanent": false
     },
     {

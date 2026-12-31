@@ -186,7 +186,7 @@ def huvud(t, titel, besk, rot, vag, omslag, alt=''):
 <meta property="og:type" content="website">
 {alt}<link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=7">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=8">
 </head>
 <body>
 '''
@@ -210,6 +210,52 @@ def stodsida(spar, l):
 </body>
 </html>
 '''
+def ihop(l):   # Ort mot ort och Quizkväll har egna sidor
+    s = SPRAK[l]
+    return '  <section class="del" id="ihop">\n    <h2>%s</h2>\n    <ul class="ihop">\n%s    </ul>\n  </section>\n' % (e(s['ihop']), ''.join('      <li><a href="%s"><b>%s</b><span>%s</span></a></li>\n' % (adr(l, d), e(s[k]['r']), e(s[k]['kort'])) for d, k in (('/kvall', 'kvall'), ('/match', 'match'))))
+def ortval(spar, ort): return ''.join('<option value="%s" lang="sv">%s</option>' % (x['slug'], e(ORTER[x['slug']]['ort'] if ort else x['titel'])) for x in spar if not ort or 'landskap' in ORTER[x['slug']])
+def undersida(l, del_, t, skript_, inne, omslag, n):
+    return huvud(dict(lang=l), t['r'] + ' · Sverigespåret', t['kort'], 'https://sverigesparet.com', ('' if l == 'sv' else l + '/') + del_[1:], omslag, alternativ(del_)) + f'''<main class="start">
+  <header>
+{sprakval(l, del_)}    <p class="mono kicker" lang="sv">Sverigespåret</p>
+    <h1 class="mindre">{e(t['r'])}</h1>
+  </header>
+{inne}  <footer><a href="{adr(l)}">{e(SPRAK[l]['stod'][5].format(n=n))}</a></footer>
+</main>
+<script type="application/json" id="sidtext">{json.dumps(t, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script>
+{skript_}
+</body>
+</html>
+'''
+def matchsida(spar, l):
+    t = SPRAK[l]['match']; f = lambda k: e(t[k]); v = ortval(spar, True)
+    return undersida(l, '/match', t, '<script src="/assets/julklapp/gemensam.js?v=1"></script>\n<script src="/assets/startsidor/match.js?v=1"></script>', f'''  <p class="ingress">{f('ing')}</p>
+  <div class="onskan matchval"><div><label for="orta">{f('din')}</label><select id="orta"><option value="">{f('valj')}</option>{v}</select></div><div><label for="ortb">{f('mot')}</label><select id="ortb"><option value="">{f('valj')}</option>{v}</select></div></div>
+  <div class="matchen" aria-live="polite"><div class="matchsida" id="sida" hidden></div><p id="kontra" hidden>{f('kontra')}</p><div class="matchsida" id="sidb" hidden></div></div>
+  <p class="leder" id="leder" role="status"></p>
+  <p class="kvallsknappar"><button class="knapp" id="utmana" type="button" hidden></button></p>
+  <p class="besked" id="besked" role="status"></p>
+  <section class="del"><h2>{f('tabell')}</h2><p>{f('tabellnot')}</p><ol class="ko matchtabell" id="tabell" hidden></ol><p class="besked" id="tabellfel" role="status"></p></section>
+  <section class="del"><h2>{f('hur')}</h2><p>{f('hurtext')}</p></section>
+''', 'nackasparet', len(spar))
+def kvallsida(spar, l):
+    t = dict(SPRAK[l]['kvall'], spela=SPRAK[l]['spela'] + ': {spar}'); f = lambda k: e(t[k])
+    return undersida(l, '/kvall', t, '<script src="/assets/startsidor/kvall.js?v=1"></script>', f'''  <section id="gast" class="kvall" hidden></section>
+  <div id="ordna">
+  <p class="ingress">{f('ing')}</p>
+  <section class="del" id="mina" hidden><h2>{f('dina')}</h2><ul class="ko minakvallar" id="minakvallar"></ul></section>
+  <form class="onskan tipsform" id="kvallsform" novalidate>
+    <label for="kspar">{f('spar')}</label><select id="kspar" name="spar" required><option value="">{f('valj')}</option>{ortval(spar, False)}</select>
+    <div class="matchval"><div><label for="kdag">{f('dag')}</label><input id="kdag" name="dag" type="date" required></div><div><label for="ktid">{f('tid')}</label><input id="ktid" name="tid" type="time" value="19:00" required></div></div>
+    <label for="kvem">{f('vem')}</label><input id="kvem" name="vem" type="text" maxlength="40" autocomplete="name" dir="auto">
+    <label for="kvar">{f('var')}</label><input id="kvar" name="var" type="text" maxlength="80" placeholder="{f('varph')}" dir="auto">
+    <p class="besked" id="formfel" role="alert"></p>
+    <button class="knapp" type="submit">{f('knapp')}</button>
+    <p class="not">{f('not')}</p>
+  </form>
+  <section class="del kvall" id="klar" hidden></section>
+  </div>
+''', 'uppsalasparet', len(spar))
 def kortlista(spar, l, spela):
     return '\n'.join('    <li%s><a href="/%s"><img src="/assets/startsidor/%s.jpg?v=%d" width="640" height="360" alt="" %s><span><b lang="%s"><bdi>%s</bdi></b><small>%s</small><i>%s</i></span></a></li>'
         % (' class="sasong"' if x['slug'] in FORST else '', x['slug'], x['slug'], VERSION.get(x['slug'], 1), 'loading="lazy"' if i > 2 else '', 'en' if x['slug'].endswith('-trail') else 'sv', e(x['titel']),
@@ -223,7 +269,7 @@ def sida_sv(spar, l):
     <h1 lang="sv"><bdi>Sverige<em>spåret</em></bdi></h1>
     <p class="ingress">{e(t['ingress'])}</p>
 {not_}    <ol class="sa">{sa}</ol>
-    <p class="genvag"><a href="#dagens">{e(t['dagens'][0])}</a> <a href="#karta">{e(t['karta'][0])}</a> <a href="#pass">{e(t['pass'][0])}</a> <a href="#tips">{e(t['tips'][0])}</a> <a href="#ko">{e(g[0])}</a> <a href="#onska">{e(g[1])}</a> <a href="#brev">{e(g[2])}</a> <a href="{adr(l, '/stod')}">{e(g[3])}</a></p>
+    <p class="genvag"><a href="#dagens">{e(t['dagens'][0])}</a> <a href="#karta">{e(t['karta'][0])}</a> <a href="#pass">{e(t['pass'][0])}</a> <a href="{adr(l, '/kvall')}">{e(t['kvall']['r'])}</a> <a href="{adr(l, '/match')}">{e(t['match']['r'])}</a> <a href="#tips">{e(t['tips'][0])}</a> <a href="#ko">{e(g[0])}</a> <a href="#onska">{e(g[1])}</a> <a href="#brev">{e(g[2])}</a> <a href="{adr(l, '/stod')}">{e(g[3])}</a></p>
   </header>
   <ul class="spar">
 {kortlista([x for x in spar if x['slug'] in FORST], l, t['spela'])}
@@ -239,7 +285,7 @@ def sida_sv(spar, l):
 {kortlista([x for x in spar if x['slug'] not in FORST], l, t['spela'])}
   </ul>
   </section>
-{resepass(spar, l)}{tips(spar, l)}{brev(l)}{onska(l)}  <footer><a href="{adr(l, '/stod')}">{e(g[3])}</a> · <a href="https://trailofplaces.com/" lang="en">In English: Trail of Places</a></footer>
+{ihop(l)}{resepass(spar, l)}{tips(spar, l)}{brev(l)}{onska(l)}  <footer><a href="{adr(l, '/stod')}">{e(g[3])}</a> · <a href="https://trailofplaces.com/" lang="en">In English: Trail of Places</a></footer>
 </main>
 {skript(l, [x for x in spar if x['slug'] not in FORST])}
 </body>
@@ -275,9 +321,9 @@ for sp, spar in alla.items():
     if sp == 'en': skriv(t['sida'], sida_en(spar))
     else:
         for l in SPRAK:
-            skriv(adr(l)[1:], sida_sv(spar, l)); skriv(adr(l, '/stod')[1:], stodsida(spar, l))
+            skriv(adr(l)[1:], sida_sv(spar, l)); skriv(adr(l, '/stod')[1:], stodsida(spar, l)); skriv(adr(l, '/match')[1:], matchsida(spar, l)); skriv(adr(l, '/kvall')[1:], kvallsida(spar, l))
             if l != 'sv': red.append(dict(source='/' + l, has=har, destination=adr(l), permanent=False))
-            red.append(dict(source=adr(l, '/stod').replace('/sverigesparet', ''), has=har, destination=adr(l, '/stod'), permanent=False))
+            for u in ('/stod', '/match', '/kvall'): red.append(dict(source=adr(l, u).replace('/sverigesparet', ''), has=har, destination=adr(l, u), permanent=False))
     for x in spar:
         k = KORT.get(x['slug']) or (x['slug'][:-6] if sp == 'sv' else x['slug'][:-6])
         red.append(dict(source='/' + k, has=har, destination='/' + x['slug'], permanent=False))

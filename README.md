@@ -64,6 +64,16 @@ The passport (`assets/spar/motor/pass.js`) stamps a trail when the final standin
 
 `assets/startsidor/tips.js` sends tips to the Supabase table `spartips` (place, tip, optional name). Visitors can only add rows. **Nothing is shown before review:** read `tips`, write the text to show in `visning` and set `status` to `visad` (or `nej`). The final standings of each place trail link to the form with the place already chosen (`?ort=<slug>#tips`).
 
+### Quiz night and Town against town
+
+Two pages of their own, in all seven languages: `/sverigesparet/kvall` and `/sverigesparet/match` (`sverigesparet.com/kvall`, `/en/match` …), written by `startsidor.py` from `kvall` and `match` in `sprak.json`.
+
+**Quiz night** (`assets/startsidor/kvall.js`): choose a trail and a time and get an invitation link, a calendar file and a link for the host. Everything (trail, time, host's name, place, game code) stands after `#` in the link and is never sent to a server; the host's own list stays in the browser. The code is fixed in advance: guests who say yes join `/<slug>/spela?k=CODE` right away, and the host's link `/<slug>?sprak=sv#kvall=CODE.TIME` gives the game that code (`assets/spar/motor/kvall.js`, loaded before `tv.js`), so they are already in the lobby. Times are UTC minutes, shown in the reader's own time zone.
+
+**Town against town** (`assets/startsidor/match.js`): the month's average per town. After the final standings a player can press *Räkna in mina poäng* (`assets/spar/motor/ortsmatch.js`), which adds one row to the Supabase table `ortspoang`: town and points, nothing else. Visitors can only add; averages are read through the function `ortsstallning()`. A town enters the table at three results. Once a month per town is remembered by the browser only, so treat it as a game, not as statistics.
+
+`python3 scripts/prov_ihop.py` tests both.
+
 ## Vretaspåret (`/vretasparet`)
 
 The same *På spåret* format as Julspåret, for the area around Vreta, Ytternäs, Stabby, Bodarna, Hammarskog, Lurbo and Dalby. Swedish only and `noindex`. `/vretasparet` is the screen, `/vretasparet/spela?k=KOD` the phone page behind the QR code.
