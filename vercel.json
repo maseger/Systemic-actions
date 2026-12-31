@@ -491,6 +491,17 @@
       "permanent": false
     },
     {
+      "source": "/alands",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/alandssparet",
+      "permanent": false
+    },
+    {
       "source": "/ostermalm",
       "has": [
         {
