@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap); punkter som låg på varandra är isärskjutna. */
+window.SKANE_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[28.98, 14.0], [33.89, 30.39], [34.77, 43.62], [47.05, 34.84], [46.51, 58.85], [41.66, 66.25], [50.43, 86.0], [66.85, 82.72], [71.02, 73.96], [69.18, 34.31]]};
