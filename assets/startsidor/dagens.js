@@ -4,6 +4,7 @@
 (function () {
   'use strict';
   var ruta = document.getElementById('dagensruta'), D = JSON.parse(document.getElementById('spartext').textContent), T = D.dagens; if (!ruta || !T || !window.SparRatt) return;
+  var sv = document.documentElement.lang === 'sv';   // på alla andra språk visas de engelska ledtrådarna
   var NYCKEL = 'spardagens', N = [10, 8, 6, 4, 2], nu = new Date(), prov = /[?&]dag=(\d{8})/.exec(location.search);
   function dag(d) { return '' + d.getFullYear() + ('0' + (d.getMonth() + 1)).slice(-2) + ('0' + d.getDate()).slice(-2); }
   var idag = prov ? prov[1] : dag(nu), igar = dag(new Date(+idag.slice(0, 4), idag.slice(4, 6) - 1, idag.slice(6) - 1));
@@ -19,7 +20,7 @@
   function el(t, x, c) { var e = document.createElement(t); if (x != null) e.textContent = x; if (c) e.className = c; return e; }
   function rita(P, fokus, fel) {
     ruta.textContent = ''; var ol = el('ol', null, 'dagsteg');
-    N.slice(0, m.klar ? 5 : m.steg + 1).forEach(function (n, i) { var li = el('li', null, i === m.steg && !m.klar ? 'nu' : ''); li.appendChild(el('b', n)); var t = el('span', P.steg[n]); t.lang = 'sv'; t.dir = 'ltr'; li.appendChild(t); ol.appendChild(li); });
+    N.slice(0, m.klar ? 5 : m.steg + 1).forEach(function (n, i) { var li = el('li', null, i === m.steg && !m.klar ? 'nu' : ''); li.appendChild(el('b', n)); var t = el('span', P.steg[n]); t.lang = sv ? 'sv' : 'en'; t.dir = 'ltr'; li.appendChild(t); ol.appendChild(li); });
     if (!m.klar) {
       ruta.appendChild(ol); var f = el('form', null, 'onskan'), et = el('label', T.fraga), inp = el('input'), rad = el('div', null, 'onskerad'), kn = el('button', T.svara, 'knapp'), vid = el('button', m.steg < 4 ? T.nasta : T.visa, 'lankknapp'), b = el('p', fel || '', 'besked');
       inp.id = 'dagsvar'; et.htmlFor = 'dagsvar'; inp.maxLength = 80; inp.autocomplete = 'off'; inp.dir = 'ltr'; kn.type = 'submit'; vid.type = 'button'; b.setAttribute('role', 'status');
@@ -31,7 +32,7 @@
       if (fokus) inp.focus({ preventScroll: true }); return;
     }
     var k = el('div', null, 'dagklar'), img = el('img'), h = el('h3', P.plats), tx = el('div'), a = el('a', T.resa.replace('{spar}', val.namn), 'knapp'), dela = el('button', T.dela, 'lankknapp'), bs = el('p', '', 'besked');
-    img.src = '/assets/' + val.slug + '/bild/' + P.id + '-a.jpg?v=' + val.v; img.alt = ''; img.width = 1600; img.height = 900; h.lang = 'sv'; h.tabIndex = -1; a.href = '/' + val.slug; dela.type = 'button'; bs.setAttribute('role', 'status');
+    img.src = '/assets/' + val.slug + '/bild/' + P.id + '-a.jpg?v=' + val.v; img.alt = ''; img.width = 1600; img.height = 900; h.lang = sv ? 'sv' : 'en'; h.tabIndex = -1; a.href = '/' + val.slug + (sv ? '' : '?sprak=en'); dela.type = 'button'; bs.setAttribute('role', 'status');
     tx.appendChild(h); tx.appendChild(el('p', (m.p ? T.ratt.replace('{p}', m.p) : T.miss) + (m.svit > 1 ? ' ' + T.svit.replace('{n}', m.svit) : '') + ' ' + T.imorgon)); tx.appendChild(a); tx.appendChild(dela); tx.appendChild(bs); k.appendChild(img); k.appendChild(tx); ruta.appendChild(k); ruta.appendChild(ol);
     dela.onclick = function () {
       var t = T.delatext.replace('{p}', m.p), u = 'https://sverigesparet.com' + location.pathname.replace('/sverigesparet', '').replace(/\/$/, '') + '#dagens';
@@ -40,7 +41,7 @@
     };
     if (fokus) h.focus({ preventScroll: true });
   }
-  var s = document.createElement('script'); s.src = '/assets/' + val.slug + '/innehall.js?v=' + val.v;
+  var s = document.createElement('script'); s.src = '/assets/' + val.slug + (sv ? '/innehall.js?v=' : '/innehall.en.js?v=') + val.v;
   s.onload = function () { var P = (window[val.pfx + '_DELAR'] || [])[val.i]; if (!P) return; document.getElementById('dagens').hidden = false; rita(P); if (location.hash === '#dagens') document.getElementById('dagens').scrollIntoView(); };
   document.head.appendChild(s);
 })();

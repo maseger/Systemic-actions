@@ -44,7 +44,7 @@
   /* Gästens inbjudan */
   function oppna(k) {
     var i = dialog.querySelector('.inbjudan'); i.textContent = ''; var bild = el('img'), h = el('h2', k.namn ? fyll(T.bjuder, { namn: k.namn }) : T.bjudna), s = el('p', namnet(k.slug), 'i-spar'), r = el('p', null, 'i-knappar'), forbi = Date.now() > k.t + 864e5, g = el('a', T.gamed, 'knapp');
-    bild.src = '/assets/startsidor/' + k.slug + '.jpg'; bild.alt = ''; h.id = 'inbjudanrubrik'; s.lang = 'sv'; s.dir = 'ltr'; i.appendChild(bild); i.appendChild(h); i.appendChild(s); i.appendChild(el('p', nar(k.t), 'i-tid'));
+    bild.src = '/assets/startsidor/' + k.slug + '.jpg'; bild.alt = ''; h.id = 'inbjudanrubrik'; s.lang = sprak === 'sv' ? 'sv' : 'en'; s.dir = 'ltr'; i.appendChild(bild); i.appendChild(h); i.appendChild(s); i.appendChild(el('p', nar(k.t), 'i-tid'));
     if (k.hej) i.appendChild(el('p', k.hej, 'i-hej')).dir = 'auto';
     if (forbi) i.appendChild(el('p', T.forbi)); else { g.href = gast(k); r.appendChild(g); kalender(k, r); i.appendChild(el('p', T.sahar)); }
     r.appendChild(knapp(T.stang, function () { dialog.close ? dialog.close() : dialog.removeAttribute('open'); })); i.appendChild(r);
@@ -60,7 +60,7 @@
     var a = mina(); lista.textContent = ''; lista.hidden = !a.length; if (!a.length) return; lista.appendChild(el('h3', T.dina, 'under'));
     a.forEach(function (k) {
       var d = el('div', null, 'kvallkort'), h = el('h4', namnet(k.slug)), r = el('p', null, 'i-knappar'), b = el('p', '', 'besked'), st = el('a', T.starta, 'knapp'), u = meddelande(k) + ' ' + lank(k);
-      h.lang = 'sv'; h.tabIndex = -1; b.setAttribute('role', 'status'); st.href = vard(k); d.appendChild(h); d.appendChild(el('p', nar(k.t), 'i-tid')); d.appendChild(el('p', T.vardrad));
+      h.lang = sprak === 'sv' ? 'sv' : 'en'; h.tabIndex = -1; b.setAttribute('role', 'status'); st.href = vard(k); d.appendChild(h); d.appendChild(el('p', nar(k.t), 'i-tid')); d.appendChild(el('p', T.vardrad));
       var kop = function (s) { return function () { kopiera(s, function (ok) { b.textContent = ok ? T.kopierad : s; }); }; };
       if (navigator.share) r.appendChild(knapp(T.dela, function () { navigator.share({ title: fyll(T.titel, { spar: namnet(k.slug) }), text: meddelande(k), url: lank(k) }).catch(function () {}); }, 'knapp'));
       r.appendChild(knapp(T.kopiera, kop(u), navigator.share ? 'lankknapp' : 'knapp')); r.appendChild(st); kalender(k, r); r.appendChild(knapp(T.vard, function () { var s = location.origin + vard(k); kopiera(s, function (ok) { b.textContent = ok ? '✓ ' + s : s; }); }));
