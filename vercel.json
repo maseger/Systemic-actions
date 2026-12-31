@@ -497,6 +497,17 @@
       "permanent": false
     },
     {
+      "source": "/atlanta",
+      "has": [
+        {
+          "type": "host",
+          "value": "trailofplaces.com"
+        }
+      ],
+      "destination": "/atlanta-trail",
+      "permanent": false
+    },
+    {
       "source": "/boston",
       "has": [
         {
