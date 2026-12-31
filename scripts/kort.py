@@ -12,7 +12,7 @@ Kör från repots rot:
   python3 scripts/kort.py sodersparet --bild slottet-a --ingress "Hur väl kan du stan? ..."
 Skriver assets/<slug>/bild/kort.jpg. Kräver: pip install qrcode pillow playwright (+ chromium).
 """
-import argparse, base64, glob, html as H, io, os, re, sys
+import argparse, base64, glob, html as H, io, json, os, re, sys
 import qrcode
 from PIL import Image
 from playwright.sync_api import sync_playwright
@@ -24,6 +24,12 @@ EN = dict(kicker='A quiz journey in ten parts · free online', fraga='How well d
           rader=[('Where are we going?', 'Five clues, 10 to 2 points'), ('Three questions', 'about the place, 60 seconds'),
                  ('Play solo', 'or compete in a group around the TV')])
 VAD = {'sodersparet': 'stan', 'ostermalmssparet': 'stan', 'norrmalmssparet': 'stan', 'gotlandssparet': 'ön', 'lidingosparet': 'ön'}
+
+# Kortets färger följer spårets tema ("tema" i paket.json, färgerna i assets/spar/motor/tema.css). Grönt om inget sägs.
+FARG = {None: dict(grund='#183229', rgb='24,50,41', ljus='#E0A57A', text='#ECE7DC', papper='#F1EDE4'),
+        'nyar': dict(grund='#12264A', rgb='18,38,74', ljus='#9CCBF5', text='#EAF1FA', papper='#F0F5FB')}
+def farg(slug):
+    p = f'assets/{slug}/paket.json'; return FARG[json.load(open(p, encoding='utf-8')).get('tema') if os.path.exists(p) else None]
 
 def b64(p): return base64.b64encode(open(p, 'rb').read()).decode()
 def meta(s, n): return H.unescape(re.search(n + r'" content="([^"]*)', s).group(1))
@@ -42,10 +48,10 @@ def uppgifter(slug, bild=None, ingress=None):
     return dict(slug=slug, titel=titel, bas=bas, svans=svans, bild=bild, ingress=ingress, T=T)
 
 def sida(u):
-    F = 'assets/fonts/'; T = u['T']
+    F = 'assets/fonts/'; T = u['T']; C = farg(u['slug'])
     q = qrcode.QRCode(border=2, box_size=10, error_correction=qrcode.constants.ERROR_CORRECT_M)
     q.add_data('https://systemicactions.com/' + u['slug']); q.make()
-    bio = io.BytesIO(); q.make_image(fill_color='#183229', back_color='#F1EDE4').save(bio, 'PNG')
+    bio = io.BytesIO(); q.make_image(fill_color=C['grund'], back_color=C['papper']).save(bio, 'PNG')
     n = len(u['titel']); h1 = 150 if n <= 12 else 128 if n <= 14 else 108 if n <= 17 else 92
     adr = 'systemicactions.com/' + u['slug']; apx = min(33, int(700 / (len(adr) * 0.6)))
     rader = '<br>'.join(f'<b>{H.escape(a)}</b> {H.escape(b)}' for a, b in T['rader'])
@@ -55,16 +61,16 @@ def sida(u):
 @font-face{{font-family:N;src:url(data:font/woff2;base64,{b64(F+'newsreader-latin-400-italic.woff2')});font-weight:400;font-style:italic}}
 @font-face{{font-family:M;src:url(data:font/woff2;base64,{b64(F+'ibm-plex-mono-latin-400-normal.woff2')})}}
 *{{box-sizing:border-box}}
-body{{margin:0;width:1080px;height:1350px;background:#183229;color:#ECE7DC;font-family:N,serif;position:relative;overflow:hidden}}
+body{{margin:0;width:1080px;height:1350px;background:{C['grund']};color:{C['text']};font-family:N,serif;position:relative;overflow:hidden}}
 .bild{{height:600px;background:url(data:image/jpeg;base64,{b64(f"assets/{u['slug']}/bild/{u['bild']}.jpg")}) center/cover}}
-.ton{{position:absolute;top:440px;left:0;right:0;height:160px;background:linear-gradient(rgba(24,50,41,0),#183229)}}
+.ton{{position:absolute;top:440px;left:0;right:0;height:160px;background:linear-gradient(rgba({C['rgb']},0),{C['grund']})}}
 .text{{padding:0 80px}}
-.kicker{{font-family:M;font-size:25px;letter-spacing:.14em;color:#E0A57A;text-transform:uppercase;margin:14px 0 0;white-space:nowrap}}
-h1{{font-weight:500;font-size:{h1}px;line-height:1;margin:6px 0 0;letter-spacing:-.01em;white-space:nowrap}} h1 em{{font-style:italic;font-weight:400;color:#E0A57A}}
+.kicker{{font-family:M;font-size:25px;letter-spacing:.14em;color:{C['ljus']};text-transform:uppercase;margin:14px 0 0;white-space:nowrap}}
+h1{{font-weight:500;font-size:{h1}px;line-height:1;margin:6px 0 0;letter-spacing:-.01em;white-space:nowrap}} h1 em{{font-style:italic;font-weight:400;color:{C['ljus']}}}
 .ingress{{font-size:42px;line-height:1.32;margin:30px 0 0}}
-.rader{{font-size:32px;line-height:1.5;margin:34px 0 0;max-width:700px}} .rader b{{font-weight:400;color:#E0A57A}}
-.adress{{position:absolute;left:80px;bottom:84px;font-family:M;font-size:{apx}px;color:#ECE7DC}}
-.qr{{position:absolute;right:80px;bottom:44px;width:190px;height:190px;border-radius:14px;background:#F1EDE4}}
+.rader{{font-size:32px;line-height:1.5;margin:34px 0 0;max-width:700px}} .rader b{{font-weight:400;color:{C['ljus']}}}
+.adress{{position:absolute;left:80px;bottom:84px;font-family:M;font-size:{apx}px;color:{C['text']}}}
+.qr{{position:absolute;right:80px;bottom:44px;width:190px;height:190px;border-radius:14px;background:{C['papper']}}}
 </style></head><body><div class=bild></div><div class=ton></div><div class=text>
 <p class=kicker>{H.escape(T['kicker'])}</p>
 <h1>{H.escape(u['bas'])}<em>{H.escape(u['svans'])}</em></h1>

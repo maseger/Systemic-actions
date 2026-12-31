@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap); punkter som låg på varandra är isärskjutna. */
+window.NYARS_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[58.41, 8.0], [50.72, 41.59], [46.32, 60.61], [50.97, 61.88], [51.8, 67.86], [54.21, 72.17], [51.04, 74.64], [41.59, 81.83], [48.72, 82.04], [46.64, 92.0]]};

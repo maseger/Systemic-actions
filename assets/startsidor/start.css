@@ -17,6 +17,9 @@ html, body { height: auto; } html { background: var(--night); } body { min-heigh
 .spar b { font-weight: 500; font-size: 25px; line-height: 1.15; }
 .spar small { font-size: 17px; line-height: 1.4; color: var(--cream-soft); margin: 6px 0 14px; }
 .spar i { margin-top: auto; font-style: normal; font-size: 18px; color: var(--copper-light); text-decoration: underline; text-underline-offset: 4px; }
+/* Säsongens quiz: blått kort i full bredd (färger som temat nyar i assets/spar/motor/tema.css) */
+.spar .sasong { grid-column: 1 / -1; } .sasong a { background: #12264A; border-color: #9CCBF5; } .sasong a:hover { border-color: #F4D58D; } .sasong b { color: #EAF1FA; font-size: clamp(27px, 4vw, 40px); } .sasong small { color: #AABBD3; font-size: 19px; } .sasong i { color: #9CCBF5; }
+@media (min-width: 760px) { .sasong a { flex-direction: row; } .sasong img { width: 52%; } .sasong span { justify-content: center; padding: 24px 32px; } .sasong i { margin-top: 0; } }
 .start footer { margin-top: 44px; font-size: 18px; } .start footer a { color: var(--cream-soft); }
 
 /* Kön, önskningar och stöd (onska.js) */

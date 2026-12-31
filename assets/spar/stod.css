@@ -2,7 +2,7 @@
 #v-stod h1 { font-size: calc(9 * var(--vh)); outline: none; }
 #v-stod .ingress { font-size: calc(2.9 * var(--vh)); margin-bottom: calc(3 * var(--vh)); }
 .stodval { display: flex; justify-content: center; gap: calc(2 * var(--vh)); flex-wrap: wrap; }
-.stodkort { display: flex; flex-direction: column; align-items: center; gap: calc(.3 * var(--vh)); min-width: calc(22 * var(--vh)); padding: calc(1.8 * var(--vh)) calc(3 * var(--vh)); border-radius: calc(2.2 * var(--vh)); border: 1px solid var(--copper-light); background: rgba(15,33,27,.55); color: var(--cream); font-family: var(--serif); text-decoration: none; cursor: pointer; }
+.stodkort { display: flex; flex-direction: column; align-items: center; gap: calc(.3 * var(--vh)); min-width: calc(22 * var(--vh)); padding: calc(1.8 * var(--vh)) calc(3 * var(--vh)); border-radius: calc(2.2 * var(--vh)); border: 1px solid var(--copper-light); background: rgba(var(--night-rgb,15,33,27),.55); color: var(--cream); font-family: var(--serif); text-decoration: none; cursor: pointer; }
 .stodkort b { font-weight: 500; font-size: calc(4 * var(--vh)); line-height: 1.1; color: var(--copper-light); }
 .stodkort span { font-size: calc(2.1 * var(--vh)); color: var(--cream-soft); }
 .stodkort[aria-pressed="true"] { background: var(--moss); }

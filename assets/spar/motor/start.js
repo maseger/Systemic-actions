@@ -4,8 +4,9 @@
    Direction, Ideas, text and design by MS, editing and generation by AI. */
 (function () {
   'use strict';
-  var MOTOR = 4;
+  var MOTOR = 5;
   var P = window.SPAR, sv = P.sprak === 'sv', A = '/assets/' + P.slug + '/', M = '/assets/spar/motor/', v = '?v=' + P.v, m = '?v=' + MOTOR;
+  if (P.tema) document.documentElement.setAttribute('data-tema', P.tema);   // färgerna i tema.css; utan tema gäller ortsspårens skogsgröna
   P.S = function (a, b) { return sv ? a : b; };
   P.rubrik = P.rubrik || (sv ? P.namn.replace(/spåret$/, '<em>spåret</em>') : P.namn.replace(/Trail$/, '<em>Trail</em>'));
   var L = P.mobil
@@ -29,8 +30,8 @@
   function skript(u) { var s = document.createElement('script'); s.src = u; return s; }
   function stil(u) { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = u; return l; }
   L.forEach(function (u) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'script'; l.href = u; document.head.appendChild(l); });
-  hamta(stil, '/assets/julklapp/julklapp.css?v=1', function () { hamta(stil, M + (P.mobil ? 'mobil.css' : 'tv.css') + m, function () { hamta(stil, M + 'rorelse.css' + m, function () {
+  hamta(stil, '/assets/julklapp/julklapp.css?v=1', function () { hamta(stil, M + 'tema.css' + m, function () { hamta(stil, M + (P.mobil ? 'mobil.css' : 'tv.css') + m, function () { hamta(stil, M + 'rorelse.css' + m, function () {
     var t = document.createElement('div'), i = 0; t.className = 'laddar'; t.setAttribute('aria-hidden', 'true'); document.body.appendChild(t);   // en tråd medan spelet laddas
     (function nasta() { if (i < L.length) hamta(skript, L[i++], nasta); else t.remove(); })();
-  }); }); });
+  }); }); }); });
 })();

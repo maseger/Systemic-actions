@@ -14,7 +14,7 @@ ROT = pathlib.Path(__file__).resolve().parent.parent
 UT = ROT / 'assets/startsidor'; UT.mkdir(parents=True, exist_ok=True)
 SAJT = {'sv': 'sverigesparet.com', 'en': 'trailofplaces.com'}
 KORT = {'gotlandssparet': 'gotland', 'norrmalmssparet': 'norrmalm', 'ostermalmssparet': 'ostermalm', 'siljanssparet': 'siljan',
-        'danderydssparet': 'danderyd', 'adalssparet': 'adalen', 'saterhedemorasparet': 'sater-hedemora', 'sodersparet': 'soder'}
+        'danderydssparet': 'danderyd', 'adalssparet': 'adalen', 'saterhedemorasparet': 'sater-hedemora', 'nyarssparet': 'nyar', 'sodersparet': 'soder'}
 T = {
  'sv': dict(lang='sv', sida='sverigesparet', titel='Sverigespåret', h1='Sverige<em>spåret</em>', kicker='{n} frågeresor · gratis i webbläsaren',
     ingress='Hur väl kan du din trakt? Varje spår går till tio platser. Fem ledtrådar tar dig dit, och sedan kommer tre frågor om platsen.',
@@ -80,7 +80,7 @@ def huvud(t, titel, besk, rot, vag, omslag):
 <meta property="og:type" content="website">
 <link rel="icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/julklapp/julklapp.css?v=1">
-<link rel="stylesheet" href="/assets/startsidor/start.css?v=2">
+<link rel="stylesheet" href="/assets/startsidor/start.css?v=3">
 </head>
 <body>
 '''
@@ -105,8 +105,8 @@ def stodsida(spar):
 '''
 def sida(sp, spar):
     t = T[sp]; n = len(spar); rot = 'https://' + SAJT[sp]
-    kort = '\n'.join('    <li><a href="/%s"><img src="/assets/startsidor/%s.jpg?v=%d" width="640" height="360" alt="" %s><span><b>%s</b><small>%s</small><i>%s</i></span></a></li>'
-        % (x['slug'], x['slug'], VERSION.get(x['slug'], 1), 'loading="lazy"' if i > 2 else '', e(x['titel']), e(x['text']), t['spela']) for i, x in enumerate(spar))
+    kort = '\n'.join('    <li%s><a href="/%s"><img src="/assets/startsidor/%s.jpg?v=%d" width="640" height="360" alt="" %s><span><b>%s</b><small>%s</small><i>%s</i></span></a></li>'
+        % (' class="sasong"' if x['slug'] in FORST else '', x['slug'], x['slug'], VERSION.get(x['slug'], 1), 'loading="lazy"' if i > 2 else '', e(x['titel']), e(x['text']), t['spela']) for i, x in enumerate(spar))
     sa = ''.join('<li><b>%s</b> %s</li>' % (e(a), e(b)) for a, b in t['sa'])
     omslag = 'vretasparet' if sp == 'sv' else 'chicago-trail'; besk = t['beskr'].format(n=n)
     return huvud(t, t['titel'], besk, rot, '', omslag) + f'''<main class="start">
@@ -127,7 +127,8 @@ def sida(sp, spar):
 </body>
 </html>
 '''
-def ordna(x): return [SV.index(c) if c in SV else 99 for c in x['titel'].lower()]
+FORST = ['nyarssparet']   # säsongens quiz ligger överst; töm listan när säsongen är över
+def ordna(x): return [0 if x['slug'] in FORST else 1] + [SV.index(c) if c in SV else 99 for c in x['titel'].lower()]
 alla = {'sv': sorted((las(pathlib.Path(p).parent.name) for p in glob.glob(str(ROT / '*sparet/innehall*')) + glob.glob(str(ROT / '*sparet/spela.html'))), key=ordna),
         'en': sorted((las(pathlib.Path(p).parent.name) for p in glob.glob(str(ROT / '*-trail/spela.html'))), key=lambda x: x['titel'])}
 red = []
