@@ -79,8 +79,8 @@ DELAR = [
   steg=[
    (10, 'Byggnaden vi söker började som klosterkyrka åt gråbröderna, grundad omkring 1270.',
         'Byggnaden vi söker började som klosterkyrka åt gråbröderna, grundad omkring tolvhundrasjuttio.'),
-   (8, 'Kung Magnus Ladulås ligger begravd i koret.',
-        None),
+   (8, 'Kung Magnus Ladulås ville bli begravd här. Men när graven i koret öppnades 2011 låg andra i den.',
+        'Kung Magnus Ladulås ville bli begravd här. Men när graven i koret öppnades tjugohundraelva låg andra i den.'),
    (6, 'En julidag 1835 slog blixten ned i tornet. Den nya spiran göts i järn.',
         'En julidag artonhundratrettiofem slog blixten ned i tornet. Den nya spiran göts i järn.'),
    (4, 'På väggarna hänger vapensköldar för döda riddare av Serafimerorden, och här vilar regenterna från Gustav II Adolf till Gustaf V, alla utom en.',
@@ -97,8 +97,8 @@ DELAR = [
   steg=[
    (10, 'På platsen vi söker invigdes 1642 en anläggning som fick namn efter landets unga drottning.',
         'På platsen vi söker invigdes sextonhundrafyrtiotvå en anläggning som fick namn efter landets unga drottning.'),
-   (8, 'Den har byggts om gång på gång. Christopher Polhems version stod klar 1755, och Nils Ericsons 1850.',
-        'Den har byggts om gång på gång. Christopher Polhems version stod klar sjuttonhundrafemtiofem, och Nils Ericsons artonhundrafemtio.'),
+   (8, 'Den har byggts om gång på gång. Christopher Polhems version stod klar 1755, och Nils Ericsons invigdes 1852.',
+        'Den har byggts om gång på gång. Christopher Polhems version stod klar sjuttonhundrafemtiofem, och Nils Ericsons invigdes artonhundrafemtiotvå.'),
    (6, 'I oktober 1935 invigdes här en trafikplats formad som ett fyrklöver, byggd för bilismen.',
         'I oktober nittonhundratrettiofem invigdes här en trafikplats formad som ett fyrklöver, byggd för bilismen.'),
    (4, 'Den är nu ersatt, och i oktober 2020 öppnades en guldfärgad bro här, som kom med fartyg från Kina.',

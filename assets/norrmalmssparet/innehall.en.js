@@ -237,7 +237,7 @@ window.NORRMALM_DELAR = [
   "plats": "Rålambshovsparken",
   "ratt": "ralambshov|ralis|ralambs|ralambshov",
   "steg": {
-   "10": "The place we are looking for is named after a country house, built in 1801 for a baron.",
+   "10": "The place we are looking for is named after a baron who rented a farm here from 1706. After ten years he was evicted.",
    "8": "The park was laid out in 1936, designed by Erik Glemme, and was one of the city's first in the functionalist style.",
    "6": "For the city's seven hundredth anniversary in 1953 an amphitheatre for five thousand spectators was built here.",
    "4": "The bridge Västerbron takes off from here, beneath it is a skatepark, and in summer the grass is full of blankets and games of kubb.",

@@ -122,7 +122,7 @@ window.SODER_DELAR = [
   "ratt": "riddarholm",
   "steg": {
    "10": "The building we are looking for began as a friary church for the Greyfriars, founded around 1270.",
-   "8": "King Magnus Ladulås is buried in the chancel.",
+   "8": "King Magnus Ladulås wished to be buried here. But when the tomb in the chancel was opened in 2011, others lay in it.",
    "6": "One day in July 1835 lightning struck the tower. The new spire was cast in iron.",
    "4": "On the walls hang the coats of arms of dead knights of the Order of the Seraphim, and here rest the monarchs from Gustav II Adolf to Gustaf V, all but one.",
    "2": "We are on the islet just west of the Old Town. What we are looking for is a church, and the islet is named after riddare, those who wear armour and ride."
@@ -151,7 +151,7 @@ window.SODER_DELAR = [
   "ratt": "sluss",
   "steg": {
    "10": "At the place we are looking for something was opened in 1642 that was named after the country's young queen.",
-   "8": "It has been rebuilt again and again. Christopher Polhem's version was finished in 1755, and Nils Ericson's in 1850.",
+   "8": "It has been rebuilt again and again. Christopher Polhem's version was finished in 1755, and Nils Ericson's opened in 1852.",
    "6": "In October 1935 a traffic interchange shaped like a cloverleaf was opened here, built for the car.",
    "4": "It has now been replaced, and in October 2020 a gold-coloured bridge that came by ship from China was opened here.",
    "2": "We are between the Old Town and Södermalm, where Lake Mälaren meets the Baltic. The place is named after the device that lifts and lowers boats, sluss in Swedish."
