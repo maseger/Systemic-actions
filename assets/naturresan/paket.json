@@ -17,6 +17,7 @@
  "omg": "/assets/vretasparet/bild/",
  "andra": {
   "sprak": "en",
+  "rost": 1,
   "rubrik": "The Nature <em>Trail</em>",
   "namn": "The Nature Trail",
   "tag": "ravines, sea stacks, old forest and islands",
@@ -29,6 +30,6 @@
    "slut": "That was the last journey. Here are the final standings."
   }
  },
- "v": 4,
- "summa": "d54cebd8759d"
+ "v": 5,
+ "summa": "c7b9c0b563aa"
 }
