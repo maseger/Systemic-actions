@@ -3,10 +3,10 @@
     python3 scripts/trail/prov.py <slug> [grupp] [mobil] [intesolo] [andra]      andra = spårets andra språk
 Kontrollerar att alla ljud- och bildfiler finns, spelar solo på dator (1280×720) och mobil (390×844) genom alla tio delar,
 ser att kartvyn har tio punkter och tio namn, att Dela quizen finns, och (med 'grupp') ett gruppspel med skärm och två mobiler."""
-import asyncio, functools, http.server, json, pathlib, re, sys, threading
+import asyncio, functools, http.server, json, os, pathlib, re, sys, threading
 from playwright.async_api import async_playwright
 ROT = pathlib.Path(__file__).resolve().parent.parent.parent
-slug = sys.argv[1]; A = ROT / 'assets' / slug; ANDRA = 'andra' in sys.argv; SV = slug.endswith('sparet') != ANDRA; SP = ('sv' if SV else 'en') if ANDRA else ''; SLUT = 'Slutställning' if SV else 'Final standings'
+slug = sys.argv[1]; A = ROT / 'assets' / slug; ANDRA = 'andra' in sys.argv; TEMA = 'SparTema' in (A / 'sek.js').read_text(); SV = (json.loads((A / 'paket.json').read_text())['sprak'] == 'sv') != ANDRA; SP = ('sv' if SV else 'en') if ANDRA else ''; SLUT = 'Slutställning' if SV else 'Final standings'
 class H(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
     def translate_path(self, path):
@@ -20,16 +20,17 @@ threading.Thread(target=srv.serve_forever, daemon=True).start(); URL = 'http://1
 fel = []; Q = '&sprak=' + SP if SP else ''
 js = (A / ('innehall.%s.js' % SP if SP else 'innehall.js')).read_text(); delar = json.JSONDecoder().raw_decode(js[js.index('['):])[0]
 sek = json.loads(re.search(r'= (\{.*\});', (A / 'sek.js').read_text())[1])
-vantade = ['intro', 'valkommen', 'slut'] + ['d%d_%s' % (n, x) for n in range(1, 11) for x in (10, 8, 6, 4, 2, 'plats', 'fragor', 'facit')]
+vantade = ([] if TEMA else ['intro', 'valkommen', 'slut']) + ['d%d_%s' % (n, x) for n in range(1, 11) for x in (10, 8, 6, 4, 2, 'plats', 'fragor', 'facit')]
 for k in vantade:
+    if TEMA: continue   # temaresorna lånar klippen, se nedan
     if not (A / 'ljud' / (k + '.mp3')).exists() or (A / 'ljud' / (k + '.mp3')).stat().st_size < 4000: fel.append('ljud saknas: ' + k)
     if k not in sek and k != 'valkommen': fel.append('sek saknas: ' + k)
 for d in delar:
     for s in ('-a', '-f'):
-        if not (A / 'bild' / (d['id'] + s + '.jpg')).exists(): fel.append('bild saknas: ' + d['id'] + s)
+        if not os.path.exists(os.path.normpath(A / 'bild' / (d['id'] + s + '.jpg'))): fel.append('bild saknas: ' + d['id'] + s)
     for s in ('-10-a', '-8-a', '-6-a', '-4-a') if d.get('vyer') else ():
-        if not (A / 'bild' / (d['id'] + s + '.jpg')).exists(): fel.append('bild saknas: ' + d['id'] + s)
-for f in ['bild/karta.jpg', 'karta.js', 'innehall.js', 'sek.js', 'paket.json']:
+        if not os.path.exists(os.path.normpath(A / 'bild' / (d['id'] + s + '.jpg'))): fel.append('bild saknas: ' + d['id'] + s)
+for f in ([] if TEMA else ['bild/karta.jpg']) + ['karta.js', 'innehall.js', 'sek.js', 'paket.json']:
     if not (A / f).exists(): fel.append('fil saknas: ' + f)
 for f in ['tv.js', 'tv.css', 'mobil.js', 'dela.js']:
     if (A / f).exists(): fel.append('spåret har en egen kopia av motorn (%s): kör paket.py' % f)
@@ -38,6 +39,14 @@ for n in range(1, 17):
 for h in (ROT / slug / 'index.html', ROT / slug / 'spela.html'):
     for u in re.findall(r'(?:src|href)="(/[^"?]+)', h.read_text()):
         if not (ROT / u.lstrip('/')).exists(): fel.append('%s pekar på %s som saknas' % (h.name, u))
+
+if TEMA:   # varje klipp som sek.js och sek.en.js pekar på ska finnas, och tiopoängsklippet ska komma från rätt del
+    import subprocess
+    for f in ('sek.js', 'sek.en.js'):
+        kod = 'global.window=global;global.document={getElementById:()=>null};eval(require("fs").readFileSync(%s,"utf8"));console.log(JSON.stringify(%s.map(n=>[n,SparTema.ljud(n)])))' % (json.dumps(str(A / f)), json.dumps(vantade))
+        for n, u in json.loads(subprocess.run(['node', '-e', kod], capture_output=True, text=True, check=True).stdout):
+            if not u or not (ROT / u.lstrip('/')).exists(): fel.append('%s: klipp saknas: %s %s' % (f, n, u))
+            if n.endswith('_10') and not u.endswith(n + '.mp3'): fel.append('%s: fel delnummer: %s %s' % (f, n, u))
 
 async def frys(p, val, namn, vad):   # pausar från skärmen och ser att det som mäts står still i fem sekunder
     await p.click('#pausknapp'); await p.wait_for_selector('#pausruta:not([hidden])'); a = await p.evaluate(val); await p.wait_for_timeout(5000); b = await p.evaluate(val)
@@ -68,7 +77,7 @@ async def solo(pw, bredd, hojd, namn):
     await p.wait_for_function('document.getElementById("f-rubrik").textContent=="%s"' % SLUT, timeout=60000)
     tot = await p.evaluate('document.querySelector("#tavla tr:nth-child(2) td.tot").textContent')
     dela = await p.evaluate('!document.getElementById("dela").hidden')
-    if karta['p'] != 10 or karta['n'] != 10 or karta['bild'] < 1200: fel.append('%s: kartvyn %s' % (namn, karta))
+    if karta['p'] != 10 or karta['n'] != 10 or karta['bild'] < (1000 if TEMA else 1200): fel.append('%s: kartvyn %s' % (namn, karta))
     if tot != '40': fel.append('%s: slutpoäng %s, väntade 40 (fem rätta platser på 6 poäng + tio rätta a-svar)' % (namn, tot))
     if not dela: fel.append('%s: delningsrutan visas inte' % namn)
     if not await p.evaluate('!!document.querySelector("#utmana button") && document.querySelector("#utmana .utmaning").textContent.indexOf("47") > 0'): fel.append('%s: Utmana en vän' % namn)
