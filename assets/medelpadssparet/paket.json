@@ -14,7 +14,7 @@
   "valkommen": "Välkomna till Medelpadsspåret. Visa den här skärmen på en tv eller en stor skärm, till exempel genom att dela skärmen från datorn eller telefonen. Varje spelare går med på sin egen mobil: skanna koden på skärmen, eller skriv in adressen och spelkoden. När alla är med trycker ni på starta.",
   "slut": "Det var den sista resan. Här är slutställningen. Tack för att ni följde med på Medelpadsspåret."
  },
- "v": 4,
+ "v": 5,
  "andra": {
   "sprak": "en",
   "rubrik": "The Medelpad <em>Trail</em>",
@@ -30,5 +30,6 @@
    "slut": "That was the last journey. Here are the final standings. Thank you for travelling with us on The Medelpad Trail."
   },
   "rost": 1
- }
+ },
+ "ogv": 2
 }

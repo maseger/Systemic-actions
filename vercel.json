@@ -304,6 +304,17 @@
       "permanent": false
     },
     {
+      "source": "/medelpads",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/medelpadssparet",
+      "permanent": false
+    },
+    {
       "source": "/nacka",
       "has": [
         {
