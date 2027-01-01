@@ -17,6 +17,7 @@
  "omg": "/assets/vretasparet/bild/",
  "andra": {
   "sprak": "en",
+  "rost": 1,
   "rubrik": "The Castle <em>Trail</em>",
   "namn": "The Castle Trail",
   "tag": "ten castles, from Skåne to Gävle",
@@ -29,6 +30,6 @@
    "slut": "That was the last journey. Here are the final standings."
   }
  },
- "v": 5,
- "summa": "e7d996cc6839"
+ "v": 7,
+ "summa": "48035fa39817"
 }

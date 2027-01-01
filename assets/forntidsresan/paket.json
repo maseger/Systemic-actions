@@ -17,6 +17,7 @@
  "omg": "/assets/vretasparet/bild/",
  "andra": {
   "sprak": "en",
+  "rost": 1,
   "rubrik": "The Ancient <em>Trail</em>",
   "namn": "The Ancient Trail",
   "tag": "mounds, assemblies, forts and Viking towns",
@@ -29,6 +30,6 @@
    "slut": "That was the last journey. Here are the final standings."
   }
  },
- "v": 4,
- "summa": "b501f61de263"
+ "v": 5,
+ "summa": "086ee0078b22"
 }
