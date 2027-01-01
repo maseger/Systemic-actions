@@ -1,0 +1,2 @@
+/* Kartan före slutställningen. Punkterna är procent av bildens bredd och höjd, räknade ur platsernas koordinater (OpenStreetMap); punkter som låg på varandra är isärskjutna. */
+window.VASTMANLANDS_KARTA = {"bild": "karta", "forhallande": 1.7778, "punkter": [[12.0, 55.67], [31.63, 66.29], [30.21, 22.0], [33.65, 43.17], [48.45, 34.07], [59.72, 81.58], [74.81, 65.54], [88.0, 52.54], [84.32, 54.75], [85.63, 18.42]]};
