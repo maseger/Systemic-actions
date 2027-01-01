@@ -316,6 +316,9 @@ def kortlista(spar, l, spela):
     return '\n'.join('    <li%s><a href="/%s"><img src="/assets/startsidor/%s.jpg?v=%d" width="640" height="360" alt="" %s><span><b lang="%s"><bdi>%s</bdi></b><small>%s</small><i>%s</i></span></a></li>'
         % (' class="sasong"' if x['slug'] in FORST else '', x['slug'], x['slug'], VERSION.get(x['slug'], 1), 'loading="lazy"' if i > 2 else '', 'sv' if l == 'sv' else 'en', e(namn(x, l)),
            e(TEXTER.get(x['slug'], {}).get(l) or (x['text'] if namn(x, l) == x['titel'] else x['andratext'])), e(spela)) for i, x in enumerate(spar))
+def sasong(spar, l, spela):   # tom när ingen säsong pågår
+    xs = [x for x in spar if x['slug'] in FORST]
+    return '  <ul class="spar" data-grupp="spela">\n%s\n  </ul>\n' % kortlista(xs, l, spela) if xs else ''
 def fot(l): return '<a class="avs" href="https://vretacollective.com/">%s<span>%s <em lang="sv">Vreta Collective</em></span></a><p class="mono kred" lang="en" dir="ltr">Direction, Ideas, text and design by MS, editing and generation by AI</p>' % (PRICKAR, e(SPRAK[l]['fran']))
 def sida_sv(spar, l):
     t = SPRAK[l]; n = len(spar); g = t['genvag']; sa = ''.join('<li><b>%s</b> %s</li>' % (e(a), e(b)) for a, b in t['sa'])
@@ -333,10 +336,7 @@ def sida_sv(spar, l):
       <ol class="sa">{sa}</ol>
     </div>
 {hjaltekarta}  </header>
-  <ul class="spar" data-grupp="spela">
-{kortlista([x for x in spar if x['slug'] in FORST], l, t['spela'])}
-  </ul>
-  <section data-grupp="spela" class="del" id="dagens" hidden>
+{sasong(spar, l, t['spela'])}  <section data-grupp="spela" class="del" id="dagens" hidden>
     <h2>{e(t['dagens'][0])}</h2>
     <p>{e(t['dagens'][1])}</p>
     <div id="dagensruta"></div>
@@ -369,7 +369,7 @@ def sida_en(spar, l='en'):
 </body>
 </html>
 '''
-FORST = ['nyarssparet']   # säsongens quiz ligger överst; töm listan när säsongen är över
+FORST = []   # säsongens quiz ligger överst; töm listan när säsongen är över
 def ordna(x): return [0 if x['slug'] in FORST else 1] + [SV.index(c) if c in SV else 99 for c in x['titel'].lower()]
 alla = {'sv': sorted((las(pathlib.Path(p).parent.name) for p in glob.glob(str(ROT / '*sparet/innehall*')) + glob.glob(str(ROT / '*sparet/spela.html'))), key=ordna),
         'en': sorted((las(pathlib.Path(p).parent.name) for p in glob.glob(str(ROT / '*-trail/spela.html'))), key=lambda x: x['titel'])}

@@ -238,17 +238,6 @@
       "permanent": false
     },
     {
-      "source": "/nyar",
-      "has": [
-        {
-          "type": "host",
-          "value": "sverigesparet.com"
-        }
-      ],
-      "destination": "/nyarssparet",
-      "permanent": false
-    },
-    {
       "source": "/danderyd",
       "has": [
         {
@@ -334,6 +323,17 @@
         }
       ],
       "destination": "/norrmalmssparet",
+      "permanent": false
+    },
+    {
+      "source": "/nyar",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/nyarssparet",
       "permanent": false
     },
     {
