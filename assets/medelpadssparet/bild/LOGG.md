@@ -18,7 +18,7 @@ Stilblock `-f`: Photorealistic photograph, natural light, documentary style. Mot
 | liden-f | The bell tower and old church at Liden in Sweden, made from photographs, cloudy summer day. On the left the broad, many-sided open wooden bell tower: a frame of dark brown slanting timbers, a wide lattice band, a broad low shingled roof, a small open lantern and a very tall slim pointed shingled spire. To the right further back the old church of rough grey fieldstones with one very steep high shingled roof and no tower, a small low porch, a dark green hedge and a big leafy tree at the right edge. Dark forested hill behind. |
 | hogom-a | The burial ground at Högom in Sweden, painted from photographs, on a late summer afternoon. A wide, open, short green meadow with a few LOW, broad, softly rounded, grass-covered burial mounds side by side in the middle distance, each very wide and only a few metres high, like gentle swellings in the ground. To the right of them one tall slender birch, a dark pine and a single tall pine with a flat crown and a bare reddish trunk. To the left smaller round leafy trees. A low forested ridge far behind. Long shadows on the grass, blue sky with big soft white clouds. No stones, no buildings, no fences. |
 | hogom-f | The burial ground at Högom in Sweden, made from photographs, in warm evening light in late summer. A wide green grassy slope with a narrow trodden footpath leading up to the right towards ONE very broad, low, smoothly rounded, grass-covered burial mound on the crest. On the left a group of tall dark pines with bushes at their feet, and near the middle one single small narrow dark spruce-like tree against the sky. Large deep blue-grey sky with a few thin clouds. No stones, no buildings, no fences. |
-| stenstan-a | The Hirschska building on the main square in Sundsvall, Sweden, painted from photographs, frontal view across the empty paved square. One very long facade of pink-red brick between light beige stone pillars, bands and arches, blue-grey metal roof with dormers, a decorated gable on each side, slender pointed corner turrets at both ends. In the exact middle a section rising one storey above the roof, crowned by a small rounded grey-blue dome with a clock and a slim open lantern with a thin spire and a tiny golden weathervane. |
+| stenstan-a | The Hirschska building on the main square in Sundsvall, Sweden, painted from photographs, frontal view across the empty paved square. Pink-red brick and light beige stone, four storeys: from each end a round corner turret with a slender spire, two windows with a decorated panel between them, a wide section with five windows under a decorated stone gable and a higher mansard roof, two windows with a panel, and in the middle a centre section with three windows on each floor, rising one storey above the roof with two small arched windows, a rounded grey-blue dome with a clock and an open lantern with a thin spire. Balconies only in the centre section (two) and one under each gable. Black lamp posts with white globes, small green trees. |
 | stenstan-f | The Hirschska building in Sundsvall, Sweden, made from photographs, steep oblique view from the square in winter light. Pink-red brick between light beige stone pillars, bands and arches, wrought-iron balconies, blue-grey metal roof with dormers, a decorated gable high up at the right edge. Left of the middle the centre section rises one storey above the roof, crowned by a small rounded grey-blue dome with a clock and a slim open lantern. At the far left a slender pointed corner turret. Small dark red awnings, one lamp post with white globes, one bare tree. |
 | alnon-a | Alnö old church in Sweden, painted from photographs, sunny summer day. No tower. On the left the higher nave with a steep pale silver-grey shingled roof and one small narrow arched window; on the right the lower chancel with one larger arched window and a very small low arched door; smooth white walls. At the far left a low porch of multicoloured rounded fieldstones with a steep grey shingled gable roof. One tiny shingled spike on the ridge and thin iron weathervanes. A few thin wrought-iron grave crosses on the lawn. |
 | alnon-f | The Alnö bridge near Sundsvall in Sweden, made from photographs, seen from the shore on a clear, hazy autumn day. A very long, slender, light beige-grey concrete bridge, high above the water, crosses the whole width of the picture in one gentle, low arc that rises a little towards the middle. It stands on a few thin, straight, widely spaced concrete piers, with long spans whose underside is slightly curved, thicker at the piers. NO cables, NO towers, NO arches above the road. Below it wide dark blue rippled water. In the foreground to the right a strip of yellow-brown reeds and a low spit of land with one small bare tree. Low forested hills on the far shores. Pale blue sky. No boats, no cars. |
@@ -70,3 +70,65 @@ De här bilderna är målade efter en beskrivning av fotona nedan och jämförda
 - merlo-f: https://commons.wikimedia.org/wiki/File:Merlo_Slott_201901052.jpg; https://commons.wikimedia.org/wiki/File:Villa_Merlo.JPG
 - stenstan-a: https://commons.wikimedia.org/wiki/File:Hirschska_huset_Sundsvall_27.jpg; https://commons.wikimedia.org/wiki/File:Hirschka_huset.jpg
 - stenstan-f: https://commons.wikimedia.org/wiki/File:Hirschka_huset.jpg; https://commons.wikimedia.org/wiki/File:Hirschska_huset_Sundsvall_27.jpg
+
+## Granskning 2027-01-01, efter publicering
+
+Varje bild är jämförd med två foton av platsen (för Haverö, Flataklocken och Alnöbron delvis med foton från samma håll).
+
+| Bild | Resultat |
+|---|---|
+| havero-a | Stämmer: kvarnen, skjulet, stenarna och skogen som på fotot |
+| havero-f | Stämmer: forsen delas av en grön holme, skog ända ner till vattnet |
+| borgsjo-a | Stämmer: kyrkans form, takryttare, utbyggnad och klockstapelns spira stämmer |
+| borgsjo-f | Stämmer: åttasidig stapel med lök och hög spira, kyrkans hörn till vänster |
+| flataklocken-a | Stämmer: trädäcket med räcke och utsikten över skogsåsarna |
+| flataklocken-f | Stämmer: den röda stugan på krönet, grusplanen och utsikten |
+| liden-a | Stämmer: tak, vapenhus, fönster, stegport och klockstapel stämmer |
+| liden-f | Stämmer: den breda öppna klockstapeln med gallerverk och kyrkan bakom |
+| hogom-a | Stämmer: låga breda högar, björk och tallar; björken är glesare än på fotot |
+| hogom-f | Stämmer: högen på krönet, stigen och tallgruppen; högen är något bredare än på fotot |
+| stenstan-f | Stämmer: snedvyn, tornet med kupol, gavlarna och balkongerna stämmer |
+| alnon-a | Stämmer: långhus, lägre kor, vapenhus av gråsten, fönstren och den lilla dörren stämmer |
+| alnon-f | Stämmer: betongbron med slanka pelare och svagt välvda spann |
+| merlo-a | Stämmer: torn, trappgavel, rundat burspråk och runt hörntorn stämmer |
+| merlo-f | Stämmer: samma hus i kvällsljus och snö, entrén vid hörntornet stämmer |
+| delta-a | Stämmer: hängbron med pylon och trätrapp, björkarna och den flacka ön |
+| delta-f | Stämmer: den snötäckta sandreveln med drivved och låg skog vid horisonten |
+| galtstrom-a | Stämmer: masugnen, rostugnen, muren och spåret stämmer |
+| galtstrom-f | Stämmer: rostugnen, masugnen och skjulet speglade i dammen |
+| stenstan-a | Avvek och är omgjord: mitten hade två fönster i bredd i stället för tre, och det fanns balkonger vid alla fönster. Den nya stämmer: 2 + 5 + 2 fönster per sida, tre i mitten, balkonger bara i mitten och under gavlarna |
+
+Kortet för Facebook (`kort.jpg`) visar havero-a, vars förlaga är fri att använda (CC0).
+
+## Fotografer och licenser
+
+Vyerna följer foton på Wikimedia Commons. Licensen CC BY och CC BY-SA kräver att fotografen anges.
+
+- Alnö gamla kyrka (by Pudelek) 2.jpg: Pudelek, CC BY-SA 4.0
+- Alnö gamla kyrka (by Pudelek).jpg: Pudelek, CC BY-SA 4.0
+- Alnöbron sett från Tunadal.jpg: Henrik Sendelbach, CC BY-SA 3.0
+- Alnöbron.jpg: Hans Lindqvist, Public domain
+- Borgsjö kyrka 02.JPG: Hans Lindqvist, CC BY-SA 3.0
+- Borgsjö kyrka 08.JPG: Hans Lindqvist, CC BY-SA 3.0
+- Borgsjö kyrka 11.JPG: Hans Lindqvist, CC BY-SA 3.0
+- Galtström - KMB - 16000300030366.jpg: Pål-Nils Nilsson, CC BY 2.5
+- Galtströms Bruk 01.jpg: Rickard Ångman, CC BY 3.0
+- Galtströms masugn.jpg: Xauxa (Håkan Svensson), CC BY-SA 3.0
+- Gravfält Selånger 1 Högom Sundsvall 1.jpg: Hans Lindqvist, CC BY-SA 4.0
+- Gravfält Selånger 1 Högom Sundsvall 5.jpg: Hans Lindqvist, CC BY-SA 4.0
+- Gravfält Selånger 1 Högom Sundsvall 9.jpg: Hans Lindqvist, CC BY-SA 4.0
+- Haverö - KMB - 16000300024739.jpg: Jan Norrman, CC BY 2.5
+- Hirschka huset.jpg: Larskallin, CC BY-SA 3.0
+- Hirschska huset Sundsvall 27.jpg: Hans Lindqvist, CC BY-SA 3.0
+- Indalsälvens delta 01.jpg: Hans Lindqvist, CC BY-SA 4.0
+- Indalsälvens delta 20.jpg: Hans Lindqvist, CC BY-SA 4.0
+- Indalsälvens delta 40.jpg: Hans Lindqvist, CC BY-SA 4.0
+- Indalsälvens delta 75.jpg: Hans Lindqvist, CC BY-SA 4.0
+- Kvarnströmmen 1.JPG: Y-näsmannen, CC0
+- Kvisselbäcken 2.JPG: Y-näsmannen, CC0
+- Lidens gamla kyrka 05.jpg: Hans Lindqvist, CC BY-SA 3.0
+- Lidens gamla kyrka 22.jpg: Hans Lindqvist, CC BY-SA 4.0
+- Lidens gamla kyrka 3.jpg: Freddan183, CC BY-SA 3.0
+- Merlo Slott 201901052.jpg: DaftClub, CC0
+- Merlo slott fyrkantigt torn.JPG: Artifex, CC BY-SA 3.0
+- Villa Merlo.JPG: Henrik Sundbom, CC BY 3.0
