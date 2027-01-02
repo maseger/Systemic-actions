@@ -25,5 +25,6 @@
 "skanesparet": {"ort": "Skåne", "landskap": "Skåne", "lat": 55.85, "lon": 13.60},
 "alandssparet": {"ort": "Åland", "lat": 60.2, "lon": 20.0},
 "vastergotlandssparet": {"ort": "Västergötland", "landskap": "Västergötland", "lat": 58.25, "lon": 13.40},
-"medelpadssparet": {"ort": "Medelpad", "landskap": "Medelpad", "lat": 62.45, "lon": 16.60}
+"medelpadssparet": {"ort": "Medelpad", "landskap": "Medelpad", "lat": 62.45, "lon": 16.60},
+"vastmanlandssparet": {"ort": "Västmanland", "landskap": "Västmanland", "lat": 59.67, "lon": 15.75}
 }

@@ -502,6 +502,17 @@
       "permanent": false
     },
     {
+      "source": "/vastmanlands",
+      "has": [
+        {
+          "type": "host",
+          "value": "sverigesparet.com"
+        }
+      ],
+      "destination": "/vastmanlandssparet",
+      "permanent": false
+    },
+    {
       "source": "/adalen",
       "has": [
         {
