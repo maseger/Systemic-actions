@@ -329,6 +329,12 @@ The Vretaspåret game for the province of Västmanland, from the forests of Berg
 
 - `assets/vastmanlandssparet/innehall.py` is the single source. Sources for every part are listed in `assets/vastmanlandssparet/bild/LOGG.md`. `bild/motiv.json` holds the image prompts and their reference photographs; the images were made with GPT Image and compared with those photographs (results in `LOGG.md`). The map point for Röda jorden comes from Naturkartan.
 
+## Södermanlandsspåret (`/sodermanlandssparet`)
+
+The Vretaspåret game for the province of Södermanland, from the lakes in the west to the outermost archipelago: Julita gård, Malmköping, Rademachersmedjorna, Strängnäs domkyrka, Gripsholms slott, Nyköpingshus, Sankt Botvids kyrka, Stendörren, Trosa and Landsort. A package on the shared engine, built with `bygg_sv.py`.
+
+- `assets/sodermanlandssparet/innehall.py` is the single source. Sources for every part are listed in `assets/sodermanlandssparet/bild/LOGG.md`. `bild/motiv.json` holds the image prompts and their reference photographs.
+
 ## Start pages for sverigesparet.com and trailofplaces.com
 
 `/sverigesparet` lists the Swedish trails and `/trailofplaces` the English ones. `python3 scripts/startsidor.py` reads every trail's own `index.html`, makes the small cover images in `assets/startsidor/`, writes both pages and the redirects by host name in `vercel.json` (the domain root goes to its start page, `sverigesparet.com/nacka` to `/nackasparet`, `trailofplaces.com/boston` to `/boston-trail`). Run it again when a trail is added. All addresses on systemicactions.com work as before.
