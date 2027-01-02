@@ -327,7 +327,7 @@ The Vretaspåret game for the province of Medelpad, from the forests in the west
 
 The Vretaspåret game for the province of Västmanland, from the forests of Bergslagen to the silver of Sala: Loka brunn, Nora, Ljusnarsbergs kyrka, Stripa gruva, Röda jorden, Arboga, Strömsholms slott, Anundshög, Västerås domkyrka and Sala silvergruva. A package on the shared engine, built with `bygg_sv.py`.
 
-- `assets/vastmanlandssparet/innehall.py` is the single source. Sources for every part are listed in `assets/vastmanlandssparet/bild/LOGG.md`. `bildmanus.json` holds the image prompts and their reference photographs. The map point for Röda jorden comes from Naturkartan.
+- `assets/vastmanlandssparet/innehall.py` is the single source. Sources for every part are listed in `assets/vastmanlandssparet/bild/LOGG.md`. `bild/motiv.json` holds the image prompts and their reference photographs; the images were made with GPT Image and compared with those photographs (results in `LOGG.md`). The map point for Röda jorden comes from Naturkartan.
 
 ## Start pages for sverigesparet.com and trailofplaces.com
 
